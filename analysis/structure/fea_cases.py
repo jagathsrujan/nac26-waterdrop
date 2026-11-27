@@ -18,7 +18,7 @@ import os
 import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-sys.path.insert(0, os.path.join(os.path.dirname(HERE), "aircraft", "lib"))
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(HERE)), "aircraft", "lib"))
 import paths  # noqa: E402
 paths.setup()
 CASES = os.path.join(HERE, "cases")

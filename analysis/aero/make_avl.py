@@ -20,7 +20,7 @@ import os
 import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-sys.path.insert(0, os.path.join(os.path.dirname(HERE), "aircraft", "lib"))
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(HERE)), "aircraft", "lib"))
 import paths  # noqa: E402
 paths.setup()
 from revb_params import WP, FP, BP     # noqa: E402
@@ -32,7 +32,7 @@ CDCL_WING = (0.031, 0.0160, 0.555, 0.0119, 1.443, 0.0232)
 
 
 def airfoil():
-    src = os.path.join(DESIGN, "aero", "airfoil_coords", "sd7062.dat")
+    src = paths.AIRFOIL_DAT
     lines = [l for l in open(src).read().splitlines() if l.strip()]
     open(os.path.join(OUT, "sd7062.dat"), "w").write("\n".join(lines) + "\n")
 
