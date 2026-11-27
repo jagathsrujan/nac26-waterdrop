@@ -6,33 +6,32 @@ Stuck on a build question? Copy the prompt below into any coding agent that can 
 ---
 
 ```text
-You are helping a student build a balsa RC aircraft. All the design data is in a public Git repository.
+You are helping a student build a balsa RC aircraft. All the design data is in a Git repository.
 
 1. Clone it:
-   git clone https://github.com/jagathsrujan/water-drop-rc-wing
-   cd water-drop-rc-wing
+   git clone <repository URL>        (the team gives you the URL)
+   cd nac26-waterdrop
 
 2. Read these files first, in this order (they describe the aircraft that is being built, "rev B balsa"):
    - README.md                                   what the aircraft is and where everything is
-   - aircraft/model/README.md            the rev B model: joints, linkages, hinges, jigs, build order
+   - KEY_NUMBERS.md                              dimensions, masses, score, speeds, margins (generated)
+   - aircraft/model/README.md                    the rev B model: joints, linkages, hinges, jigs, build order
    - build-kit/BUILD_GUIDE.md                    the build, step by step (same steps as the build game)
-   - build-kit/MATERIALS.md                      how much balsa, ply, lite-ply and strip stock
+   - build-kit/MATERIALS.md                      how much balsa and birch ply (one stock each)
    - build-kit/LASER_BRIEF.md                    every laser sheet: material, thickness, parts, layers, kerf
    - build-kit/PRINT_LIST.md                     every 3D print (jigs, jig base, pins, PETG parts)
-   - aircraft/model/cut_list.md          laser parts per sheet + strip stock
-   - aircraft/model/mass_table.md        masses (empty about 721 g)
-   - aircraft/FIXED_MASSES.md                      bought electronics and their masses
-   - history/DECISIONS.md                         why things are the way they are (D-001 ... D-069)
-   - aircraft/REQUIREMENTS.md                      requirements R1-R26
+   - aircraft/model/cut_list.md                  laser parts per sheet + strip stock
+   - aircraft/model/mass_table.md                masses (empty: see KEY_NUMBERS.md)
+   - aircraft/FIXED_MASSES.md                    bought electronics and their masses
+   - history/DECISIONS.md                        why things are the way they are
+   - aircraft/REQUIREMENTS.md                    requirements R1-R26, met / open
 
 3. The part data is Python, in aircraft/model/scripts/:
    pod.py (fuselage pod), wing.py (wing), tail.py (tail, booms, reservoir and electronics placeholders),
    linkage.py (servos, pushrods, horns, CA hinges), jigs.py (3D-printed jigs and the jig base),
    laser.py (laser sheets), geo.py (2D geometry helpers).
-   They run in plain Python 3. To import them, put these folders on the path:
-     aircraft/model/scripts, design/cad_fuselage_balsa/scripts, design/cad_fuselage/scripts,
-     design/cad_reservoir/scripts, design/cad/scripts
-   tools/build_kit/kit_data.py already does this. From the repository root:
+   They run in plain Python 3. To import them, put aircraft/lib on the path and call paths.setup()
+   (it adds aircraft/lib and aircraft/model/scripts); tools/build_kit/kit_data.py already does this. From the repository root:
      python -c "import sys; sys.path.insert(0, 'tools/build_kit'); import kit_data; R = kit_data.build_registry(); print(R['FL-M2'])"
    R gives every part by its engraved name with its material, thickness, outline, frame (position in mm) and
    sheet file; kit_data.laser_sheets(R) adds the sheet of each laser part.
@@ -58,6 +57,6 @@ The builder's question:
 
 Other places to look before asking:
 
-- **Build game (3D):** https://jagathsrujan.github.io/water-drop-rc-wing/build-game/ — every step, with the real parts.
-- **BOM checklist:** https://jagathsrujan.github.io/water-drop-rc-wing/bom/
+- **Build game (3D):** `docs/build-game/index.html` (open it in a browser; works offline) — every step, with the real parts.
+- **BOM checklist:** `docs/bom/index.html`, printable `build-kit/BOM.pdf`.
 - **Build kit:** [`build-kit/`](build-kit/) (or the one-file download `docs/downloads/build-kit.zip`).

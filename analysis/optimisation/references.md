@@ -38,7 +38,7 @@ used. (The modulus is low for a UD carbon pultrusion; it is the published value 
 **[R4]** This repository: loads D-064 (pod) and D-004 (wing, n = 6 ultimate, root moment 8.9 N·m) in
 `history/DECISIONS.md`; masses and densities in `aircraft/model/mass_table.md` and `scripts/mass_summary.py`;
 part geometry in `aircraft/model/scripts/` and `check/bodies.json`; earlier checks in
-`design/cad_fuselage_balsa/strength_estimate.m`.
+`archive design/cad_fuselage_balsa/strength_estimate.m`.
 
 **[R5]** JustKraft (India), product BWS003, *Balsa wood sheet 5 × 100 × 1000 mm* —
 https://justkraft.com/product/balsa-wood-sheet---5x100x1000mm---model-making-bws003 (seen 2026-11-26). Shows that

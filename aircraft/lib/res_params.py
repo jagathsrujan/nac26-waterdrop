@@ -1,6 +1,6 @@
 """Reservoir rev A - ALL numbers in one place. Units: mm, g, deg. Frame: wing frame (X aft, Y right, Z up).
 (interp.) = bottle estimate until the real bottle is measured: change here only, then run run_all.py.
-Source: design/03_reservoir_plan.md section 2, 3, 11."""
+Source: archive design/03_reservoir_plan.md section 2, 3, 11."""
 
 # ---------------- frame ----------------
 AXIS_Y = 0.0

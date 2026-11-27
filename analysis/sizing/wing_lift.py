@@ -11,7 +11,7 @@ INPUTS = {
     "chord_m": 0.280,
     "CLmax_wing": 1.35,          # interp: 0.85 x SD7062 airfoil CLmax 1.58 (D-002)
     "mass_rest_kg": 0.440,       # interp: aircraft without the wing (brief A1)
-    "mass_wing_kg": 0.1566,      # CAD rev A, without servos (design/cad/mass_table.md)
+    "mass_wing_kg": 0.1566,      # CAD rev A, without servos (archive design/cad/mass_table.md)
     "mass_water_kg": 0.996,      # 1000 mL at 28-30 C
     "tail_download_N": 1.0,      # interp: trim load at 13 m/s (D-001)
     "n_design": 6.0,             # limit 4 x safety factor 1.5 (D-004)
@@ -35,7 +35,7 @@ def run(p=INPUTS):
           "| Item | Value | Source |", "|---|---|---|",
           "| Wing area S | %.4f m² (%.3f × %.3f m) | CAD rev A |" % (S, p["span_m"], p["chord_m"]),
           "| Wing CLmax | %.2f | *(interp.)* 0.85 × SD7062 airfoil CLmax 1.58 (D-002); not measured |" % CL,
-          "| Air density | 1.05 kg/m³ Bengaluru, 1.15 kg/m³ Chennai | `design/01_weather_design_inputs.md` (design values: hot afternoon) |",
+          "| Air density | 1.05 kg/m³ Bengaluru, 1.15 kg/m³ Chennai | `history/DESIGN_HISTORY.md §1 (full: archive design/01_weather_design_inputs.md)` (design values: hot afternoon) |",
           "| Loaded mass | %.0f g → weight %.2f N | %.0f g aircraft *(interp.)* + %.1f g wing (CAD) + %.0f g water |"
           % (m_load * 1000, W, p["mass_rest_kg"] * 1000, p["mass_wing_kg"] * 1000, p["mass_water_kg"] * 1000),
           "| Empty mass (after the drop) | %.0f g → weight %.2f N | |" % (m_empty * 1000, We),

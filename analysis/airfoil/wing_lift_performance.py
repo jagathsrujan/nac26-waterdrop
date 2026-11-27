@@ -1,6 +1,6 @@
 """Wing rev A lift performance: nonlinear lifting line with the SD7062 2D polars.
 
-Geometry: rectangular, span 0.990 m, chord 0.280 m, 0 deg dihedral, 0 twist (design/02_wing_plan.md).
+Geometry: rectangular, span 0.990 m, chord 0.280 m, 0 deg dihedral, 0 twist (history/DESIGN_HISTORY.md §2 (full: archive design/02_wing_plan.md)).
 Polars: analysis/airfoil/airfoil_polars_all.csv (NeuralFoil xlarge). Run from the repo root:
     python3 analysis/airfoil/wing_lift_performance.py
 Outputs: printed tables + analysis/airfoil/wing_lift_curve.png, analysis/airfoil/wing_cl_distribution.png

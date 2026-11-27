@@ -24,7 +24,7 @@ weighed.**
 
 Masses use the design densities (balsa 0.14, birch 0.65 g/cm³) and include lamination glue (40 g/m² per
 interface, *estimate*): weigh the sheets and a test laminate to firm them up. The optimisation reports are in
-[`analysis/optimisation/`](../optimisation/) (P1 stock, P2 lightening, P3 implementation).
+[`analysis/optimisation/`](../../analysis/optimisation/) (P1 stock, P2 lightening, P3 implementation).
 
 ## Files
 
@@ -188,7 +188,7 @@ squares in the corners; then the elevators (joiner wire in its slots) and the ru
 
 Items 1–4 are the first Fusion pass; the optimisation (P1/P2, implemented in P3) then replaced the lite-ply and the
 1/2/3 mm stocks with laminated 1.5 mm balsa and birch and added the hex lightening
-([`analysis/optimisation/P3_fusion.md`](../optimisation/P3_fusion.md)).
+([`analysis/optimisation/P3_fusion.md`](../../analysis/optimisation/P3_fusion.md)).
 
 
 1. **Pod sides:** split into strips and pieces to fit 100 mm balsa (see joints). No hex lightening in this pass.

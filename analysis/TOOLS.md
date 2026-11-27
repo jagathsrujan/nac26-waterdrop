@@ -28,8 +28,8 @@ Date 2026-11-26. Every result below was run here, not assumed.
   mass properties), no simulation tools.
 - **Simulation API:** the add-in loads (`LoadAddIn` → 0) and `CosmosWorks` is reachable. PowerShell late binding
   fails (TYPE_E_ELEMENTNOTFOUND), so the studies are written in C# and compiled at run time by PowerShell `Add-Type`
-  against the interop assemblies in `SOLIDWORKS\api\redist` ([`p4/SwFeaBench.cs`](p4/SwFeaBench.cs),
-  [`p4/run_sw_bench.ps1`](p4/run_sw_bench.ps1)).
+  against the interop assemblies in `SOLIDWORKS\api\redist` ([`tool_benchmark/SwFeaBench.cs`](tool_benchmark/SwFeaBench.cs),
+  [`tool_benchmark/run_sw_bench.ps1`](tool_benchmark/run_sw_bench.ps1)).
 - **FEA benchmark:** balsa cantilever 100 × 10 × 3 mm, E 2.55 GPa (P1 design value), clamped at one end, 0.5 N
   spread over the top face:
 
@@ -56,4 +56,4 @@ Date 2026-11-26. Every result below was run here, not assumed.
   - FEA: the benchmark above; P6 adds a mesh convergence study and compares with the P2 hand calcs.
   - VLM: CLα against the finite-wing estimate a = a₀ / (1 + a₀ / (π e AR)).
   - CFD: against AVL plus the profile drag.
-- Material data come from the Wood Handbook ([`references.md`](../optimisation/references.md)).
+- Material data come from the Wood Handbook ([`references.md`](optimisation/references.md)).

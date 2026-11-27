@@ -8,7 +8,7 @@ a time.
 
 The water-drop RC aircraft rev B is modelled in Fusion from Python part data in `aircraft/model/scripts/`.
 Read these first:
-- `design/OPTIMIZATION_PLAN.md`;
+- `archive design/OPTIMIZATION_PLAN.md`;
 - `analysis/optimisation/P1_single_stock.md` (sections 4, 5, 9) and `P2_lightening.md` (sections 1, 2, 7);
 - `aircraft/model/README.md`;
 - the notes `P1_single_stock.md` and `P2_lightening.md` in the shared notes folder
@@ -117,6 +117,6 @@ models.
 
 Commit on your branch (end each commit message with `Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>`). Do
 not push and do not merge: the user approves P3 before anything goes to `main`. Never touch
-`design/cad_fuselage_balsa/Fuselage_revB_balsa.FCStd`. Leave a hand-over note `P3_fusion.md` in the shared notes
+`archive design/cad_fuselage_balsa/Fuselage_revB_balsa.FCStd`. Leave a hand-over note `P3_fusion.md` in the shared notes
 folder. In your final message, put first the branch and commit, the new empty mass and score, the part count, the
 sheet count and the check results.

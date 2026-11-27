@@ -1,6 +1,6 @@
 """P5: AVL runs of the rev B model (avl/revB.avl from make_avl.py). Plain Python; AVL 3.52 exe path in AVL_EXE.
 
-    python analysis/aero/run_avl.py [--exe path\\to\\avl352.exe] [--mass-empty g] [--xcg mm]
+    python analysis/aero/run_avl.py [--exe path\\to\\avl352.exe] [--mass-empty g] [--xcg mm]   (defaults: aircraft/key_numbers.json)
 
 Writes avl/out/*.txt (raw AVL output), results.json and the figures in fig/:
 - alpha sweep -4 .. 12 deg (elevator 0): CL, CDi, CD (with the SD7062 / plate profile drag), Cm;
@@ -9,7 +9,7 @@ Writes avl/out/*.txt (raw AVL output), results.json and the figures in fig/:
 - CLmax by the critical-section method: the trimmed wing stalls when its most-loaded strip reaches the SD7062 section
   clmax (1.58 at Re 180 000, NeuralFoil polar) - the method used with VLM codes such as AVL / XFLR5; it ignores the
   stall progression, so it is a first-order estimate.
-Numbers used (sources in analysis/optimisation/references.md and design/01_weather_design_inputs.md): water 996 g,
+Numbers used (sources in analysis/optimisation/references.md and history/DESIGN_HISTORY.md §1 (full: archive design/01_weather_design_inputs.md)): water 996 g,
 air density 1.05 kg/m3 (Bengaluru, design) and 1.15 kg/m3 (Chennai), g 9.81."""
 import json
 import math
@@ -89,13 +89,21 @@ def trim(mass_g, rho, v):
                 LD=cl / cd, drag_N=0.5 * rho * v * v * S * cd, power_W=0.5 * rho * v ** 3 * S * cd)
 
 
+def key_numbers():
+    """Empty mass and CG from aircraft/key_numbers.json (tools/make_key_numbers.py): one value for every analysis."""
+    import json
+    p = os.path.join(os.path.dirname(os.path.dirname(HERE)), "aircraft", "key_numbers.json")
+    return json.load(open(p))["mass"]
+
+
 def main():
     global AVL_EXE
     a = sys.argv
     if "--exe" in a:
         AVL_EXE = a[a.index("--exe") + 1]
-    empty = float(a[a.index("--mass-empty") + 1]) if "--mass-empty" in a else 708.0
-    xcg = float(a[a.index("--xcg") + 1]) if "--xcg" in a else 80.0
+    K = key_numbers()
+    empty = float(a[a.index("--mass-empty") + 1]) if "--mass-empty" in a else K["empty_g"]
+    xcg = float(a[a.index("--xcg") + 1]) if "--xcg" in a else float(round(K["cg_loaded_x_mm"]))
     if abs(xcg - 80.0) > 1e-6:
         src = open(os.path.join(AVL_DIR, "revB.avl")).read()
         src = re.sub(r"(#Xref Yref Zref  \(CG\)\n)([-0-9.]+)", lambda m: m.group(1) + "%.4f" % (xcg / 1000.0), src)

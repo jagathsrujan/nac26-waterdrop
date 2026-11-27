@@ -1,0 +1,201 @@
+{
+ "generated_by": "tools/make_key_numbers.py",
+ "dimensions": {
+  "span_mm": 990.0,
+  "chord_mm": 280.0,
+  "wing_area_m2": 0.2772,
+  "aspect_ratio": 3.54,
+  "airfoil": "SD7062",
+  "incidence_deg": 3.0,
+  "dihedral_deg": 0.0,
+  "overall_length_mm": 996.0,
+  "overall_height_mm": 253.5,
+  "pod_length_mm": 483.0,
+  "stab_area_m2": 0.0647,
+  "stab_span_mm": 490.0,
+  "stab_chord_mm": 132.0,
+  "fin_area_m2": 0.0161,
+  "fin_height_mm": 165.0,
+  "tail_arm_h_mm": 610.0,
+  "tail_arm_v_mm": 630.5,
+  "Vh": 0.508,
+  "Vv": 0.037,
+  "prop_in": 10.0
+ },
+ "mass": {
+  "empty_g": 702.6,
+  "water_g": 996.0,
+  "loaded_g": 1698.6,
+  "groups_g": {
+   "Electronics": 245.7,
+   "Wing": 186.9,
+   "Pod": 135.8,
+   "Tail": 75.7,
+   "Reservoir": 43.0,
+   "Aileron-R": 4.9,
+   "Aileron-L": 4.9,
+   "Elevator": 4.5,
+   "Rudder": 1.2
+  },
+  "cg_empty_x_mm": 82.4,
+  "cg_loaded_x_mm": 81.0,
+  "water_centroid_x_mm": 80.0,
+  "note": "design densities (balsa 0.14, birch 0.65 g/cm3), catalogue electronics, receiver placeholder; not weighed"
+ },
+ "score": {
+  "qualifier": 141.8,
+  "main_all_released": 141.8,
+  "main_10g_left": 140.3,
+  "final_best": 141.8,
+  "final_10g_left": 140.7
+ },
+ "aero": {
+  "CL_alpha_per_rad": 3.818529,
+  "neutral_point_x_mm": 116.3,
+  "static_margin_pct": 12.6,
+  "CLmax_trimmed": 1.347,
+  "stall_mps": {
+   "loaded, Bengaluru (design)": 9.22,
+   "empty, Bengaluru (design)": 5.93,
+   "loaded, Chennai (venue)": 8.81,
+   "empty, Chennai (venue)": 5.67
+  },
+  "cruise_loaded": {
+   "V": 14.0,
+   "LD": 11.4,
+   "power_W": 20.5,
+   "rho": 1.15
+  },
+  "cruise_empty": {
+   "V": 10.0,
+   "LD": 11.4,
+   "power_W": 6.0,
+   "rho": 1.15
+  },
+  "mass_used_g": 702.6,
+  "xcg_used_mm": 81.0
+ },
+ "structure": {
+  "cases": [
+   {
+    "case": "Wing box, n = 6 ultimate (50.0 N per half wing, uniform)",
+    "min_margin": 1.37,
+    "at": "front web, shear (web alone)"
+   },
+   {
+    "case": "Pod side, grip zone (balsa 1.5 + birch 1.5), 30 N finger squeeze (ultimate), edges clamped",
+    "min_margin": 1.87,
+    "at": "IN-V1 (birch, 90 deg) stress across grain"
+   },
+   {
+    "case": "Pod side outside the grip zone (balsa 1.5 + balsa 1.5 crossed), 30 N finger squeeze (ultimate), edges clamped",
+    "min_margin": 0.58,
+    "at": "OUT (balsa, 0 deg) stress across grain"
+   },
+   {
+    "case": "Front stop FS, nose-in 10 g (152 N ultimate), 2 x 1.5 birch, crossed, 14 mm spokes, window corners r 2, edges glued",
+    "min_margin": 0.86,
+    "at": "sheet 1 (face grain X)"
+   },
+   {
+    "case": "Front stop FS, nose-in 10 g (152 N ultimate), 3 x 1.5 birch, crossed, 14 mm spokes, window corners r 2, edges glued",
+    "min_margin": 1.99,
+    "at": "sheet 1 (face grain Y)"
+   }
+  ],
+  "below_1": [
+   "Pod side outside the grip zone (balsa 1.5 + balsa 1.5 crossed), 30 N finger squeeze (ultimate), edges clamped",
+   "Front stop FS, nose-in 10 g (152 N ultimate), 2 x 1.5 birch, crossed, 14 mm spokes, window corners r 2, edges glued"
+  ]
+ },
+ "bought": [
+  {
+   "part": "Aileron servo",
+   "qty": "2",
+   "model": "MG90S (metal gear, 180\u00b0)",
+   "mass_each": "13.4",
+   "weighed": "\u2014",
+   "status": "selected (D-010)"
+  },
+  {
+   "part": "Release servo",
+   "qty": "1",
+   "model": "MG90S",
+   "mass_each": "13.4",
+   "weighed": "\u2014",
+   "status": "selected (D-041)"
+  },
+  {
+   "part": "Tail servos (elevator, rudder)",
+   "qty": "2",
+   "model": "MG90S",
+   "mass_each": "13.4",
+   "weighed": "\u2014",
+   "status": "selected (D-066)"
+  },
+  {
+   "part": "Motor",
+   "qty": "1",
+   "model": "DYS D2830 1000 KV, 3.175 mm shaft, 210 W",
+   "mass_each": "52",
+   "weighed": "\u2014",
+   "status": "selected (D-066)"
+  },
+  {
+   "part": "Prop adapter",
+   "qty": "1",
+   "model": "A2212 collet type, 3.17 mm",
+   "mass_each": "5",
+   "weighed": "\u2014",
+   "status": "selected (D-066)"
+  },
+  {
+   "part": "ESC",
+   "qty": "1",
+   "model": "Hobbywing Skywalker 40A V2, 5 V / 5 A switching BEC, 60 \u00d7 25 \u00d7 8 mm",
+   "mass_each": "36",
+   "weighed": "\u2014",
+   "status": "selected (D-066)"
+  },
+  {
+   "part": "Battery (LiPo)",
+   "qty": "1",
+   "model": "Pro-Range 3S 1000 mAh 30C, XT60, 75 \u00d7 34 \u00d7 17 mm",
+   "mass_each": "85",
+   "weighed": "\u2014",
+   "status": "selected (D-066); out of stock on Robu 2026-11-23"
+  },
+  {
+   "part": "Propeller (\u2264 13 in, not metal)",
+   "qty": "1",
+   "model": "HQProp 10 \u00d7 5 thin electric, fixed (not folding, D-066)",
+   "mass_each": "14",
+   "weighed": "\u2014",
+   "status": "selected (D-066); out of stock on Robu 2026-11-23"
+  },
+  {
+   "part": "Receiver",
+   "qty": "1",
+   "model": "not selected",
+   "mass_each": "\u2014",
+   "weighed": "\u2014",
+   "status": "stage 3"
+  },
+  {
+   "part": "Servo extension leads",
+   "qty": "2",
+   "model": "30 cm, 22 AWG",
+   "mass_each": "\u2014",
+   "weighed": "\u2014",
+   "status": "selected (wing BOM)"
+  },
+  {
+   "part": "Wiring, connectors",
+   "qty": "\u2014",
+   "model": "not selected",
+   "mass_each": "\u2014",
+   "weighed": "\u2014",
+   "status": "stage 3"
+  }
+ ]
+}

@@ -1,6 +1,6 @@
 """P6: FEA case files for SOLIDWORKS Simulation (run_fea.ps1 / SwFea.cs), written from the rev B part data and the
 cited material data (analysis/optimisation/references.md). Plain Python:
-    python analysis/structure/fea_cases.py [--mass-empty g]     -> cases/<name>.json
+    python analysis/structure/fea_cases.py [--mass-empty g]   (default: aircraft/key_numbers.json)     -> cases/<name>.json
 Units mm, N, MPa in this file (converted to SI in the JSON). Model axes for every case: sketch on the Front plane,
 u -> X, v -> Y, extrusion -> +Z.
 
@@ -315,9 +315,16 @@ def grip_panel(kind="grip", size=0.75, support="clamped"):
     return case
 
 
+def key_numbers():
+    """Empty mass and CG from aircraft/key_numbers.json (tools/make_key_numbers.py): one value for every analysis."""
+    import json
+    p = os.path.join(os.path.dirname(os.path.dirname(HERE)), "aircraft", "key_numbers.json")
+    return json.load(open(p))["mass"]
+
+
 def main():
     a = sys.argv
-    empty = float(a[a.index("--mass-empty") + 1]) if "--mass-empty" in a else 708.0
+    empty = float(a[a.index("--mass-empty") + 1]) if "--mass-empty" in a else key_numbers()["empty_g"]
     m = (empty + 996.0) / 1000.0
     spar(m)
     c = wingbox(m, size=2.5)                           # 2.5 mm mesh: convergence check

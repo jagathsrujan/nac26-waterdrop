@@ -1,7 +1,7 @@
 """Fuselage rev A - ALL fuselage numbers in one place. Units: mm, g, deg. Frame: wing frame (origin wing LE on the
 centreline, X aft, Y right, Z up; fuselage datum horizontal; wing at +3 deg about +Y through the origin).
-Source: design/04_fuselage_plan.md sections 1, 3, 4, 7, 8, 9.
-Parametric link (plan section 2): every value of the binding reservoir interface (design/03_reservoir_plan.md
+Source: archive design/04_fuselage_plan.md sections 1, 3, 4, 7, 8, 9.
+Parametric link (plan section 2): every value of the binding reservoir interface (archive design/03_reservoir_plan.md
 section 13 / 14) is read from aircraft/lib/res_params.py (RP) and result_stageA.json.
 Do not type those values again here. (interp.) = estimate / first value."""
 import os as _os

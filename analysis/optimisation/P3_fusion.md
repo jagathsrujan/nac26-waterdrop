@@ -1,6 +1,6 @@
 # P3 — the approved P1/P2 changes in the rev B Fusion model
 
-Date 2026-11-26. Brief: [`P3_brief.md`](P3_brief.md). Model: [`aircraft/model/`](../cad_fusion_revB/README.md).
+Date 2026-11-26. Brief: [`P3_brief.md`](P3_brief.md). Model: [`aircraft/model/`](../../aircraft/model/README.md).
 
 ## Result
 
@@ -27,7 +27,7 @@ is 63 % of the sheet area, and 15 of the 21 sheets go to the laser. The rest are
 
 All of the P3 brief, sections 1–8, except the hatch magnet seats (see Open items). Highlights:
 
-- **Overrides in one file:** [`revb_params.py`](../cad_fusion_revB/scripts/revb_params.py) copies the FreeCAD
+- **Overrides in one file:** [`revb_params.py`](../../aircraft/model/scripts/revb_params.py) copies the FreeCAD
   parameter modules and overrides them. The FreeCAD files are unchanged.
 - **Per-former thickness** (`FORMER`):
 
@@ -50,9 +50,9 @@ All of the P3 brief, sections 1–8, except the hatch magnet seats (see Open ite
   | EF | 300.5 … 305 | forward from the pod end, so the pod length stays 305 |
 
   The side and floor slots, deck tabs, tray tabs and jig fits all follow the former thickness.
-- **Laminates** ([`lam.py`](../cad_fusion_revB/scripts/lam.py)): every multi-layer part is one component with one
+- **Laminates** ([`lam.py`](../../aircraft/model/scripts/lam.py)): every multi-layer part is one component with one
   body per layer piece (`B1-2a` = layer 2, piece a). Each piece is ≤ 100 mm across the grain and ≤ 294 mm along it.
-  The joints are staggered between layers. [`lam_check.py`](../cad_fusion_revB/scripts/lam_check.py) checks that
+  The joints are staggered between layers. [`lam_check.py`](../../aircraft/model/scripts/lam_check.py) checks that
   each piece is connected, its size, and that the layers cover the part: 113 pieces OK.
 - **Laser:** each layer piece is its own laser part, turned to its own grain. The new MaxRects nester
   (`laser.py`) gives 44 balsa sheets where the old shelf packer needed 46. The kerf coupon is 1.5 mm only.

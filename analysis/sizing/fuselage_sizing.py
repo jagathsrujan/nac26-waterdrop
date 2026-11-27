@@ -5,7 +5,7 @@ Frame: wing frame (origin at the wing LE, X aft, mm). Run: python3 analysis/sizi
 """
 import math
 
-# --- wing rev A (design/02_wing_plan.md, analysis/airfoil/wing_lift_performance.txt)
+# --- wing rev A (history/DESIGN_HISTORY.md §2 (full: archive design/02_wing_plan.md), analysis/airfoil/wing_lift_performance.txt)
 S = 0.2772          # m2
 c = 0.280           # m (MAC = chord, rectangular)
 b = 0.990           # m

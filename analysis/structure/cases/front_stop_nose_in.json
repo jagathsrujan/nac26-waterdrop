@@ -4290,6 +4290,7 @@
  "hand": {
   "load_N": 152.256105,
   "spoke_stress_MPa": 13.594295089285714,
+  "sheets": 2,
   "margin_P2": 1.57,
   "f_along_MPa": 62.628,
   "f_across_MPa": 2.50512,
