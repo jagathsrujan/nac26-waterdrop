@@ -34,3 +34,6 @@ analysis/aero/cfd/*.SLDPRT
 # Ansys Fluent journals and logs
 fluent-*.trn
 fluent-*.log
+
+# AVL executable (download: https://web.mit.edu/drela/Public/web/avl/avl352.exe)
+tools/avl/*.exe

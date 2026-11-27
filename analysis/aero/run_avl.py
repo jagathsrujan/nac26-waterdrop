@@ -22,7 +22,8 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 AVL_DIR = os.path.join(HERE, "avl")
 OUTD = os.path.join(AVL_DIR, "out")
 FIG = os.path.join(HERE, "fig")
-AVL_EXE = os.environ.get("AVL_EXE", "")
+# AVL 3.52 (https://web.mit.edu/drela/Public/web/avl/avl352.exe) kept in tools/avl/ (not committed)
+AVL_EXE = os.environ.get("AVL_EXE") or os.path.join(os.path.dirname(os.path.dirname(HERE)), "tools", "avl", "avl352.exe")
 WATER_G = 996.0
 RHO = {"Bengaluru (design)": 1.05, "Chennai (venue)": 1.15}
 CLMAX_SECTION = 1.58           # SD7062, Re 180 000 (analysis/airfoil/airfoil_polars_all.csv, NeuralFoil)
