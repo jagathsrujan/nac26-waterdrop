@@ -1,0 +1,7 @@
+# Large binaries in Git LFS
+*.f3d filter=lfs diff=lfs merge=lfs -text
+*.step.zip filter=lfs diff=lfs merge=lfs -text
+*.SLDPRT filter=lfs diff=lfs merge=lfs -text
+*.SLDASM filter=lfs diff=lfs merge=lfs -text
+*.mp4 filter=lfs diff=lfs merge=lfs -text
+abstract/photos/** filter=lfs diff=lfs merge=lfs -text

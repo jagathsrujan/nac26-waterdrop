@@ -1,0 +1,366 @@
+{
+ "name": "spar_n6",
+ "bodies": [
+  {
+   "name": "CAP-C-TOP",
+   "loops": [
+    [
+     [
+      72.6,
+      28.07994591225999
+     ],
+     [
+      78.6,
+      28.07994591225999
+     ],
+     [
+      78.6,
+      28.57994591225999
+     ],
+     [
+      72.6,
+      28.57994591225999
+     ]
+    ]
+   ],
+   "depth": 493.5,
+   "material": {
+    "name": "carbon strip (TDS lower bound)",
+    "model": "iso",
+    "E": 28000000000.0,
+    "nu": 0.3,
+    "rho": 1400.0
+   }
+  },
+  {
+   "name": "CAP-B-TOP",
+   "loops": [
+    [
+     [
+      72.6,
+      25.07994591225999
+     ],
+     [
+      78.6,
+      25.07994591225999
+     ],
+     [
+      78.6,
+      28.07994591225999
+     ],
+     [
+      72.6,
+      28.07994591225999
+     ]
+    ]
+   ],
+   "depth": 493.5,
+   "material": {
+    "name": "balsa cap (grain span)",
+    "model": "ortho",
+    "EX": 38250000.0,
+    "EY": 117300000.0,
+    "EZ": 2550000000.0,
+    "NUXY": 0.231,
+    "NUYZ": 0.018,
+    "NUXZ": 0.009,
+    "GXY": 12750000.0,
+    "GYZ": 137700000.0,
+    "GXZ": 94350000.0,
+    "rho": 120.0
+   }
+  },
+  {
+   "name": "CAP-C-BOT",
+   "loops": [
+    [
+     [
+      72.6,
+      -7.391931632382983
+     ],
+     [
+      78.6,
+      -7.391931632382983
+     ],
+     [
+      78.6,
+      -6.891931632382983
+     ],
+     [
+      72.6,
+      -6.891931632382983
+     ]
+    ]
+   ],
+   "depth": 493.5,
+   "material": {
+    "name": "carbon strip (TDS lower bound)",
+    "model": "iso",
+    "E": 28000000000.0,
+    "nu": 0.3,
+    "rho": 1400.0
+   }
+  },
+  {
+   "name": "CAP-B-BOT",
+   "loops": [
+    [
+     [
+      72.6,
+      -6.891931632382983
+     ],
+     [
+      78.6,
+      -6.891931632382983
+     ],
+     [
+      78.6,
+      -3.891931632382983
+     ],
+     [
+      72.6,
+      -3.891931632382983
+     ]
+    ]
+   ],
+   "depth": 493.5,
+   "material": {
+    "name": "balsa cap (grain span)",
+    "model": "ortho",
+    "EX": 38250000.0,
+    "EY": 117300000.0,
+    "EZ": 2550000000.0,
+    "NUXY": 0.231,
+    "NUYZ": 0.018,
+    "NUXZ": 0.009,
+    "GXY": 12750000.0,
+    "GYZ": 137700000.0,
+    "GXZ": 94350000.0,
+    "rho": 120.0
+   }
+  },
+  {
+   "name": "WEB-F",
+   "loops": [
+    [
+     [
+      71.1,
+      -7.588577152368506
+     ],
+     [
+      72.6,
+      -7.588577152368506
+     ],
+     [
+      72.6,
+      28.505524766849504
+     ],
+     [
+      71.1,
+      28.505524766849504
+     ]
+    ]
+   ],
+   "depth": 493.5,
+   "material": {
+    "name": "balsa web (grain vertical)",
+    "model": "ortho",
+    "EX": 117300000.0,
+    "EY": 2550000000.0,
+    "EZ": 38250000.0,
+    "NUXY": 0.018,
+    "NUYZ": 0.488,
+    "NUXZ": 0.665,
+    "GXY": 137700000.0,
+    "GYZ": 94350000.0,
+    "GXZ": 12750000.0,
+    "rho": 120.0
+   }
+  },
+  {
+   "name": "WEB-R",
+   "loops": [
+    [
+     [
+      78.6,
+      -7.336977547319117
+     ],
+     [
+      80.1,
+      -7.336977547319117
+     ],
+     [
+      80.1,
+      28.79134374712267
+     ],
+     [
+      78.6,
+      28.79134374712267
+     ]
+    ]
+   ],
+   "depth": 164.25,
+   "material": {
+    "name": "balsa web (grain vertical)",
+    "model": "ortho",
+    "EX": 117300000.0,
+    "EY": 2550000000.0,
+    "EZ": 38250000.0,
+    "NUXY": 0.018,
+    "NUYZ": 0.488,
+    "NUXZ": 0.665,
+    "GXY": 137700000.0,
+    "GYZ": 94350000.0,
+    "GXZ": 12750000.0,
+    "rho": 120.0
+   }
+  },
+  {
+   "name": "WEB-F1D",
+   "loops": [
+    [
+     [
+      69.6,
+      -7.631919914425449
+     ],
+     [
+      71.1,
+      -7.631919914425449
+     ],
+     [
+      71.1,
+      28.422001128484155
+     ],
+     [
+      69.6,
+      28.422001128484155
+     ]
+    ]
+   ],
+   "depth": 54.25,
+   "z0": 1.5,
+   "material": {
+    "name": "balsa web (grain vertical)",
+    "model": "ortho",
+    "EX": 117300000.0,
+    "EY": 2550000000.0,
+    "EZ": 38250000.0,
+    "NUXY": 0.018,
+    "NUYZ": 0.488,
+    "NUXZ": 0.665,
+    "GXY": 137700000.0,
+    "GYZ": 94350000.0,
+    "GXZ": 12750000.0,
+    "rho": 120.0
+   }
+  }
+ ],
+ "fixtures": [
+  {
+   "faces": [
+    {
+     "body": "*",
+     "at": [
+      2,
+      0.0
+     ]
+    }
+   ]
+  }
+ ],
+ "loads": [
+  {
+   "total_N": 49.989798,
+   "faces": [
+    {
+     "body": "CAP-C-BOT",
+     "extreme": [
+      1,
+      "min"
+     ]
+    }
+   ]
+  }
+ ],
+ "mesh": {
+  "size": 2.0
+ },
+ "probes": [
+  {
+   "label": "carbon top cap SZ (MPa)",
+   "kind": "stress",
+   "component": 2,
+   "faces": [
+    {
+     "body": "CAP-C-TOP",
+     "all": 1
+    }
+   ]
+  },
+  {
+   "label": "carbon bottom cap SZ (MPa)",
+   "kind": "stress",
+   "component": 2,
+   "faces": [
+    {
+     "body": "CAP-C-BOT",
+     "all": 1
+    }
+   ]
+  },
+  {
+   "label": "balsa top cap SZ (MPa)",
+   "kind": "stress",
+   "component": 2,
+   "faces": [
+    {
+     "body": "CAP-B-TOP",
+     "all": 1
+    }
+   ]
+  },
+  {
+   "label": "balsa bottom cap SZ (MPa)",
+   "kind": "stress",
+   "component": 2,
+   "faces": [
+    {
+     "body": "CAP-B-BOT",
+     "all": 1
+    }
+   ]
+  },
+  {
+   "label": "front web TYZ (MPa)",
+   "kind": "stress",
+   "component": 5,
+   "faces": [
+    {
+     "body": "WEB-F",
+     "all": 1
+    }
+   ]
+  },
+  {
+   "label": "tip UY (mm)",
+   "kind": "disp",
+   "component": 1,
+   "faces": [
+    {
+     "body": "CAP-C-TOP",
+     "at": [
+      2,
+      493.5
+     ]
+    }
+   ]
+  }
+ ],
+ "hand": {
+  "load_N": 49.989798,
+  "L_mm": 493.5,
+  "root_moment_Nmm": 12334.9826565,
+  "note": "uniform load, cantilever"
+ },
+ "part": "C:\\Projects\\nac26-waterdrop\\analysis\\structure\\cases\\spar_n6.SLDPRT"
+}

@@ -1,0 +1,36 @@
+# competition rulebook and abstract templates are not ours to publish; our own generated PDFs are
+*.pdf
+!build-kit/*.pdf
+!docs/bom/*.pdf
+!abstract/out/*.pdf
+
+# Python, OS, local tooling
+__pycache__/
+*.pyc
+.DS_Store
+.claude/
+
+# FreeCAD backups
+*.FCBak
+
+# Fusion: STEP is rebuilt by the export (the zip is kept, in LFS); build progress is written while a bridge job runs
+aircraft/model/export/*.step
+aircraft/model/check/build_progress.txt
+
+# SOLIDWORKS Simulation / Flow Simulation scratch: rebuilt from the case JSON by the run scripts
+analysis/structure/cases/*.SLDPRT
+analysis/structure/cases/*-*.*
+!analysis/structure/cases/*.png
+!analysis/structure/cases/*.json
+analysis/structure/cases/*.dat
+analysis/**/~$*
+analysis/**/PerformanceLog.txt
+analysis/**/*.CWR
+analysis/**/*.gsz
+analysis/**/*-BenchMark-Solver.txt
+analysis/tool_benchmark/*.SLDPRT
+analysis/aero/cfd/*.SLDPRT
+
+# Ansys Fluent journals and logs
+fluent-*.trn
+fluent-*.log

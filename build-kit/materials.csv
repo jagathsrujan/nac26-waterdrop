@@ -1,0 +1,5 @@
+kind,material,thickness_or_section_mm,count,unit,sheet_or_stock_size_mm,area_m2,total_length_mm,buy
+laser sheet,balsa medium,1.5,44,sheet,100x300,1.32,,15 sheet(s) 100 x 1000 mm (each gives 3 laser sheets of 100 x 300)
+laser sheet,birch ply,1.5,1,sheet,300x300,0.09,,1 sheet(s) 300 x 300 mm
+stock,balsa medium sheet 1.5 mm (strips and sheeting cut from it),,76,piece,,0.4036,13614.6,6 sheet(s) 100 x 1000 mm
+stock,carbon strip 3 x 0.5 mm (2 side by side per cap),,4,piece,,,3948.0,4 x 1000 mm
