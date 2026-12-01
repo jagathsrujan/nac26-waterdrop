@@ -6,6 +6,7 @@ Sources: part data (aircraft/lib/wing_params.py), the Fusion bodies (aircraft/mo
 sum (analysis/optimisation/p2_cg.py), the AVL model and results (analysis/aero/avl/revB.avl, results.json), the FEA
 margins (analysis/structure/margins.md) and the bought parts (aircraft/FIXED_MASSES.md). The abstract takes every
 number from here, so text and data cannot disagree. Run it again after any model, mass or analysis change."""
+import hashlib
 import json
 import math
 import os
@@ -89,8 +90,13 @@ Vv = Sv * lv / (S * span / 1000)
 tot, mx, mz, asm = p2_cg.empty()
 # Changes decided after the last Fusion export (check/bodies.json) and not yet in the CAD bodies: added here at the pod
 # side / front-stop positions until the model is rebuilt (two fast rebuilds on 2026-12-01 stopped at wing part AIL-TE-R).
+# The pre-M4 export is recognised by its content, not its file date: a fresh clone gives every file a new date. A
+# rebuild rewrites bodies.json, the hash changes and the pending masses drop out.
+PRE_M4_BODIES_SHA256 = "409e94c9e4f84997bc97647534af976ea68a27649913bb15e80d79126ad2f60c"   # 2026-11-27 export
+with open(rel("aircraft", "model", "check", "bodies.json"), encoding="utf-8") as f_:
+    bodies_sha = hashlib.sha256(json.dumps(json.load(f_), sort_keys=True).encode()).hexdigest()
 PENDING = []
-if not RV.SIDE_HEX and os.path.getmtime(rel("aircraft", "model", "check", "bodies.json")) < 1796000000:
+if not RV.SIDE_HEX and bodies_sha == PRE_M4_BODIES_SHA256:
     PENDING = [("Pod", 3.8, 100.0, "M4-2 solid pod side laminates (no hex cells)"),
                ("Pod", 0.4, -150.0, "M4-1 front-stop spokes 14 -> 22 mm")]
 for g_, m_, x_, _ in PENDING:
