@@ -34,7 +34,7 @@ def flow():
     f, ax = plt.subplots(figsize=(FS.W_FULL, 3.6))
     L, P = R["laser"]["total"], R["prints"]["total"]
     w, h = 0.18, 0.25
-    pod, wing, tail, mach, sysc = "#d8e6f3", "#fbe1d6", "#d6f0e6", "#eceae6", "#fbeec8"
+    pod, wing, tail, mach, sysc = FS.TINT, "#e3e9f0", "#e6eddf", FS.PART, "#f3e3dc"   # pale tints of the palette
     c1, c2, c3, c4, c5 = 0.0, 0.205, 0.41, 0.615, 0.82
     yt, ym, yb = 0.66, 0.36, 0.06
     B = {
@@ -62,8 +62,6 @@ def flow():
                    (side_("pod", "r"), side_("res", "l")), (side_("cov", "r"), side_("elec", "l")),
                    (side_("elec", "r"), side_("chk", "l")), (side_("res", "r"), side_("chk", "t", 0.5))):
         arrow(ax, p_, q_)
-    ax.text(0.0, 0.985, "Build process: laser-cut balsa kit on printed jigs (stages 1-9, quality check in every box)",
-            fontsize=7.5, fontweight="bold", color=FS.INK, va="top")
     ax.text(c3, 0.2, "1b also feeds the J1-J5 pod jigs and the PETG parts\nto stages 3 and 8; the tail's laminated parts come\n"
             "from stage 2. Stages 2-5 run in parallel with 3-4 builders.", fontsize=5.8, color=FS.INK2, va="center")
     ax.set_xlim(0, 1.0); ax.set_ylim(0, 1.0); ax.axis("off")
@@ -83,14 +81,14 @@ def gantt():
             s, e = t["start_day"][i], t["end_day"][i]
             ax.barh(i, e - s, left=s, height=0.62, color=col[stream[i]], edgecolor="none")
         ax.set_yticks(range(len(names)))
-        ax.set_yticklabels(names, fontsize=6.3)
+        ax.set_yticklabels(names, fontsize=7)
         ax.invert_yaxis()
         ax.grid(axis="y", visible=False)
-        ax.set_title("Team of %d: %d working days (4 h per person per day, est.)" % (n, t["calendar_days"]), loc="left",
-                     fontsize=7.5)
+        ax.set_title("(%s) team of %d: %d working days (4 h per person per day, est.)"
+                     % ("ab"[n // 4], n, t["calendar_days"]), fontsize=8)
     axs[1].set_xlabel("Working day")
     hs = [plt.Rectangle((0, 0), 1, 1, color=col[k]) for k in col]
-    f.legend(hs, [lab[k] for k in col], fontsize=6.3, ncol=6, loc="outside lower center")
+    f.legend(hs, [lab[k] for k in col], fontsize=7, ncol=6, loc="outside lower center")
     FS.save(f, os.path.join(FIG, "build_gantt"))
 
 

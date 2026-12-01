@@ -180,7 +180,7 @@ rows = [("Wing span / chord", "%.0f / %.0f mm" % (span, chord)),
         ("Neutral point / SM", "X %.1f mm / %.1f %% MAC" % (xnp, K["aero"]["static_margin_pct"])),
         ("Wing loading, loaded", "%.1f N/m²" % (K["mass"]["loaded_g"] * 9.81e-3 / dim["wing_area_m2"]))]
 y = 0.98
-ax.text(0.0, 1.0, "Rev B — principal data", fontsize=8, fontweight="bold", va="top", transform=ax.transAxes)
+ax.text(0.0, 1.0, "Principal data (rev B)", fontsize=8.5, fontweight="bold", color=FS.GOLD_DARK, va="top", transform=ax.transAxes)
 for k, v in rows:
     y -= 0.062
     ax.text(0.0, y, k, fontsize=6.8, color=FS.INK2, va="top", transform=ax.transAxes)

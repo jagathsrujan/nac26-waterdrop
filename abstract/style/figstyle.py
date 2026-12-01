@@ -6,23 +6,32 @@
     ax.plot(x, y, color=FS.C[0], lw=FS.LW)
     FS.save(fig, "path/without_ext")   # writes .png (300 dpi) and .svg
 
-Rules (dataviz skill): categorical colours in fixed order C[0], C[1], ...; one y-axis per chart (no twin axes);
-2 px lines; recessive grid; legend when there are >= 2 series; text in ink colours, never the series colour;
+Palette: UVCE college colours taken from the emblem (gold #b78414, dark gold #724700) with a slate blue and greys,
+the same as the abstract's headings and table rules (abstract/abstract.css).
+Rules: categorical colours in fixed order C[0], C[1], ...; one y-axis per chart (no twin axes); light grid;
+no chart titles (the caption says what the chart is), only short panel labels "(a) ..." on multi-panel figures;
+label lines directly where it fits, a small legend otherwise; text in ink colours, never the series colour;
 limit lines (rule limits, allowables) in INK2 dashed; status colours only for pass / fail.
 The MATLAB twin is figstyle.m (same values).
 """
 import matplotlib as mpl
 import matplotlib.pyplot as plt
 
-# categorical palette, light surface (validated reference palette): blue, orange, aqua, yellow, magenta, green, violet, red
-C = ["#2a78d6", "#eb6834", "#1baf7a", "#eda100", "#e87ba4", "#008300", "#6250d6", "#e34948"]
-INK = "#0b0b0b"        # primary text
-INK2 = "#52514e"       # secondary text, axes, limit lines
-GRID = "#e4e3df"
+# categorical palette (UVCE gold first): dark gold, slate blue, brick, olive, bright gold, grey, plum, teal
+C = ["#8a5d00", "#2f4a66", "#b0472c", "#5b7f3a", "#d29f1c", "#8c8c8c", "#6a4c93", "#2b8a8a"]
+GOLD = "#b78414"       # emblem gold: rules, accents
+GOLD_DARK = "#724700"  # emblem dark gold: headings
+TINT = "#f6efdc"       # pale gold fill (boxes, highlighted parts)
+WATER = "#d5e5f2"      # light blue, only for water
+PART = "#ecebe8"       # neutral part fill
+INK = "#1a1a1a"        # primary text
+INK2 = "#555555"       # secondary text, axes, limit lines
+GRID = "#ebebeb"
 SURFACE = "#ffffff"
-GOOD, WARN, BAD = "#0a7d32", "#b86e00", "#c62828"   # status only (pass / caution / fail), always with a label
-SEQ = "Blues"          # sequential colormap (one hue)
-DIV = "RdBu_r"         # diverging colormap (two hues, neutral midpoint)
+GOOD, WARN, BAD = "#3f7a2e", "#b8860b", "#b0302a"   # status only (pass / caution / fail), always with a label
+SEQ = "YlOrBr"         # sequential colormap (gold hue)
+DIV = "BrBG"           # diverging colormap (gold / teal, neutral midpoint)
+FONT = ["Calibri", "Carlito", "Arial", "DejaVu Sans"]   # same as the abstract body text
 
 W_FULL = 6.3           # inches: full text width of the A4 abstract (160 mm)
 W_HALF = 3.1           # half width (two figures side by side)
@@ -34,11 +43,13 @@ DPI = 300
 def apply():
     mpl.rcParams.update({
         "font.family": "sans-serif",
-        "font.sans-serif": ["Arial", "Helvetica", "DejaVu Sans"],
-        "font.size": 8.5,
-        "axes.titlesize": 9,
-        "axes.titleweight": "bold",
-        "axes.labelsize": 8.5,
+        "font.sans-serif": FONT,
+        "font.size": 9,
+        "axes.titlesize": 8.5,
+        "axes.titleweight": "normal",
+        "axes.titlelocation": "left",
+        "axes.titlecolor": INK,
+        "axes.labelsize": 9,
         "axes.edgecolor": INK2,
         "axes.labelcolor": INK,
         "axes.linewidth": 0.6,
@@ -48,11 +59,11 @@ def apply():
         "axes.spines.right": False,
         "axes.prop_cycle": mpl.cycler(color=C),
         "grid.color": GRID,
-        "grid.linewidth": 0.5,
+        "grid.linewidth": 0.4,
         "xtick.color": INK2,
         "ytick.color": INK2,
-        "xtick.labelsize": 7.5,
-        "ytick.labelsize": 7.5,
+        "xtick.labelsize": 8,
+        "ytick.labelsize": 8,
         "legend.fontsize": 7.5,
         "legend.frameon": False,
         "lines.linewidth": LW,

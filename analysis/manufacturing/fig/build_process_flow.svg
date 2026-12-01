@@ -6,7 +6,7 @@
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
     <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
-    <dc:date>2026-12-01T16:59:37.596888</dc:date>
+    <dc:date>2026-12-01T22:47:16.718269</dc:date>
     <dc:format>image/svg+xml</dc:format>
     <dc:creator>
      <cc:Agent>
@@ -40,7 +40,7 @@ Q 0.75384 19.324224 0.75384 21.719232
 L 0.75384 68.421888 
 Q 0.75384 70.816896 4.97232 70.816896 
 z
-" clip-path="url(#pbd1b078919)" style="fill: #eceae6; stroke: #0b0b0b; stroke-width: 0.7; stroke-linejoin: miter"/>
+" clip-path="url(#p0c79423cf8)" style="fill: #ecebe8; stroke: #1a1a1a; stroke-width: 0.7; stroke-linejoin: miter"/>
    </g>
    <g id="patch_3">
     <path d="M 4.97232 190.567296 
@@ -53,7 +53,7 @@ Q 0.75384 139.074624 0.75384 141.469632
 L 0.75384 188.172288 
 Q 0.75384 190.567296 4.97232 190.567296 
 z
-" clip-path="url(#pbd1b078919)" style="fill: #eceae6; stroke: #0b0b0b; stroke-width: 0.7; stroke-linejoin: miter"/>
+" clip-path="url(#p0c79423cf8)" style="fill: #ecebe8; stroke: #1a1a1a; stroke-width: 0.7; stroke-linejoin: miter"/>
    </g>
    <g id="patch_4">
     <path d="M 77.03802 70.816896 
@@ -66,7 +66,7 @@ Q 72.81954 19.324224 72.81954 21.719232
 L 72.81954 68.421888 
 Q 72.81954 70.816896 77.03802 70.816896 
 z
-" clip-path="url(#pbd1b078919)" style="fill: #d8e6f3; stroke: #0b0b0b; stroke-width: 0.7; stroke-linejoin: miter"/>
+" clip-path="url(#p0c79423cf8)" style="fill: #f6efdc; stroke: #1a1a1a; stroke-width: 0.7; stroke-linejoin: miter"/>
    </g>
    <g id="patch_5">
     <path d="M 77.03802 130.692096 
@@ -79,7 +79,7 @@ Q 72.81954 79.199424 72.81954 81.594432
 L 72.81954 128.297088 
 Q 72.81954 130.692096 77.03802 130.692096 
 z
-" clip-path="url(#pbd1b078919)" style="fill: #fbe1d6; stroke: #0b0b0b; stroke-width: 0.7; stroke-linejoin: miter"/>
+" clip-path="url(#p0c79423cf8)" style="fill: #e3e9f0; stroke: #1a1a1a; stroke-width: 0.7; stroke-linejoin: miter"/>
    </g>
    <g id="patch_6">
     <path d="M 77.03802 190.567296 
@@ -92,7 +92,7 @@ Q 72.81954 139.074624 72.81954 141.469632
 L 72.81954 188.172288 
 Q 72.81954 190.567296 77.03802 190.567296 
 z
-" clip-path="url(#pbd1b078919)" style="fill: #d6f0e6; stroke: #0b0b0b; stroke-width: 0.7; stroke-linejoin: miter"/>
+" clip-path="url(#p0c79423cf8)" style="fill: #e6eddf; stroke: #1a1a1a; stroke-width: 0.7; stroke-linejoin: miter"/>
    </g>
    <g id="patch_7">
     <path d="M 149.10372 70.816896 
@@ -105,7 +105,7 @@ Q 144.88524 19.324224 144.88524 21.719232
 L 144.88524 68.421888 
 Q 144.88524 70.816896 149.10372 70.816896 
 z
-" clip-path="url(#pbd1b078919)" style="fill: #d8e6f3; stroke: #0b0b0b; stroke-width: 0.7; stroke-linejoin: miter"/>
+" clip-path="url(#p0c79423cf8)" style="fill: #f6efdc; stroke: #1a1a1a; stroke-width: 0.7; stroke-linejoin: miter"/>
    </g>
    <g id="patch_8">
     <path d="M 149.10372 130.692096 
@@ -118,7 +118,7 @@ Q 144.88524 79.199424 144.88524 81.594432
 L 144.88524 128.297088 
 Q 144.88524 130.692096 149.10372 130.692096 
 z
-" clip-path="url(#pbd1b078919)" style="fill: #fbe1d6; stroke: #0b0b0b; stroke-width: 0.7; stroke-linejoin: miter"/>
+" clip-path="url(#p0c79423cf8)" style="fill: #e3e9f0; stroke: #1a1a1a; stroke-width: 0.7; stroke-linejoin: miter"/>
    </g>
    <g id="patch_9">
     <path d="M 221.16942 70.816896 
@@ -131,7 +131,7 @@ Q 216.95094 19.324224 216.95094 21.719232
 L 216.95094 68.421888 
 Q 216.95094 70.816896 221.16942 70.816896 
 z
-" clip-path="url(#pbd1b078919)" style="fill: #fbeec8; stroke: #0b0b0b; stroke-width: 0.7; stroke-linejoin: miter"/>
+" clip-path="url(#p0c79423cf8)" style="fill: #f3e3dc; stroke: #1a1a1a; stroke-width: 0.7; stroke-linejoin: miter"/>
    </g>
    <g id="patch_10">
     <path d="M 221.16942 130.692096 
@@ -144,7 +144,7 @@ Q 216.95094 79.199424 216.95094 81.594432
 L 216.95094 128.297088 
 Q 216.95094 130.692096 221.16942 130.692096 
 z
-" clip-path="url(#pbd1b078919)" style="fill: #fbeec8; stroke: #0b0b0b; stroke-width: 0.7; stroke-linejoin: miter"/>
+" clip-path="url(#p0c79423cf8)" style="fill: #f3e3dc; stroke: #1a1a1a; stroke-width: 0.7; stroke-linejoin: miter"/>
    </g>
    <g id="patch_11">
     <path d="M 293.23512 130.692096 
@@ -157,230 +157,227 @@ Q 289.01664 79.199424 289.01664 81.594432
 L 289.01664 128.297088 
 Q 289.01664 130.692096 293.23512 130.692096 
 z
-" clip-path="url(#pbd1b078919)" style="fill: #fbeec8; stroke: #0b0b0b; stroke-width: 0.7; stroke-linejoin: miter"/>
+" clip-path="url(#p0c79423cf8)" style="fill: #f3e3dc; stroke: #1a1a1a; stroke-width: 0.7; stroke-linejoin: miter"/>
    </g>
    <g id="text_1">
-    <text style="font-weight: 700; font-size: 6.6px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #0b0b0b" x="33.7986" y="27.322548" transform="rotate(-0 33.7986 27.322548)">1 Laser cutting</text>
+    <text style="font-weight: 700; font-size: 6.6px; font-family: 'Calibri', 'Carlito', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #1a1a1a" x="33.7986" y="27.467568" transform="rotate(-0 33.7986 27.467568)">1 Laser cutting</text>
    </g>
    <g id="text_2">
-    <text style="font-size: 5.8px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; fill: #52514e" transform="translate(7.522334 37.007578)">45 sheets, 226 parts</text>
-    <text style="font-size: 5.8px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; fill: #52514e" transform="translate(3.411584 43.804283)">112 m cut, ≈ 3.5 h (est.)</text>
-    <text style="font-size: 5.8px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; fill: #52514e" transform="translate(11.241131 50.809878)">QC: kerf test first,</text>
-    <text style="font-size: 5.8px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; fill: #52514e" transform="translate(13.816694 57.410833)">parts vs. cut list</text>
+    <text style="font-size: 5.8px; font-family: 'Calibri', 'Carlito', 'Arial', 'DejaVu Sans', sans-serif; fill: #555555" transform="translate(10.094725 37.179397)">45 sheets, 226 parts</text>
+    <text style="font-size: 5.8px; font-family: 'Calibri', 'Carlito', 'Arial', 'DejaVu Sans', sans-serif; fill: #555555" transform="translate(6.045147 44.493287)">112 m cut, ≈ 3.5 h (est.)</text>
+    <text style="font-size: 5.8px; font-family: 'Calibri', 'Carlito', 'Arial', 'DejaVu Sans', sans-serif; fill: #555555" transform="translate(13.24485 51.79585)">QC: kerf test first,</text>
+    <text style="font-size: 5.8px; font-family: 'Calibri', 'Carlito', 'Arial', 'DejaVu Sans', sans-serif; fill: #555555" transform="translate(15.512287 58.929397)">parts vs. cut list</text>
    </g>
    <g id="text_3">
-    <text style="font-weight: 700; font-size: 6.6px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #0b0b0b" x="33.7986" y="147.072948" transform="rotate(-0 33.7986 147.072948)">1b 3-D printing</text>
+    <text style="font-weight: 700; font-size: 6.6px; font-family: 'Calibri', 'Carlito', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #1a1a1a" x="33.7986" y="147.217968" transform="rotate(-0 33.7986 147.217968)">1b 3-D printing</text>
    </g>
    <g id="text_4">
-    <text style="font-size: 5.8px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; fill: #52514e" transform="translate(5.587491 156.723993)">86 pieces: 1.3 kg PLA</text>
-    <text style="font-size: 5.8px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; fill: #52514e" transform="translate(6.238631 163.554683)">jigs, 51 g PETG parts</text>
-    <text style="font-size: 5.8px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; fill: #52514e" transform="translate(10.448616 170.357278)">≈ 47 h printer time</text>
-    <text style="font-size: 5.8px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; fill: #52514e" transform="translate(8.6556 177.164405)">QC: pins fit jig base</text>
+    <text style="font-size: 5.8px; font-family: 'Calibri', 'Carlito', 'Arial', 'DejaVu Sans', sans-serif; fill: #555555" transform="translate(9.273662 156.928437)">86 pieces: 1.3 kg PLA</text>
+    <text style="font-size: 5.8px; font-family: 'Calibri', 'Carlito', 'Arial', 'DejaVu Sans', sans-serif; fill: #555555" transform="translate(10.184897 164.085094)">jigs, 51 g PETG parts</text>
+    <text style="font-size: 5.8px; font-family: 'Calibri', 'Carlito', 'Arial', 'DejaVu Sans', sans-serif; fill: #555555" transform="translate(11.800741 171.429797)">≈ 47 h printer time</text>
+    <text style="font-size: 5.8px; font-family: 'Calibri', 'Carlito', 'Arial', 'DejaVu Sans', sans-serif; fill: #555555" transform="translate(11.333116 178.689766)">QC: pins fit jig base</text>
    </g>
    <g id="text_5">
-    <text style="font-weight: 700; font-size: 6.6px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #0b0b0b" x="105.8643" y="27.322548" transform="rotate(-0 105.8643 27.322548)">2 Lamination</text>
+    <text style="font-weight: 700; font-size: 6.6px; font-family: 'Calibri', 'Carlito', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #1a1a1a" x="105.8643" y="27.467568" transform="rotate(-0 105.8643 27.467568)">2 Lamination</text>
    </g>
    <g id="text_6">
-    <text style="font-size: 5.8px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; fill: #52514e" transform="translate(77.575253 37.173421)">sides 2 × 1.5 crossed,</text>
-    <text style="font-size: 5.8px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; fill: #52514e" transform="translate(76.504519 44.004111)">formers 3-4 × 1.5, PVA</text>
-    <text style="font-size: 5.8px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; fill: #52514e" transform="translate(75.075362 50.572894)">under weights overnight</text>
-    <text style="font-size: 5.8px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; fill: #52514e" transform="translate(78.627409 57.414005)">QC: flat, no dry spots</text>
+    <text style="font-size: 5.8px; font-family: 'Calibri', 'Carlito', 'Arial', 'DejaVu Sans', sans-serif; fill: #555555" transform="translate(81.076097 37.279084)">sides 2 × 1.5 crossed,</text>
+    <text style="font-size: 5.8px; font-family: 'Calibri', 'Carlito', 'Arial', 'DejaVu Sans', sans-serif; fill: #555555" transform="translate(79.682737 44.544491)">formers 3-4 × 1.5, PVA</text>
+    <text style="font-size: 5.8px; font-family: 'Calibri', 'Carlito', 'Arial', 'DejaVu Sans', sans-serif; fill: #555555" transform="translate(77.128019 51.678037)">under weights overnight</text>
+    <text style="font-size: 5.8px; font-family: 'Calibri', 'Carlito', 'Arial', 'DejaVu Sans', sans-serif; fill: #555555" transform="translate(81.167175 58.939366)">QC: flat, no dry spots</text>
    </g>
    <g id="text_7">
-    <text style="font-weight: 700; font-size: 6.6px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #0b0b0b" x="105.8643" y="87.197748" transform="rotate(-0 105.8643 87.197748)">4 Wing on cradles</text>
+    <text style="font-weight: 700; font-size: 6.6px; font-family: 'Calibri', 'Carlito', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #1a1a1a" x="105.8643" y="87.342768" transform="rotate(-0 105.8643 87.342768)">4 Wing on cradles</text>
    </g>
    <g id="text_8">
-    <text style="font-size: 5.8px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; fill: #52514e" transform="translate(77.183753 96.909512)">WC1-WC5: caps, ribs,</text>
-    <text style="font-size: 5.8px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; fill: #52514e" transform="translate(84.105691 103.713467)">false spar, D-box</text>
-    <text style="font-size: 5.8px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; fill: #52514e" transform="translate(84.801691 110.685078)">QC: twist &lt; 0.5°,</text>
-    <text style="font-size: 5.8px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; fill: #52514e" transform="translate(83.479925 117.294643)">span 990 ± 2 mm</text>
+    <text style="font-size: 5.8px; font-family: 'Calibri', 'Carlito', 'Arial', 'DejaVu Sans', sans-serif; fill: #555555" transform="translate(80.755284 97.054597)">WC1-WC5: caps, ribs,</text>
+    <text style="font-size: 5.8px; font-family: 'Calibri', 'Carlito', 'Arial', 'DejaVu Sans', sans-serif; fill: #555555" transform="translate(86.635487 104.314566)">false spar, D-box</text>
+    <text style="font-size: 5.8px; font-family: 'Calibri', 'Carlito', 'Arial', 'DejaVu Sans', sans-serif; fill: #555555" transform="translate(87.017019 111.614409)">QC: twist &lt; 0.5°,</text>
+    <text style="font-size: 5.8px; font-family: 'Calibri', 'Carlito', 'Arial', 'DejaVu Sans', sans-serif; fill: #555555" transform="translate(85.712472 118.691316)">span 990 ± 2 mm</text>
    </g>
    <g id="text_9">
-    <text style="font-weight: 700; font-size: 6.6px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #0b0b0b" x="105.8643" y="147.072948" transform="rotate(-0 105.8643 147.072948)">5 Tail</text>
+    <text style="font-weight: 700; font-size: 6.6px; font-family: 'Calibri', 'Carlito', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #1a1a1a" x="105.8643" y="147.217968" transform="rotate(-0 105.8643 147.217968)">5 Tail</text>
    </g>
    <g id="text_10">
-    <text style="font-size: 5.8px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; fill: #52514e" transform="translate(77.952253 156.950556)">fin + stab on TJ1/TJ2,</text>
-    <text style="font-size: 5.8px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; fill: #52514e" transform="translate(79.107722 164.094354)">booms on J4 cradles</text>
-    <text style="font-size: 5.8px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; fill: #52514e" transform="translate(81.043019 170.394435)">QC: stab parallel to</text>
-    <text style="font-size: 5.8px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; fill: #52514e" transform="translate(80.717675 177.162593)">the wing, fin square</text>
+    <text style="font-size: 5.8px; font-family: 'Calibri', 'Carlito', 'Arial', 'DejaVu Sans', sans-serif; fill: #555555" transform="translate(81.458081 157.144125)">fin + stab on TJ1/TJ2,</text>
+    <text style="font-size: 5.8px; font-family: 'Calibri', 'Carlito', 'Arial', 'DejaVu Sans', sans-serif; fill: #555555" transform="translate(82.082487 164.668719)">booms on J4 cradles</text>
+    <text style="font-size: 5.8px; font-family: 'Calibri', 'Carlito', 'Arial', 'DejaVu Sans', sans-serif; fill: #555555" transform="translate(83.506206 171.429797)">QC: stab parallel to</text>
+    <text style="font-size: 5.8px; font-family: 'Calibri', 'Carlito', 'Arial', 'DejaVu Sans', sans-serif; fill: #555555" transform="translate(82.529269 178.689766)">the wing, fin square</text>
    </g>
    <g id="text_11">
-    <text style="font-weight: 700; font-size: 6.6px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #0b0b0b" x="177.93" y="27.322548" transform="rotate(-0 177.93 27.322548)">3 Pod on jig base</text>
+    <text style="font-weight: 700; font-size: 6.6px; font-family: 'Calibri', 'Carlito', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #1a1a1a" x="177.93" y="27.467568" transform="rotate(-0 177.93 27.467568)">3 Pod on jig base</text>
    </g>
    <g id="text_12">
-    <text style="font-size: 5.8px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; fill: #52514e" transform="translate(150.689484 37.034312)">pinned base, formers</text>
-    <text style="font-size: 5.8px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; fill: #52514e" transform="translate(150.206 43.968767)">in slots, sides on tabs</text>
-    <text style="font-size: 5.8px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; fill: #52514e" transform="translate(154.397406 50.644035)">QC: square on J2,</text>
-    <text style="font-size: 5.8px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; fill: #52514e" transform="translate(152.298984 57.951865)">seat sanded with J5</text>
+    <text style="font-size: 5.8px; font-family: 'Calibri', 'Carlito', 'Arial', 'DejaVu Sans', sans-serif; fill: #555555" transform="translate(152.981391 37.189366)">pinned base, formers</text>
+    <text style="font-size: 5.8px; font-family: 'Calibri', 'Carlito', 'Arial', 'DejaVu Sans', sans-serif; fill: #555555" transform="translate(153.036219 44.534522)">in slots, sides on tabs</text>
+    <text style="font-size: 5.8px; font-family: 'Calibri', 'Carlito', 'Arial', 'DejaVu Sans', sans-serif; fill: #555555" transform="translate(157.530766 51.566116)">QC: square on J2,</text>
+    <text style="font-size: 5.8px; font-family: 'Calibri', 'Carlito', 'Arial', 'DejaVu Sans', sans-serif; fill: #555555" transform="translate(154.885422 59.418319)">seat sanded with J5</text>
    </g>
    <g id="text_13">
-    <text style="font-weight: 700; font-size: 6.6px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #0b0b0b" x="177.93" y="87.197748" transform="rotate(-0 177.93 87.197748)">6 Covering, hinges</text>
+    <text style="font-weight: 700; font-size: 6.6px; font-family: 'Calibri', 'Carlito', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #1a1a1a" x="177.93" y="87.342768" transform="rotate(-0 177.93 87.342768)">6 Covering, hinges</text>
    </g>
    <g id="text_14">
-    <text style="font-size: 5.8px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; fill: #52514e" transform="translate(159.561672 97.075356)">film, skids; CA</text>
-    <text style="font-size: 5.8px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; fill: #52514e" transform="translate(151.01075 103.679483)">hinges after covering</text>
-    <text style="font-size: 5.8px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; fill: #52514e" transform="translate(156.658047 110.685078)">QC: no wrinkles,</text>
-    <text style="font-size: 5.8px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; fill: #52514e" transform="translate(160.035641 117.252049)">hinge pull test</text>
+    <text style="font-size: 5.8px; font-family: 'Calibri', 'Carlito', 'Arial', 'DejaVu Sans', sans-serif; fill: #555555" transform="translate(161.600734 97.17105)">film, skids; CA</text>
+    <text style="font-size: 5.8px; font-family: 'Calibri', 'Carlito', 'Arial', 'DejaVu Sans', sans-serif; fill: #555555" transform="translate(153.397359 104.313206)">hinges after covering</text>
+    <text style="font-size: 5.8px; font-family: 'Calibri', 'Carlito', 'Arial', 'DejaVu Sans', sans-serif; fill: #555555" transform="translate(158.733812 111.659722)">QC: no wrinkles,</text>
+    <text style="font-size: 5.8px; font-family: 'Calibri', 'Carlito', 'Arial', 'DejaVu Sans', sans-serif; fill: #555555" transform="translate(161.286266 118.803237)">hinge pull test</text>
    </g>
    <g id="text_15">
-    <text style="font-weight: 700; font-size: 6.6px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #0b0b0b" x="249.9957" y="27.322548" transform="rotate(-0 249.9957 27.322548)">8 Reservoir, release</text>
+    <text style="font-weight: 700; font-size: 6.6px; font-family: 'Calibri', 'Carlito', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #1a1a1a" x="249.9957" y="27.467568" transform="rotate(-0 249.9957 27.467568)">8 Reservoir, release</text>
    </g>
    <g id="text_16">
-    <text style="font-size: 5.8px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; fill: #52514e" transform="translate(221.787762 36.998968)">saddles, straps, outlet</text>
-    <text style="font-size: 5.8px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; fill: #52514e" transform="translate(229.041387 43.802923)">stack, door, pins</text>
-    <text style="font-size: 5.8px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; fill: #52514e" transform="translate(228.078044 50.644035)">QC: leak, tilt, pull</text>
-    <text style="font-size: 5.8px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; fill: #52514e" transform="translate(222.268075 57.953224)">and drain bench tests</text>
+    <text style="font-size: 5.8px; font-family: 'Calibri', 'Carlito', 'Arial', 'DejaVu Sans', sans-serif; fill: #555555" transform="translate(224.276325 37.179397)">saddles, straps, outlet</text>
+    <text style="font-size: 5.8px; font-family: 'Calibri', 'Carlito', 'Arial', 'DejaVu Sans', sans-serif; fill: #555555" transform="translate(231.074106 44.429397)">stack, door, pins</text>
+    <text style="font-size: 5.8px; font-family: 'Calibri', 'Carlito', 'Arial', 'DejaVu Sans', sans-serif; fill: #555555" transform="translate(229.859731 51.679397)">QC: leak, tilt, pull</text>
+    <text style="font-size: 5.8px; font-family: 'Calibri', 'Carlito', 'Arial', 'DejaVu Sans', sans-serif; fill: #555555" transform="translate(224.706794 59.418319)">and drain bench tests</text>
    </g>
    <g id="text_17">
-    <text style="font-weight: 700; font-size: 6.6px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #0b0b0b" x="249.9957" y="87.197748" transform="rotate(-0 249.9957 87.197748)">7 Systems</text>
+    <text style="font-weight: 700; font-size: 6.6px; font-family: 'Calibri', 'Carlito', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #1a1a1a" x="249.9957" y="87.342768" transform="rotate(-0 249.9957 87.342768)">7 Systems</text>
    </g>
    <g id="text_18">
-    <text style="font-size: 5.8px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; fill: #52514e" transform="translate(219.534825 96.840184)">linkages, servos, motor,</text>
-    <text style="font-size: 5.8px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; fill: #52514e" transform="translate(221.145684 103.879311)">ESC, receiver, release</text>
-    <text style="font-size: 5.8px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; fill: #52514e" transform="translate(223.88845 110.685078)">QC: throws, failsafe,</text>
-    <text style="font-size: 5.8px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; fill: #52514e" transform="translate(232.425778 117.286033)">prop direction</text>
+    <text style="font-size: 5.8px; font-family: 'Calibri', 'Carlito', 'Arial', 'DejaVu Sans', sans-serif; fill: #555555" transform="translate(222.440262 97.053237)">linkages, servos, motor,</text>
+    <text style="font-size: 5.8px; font-family: 'Calibri', 'Carlito', 'Arial', 'DejaVu Sans', sans-serif; fill: #555555" transform="translate(225.255981 104.409722)">ESC, receiver, release</text>
+    <text style="font-size: 5.8px; font-family: 'Calibri', 'Carlito', 'Arial', 'DejaVu Sans', sans-serif; fill: #555555" transform="translate(226.492559 111.669691)">QC: throws, failsafe,</text>
+    <text style="font-size: 5.8px; font-family: 'Calibri', 'Carlito', 'Arial', 'DejaVu Sans', sans-serif; fill: #555555" transform="translate(233.298497 118.799159)">prop direction</text>
    </g>
    <g id="text_19">
-    <text style="font-weight: 700; font-size: 6.6px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #0b0b0b" x="322.0614" y="87.197748" transform="rotate(-0 322.0614 87.197748)">9 Checks</text>
+    <text style="font-weight: 700; font-size: 6.6px; font-family: 'Calibri', 'Carlito', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #1a1a1a" x="322.0614" y="87.342768" transform="rotate(-0 322.0614 87.342768)">9 Checks</text>
    </g>
    <g id="text_20">
-    <text style="font-size: 5.8px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; fill: #52514e" transform="translate(293.874306 96.875528)">CG X 81 ± 4 (loaded),</text>
-    <text style="font-size: 5.8px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; fill: #52514e" transform="translate(300.784462 103.644139)">weigh, drop test,</text>
-    <text style="font-size: 5.8px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; fill: #52514e" transform="translate(305.458447 110.448094)">range check,</text>
-    <text style="font-size: 5.8px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; fill: #52514e" transform="translate(306.429494 117.287393)">pre-flight list</text>
+    <text style="font-size: 5.8px; font-family: 'Calibri', 'Carlito', 'Arial', 'DejaVu Sans', sans-serif; fill: #555555" transform="translate(297.515166 97.118487)">CG X 81 ± 4 (loaded),</text>
+    <text style="font-size: 5.8px; font-family: 'Calibri', 'Carlito', 'Arial', 'DejaVu Sans', sans-serif; fill: #555555" transform="translate(302.260291 104.303237)">weigh, drop test,</text>
+    <text style="font-size: 5.8px; font-family: 'Calibri', 'Carlito', 'Arial', 'DejaVu Sans', sans-serif; fill: #555555" transform="translate(307.296322 111.553237)">range check,</text>
+    <text style="font-size: 5.8px; font-family: 'Calibri', 'Carlito', 'Arial', 'DejaVu Sans', sans-serif; fill: #555555" transform="translate(307.164916 118.813206)">pre-flight list</text>
    </g>
    <g id="patch_12">
     <path d="M 65.4372 45.07056 
 Q 69.83145 45.07056 73.443076 45.07056 
-" style="fill: none; stroke: #0b0b0b; stroke-width: 0.7; stroke-linecap: round"/>
-    <path d="M 70.043076 43.37056 
+" style="fill: none; stroke: #1a1a1a; stroke-width: 0.7; stroke-linecap: round"/>
+    <path d="M 69.843076 43.27056 
 L 73.443076 45.07056 
-L 70.043076 46.77056 
+L 69.843076 46.87056 
 z
-" style="fill: #0b0b0b; stroke: #0b0b0b; stroke-width: 0.7; stroke-linecap: round"/>
+" style="fill: #1a1a1a; stroke: #1a1a1a; stroke-width: 0.7; stroke-linecap: round"/>
    </g>
    <g id="patch_13">
     <path d="M 33.7986 70.01856 
 Q 54.01215 81.24516 73.541518 92.091766 
-" style="fill: none; stroke: #0b0b0b; stroke-width: 0.7; stroke-linecap: round"/>
-    <path d="M 71.394603 88.954768 
+" style="fill: none; stroke: #1a1a1a; stroke-width: 0.7; stroke-linecap: round"/>
+    <path d="M 71.268314 88.770239 
 L 73.541518 92.091766 
-L 69.743771 91.927099 
+L 69.520374 91.917413 
 z
-" style="fill: #0b0b0b; stroke: #0b0b0b; stroke-width: 0.7; stroke-linecap: round"/>
+" style="fill: #1a1a1a; stroke: #1a1a1a; stroke-width: 0.7; stroke-linecap: round"/>
    </g>
    <g id="patch_14">
     <path d="M 65.4372 159.83136 
 Q 69.83145 162.32616 73.545114 164.434563 
-" style="fill: none; stroke: #0b0b0b; stroke-width: 0.7; stroke-linecap: round"/>
-    <path d="M 71.427728 161.277559 
+" style="fill: none; stroke: #1a1a1a; stroke-width: 0.7; stroke-linecap: round"/>
+    <path d="M 71.303175 161.091853 
 L 73.545114 164.434563 
-L 69.749079 164.23427 
+L 69.525783 164.222488 
 z
-" style="fill: #0b0b0b; stroke: #0b0b0b; stroke-width: 0.7; stroke-linecap: round"/>
+" style="fill: #1a1a1a; stroke: #1a1a1a; stroke-width: 0.7; stroke-linecap: round"/>
    </g>
    <g id="patch_15">
     <path d="M 33.7986 139.87296 
 Q 54.01215 127.39896 73.559686 115.335965 
-" style="fill: none; stroke: #0b0b0b; stroke-width: 0.7; stroke-linecap: round"/>
-    <path d="M 69.773503 115.674814 
+" style="fill: none; stroke: #1a1a1a; stroke-width: 0.7; stroke-linecap: round"/>
+    <path d="M 69.550786 115.694746 
 L 73.559686 115.335965 
-L 71.559055 118.568221 
+L 71.441371 118.758353 
 z
-" style="fill: #0b0b0b; stroke: #0b0b0b; stroke-width: 0.7; stroke-linecap: round"/>
+" style="fill: #1a1a1a; stroke: #1a1a1a; stroke-width: 0.7; stroke-linecap: round"/>
    </g>
    <g id="patch_16">
     <path d="M 137.5029 45.07056 
 Q 141.89715 45.07056 145.508776 45.07056 
-" style="fill: none; stroke: #0b0b0b; stroke-width: 0.7; stroke-linecap: round"/>
-    <path d="M 142.108776 43.37056 
+" style="fill: none; stroke: #1a1a1a; stroke-width: 0.7; stroke-linecap: round"/>
+    <path d="M 141.908776 43.27056 
 L 145.508776 45.07056 
-L 142.108776 46.77056 
+L 141.908776 46.87056 
 z
-" style="fill: #0b0b0b; stroke: #0b0b0b; stroke-width: 0.7; stroke-linecap: round"/>
+" style="fill: #1a1a1a; stroke: #1a1a1a; stroke-width: 0.7; stroke-linecap: round"/>
    </g>
    <g id="patch_17">
     <path d="M 177.93 70.01856 
 Q 177.93 75.00816 177.93 79.215136 
-" style="fill: none; stroke: #0b0b0b; stroke-width: 0.7; stroke-linecap: round"/>
-    <path d="M 179.63 75.815136 
+" style="fill: none; stroke: #1a1a1a; stroke-width: 0.7; stroke-linecap: round"/>
+    <path d="M 179.73 75.615136 
 L 177.93 79.215136 
-L 176.23 75.815136 
+L 176.13 75.615136 
 z
-" style="fill: #0b0b0b; stroke: #0b0b0b; stroke-width: 0.7; stroke-linecap: round"/>
+" style="fill: #1a1a1a; stroke: #1a1a1a; stroke-width: 0.7; stroke-linecap: round"/>
    </g>
    <g id="patch_18">
     <path d="M 137.5029 104.94576 
 Q 141.89715 104.94576 145.508776 104.94576 
-" style="fill: none; stroke: #0b0b0b; stroke-width: 0.7; stroke-linecap: round"/>
-    <path d="M 142.108776 103.24576 
+" style="fill: none; stroke: #1a1a1a; stroke-width: 0.7; stroke-linecap: round"/>
+    <path d="M 141.908776 103.14576 
 L 145.508776 104.94576 
-L 142.108776 106.64576 
+L 141.908776 106.74576 
 z
-" style="fill: #0b0b0b; stroke: #0b0b0b; stroke-width: 0.7; stroke-linecap: round"/>
+" style="fill: #1a1a1a; stroke: #1a1a1a; stroke-width: 0.7; stroke-linecap: round"/>
    </g>
    <g id="patch_19">
     <path d="M 137.5029 164.82096 
 Q 151.38873 147.35736 164.78748 130.506339 
-" style="fill: none; stroke: #0b0b0b; stroke-width: 0.7; stroke-linecap: round"/>
-    <path d="M 161.340797 132.109578 
+" style="fill: none; stroke: #1a1a1a; stroke-width: 0.7; stroke-linecap: round"/>
+    <path d="M 161.138051 132.203886 
 L 164.78748 130.506339 
-L 164.002061 134.225629 
+L 163.95586 134.444411 
 z
-" style="fill: #0b0b0b; stroke: #0b0b0b; stroke-width: 0.7; stroke-linecap: round"/>
+" style="fill: #1a1a1a; stroke: #1a1a1a; stroke-width: 0.7; stroke-linecap: round"/>
    </g>
    <g id="patch_20">
     <path d="M 209.5686 45.07056 
 Q 213.96285 45.07056 217.574476 45.07056 
-" style="fill: none; stroke: #0b0b0b; stroke-width: 0.7; stroke-linecap: round"/>
-    <path d="M 214.174476 43.37056 
+" style="fill: none; stroke: #1a1a1a; stroke-width: 0.7; stroke-linecap: round"/>
+    <path d="M 213.974476 43.27056 
 L 217.574476 45.07056 
-L 214.174476 46.77056 
+L 213.974476 46.87056 
 z
-" style="fill: #0b0b0b; stroke: #0b0b0b; stroke-width: 0.7; stroke-linecap: round"/>
+" style="fill: #1a1a1a; stroke: #1a1a1a; stroke-width: 0.7; stroke-linecap: round"/>
    </g>
    <g id="patch_21">
     <path d="M 209.5686 104.94576 
 Q 213.96285 104.94576 217.574476 104.94576 
-" style="fill: none; stroke: #0b0b0b; stroke-width: 0.7; stroke-linecap: round"/>
-    <path d="M 214.174476 103.24576 
+" style="fill: none; stroke: #1a1a1a; stroke-width: 0.7; stroke-linecap: round"/>
+    <path d="M 213.974476 103.14576 
 L 217.574476 104.94576 
-L 214.174476 106.64576 
+L 213.974476 106.74576 
 z
-" style="fill: #0b0b0b; stroke: #0b0b0b; stroke-width: 0.7; stroke-linecap: round"/>
+" style="fill: #1a1a1a; stroke: #1a1a1a; stroke-width: 0.7; stroke-linecap: round"/>
    </g>
    <g id="patch_22">
     <path d="M 281.6343 104.94576 
 Q 286.02855 104.94576 289.640176 104.94576 
-" style="fill: none; stroke: #0b0b0b; stroke-width: 0.7; stroke-linecap: round"/>
-    <path d="M 286.240176 103.24576 
+" style="fill: none; stroke: #1a1a1a; stroke-width: 0.7; stroke-linecap: round"/>
+    <path d="M 286.040176 103.14576 
 L 289.640176 104.94576 
-L 286.240176 106.64576 
+L 286.040176 106.74576 
 z
-" style="fill: #0b0b0b; stroke: #0b0b0b; stroke-width: 0.7; stroke-linecap: round"/>
+" style="fill: #1a1a1a; stroke: #1a1a1a; stroke-width: 0.7; stroke-linecap: round"/>
    </g>
    <g id="patch_23">
     <path d="M 281.6343 45.07056 
 Q 301.84785 62.53416 321.469186 79.486113 
-" style="fill: none; stroke: #0b0b0b; stroke-width: 0.7; stroke-linecap: round"/>
-    <path d="M 320.007782 75.97694 
+" style="fill: none; stroke: #1a1a1a; stroke-width: 0.7; stroke-linecap: round"/>
+    <path d="M 319.921817 75.770518 
 L 321.469186 79.486113 
-L 317.785005 78.549732 
+L 317.568288 78.494651 
 z
-" style="fill: #0b0b0b; stroke: #0b0b0b; stroke-width: 0.7; stroke-linecap: round"/>
+" style="fill: #1a1a1a; stroke: #1a1a1a; stroke-width: 0.7; stroke-linecap: round"/>
    </g>
    <g id="text_21">
-    <text style="font-weight: 700; font-size: 7.5px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #0b0b0b" x="2.16" y="10.613965" transform="rotate(-0 2.16 10.613965)">Build process: laser-cut balsa kit on printed jigs (stages 1-9, quality check in every box)</text>
-   </g>
-   <g id="text_22">
-    <text style="font-size: 5.8px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; fill: #52514e" transform="translate(146.2914 157.015409)">1b also feeds the J1-J5 pod jigs and the PETG parts</text>
-    <text style="font-size: 5.8px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; fill: #52514e" transform="translate(146.2914 163.32812)">to stages 3 and 8; the tail's laminated parts come</text>
-    <text style="font-size: 5.8px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; fill: #52514e" transform="translate(146.2914 169.640831)">from stage 2. Stages 2-5 run in parallel with 3-4 builders.</text>
+    <text style="font-size: 5.8px; font-family: 'Calibri', 'Carlito', 'Arial', 'DejaVu Sans', sans-serif; fill: #555555" transform="translate(146.2914 156.197122)">1b also feeds the J1-J5 pod jigs and the PETG parts</text>
+    <text style="font-size: 5.8px; font-family: 'Calibri', 'Carlito', 'Arial', 'DejaVu Sans', sans-serif; fill: #555555" transform="translate(146.2914 163.2772)">to stages 3 and 8; the tail's laminated parts come</text>
+    <text style="font-size: 5.8px; font-family: 'Calibri', 'Carlito', 'Arial', 'DejaVu Sans', sans-serif; fill: #555555" transform="translate(146.2914 170.357278)">from stage 2. Stages 2-5 run in parallel with 3-4 builders.</text>
    </g>
   </g>
  </g>
  <defs>
-  <clipPath id="pbd1b078919">
+  <clipPath id="p0c79423cf8">
    <rect x="2.16" y="2.16" width="351.54" height="199.584"/>
   </clipPath>
  </defs>

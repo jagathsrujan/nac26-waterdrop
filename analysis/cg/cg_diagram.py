@@ -66,12 +66,12 @@ def main():
     xw = dat[:, 0] * c; zw = dat[:, 1] * c
     lez = bb("LE")[4] + 0.5 * (bb("LE")[5] - bb("LE")[4])
     X = xw * math.cos(a) + zw * math.sin(a); Z = -xw * math.sin(a) + zw * math.cos(a) + lez
-    ax.fill(X, Z, fc="#e6eef8", ec=FS.INK, lw=0.7, zorder=2)
+    ax.fill(X, Z, fc=FS.TINT, ec=FS.INK, lw=0.7, zorder=2)
     # booms, tail, motor, prop
     b = bb("BOOM-R"); ax.add_patch(Rectangle((b[0], b[4]), b[1] - b[0], b[5] - b[4], fc="#d9d9d9", ec=FS.INK, lw=0.5, zorder=1))
     for n in ("STAB-R", "FIN"):
-        b = bb(n); ax.add_patch(Rectangle((b[0], b[4]), b[1] - b[0], max(b[5] - b[4], 3), fc="#e6eef8", ec=FS.INK, lw=0.5))
-    b = bb("TAILBLOCK"); ax.add_patch(Rectangle((b[0], b[4] - 14), b[1] - b[0], b[5] - b[4] + 14, fc="#d8e6f3", ec=FS.INK, lw=0.5))
+        b = bb(n); ax.add_patch(Rectangle((b[0], b[4]), b[1] - b[0], max(b[5] - b[4], 3), fc=FS.TINT, ec=FS.INK, lw=0.5))
+    b = bb("TAILBLOCK"); ax.add_patch(Rectangle((b[0], b[4] - 14), b[1] - b[0], b[5] - b[4] + 14, fc="#e3e9f0", ec=FS.INK, lw=0.5))
     b = bb("MOTOR"); ax.add_patch(Rectangle((b[0], b[4]), b[1] - b[0], b[5] - b[4], fc="#d9d9d9", ec=FS.INK, lw=0.5))
     b = bb("PROP-DISC"); ax.plot([b[0], b[0]], [b[4], b[5]], color=FS.INK2, lw=1.2)
     # bottle outline
@@ -101,8 +101,6 @@ def main():
     ax.set_aspect("equal")
     ax.axis("off")
     ruler(f, R)
-    ax.text(-258, 135, "Rev B side view: main masses (circle area ~ mass) and CG positions, X aft from the wing LE (mm)",
-            fontsize=7.5, fontweight="bold", color=FS.INK, va="top")
     FS.save(f, os.path.join(HERE, "fig", "cg_side_view"))
 
 

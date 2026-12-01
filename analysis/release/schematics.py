@@ -24,9 +24,9 @@ R = json.load(open(os.path.join(HERE, "results.json")))
 FIG = os.path.join(HERE, "fig")
 B, O, F, H, L, SV, VT, BE, SA = (I[k] for k in ("bottle", "outlet", "flap", "hinge", "latch", "servo", "vent", "belly",
                                                  "saddles"))
-WATER = "#cfe3f7"      # light tint of C[0] for water areas
+WATER = FS.WATER      # light blue, water only
 PART = "#e9e7e2"       # neutral part fill
-PETG = "#d8e6f3"
+PETG = "#e3e9f0"
 PLY = "#ead7b7"
 FLAG = FS.C[7]
 
@@ -154,7 +154,7 @@ def side(ax, state, title):
     ax.set_ylim(-150, -2)
     ax.set_aspect("equal")
     ax.axis("off")
-    ax.set_title(title, loc="left", fontsize=8, fontweight="bold", color=FS.INK)
+    ax.set_title(title, loc="left", fontsize=8.5, color=FS.GOLD_DARK)
 
 
 def plan(ax, state):
@@ -173,7 +173,7 @@ def plan(ax, state):
         L_ = (H["x"] - F["x_range"][0]) * math.cos(math.radians(180 - F["open_angle_stop_deg"]))
         ax.add_patch(Rectangle((H["x"], -F["d"] / 2), L_, F["d"], fc=PETG, ec=FS.INK, lw=0.5, alpha=0.7))
     for (y0, y1) in L["lug_y"]:
-        ax.add_patch(Rectangle((L["lug_x"][0], y0), L["lug_x"][1] - L["lug_x"][0], y1 - y0, fc="#bcd3ea", ec=FS.INK, lw=0.5))
+        ax.add_patch(Rectangle((L["lug_x"][0], y0), L["lug_x"][1] - L["lug_x"][0], y1 - y0, fc="#c9d3de", ec=FS.INK, lw=0.5))
     ax.plot([H["x"], H["x"]], [-10, 10], color=FS.INK, lw=1.2)
     # release pin (along Y) with the eye
     dy = 0 if state in (1, 2) else 2 * SV["arm_r"] * math.sin(math.radians(45))

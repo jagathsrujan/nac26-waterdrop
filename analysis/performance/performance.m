@@ -334,7 +334,7 @@ for ci = 1:2
         'FontSize', 7, 'LineWidth', 0.9, 'HandleVisibility', 'off', 'LabelVerticalAlignment', 'bottom');
     xlim(a, [4 26]); ylim(a, [0 120]);
     xlabel(a, 'airspeed (m/s)'); ylabel(a, 'power to the air (W)');
-    title(a, sprintf('%s, %.0f g', cases{ci}, 1e3 * m.(cases{ci})));
+    title(a, sprintf('(%s) %s, %.0f g', char('a' + ci - 1), cases{ci}, 1e3 * m.(cases{ci})));
 end
 lg = legend(ax(1), 'Box', 'off', 'FontSize', 6.5, 'NumColumns', 2); lg.Layout.Tile = 'south';
 savefig_(f, fullfile(figdir, 'power_vs_speed'));
@@ -350,9 +350,9 @@ end
 cv = FG.p10x5.curves.loaded_rho115; plot(ax(1), cv.V(cv.ok), cv.D(cv.ok), '-', 'Color', S.C(3, :), 'LineWidth', S.LW, 'DisplayName', 'drag, loaded');
 cv = FG.p10x5.curves.empty_rho115; plot(ax(1), cv.V(cv.ok), cv.D(cv.ok), '-', 'Color', S.C(4, :), 'LineWidth', S.LW, 'DisplayName', 'drag, empty');
 lim(ax(1), 1.5 * m.empty * g, 'T/W 1.5 (empty) rule', 'right', 'top');
-xlabel(ax(1), 'airspeed (m/s)'); ylabel(ax(1), 'force (N)'); title(ax(1), 'Full-throttle thrust and drag (Chennai 1.15)');
+xlabel(ax(1), 'airspeed (m/s)'); ylabel(ax(1), 'force (N)'); title(ax(1), '(a) thrust and drag, full throttle');
 lg = legend(ax(1), 'Box', 'off', 'FontSize', 6.5, 'NumColumns', 3); lg.Layout.Tile = 'south';
-xlabel(ax(2), 'airspeed (m/s)'); ylabel(ax(2), 'battery current (A)'); title(ax(2), 'Full-throttle battery current');
+xlabel(ax(2), 'airspeed (m/s)'); ylabel(ax(2), 'battery current (A)'); title(ax(2), '(b) battery current, full throttle');
 legend(ax(2), 'Location', 'southwest', 'Box', 'off');
 xlim(ax(1), [-0.5 26]); xlim(ax(2), [0 26]); ylim(ax(1), [0 12]);
 savefig_(f, fullfile(figdir, 'propulsion'));
@@ -378,7 +378,7 @@ for ip = 1:2
     end
     lim(ax(ip), L.clearance_m, 'clearance 0.3 m', 'right', 'bottom');
     xlabel(ax(ip), 'time after release (s)'); ylabel(ax(ip), 'height (m)'); ylim(ax(ip), [0 3]); xlim(ax(ip), [0 1.8]);
-    title(ax(ip), sprintf('Hand launch, loaded, %s (min throw %.1f m/s)', pr.(PN{ip}).name, ...
+    title(ax(ip), sprintf('(%s) %s propeller, min. throw %.1f m/s', char('a' + ip - 1), pr.(PN{ip}).name, ...
         RP.(PN{ip}).launch.min_throw_rho115));
 end
 lg = legend(ax(1), 'Box', 'off', 'FontSize', 6.5, 'NumColumns', 5); lg.Layout.Tile = 'south';
@@ -391,10 +391,10 @@ for ip = 1:2
 end
 xline(ax(1), RP.p9x6.mission.loaded_before_release_s, '--', 'release', 'Color', S.INK2, 'FontSize', 7, 'LineWidth', 0.9, 'HandleVisibility', 'off');
 xline(ax(1), 180, '--', '3 min limit', 'Color', S.INK2, 'FontSize', 7, 'LineWidth', 0.9, 'HandleVisibility', 'off');
-xlabel(ax(1), 'time (s)'); ylabel(ax(1), 'height (m)'); title(ax(1), 'Mission profile, cruise 14 / 11 m/s');
+xlabel(ax(1), 'time (s)'); ylabel(ax(1), 'height (m)'); title(ax(1), '(a) height');
 xlim(ax(1), [0 190]); ylim(ax(1), [0 25]); legend(ax(1), 'Location', 'south', 'Box', 'off');
 lim(ax(2), 800, '80 % of 1000 mAh', 'right', 'bottom');
-xlabel(ax(2), 'time (s)'); ylabel(ax(2), 'charge used (mAh)'); title(ax(2), 'Battery charge used');
+xlabel(ax(2), 'time (s)'); ylabel(ax(2), 'charge used (mAh)'); title(ax(2), '(b) battery charge used');
 xlim(ax(2), [0 190]); ylim(ax(2), [0 900]); legend(ax(2), 'Location', 'northwest', 'Box', 'off');
 savefig_(f, fullfile(figdir, 'mission_timeline'));
 % V-n
@@ -423,7 +423,7 @@ for ci = 1:2
             'LineWidth', 0.9, 'HandleVisibility', 'off', 'LabelVerticalAlignment', 'bottom');
     end
     xlabel(a, 'airspeed (m/s), ρ 1.15'); ylabel(a, 'load factor n');
-    title(a, sprintf('%s, %.0f g', cases{ci}, 1e3 * m.(cases{ci})));
+    title(a, sprintf('(%s) %s, %.0f g', char('a' + ci - 1), cases{ci}, 1e3 * m.(cases{ci})));
     ylim(a, [-3.6 9]); xlim(a, [0 1.05 * v.VD]);
 end
 lg = legend(ax(1), 'Box', 'off', 'FontSize', 6.5, 'NumColumns', 2); lg.Layout.Tile = 'south';

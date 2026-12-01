@@ -6,7 +6,7 @@
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
     <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
-    <dc:date>2026-12-01T16:52:25.583561</dc:date>
+    <dc:date>2026-12-01T22:47:21.458066</dc:date>
     <dc:format>image/svg+xml</dc:format>
     <dc:creator>
      <cc:Agent>
@@ -40,7 +40,7 @@ Q 2.16 24.4746 2.16 27.02484
 L 2.16 66.55356 
 Q 2.16 69.1038 9.1908 69.1038 
 z
-" clip-path="url(#pb47dded91e)" style="fill: #d8e6f3; stroke: #0b0b0b; stroke-width: 0.7; stroke-linejoin: miter"/>
+" clip-path="url(#pd9ae690d9a)" style="fill: #e3e9f0; stroke: #1a1a1a; stroke-width: 0.7; stroke-linejoin: miter"/>
    </g>
    <g id="patch_3">
     <path d="M 67.72221 69.1038 
@@ -53,7 +53,7 @@ Q 60.69141 24.4746 60.69141 27.02484
 L 60.69141 66.55356 
 Q 60.69141 69.1038 67.72221 69.1038 
 z
-" clip-path="url(#pb47dded91e)" style="fill: #d8e6f3; stroke: #0b0b0b; stroke-width: 0.7; stroke-linejoin: miter"/>
+" clip-path="url(#pd9ae690d9a)" style="fill: #e3e9f0; stroke: #1a1a1a; stroke-width: 0.7; stroke-linejoin: miter"/>
    </g>
    <g id="patch_4">
     <path d="M 126.25362 69.1038 
@@ -66,7 +66,7 @@ Q 119.22282 24.4746 119.22282 27.02484
 L 119.22282 66.55356 
 Q 119.22282 69.1038 126.25362 69.1038 
 z
-" clip-path="url(#pb47dded91e)" style="fill: #d8e6f3; stroke: #0b0b0b; stroke-width: 0.7; stroke-linejoin: miter"/>
+" clip-path="url(#pd9ae690d9a)" style="fill: #e3e9f0; stroke: #1a1a1a; stroke-width: 0.7; stroke-linejoin: miter"/>
    </g>
    <g id="patch_5">
     <path d="M 184.78503 69.1038 
@@ -79,7 +79,7 @@ Q 177.75423 24.4746 177.75423 27.02484
 L 177.75423 66.55356 
 Q 177.75423 69.1038 184.78503 69.1038 
 z
-" clip-path="url(#pb47dded91e)" style="fill: #d8e6f3; stroke: #0b0b0b; stroke-width: 0.7; stroke-linejoin: miter"/>
+" clip-path="url(#pd9ae690d9a)" style="fill: #e3e9f0; stroke: #1a1a1a; stroke-width: 0.7; stroke-linejoin: miter"/>
    </g>
    <g id="patch_6">
     <path d="M 243.31644 69.1038 
@@ -92,7 +92,7 @@ Q 236.28564 24.4746 236.28564 27.02484
 L 236.28564 66.55356 
 Q 236.28564 69.1038 243.31644 69.1038 
 z
-" clip-path="url(#pb47dded91e)" style="fill: #d8e6f3; stroke: #0b0b0b; stroke-width: 0.7; stroke-linejoin: miter"/>
+" clip-path="url(#pd9ae690d9a)" style="fill: #e3e9f0; stroke: #1a1a1a; stroke-width: 0.7; stroke-linejoin: miter"/>
    </g>
    <g id="patch_7">
     <path d="M 301.84785 69.1038 
@@ -105,7 +105,7 @@ Q 294.81705 24.4746 294.81705 27.02484
 L 294.81705 66.55356 
 Q 294.81705 69.1038 301.84785 69.1038 
 z
-" clip-path="url(#pb47dded91e)" style="fill: #cfe3f7; stroke: #0b0b0b; stroke-width: 0.7; stroke-linejoin: miter"/>
+" clip-path="url(#pd9ae690d9a)" style="fill: #d5e5f2; stroke: #1a1a1a; stroke-width: 0.7; stroke-linejoin: miter"/>
    </g>
    <g id="patch_8">
     <path d="M 185.13657 15.421248 
@@ -118,129 +118,129 @@ Q 178.10577 2.925072 178.10577 5.475312
 L 178.10577 12.871008 
 Q 178.10577 15.421248 185.13657 15.421248 
 z
-" clip-path="url(#pb47dded91e)" style="fill: #ffffff; stroke: #e34948; stroke-width: 0.9; stroke-linejoin: miter"/>
+" clip-path="url(#pd9ae690d9a)" style="fill: #ffffff; stroke: #2b8a8a; stroke-width: 0.9; stroke-linejoin: miter"/>
    </g>
    <g id="text_1">
-    <text style="font-weight: 700; font-size: 6.3px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; fill: #0b0b0b" transform="translate(13.479545 44.991178)">Transmitter</text>
-    <text style="font-weight: 700; font-size: 6.3px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; fill: #0b0b0b" transform="translate(4.911052 51.847965)">2-position switch</text>
+    <text style="font-weight: 700; font-size: 6.3px; font-family: 'Calibri', 'Carlito', 'Arial', 'DejaVu Sans', sans-serif; fill: #1a1a1a" transform="translate(15.614162 44.518985)">Transmitter</text>
+    <text style="font-weight: 700; font-size: 6.3px; font-family: 'Calibri', 'Carlito', 'Arial', 'DejaVu Sans', sans-serif; fill: #1a1a1a" transform="translate(8.298287 52.209415)">2-position switch</text>
    </g>
    <g id="text_2">
-    <text style="font-size: 5.8px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #52514e" x="30.63474" y="80.339519" transform="rotate(-0 30.63474 80.339519)">pilot only (rule)</text>
+    <text style="font-size: 5.8px; font-family: 'Calibri', 'Carlito', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #555555" x="30.63474" y="80.46696" transform="rotate(-0 30.63474 80.46696)">pilot only (rule)</text>
    </g>
    <g id="patch_9">
     <path d="M 60.055445 45.51408 
 Q 60.900738 45.51408 60.851603 45.51408 
-" style="fill: none; stroke: #0b0b0b; stroke-width: 0.8; stroke-linecap: round"/>
-    <path d="M 57.451603 43.81408 
+" style="fill: none; stroke: #1a1a1a; stroke-width: 0.8; stroke-linecap: round"/>
+    <path d="M 57.251603 43.71408 
 L 60.851603 45.51408 
-L 57.451603 47.21408 
+L 57.251603 47.31408 
 z
-" style="fill: #0b0b0b; stroke: #0b0b0b; stroke-width: 0.8; stroke-linecap: round"/>
+" style="fill: #1a1a1a; stroke: #1a1a1a; stroke-width: 0.8; stroke-linecap: round"/>
    </g>
    <g id="text_3">
-    <text style="font-weight: 700; font-size: 6.3px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; fill: #0b0b0b" transform="translate(71.311556 44.991178)">2.4 GHz link</text>
-    <text style="font-weight: 700; font-size: 6.3px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; fill: #0b0b0b" transform="translate(64.303298 51.847965)">receiver channel</text>
+    <text style="font-weight: 700; font-size: 6.3px; font-family: 'Calibri', 'Carlito', 'Arial', 'DejaVu Sans', sans-serif; fill: #1a1a1a" transform="translate(73.71097 44.518985)">2.4 GHz link</text>
+    <text style="font-weight: 700; font-size: 6.3px; font-family: 'Calibri', 'Carlito', 'Arial', 'DejaVu Sans', sans-serif; fill: #1a1a1a" transform="translate(67.636392 52.209415)">receiver channel</text>
    </g>
    <g id="text_4">
-    <text style="font-size: 5.8px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; fill: #52514e" transform="translate(64.028587 80.774235)">PWM 1.0 → 2.0 ms</text>
-    <text style="font-size: 5.8px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; fill: #52514e" transform="translate(63.243322 87.086833)">≈ 20 ms frame (est.)</text>
+    <text style="font-size: 5.8px; font-family: 'Calibri', 'Carlito', 'Arial', 'DejaVu Sans', sans-serif; fill: #555555" transform="translate(66.565181 81.106999)">PWM 1.0 → 2.0 ms</text>
+    <text style="font-size: 5.8px; font-family: 'Calibri', 'Carlito', 'Arial', 'DejaVu Sans', sans-serif; fill: #555555" transform="translate(65.715572 88.187077)">≈ 20 ms frame (est.)</text>
    </g>
    <g id="patch_10">
     <path d="M 118.586855 45.51408 
 Q 119.432148 45.51408 119.383013 45.51408 
-" style="fill: none; stroke: #0b0b0b; stroke-width: 0.8; stroke-linecap: round"/>
-    <path d="M 115.983013 43.81408 
+" style="fill: none; stroke: #1a1a1a; stroke-width: 0.8; stroke-linecap: round"/>
+    <path d="M 115.783013 43.71408 
 L 119.383013 45.51408 
-L 115.983013 47.21408 
+L 115.783013 47.31408 
 z
-" style="fill: #0b0b0b; stroke: #0b0b0b; stroke-width: 0.8; stroke-linecap: round"/>
+" style="fill: #1a1a1a; stroke: #1a1a1a; stroke-width: 0.8; stroke-linecap: round"/>
    </g>
    <g id="text_5">
-    <text style="font-weight: 700; font-size: 6.3px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; fill: #0b0b0b" transform="translate(126.508888 44.991178)">Release servo</text>
-    <text style="font-weight: 700; font-size: 6.3px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; fill: #0b0b0b" transform="translate(123.014849 51.847965)">MG90S, 5 V BEC</text>
+    <text style="font-weight: 700; font-size: 6.3px; font-family: 'Calibri', 'Carlito', 'Arial', 'DejaVu Sans', sans-serif; fill: #1a1a1a" transform="translate(129.771107 44.518985)">Release servo</text>
+    <text style="font-weight: 700; font-size: 6.3px; font-family: 'Calibri', 'Carlito', 'Arial', 'DejaVu Sans', sans-serif; fill: #1a1a1a" transform="translate(126.92331 52.209415)">MG90S, 5 V BEC</text>
    </g>
    <g id="text_6">
-    <text style="font-size: 5.8px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; fill: #52514e" transform="translate(131.028904 80.774235)">−45° → +45°</text>
-    <text style="font-size: 5.8px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; fill: #52514e" transform="translate(126.417904 87.086833)">0.16 s to unlatch</text>
+    <text style="font-size: 5.8px; font-family: 'Calibri', 'Carlito', 'Arial', 'DejaVu Sans', sans-serif; fill: #555555" transform="translate(133.026279 81.106999)">−45° → +45°</text>
+    <text style="font-size: 5.8px; font-family: 'Calibri', 'Carlito', 'Arial', 'DejaVu Sans', sans-serif; fill: #555555" transform="translate(128.219529 88.187077)">0.16 s to unlatch</text>
    </g>
    <g id="patch_11">
     <path d="M 177.118265 45.51408 
 Q 177.963558 45.51408 177.914423 45.51408 
-" style="fill: none; stroke: #0b0b0b; stroke-width: 0.8; stroke-linecap: round"/>
-    <path d="M 174.514423 43.81408 
+" style="fill: none; stroke: #1a1a1a; stroke-width: 0.8; stroke-linecap: round"/>
+    <path d="M 174.314423 43.71408 
 L 177.914423 45.51408 
-L 174.514423 47.21408 
+L 174.314423 47.31408 
 z
-" style="fill: #0b0b0b; stroke: #0b0b0b; stroke-width: 0.8; stroke-linecap: round"/>
+" style="fill: #1a1a1a; stroke: #1a1a1a; stroke-width: 0.8; stroke-linecap: round"/>
    </g>
    <g id="text_7">
-    <text style="font-weight: 700; font-size: 6.3px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; fill: #0b0b0b" transform="translate(185.134306 44.921964)">Arm R 9 + link</text>
-    <text style="font-weight: 700; font-size: 6.3px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; fill: #0b0b0b" transform="translate(188.202603 51.917179)">latch pin Ø2</text>
+    <text style="font-weight: 700; font-size: 6.3px; font-family: 'Calibri', 'Carlito', 'Arial', 'DejaVu Sans', sans-serif; fill: #1a1a1a" transform="translate(188.10072 44.518985)">Arm R 9 + link</text>
+    <text style="font-weight: 700; font-size: 6.3px; font-family: 'Calibri', 'Carlito', 'Arial', 'DejaVu Sans', sans-serif; fill: #1a1a1a" transform="translate(190.551322 52.209415)">latch pin Ø2</text>
    </g>
    <g id="text_8">
-    <text style="font-size: 5.8px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; fill: #52514e" transform="translate(175.280079 80.774235)">pull 12.7 mm, needs 9.3</text>
-    <text style="font-size: 5.8px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; fill: #52514e" transform="translate(182.878986 87.086833)">force margin ≥ 9.9</text>
+    <text style="font-size: 5.8px; font-family: 'Calibri', 'Carlito', 'Arial', 'DejaVu Sans', sans-serif; fill: #555555" transform="translate(177.988407 81.106999)">pull 12.7 mm, needs 9.3</text>
+    <text style="font-size: 5.8px; font-family: 'Calibri', 'Carlito', 'Arial', 'DejaVu Sans', sans-serif; fill: #555555" transform="translate(184.922126 88.187077)">force margin ≥ 6.7</text>
    </g>
    <g id="patch_12">
     <path d="M 235.649675 45.51408 
 Q 236.494968 45.51408 236.445833 45.51408 
-" style="fill: none; stroke: #0b0b0b; stroke-width: 0.8; stroke-linecap: round"/>
-    <path d="M 233.045833 43.81408 
+" style="fill: none; stroke: #1a1a1a; stroke-width: 0.8; stroke-linecap: round"/>
+    <path d="M 232.845833 43.71408 
 L 236.445833 45.51408 
-L 233.045833 47.21408 
+L 232.845833 47.31408 
 z
-" style="fill: #0b0b0b; stroke: #0b0b0b; stroke-width: 0.8; stroke-linecap: round"/>
+" style="fill: #1a1a1a; stroke: #1a1a1a; stroke-width: 0.8; stroke-linecap: round"/>
    </g>
    <g id="text_9">
-    <text style="font-weight: 700; font-size: 6.3px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; fill: #0b0b0b" transform="translate(250.235435 44.991116)">Trap door</text>
-    <text style="font-weight: 700; font-size: 6.3px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; fill: #0b0b0b" transform="translate(249.531114 51.847903)">rear hinge</text>
+    <text style="font-weight: 700; font-size: 6.3px; font-family: 'Calibri', 'Carlito', 'Arial', 'DejaVu Sans', sans-serif; fill: #1a1a1a" transform="translate(252.157427 44.518985)">Trap door</text>
+    <text style="font-weight: 700; font-size: 6.3px; font-family: 'Calibri', 'Carlito', 'Arial', 'DejaVu Sans', sans-serif; fill: #1a1a1a" transform="translate(251.504294 52.209415)">rear hinge</text>
    </g>
    <g id="text_10">
-    <text style="font-size: 5.8px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; fill: #52514e" transform="translate(241.995833 80.774235)">open to 157° stop</text>
-    <text style="font-size: 5.8px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; fill: #52514e" transform="translate(252.185708 87.086833)">in 0.054 s</text>
+    <text style="font-size: 5.8px; font-family: 'Calibri', 'Carlito', 'Arial', 'DejaVu Sans', sans-serif; fill: #555555" transform="translate(243.810146 81.106999)">open to 157° stop</text>
+    <text style="font-size: 5.8px; font-family: 'Calibri', 'Carlito', 'Arial', 'DejaVu Sans', sans-serif; fill: #555555" transform="translate(253.513364 88.187077)">in 0.054 s</text>
    </g>
    <g id="patch_13">
     <path d="M 294.181085 45.51408 
 Q 295.026378 45.51408 294.977243 45.51408 
-" style="fill: none; stroke: #0b0b0b; stroke-width: 0.8; stroke-linecap: round"/>
-    <path d="M 291.577243 43.81408 
+" style="fill: none; stroke: #1a1a1a; stroke-width: 0.8; stroke-linecap: round"/>
+    <path d="M 291.377243 43.71408 
 L 294.977243 45.51408 
-L 291.577243 47.21408 
+L 291.377243 47.31408 
 z
-" style="fill: #0b0b0b; stroke: #0b0b0b; stroke-width: 0.8; stroke-linecap: round"/>
+" style="fill: #1a1a1a; stroke: #1a1a1a; stroke-width: 0.8; stroke-linecap: round"/>
    </g>
    <g id="text_11">
-    <text style="font-weight: 700; font-size: 6.3px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; fill: #0b0b0b" transform="translate(308.88497 44.921964)">Water out</text>
-    <text style="font-weight: 700; font-size: 6.3px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; fill: #0b0b0b" transform="translate(297.735446 51.917179)">Ø14 bore, vented</text>
+    <text style="font-weight: 700; font-size: 6.3px; font-family: 'Calibri', 'Carlito', 'Arial', 'DejaVu Sans', sans-serif; fill: #1a1a1a" transform="translate(310.07754 44.518985)">Water out</text>
+    <text style="font-weight: 700; font-size: 6.3px; font-family: 'Calibri', 'Carlito', 'Arial', 'DejaVu Sans', sans-serif; fill: #1a1a1a" transform="translate(300.626063 52.209415)">Ø14 bore, vented</text>
    </g>
    <g id="text_12">
-    <text style="font-size: 5.8px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; fill: #52514e" transform="translate(296.290071 80.774235)">18 s to residual + 2 g</text>
-    <text style="font-size: 5.8px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; fill: #52514e" transform="translate(307.174587 87.086946)">(n 1, Cd 0.6)</text>
+    <text style="font-size: 5.8px; font-family: 'Calibri', 'Carlito', 'Arial', 'DejaVu Sans', sans-serif; fill: #555555" transform="translate(299.213181 81.106999)">14 s to residual + 2 g</text>
+    <text style="font-size: 5.8px; font-family: 'Calibri', 'Carlito', 'Arial', 'DejaVu Sans', sans-serif; fill: #555555" transform="translate(309.105806 88.187077)">(n 1, Cd 0.6)</text>
    </g>
    <g id="text_13">
-    <text style="font-size: 6.3px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #0b0b0b" x="206.22897" y="10.80347" transform="rotate(-0 206.22897 10.80347)">safety pin + flag</text>
+    <text style="font-size: 6.3px; font-family: 'Calibri', 'Carlito', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #1a1a1a" x="206.22897" y="10.74816" transform="rotate(-0 206.22897 10.74816)">safety pin + flag</text>
    </g>
    <g id="patch_14">
     <path d="M 206.22897 16.909801 
 Q 206.22897 18.735425 206.22897 20.561048 
-" style="fill: none; stroke: #e34948; stroke-width: 0.9; stroke-linecap: round"/>
-    <path d="M 197.72897 22.261048 
-L 197.72897 20.561048 
-L 214.72897 20.561048 
-L 214.72897 22.261048 
-" style="fill: none; stroke: #e34948; stroke-width: 0.9; stroke-linecap: round"/>
+" style="fill: none; stroke: #2b8a8a; stroke-width: 0.9; stroke-linecap: round"/>
+    <path d="M 197.22897 22.361048 
+L 197.22897 20.561048 
+L 215.22897 20.561048 
+L 215.22897 22.361048 
+" style="fill: none; stroke: #2b8a8a; stroke-width: 0.9; stroke-linecap: round"/>
    </g>
    <g id="text_14">
-    <text style="font-size: 6px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #52514e" x="175.99653" y="10.725836" transform="rotate(-0 175.99653 10.725836)">mechanical lock (ground, qualifier)</text>
+    <text style="font-size: 6px; font-family: 'Calibri', 'Carlito', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #555555" x="175.99653" y="10.67316" transform="rotate(-0 175.99653 10.67316)">mechanical lock (ground, qualifier)</text>
    </g>
    <g id="text_15">
-    <text style="font-size: 6.3px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; fill: #0b0b0b" transform="translate(3.9177 110.815984)">Switch to door fully open: 0.21 s (3.0 m at 14 m/s). One channel, no mixing, timer or automation:</text>
-    <text style="font-size: 6.3px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; fill: #0b0b0b" transform="translate(3.9177 117.672894)">the pilot's switch is the only way to open the door.</text>
+    <text style="font-size: 6.3px; font-family: 'Calibri', 'Carlito', 'Arial', 'DejaVu Sans', sans-serif; fill: #1a1a1a" transform="translate(3.9177 109.510395)">Switch to door fully open: 0.21 s (3.0 m at 14 m/s). One channel, no mixing, timer or automation:</text>
+    <text style="font-size: 6.3px; font-family: 'Calibri', 'Carlito', 'Arial', 'DejaVu Sans', sans-serif; fill: #1a1a1a" transform="translate(3.9177 117.200825)">the pilot's switch is the only way to open the door.</text>
    </g>
   </g>
  </g>
  <defs>
-  <clipPath id="pb47dded91e">
+  <clipPath id="pd9ae690d9a">
    <rect x="2.16" y="2.16" width="351.54" height="127.512"/>
   </clipPath>
  </defs>
