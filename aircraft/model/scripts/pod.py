@@ -829,6 +829,8 @@ def add_hex(parts):
         n = p["name"]
         cells, af = [], None
         if n[:3] in ("RO-", "LO-", "RI-", "LI-") and p["mat"] == "balsa_med":
+            if not RV.SIDE_HEX:                   # M4: solid sides (revb_params.SIDE_HEX)
+                continue
             grp = H.get("sides", {}).get("%s-%s" % (n[0], n[3]))
             if grp:
                 af = grp["af"]

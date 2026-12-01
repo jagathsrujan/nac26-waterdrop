@@ -30,7 +30,7 @@ BP = _copy(_BP,
            T_SIDE_IN=STOCK_T,                          # inner side layer 1.0 -> 1.5 (single stock)
            TRAY_T=2 * STOCK_T,                         # battery tray: 1.5 lite-ply -> 2 x 1.5 balsa
            TRAY_X=(-146.0, _BP.TRAY_X[1]),             # P3: the 3 mm tray starts 4 mm further aft, clear of the sloped nose floor
-           STOP_SPOKE=14.0,                            # P2 item 9: front-stop spokes 10 -> 14 mm
+           STOP_SPOKE=22.0,                            # P2 item 9: 10 -> 14 mm; M4 (2026-11-27): 14 -> 22 mm, FEA margin 0.86 -> 1.13
            T_HATCH=STOCK_T,
            RX_X0=-76.0)                                # P2 item 12: receiver on the battery tray (X -76 .. -31)
 WP = _copy(_WP,
@@ -45,6 +45,11 @@ WP = _copy(_WP,
            # P3: the rear web runs to the inner face of rib 165, which moved from Y 164.0 to 164.25 when the rib
            # went 2.0 -> 1.5: without this the servo-bay rear webs WR-R3 / WR-L3 dropped out of the model
            REAR_WEB_Y=165.0 - STOCK_T / 2)
+
+# M4 (2026-11-27): no hex cells in the pod side laminates. Under the LC8 thumb press (10 N, 15 N ultimate) the hexed
+# side panel has an FEA margin of 0.15, a solid one 1.16 (analysis/structure/margins.md); +3.8 g. Hatch, tray, floor
+# and deck windows stay.
+SIDE_HEX = False
 
 # former thickness and material (P1): balsa 3 x 1.5 (0/90/0), bulkhead 4 x 1.5, front stop 2 x 1.5 birch crossed
 FORMER = {"N1": (3, "balsa_med"), "N2": (3, "balsa_med"), "FS": (2, "ply"), "B1": (3, "balsa_med"),

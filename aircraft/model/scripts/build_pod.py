@@ -11,7 +11,7 @@ top = F.group(root, "WaterDrop_revB")
 pod = F.group(top, "Pod")
 parts, hard, servo = POD.all_parts()
 fails = []
-F.app.activeViewport.fit()
+F.fit()
 # build_list re-applies the part material to the extra bodies that joins create (NOSE-RING, SERVO-MOUNT: they were
 # left on Fusion's default "Steel" - P2 finding 1) and builds laminated parts as one body per layer piece (lam.py)
 F.build_list(pod, parts, fails, fit_every=60)
@@ -21,6 +21,6 @@ for kind, name, p0, p1, r, ri, mat in hard:
         F.tube(hg, name, p0, p1, r, ri, mat)
     except Exception as e:
         fails.append((name, str(e)[:160]))
-F.app.activeViewport.fit()
+F.fit()
 print("pod parts built:", F.STATS["parts"], "in %.0f s" % (time.time() - t0))
 print("FAILED:", fails)

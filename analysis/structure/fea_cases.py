@@ -195,13 +195,18 @@ def fillet(poly, r, min_turn=20.0, n=6):
 R_CORNER = 2.0
 
 
-def front_stop(size=0.75, sheets=2):
+def front_stop(size=0.75, sheets=2, spoke=None):
     """Front stop FS, the nose-in landing (D-064 LC2: 10 g on the reservoir + water 1.035 kg, x 1.5 ultimate = 152 N).
     The plate as built: 2 sheets of 1.5 birch ply with crossed face grain (veneers 0/90/0 + 90/0/90), outline,
     D50 hole and the 4 windows from the pod part data (14 mm spokes). Fixed on its edge faces (glued and tabbed into the
     sides, floor and hatch frame). The bottle base bears on the ring r 25 ... 42: a 0.5 mm soft pad on that ring takes
     the load (spreads it like the bottle base; its stiffness is negligible)."""
+    import importlib
+    import revb_params as RV
     import pod as POD
+    if spoke is not None:                     # M4 option: wider spokes (the part data's BP.STOP_SPOKE, 14 mm as built)
+        RV.BP.STOP_SPOKE = float(spoke)
+        POD = importlib.reload(POD)
     p = [q for q in POD.all_parts()[0] if q["name"] == "FS"][0]
     zc = POD.RP.AXIS_Z
     holes = []
@@ -249,10 +254,10 @@ def front_stop(size=0.75, sheets=2):
               dict(label="S%d face z %g, SX (MPa)" % (sheets, T), kind="stress", component=0, faces=[{"body": "FS-S%d" % sheets, "at": [2, T]}]),
               dict(label="S%d face z %g, SY (MPa)" % (sheets, T), kind="stress", component=1, faces=[{"body": "FS-S%d" % sheets, "at": [2, T]}])]
     probes.append(dict(label="ring UZ (mm)", kind="disp", component=2, faces=[{"body": "PAD", "at": [2, T + 0.5]}]))
-    case = dict(name="front_stop_nose_in" + ("" if sheets == 2 else "_%dsheet" % sheets), bodies=bodies, fixtures=[dict(faces=fix)],
+    case = dict(name="front_stop_nose_in" + ("" if sheets == 2 else "_%dsheet" % sheets) + ("" if spoke is None else "_s%g" % spoke), bodies=bodies, fixtures=[dict(faces=fix)],
                 loads=[dict(total_N=Wu, faces=[{"body": "PAD", "at": [2, T + 0.5]}])], mesh=dict(size=size),
                 probes=probes,
-                hand=dict(load_N=Wu, spoke_stress_MPa=(Wu / 4 * 7.5) / (14 * T ** 2 / 6), sheets=sheets,
+                hand=dict(load_N=Wu, spoke_stress_MPa=(Wu / 4 * 7.5) / ((spoke or 14.0) * T ** 2 / 6), sheets=sheets, spoke_mm=spoke or 14.0,
                           margin_P2=1.57, f_along_MPa=85 * (1 - 1.645 * 0.16), f_across_MPa=0.04 * 85 * (1 - 1.645 * 0.16),
                           E_L=EL_H, E_T=ET, E_face=Ef, E_cross=Ec,
                           note="P2: spoke = cantilever W/4 at 7.5 mm, layered-section first-ply allowable"))
@@ -260,7 +265,7 @@ def front_stop(size=0.75, sheets=2):
     return case
 
 
-def grip_panel(kind="grip", size=0.75, support="clamped"):
+def grip_panel(kind="grip", size=0.75, support="clamped", hexed=False, load=30.0):
     """Pod side panel between formers B1 and B2 (67 x 95 mm) under a finger squeeze (P2 LC3: 15 x 15 mm patch, 30 N
     ultimate). kind 'grip': outer balsa 1.5 (grain X) + birch 1.5 (veneers 90/0/90, face grain vertical); kind 'side':
     outer balsa 1.5 (grain X) + inner balsa 1.5 (grain vertical). Edges clamped (the formers, keel and longeron hold
@@ -268,7 +273,10 @@ def grip_panel(kind="grip", size=0.75, support="clamped"):
     presses on the outer face through a 0.5 mm soft pad.
     support 'frame': instead of clamped edge faces, the panel is bonded onto 1.5 mm wide, 4.5 mm deep balsa strips
     round its edge (the former, keel and longeron glue lands), fixed at their far face. The narrow strips let the edge
-    rotate, as a side panel does over a thin former when only one bay is pressed: close to simply supported."""
+    rotate, as a side panel does over a thin former when only one bay is pressed: close to simply supported.
+    hexed (M4): the bay filled with the pod-side hex cells (8 mm across flats, 2.5 mm webs, pitch 10.5 x 9.09 as in
+    aircraft/model/scripts/hex_cells.json; >= 5 mm solid at the edges) through both layers, corners r 0.5.
+    load: total N on the finger pad (30 = LC3 grip squeeze ultimate; 15 = LC8 thumb 10 N x 1.5 outside the grip zone)."""
     A, B = 67.0, 95.0
     bx = ortho("balsa, grain X", "LTR", EL_B, BALSA, 120.0)
     by = ortho("balsa, grain Y", "TLR", EL_B, BALSA, 120.0)
@@ -279,9 +287,24 @@ def grip_panel(kind="grip", size=0.75, support="clamped"):
     else:
         lay = [("IN", 1.5, by, 90, "balsa")]
     lay.append(("OUT", 1.5, bx, 0, "balsa"))
+    holes = []
+    if hexed:
+        af, web, edge = 8.0, 2.5, 5.0
+        pv, pu, r = af + web, (af + web) * math.sqrt(3) / 2, af / math.sqrt(3)
+        i = 0
+        while i * pu <= A:
+            v = (pv / 2 if i % 2 else 0.0)
+            while v <= B:
+                u = i * pu
+                h = [(u + r * math.cos(math.radians(60 * k)), v + r * math.sin(math.radians(60 * k))) for k in range(6)]
+                if all(edge <= x <= A - edge and edge <= y <= B - edge for x, y in h):
+                    holes.append([[x, y] for x, y in fillet(h, 0.5, min_turn=20.0, n=3)])
+                v += pv
+            i += 1
+        print("hex panel: %d cells" % len(holes))
     bodies, z = [], 0.0
     for nm, t, mat, a, w in lay:
-        bodies.append(dict(name=nm, loops=[rect(0.0, A, 0.0, B)], depth=t, z0=z, material=mat))
+        bodies.append(dict(name=nm, loops=[rect(0.0, A, 0.0, B)] + holes, depth=t, z0=z, material=mat))
         z += t
     pad = dict(name="soft pad (finger)", model="iso", E=100.0e6, nu=0.3, rho=100.0)
     bodies.append(dict(name="PAD", loops=[rect(A / 2 - 7.5, A / 2 + 7.5, B / 2 - 7.5, B / 2 + 7.5)], depth=0.5, z0=z, material=pad))
@@ -294,19 +317,24 @@ def grip_panel(kind="grip", size=0.75, support="clamped"):
                               ("SUP-V0", rect(w, A - w, 0.0, w), su), ("SUP-V1", rect(w, A - w, B - w, B), su)):
             bodies.append(dict(name=nm, loops=[loop], depth=d, z0=-d, material=mat))
         fix = [{"body": "*", "at": [2, -d]}]
-    probes = []
+    probes, zl = [], 0.0
     for nm, t, mat, a, w in lay:
         along, across = (0, 1) if a == 0 else (1, 0)
+        # hexed panel: probe the layer's two surface planes only (all ~900 faces of a hexed layer crash SOLIDWORKS
+        # when the results are read); in plate bending the peaks are on these planes, hole edges included
+        fc = [{"body": nm, "at": [2, zl]}, {"body": nm, "at": [2, zl + t]}] if hexed else [{"body": nm, "all": 1}]
         probes.append(dict(label="%s (%s, %d deg) stress along grain (MPa)" % (nm, w, a), kind="stress", component=along,
-                           faces=[{"body": nm, "all": 1}]))
+                           faces=fc))
         probes.append(dict(label="%s (%s, %d deg) stress across grain (MPa)" % (nm, w, a), kind="stress", component=across,
-                           faces=[{"body": nm, "all": 1}]))
+                           faces=fc))
+        zl += t
     probes.append(dict(label="centre UZ (mm)", kind="disp", component=2, faces=[{"body": "PAD", "at": [2, z + 0.5]}]))
     p5 = lambda cov: 1 - 1.645 * cov
-    case = dict(name="side_panel_%s%s" % (kind, "_frame" if support == "frame" else ""), bodies=bodies, fixtures=[dict(faces=fix)],
-                loads=[dict(total_N=30.0, faces=[{"body": "PAD", "at": [2, z + 0.5]}])], mesh=dict(size=size),
+    case = dict(name="side_panel_%s%s%s%s" % (kind, "_hex" if hexed else "", "_frame" if support == "frame" else "",
+                                             "" if load == 30.0 else "_%gN" % load), bodies=bodies, fixtures=[dict(faces=fix)],
+                loads=[dict(total_N=load, faces=[{"body": "PAD", "at": [2, z + 0.5]}])], mesh=dict(size=size),
                 probes=probes,
-                hand=dict(load_N=30.0, margin_P2=2.09 if kind == "grip" else 1.28,
+                hand=dict(load_N=load, hex_cells=len(holes), margin_P2=2.09 if kind == "grip" else 1.28,
                           deflection_P2_mm=0.4 if kind == "grip" else 1.0,
                           balsa_f_along_MPa=21.6 * 0.75 * p5(0.16), balsa_f_across_MPa=0.04 * 21.6 * 0.75 * p5(0.16),
                           birch_f_along_MPa=85 * p5(0.16), birch_f_across_MPa=0.04 * 85 * p5(0.16),
@@ -322,8 +350,19 @@ def key_numbers():
     return json.load(open(p))["mass"]
 
 
+def m4_cases():
+    """M4 structure fixes: front stop with wider spokes; hexed pod side outside the grip zone under the LC8 thumb load."""
+    for s in (22.0,):               # 28 mm: the mesh failed (slivers between the windows and the ring)
+        front_stop(spoke=s)
+    for sup in ("clamped", "frame"):
+        grip_panel(kind="side", hexed=True, load=15.0, support=sup)
+    grip_panel(kind="side", load=15.0)                 # the solid side as built after M4 (SIDE_HEX = False)
+
+
 def main():
     a = sys.argv
+    if "--m4" in a:
+        return m4_cases()
     empty = float(a[a.index("--mass-empty") + 1]) if "--mass-empty" in a else key_numbers()["empty_g"]
     m = (empty + 996.0) / 1000.0
     spar(m)

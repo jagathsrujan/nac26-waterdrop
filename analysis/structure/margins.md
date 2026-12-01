@@ -30,7 +30,7 @@ Tip deflection at n = 6: 6.0 mm (spar), so about 1.0 mm at 1 g.
 
 First-ply margin 1.87 (P2 hand, simply supported Navier: 2.09); centre deflection 0.21 mm.
 
-## Pod side outside the grip zone (balsa 1.5 + balsa 1.5 crossed), 30 N finger squeeze (ultimate), edges clamped
+## Pod side outside the grip zone (balsa 1.5 + balsa 1.5 crossed), solid, grip load (not a design case: D-064 applies the squeeze to the grip zone only), 30 N finger squeeze (ultimate), edges clamped
 
 | Layer, stress | FEA peak (MPa) | Allowable | **Margin** |
 |---|---|---|---|
@@ -40,6 +40,28 @@ First-ply margin 1.87 (P2 hand, simply supported Navier: 2.09); centre deflectio
 | OUT (balsa, 0 deg) stress across grain | 0.82 | 0.48 | **0.58** |
 
 First-ply margin 0.58 (P2 hand, simply supported Navier: 1.28); centre deflection 1.10 mm.
+
+## Pod side outside the grip zone (balsa 1.5 + balsa 1.5 crossed), solid, 15 N thumb press (LC8 10 N x 1.5) (ultimate), edges clamped
+
+| Layer, stress | FEA peak (MPa) | Allowable | **Margin** |
+|---|---|---|---|
+| IN (balsa, 90 deg) stress along grain | 3.82 | 11.94 | **3.13** |
+| IN (balsa, 90 deg) stress across grain | 0.30 | 0.48 | **1.61** |
+| OUT (balsa, 0 deg) stress along grain | 5.76 | 11.94 | **2.07** |
+| OUT (balsa, 0 deg) stress across grain | 0.41 | 0.48 | **1.17** |
+
+First-ply margin 1.17; centre deflection 0.55 mm.
+
+## Pod side outside the grip zone (balsa 1.5 + balsa 1.5 crossed), hex cells, 15 N thumb press (LC8 10 N x 1.5) (ultimate), edges clamped
+
+| Layer, stress | FEA peak (MPa) | Allowable | **Margin** |
+|---|---|---|---|
+| IN (balsa, 90 deg) stress along grain | 47.71 | 11.94 | **0.25** |
+| IN (balsa, 90 deg) stress across grain | 1.54 | 0.48 | **0.31** |
+| OUT (balsa, 0 deg) stress along grain | 27.57 | 11.94 | **0.43** |
+| OUT (balsa, 0 deg) stress across grain | 3.10 | 0.48 | **0.15** |
+
+First-ply margin 0.15; centre deflection 2.22 mm. 38 hex cells (8 mm, 2.5 mm webs, corners r 0.5) through both layers.
 
 ## Front stop FS, nose-in 10 g (152 N ultimate), 2 x 1.5 birch, crossed, 14 mm spokes, window corners r 2, edges glued
 
@@ -58,4 +80,13 @@ Along the grain: margin 0.86. Across the grain (cross-ply cracking, 0.04 x MOR, 
 | sheet 3 (face grain Y) | 27.9 | **2.24** | 4.5 | 0.56 |
 
 Along the grain: margin 1.99. Across the grain (cross-ply cracking, 0.04 x MOR, very conservative for plywood): 0.55. Ring deflection 0.30 mm. P2 hand (4 equal spokes, nominal beam stress): 1.57.
+
+## Front stop FS, nose-in 10 g (152 N ultimate), 2 x 1.5 birch, crossed, 22 mm spokes, window corners r 2, edges glued
+
+| Outer face | Face veneer stress along its grain (MPa) | Margin (f 62.6) | Across its grain (MPa) | Margin (fT 2.51, first ply) |
+|---|---|---|---|---|
+| sheet 1 (face grain X) | 55.3 | **1.13** | 8.5 | 0.29 |
+| sheet 2 (face grain Y) | 48.1 | **1.30** | 9.0 | 0.28 |
+
+Along the grain: margin 1.13. Across the grain (cross-ply cracking, 0.04 x MOR, very conservative for plywood): 0.28. Ring deflection 0.97 mm. P2 hand (4 equal spokes, nominal beam stress): 1.57.
 

@@ -22,7 +22,9 @@ The old repository `C:\Projects\water-drop-rc-wing` is a read-only archive (tag 
 
 ## Tools
 - CAD: the rev B model is built in **Fusion** through `tools/fusion_bridge/` (one Fusion job at a time).
-  `build_all.py` closes every open document without saving: ask before running it. Quick check:
+  Full rebuild (fast: no redraws while parts are added, other documents left open):
+  `python tools/fusion_bridge/fx.py tools/fusion_bridge/rebuild_all.py`. `build_all.py` alone closes every open
+  document without saving: ask before running it. Quick check:
   `python tools/fusion_bridge/fx.py tools/fusion_bridge/check_build.py`.
 - Aero: AVL 3.52 (`tools/avl/avl352.exe`, not committed). FEA / CFD: SOLIDWORKS Simulation / Flow Simulation through
   the C# runners in `analysis/` (SOLIDWORKS must be open). Hand calcs and plots: MATLAB.

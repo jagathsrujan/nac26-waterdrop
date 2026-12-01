@@ -31,7 +31,32 @@ def design():
     return af.Design.cast(app.activeProduct)
 
 
-def refresh():
+def fast():
+    """Fast build (os.environ REVB_FAST=1, set by tools/fusion_bridge/rebuild_all.py): no viewport redraws or fits while
+    parts are added; the pictures (view) still redraw. An environment variable survives the module reloads in boot.py."""
+    return os.environ.get("REVB_FAST") == "1"
+
+
+def direct():
+    """No design history (os.environ REVB_DIRECT=1): new designs are direct-modelling designs. Faster; the assembly
+    joints (assemble.py) need a parametric design, so use it for test builds unless a test shows otherwise."""
+    return os.environ.get("REVB_DIRECT") == "1"
+
+
+def no_engrave():
+    """Skip the engraved part names (os.environ REVB_NO_ENGRAVE=1): test builds only - the laser ENGRAVE layer and
+    the body volumes need them."""
+    return os.environ.get("REVB_NO_ENGRAVE") == "1"
+
+
+def fit():
+    if not fast():
+        app.activeViewport.fit()
+
+
+def refresh(force=False):
+    if fast() and not force:
+        return
     import adsk
     adsk.doEvents()
     try:
@@ -44,7 +69,7 @@ def new_design(root_name):
     app.preferences.generalPreferences.defaultModelingOrientation = ac.DefaultModelingOrientations.ZUpModelingOrientation
     app.documents.add(ac.DocumentTypes.FusionDesignDocumentType)
     d = design()
-    d.designType = af.DesignTypes.ParametricDesignType
+    d.designType = af.DesignTypes.DirectDesignType if direct() else af.DesignTypes.ParametricDesignType
     d.fusionUnitsManager.distanceDisplayUnits = af.DistanceUnits.MillimeterDistanceUnits
     return d   # the root component takes the document name (set when the document is saved)
 
@@ -276,6 +301,8 @@ def _prism_body(comp, name, outline, t, cutters, mat, labels, z0=0.0, label_w=No
 
 
 def engrave(comp, body, labels, w_top):
+    if no_engrave():
+        return
     pi = comp.constructionPlanes.createInput()
     pi.setByOffset(comp.xYConstructionPlane, VI(w_top))
     pl = comp.constructionPlanes.add(pi)
@@ -441,7 +468,7 @@ def view(path, eye, target=(0, 0, 0), up=(0, 0, 1), w=1600, h=1000, fit=True):
     vp.camera = cam
     if fit:
         vp.fit()
-    refresh()
+    refresh(force=True)
     vp.saveAsImageFile(path, w, h)
 
 
@@ -495,7 +522,7 @@ def build_list(parent, parts, fails, fit_every=60):
                 for shapes, w0, w1 in p.get("pockets", []):
                     add_pocket_layers(ob, shapes, w0, w1)
                 if i % fit_every == 0:
-                    app.activeViewport.fit()
+                    fit()
                 continue
             ob = part(grp, p["name"], p["outline"], p["t"], p["fr"], cutters=p["cutters"], mat=p["mat"],
                       labels=p["labels"], z0=p["z0"], label_w=p.get("label_w"))
@@ -511,7 +538,7 @@ def build_list(parent, parts, fails, fit_every=60):
                 for b in ob[0].component.bRepBodies:      # a join that does not touch makes a new body: same material
                     set_material(b, p["mat"])
             if i % fit_every == 0:
-                app.activeViewport.fit()
+                fit()
         except Exception as e:
             fails.append((p["name"], str(e).splitlines()[-1][:200]))
 

@@ -43,8 +43,9 @@ def lamination_glue(rs):
 
 
 def side_hole_film():
+    import revb_params
     path = os.path.join(os.path.dirname(os.path.abspath(__file__)), "hex_cells.json")
-    if not os.path.exists(path):
+    if not os.path.exists(path) or not revb_params.SIDE_HEX:     # M4: solid sides, no film over side holes
         return 0.0, 0
     H = json.load(open(path))
     n, a = 0, 0.0

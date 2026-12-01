@@ -26,7 +26,7 @@ def load(name):
     if not os.path.exists(p):
         return None
     r = json.load(open(p))
-    return r if r.get("probes") else None
+    return r if r.get("probes") and all("min" in p for p in r["probes"]) else None   # a failed run has no values
 
 
 def probe(r, start):
@@ -69,12 +69,21 @@ def main():
         tip = probe(r, "tip UY, carbon")["max"]
         out += ["", "Tip deflection at n = 6: %.1f mm (spar), so about %.1f mm at 1 g." % (tip, tip / 6.0), ""]
     # ---- side panels
+    SIDE = "Pod side outside the grip zone (balsa 1.5 + balsa 1.5 crossed)"
     for nm, title, p2 in (("side_panel_grip", "Pod side, grip zone (balsa 1.5 + birch 1.5)", 2.09),
-                          ("side_panel_side", "Pod side outside the grip zone (balsa 1.5 + balsa 1.5 crossed)", 1.28)):
+                          ("side_panel_side", SIDE + ", solid, grip load (not a design case: D-064 applies the "
+                           "squeeze to the grip zone only)", 1.28),
+                          ("side_panel_side_15N", SIDE + ", solid", None),
+                          ("side_panel_side_hex_15N", SIDE + ", hex cells", None),
+                          ("side_panel_side_hex_frame_15N", SIDE + ", hex cells", None)):
         r = load(nm)
         if not r:
             continue
-        out += ["## %s, 30 N finger squeeze (ultimate), edges clamped" % title, "",
+        cs = json.load(open(os.path.join(C, nm + ".json")))
+        ld = cs["loads"][0]["total_N"]
+        what = "finger squeeze" if ld >= 30 else "thumb press (LC8 10 N x 1.5)"
+        sup = "edges on 1.5 x 4.5 glue strips (near simply supported)" if "frame" in nm else "edges clamped"
+        out += ["## %s, %g N %s (ultimate), %s" % (title, ld, what, sup), "",
                 "| Layer, stress | FEA peak (MPa) | Allowable | **Margin** |", "|---|---|---|---|"]
         worst = 9e9
         for p in r["probes"]:
@@ -86,10 +95,12 @@ def main():
             worst = min(worst, m)
             out.append("| %s | %.2f | %.2f | **%.2f** |" % (p["label"].replace(" (MPa)", ""), peak(p), allow, m))
         d = probe(r, "centre UZ")
-        out += ["", "First-ply margin %.2f (P2 hand, simply supported Navier: %.2f); centre deflection %.2f mm." % (
-            worst, p2, max(abs(d["min"]), abs(d["max"]))), ""]
+        hx = cs["hand"].get("hex_cells")
+        out += ["", "First-ply margin %.2f%s; centre deflection %.2f mm.%s" % (
+            worst, " (P2 hand, simply supported Navier: %.2f)" % p2 if p2 else "", max(abs(d["min"]), abs(d["max"])),
+            " %d hex cells (8 mm, 2.5 mm webs, corners r 0.5) through both layers." % hx if hx else ""), ""]
     # ---- front stop: sheet-layer stresses on the two outer faces -> stresses in the outer veneer (same strain)
-    for nm in ("front_stop_2sheet", "front_stop_nose_in_3sheet"):
+    for nm in ("front_stop_2sheet", "front_stop_nose_in_3sheet", "front_stop_nose_in_s22", "front_stop_nose_in_s28"):
         r = load(nm)
         if not r:
             continue
@@ -98,8 +109,8 @@ def main():
         h = case["hand"]
         n = h.get("sheets", 2)
         grain = {b["name"]: ("X" if "grain X" in b["material"]["name"] else "Y") for b in case["bodies"] if b["name"].startswith("FS-S")}
-        out += ["## Front stop FS, nose-in 10 g (%.0f N ultimate), %d x 1.5 birch, crossed, 14 mm spokes, window corners r 2, "
-                "edges glued" % (h["load_N"], n), "",
+        out += ["## Front stop FS, nose-in 10 g (%.0f N ultimate), %d x 1.5 birch, crossed, %g mm spokes, window corners r 2, "
+                "edges glued" % (h["load_N"], n, h.get("spoke_mm", 14.0)), "",
                 "| Outer face | Face veneer stress along its grain (MPa) | Margin (f %.1f) | Across its grain (MPa) | "
                 "Margin (fT %.2f, first ply) |" % (BIR["f"], BIR["fT"]), "|---|---|---|---|---|"]
         worst_l = worst_t = 9e9

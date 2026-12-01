@@ -18,6 +18,7 @@ sys.path.insert(0, os.path.join(REPO, "aircraft", "lib"))
 import paths  # noqa: E402
 paths.setup(os.path.join(REPO, "analysis", "optimisation"))
 import wing_params as WP  # noqa: E402
+import revb_params as RV  # noqa: E402
 import p2_cg  # noqa: E402
 
 WATER_G = 996.0          # 1000 mL at 28-30 degC (brief R4)
@@ -122,7 +123,26 @@ for ln in open(rel("analysis", "structure", "margins.md"), encoding="utf-8"):
             if cases[-1][1] is None or float(v) < cases[-1][1]:
                 cases[-1][1], cases[-1][2] = float(v), ln.split("|")[1].strip()
 cases = [c for c in cases if c[1] is not None]
-below = [c for c in cases if c[1] < 1.0]
+
+
+def built(title):
+    """'built', 'option' or 'not a design case', from the model's parameters (revb_params)."""
+    if "not a design case" in title:
+        return "not a design case"
+    if "hex cells" in title:
+        return "built" if RV.SIDE_HEX else "option (not built)"
+    if "outside the grip zone" in title and "solid" in title:
+        return "option (not built)" if RV.SIDE_HEX else "built"
+    m = re.search(r"(\d+) x 1\.5 birch.*?(\d+(?:\.\d+)?) mm spokes", title)
+    if m:
+        ok = int(m.group(1)) == RV.FORMER["FS"][0] and abs(float(m.group(2)) - RV.BP.STOP_SPOKE) < 1e-6
+        return "built" if ok else "option (not built)"
+    return "built"
+
+
+for c in cases:
+    c.append(built(c[0]))
+below = [c for c in cases if c[1] < 1.0 and c[3] == "built"]
 
 # ---------------------------------------------------------------- bought parts
 bought = []
@@ -154,7 +174,7 @@ K = dict(
               cruise_loaded=dict(V=cru_l["V"], LD=round(cru_l["LD"], 1), power_W=round(cru_l["power_W"], 1), rho=cru_l["rho"]),
               cruise_empty=dict(V=cru_e["V"], LD=round(cru_e["LD"], 1), power_W=round(cru_e["power_W"], 1), rho=cru_e["rho"]),
               mass_used_g=A["empty_g"], xcg_used_mm=A["xcg_mm"]),
-    structure=dict(cases=[dict(case=c[0], min_margin=c[1], at=c[2]) for c in cases],
+    structure=dict(cases=[dict(case=c[0], min_margin=c[1], at=c[2], status=c[3]) for c in cases],
                    below_1=[c[0] for c in below]),
     bought=bought,
 )
@@ -204,10 +224,11 @@ L += ["| **Estimated flight speed**, loaded (best L/D of the trim points, Chenna
       "## Structure (SOLIDWORKS Simulation; `analysis/structure/margins.md`)", "",
       "Margin = allowable / stress at the ultimate load (5th-percentile allowables, generic local balsa grade); "
       "below 1.0 the stress is over the allowable. Smallest margin in each case:", "",
-      "| Case | Smallest margin | Where |", "|---|---|---|"]
-L += ["| %s | %s%.2f%s | %s |" % (c[0], "**" if c[1] < 1 else "", c[1], " (below 1)**" if c[1] < 1 else "", c[2]) for c in cases]
-L += ["", "Cases below 1.0: %s. Not all cases are the built design (the front stop was run with 2 and 3 sheets); "
-      "see `aircraft/REQUIREMENTS.md` for what is open." % (len(below) and ", ".join(c[0].split(",")[0] for c in below) or "none"), "",
+      "| Case | Design | Smallest margin | Where |", "|---|---|---|---|"]
+L += ["| %s | %s | %s%.2f%s | %s |" % (c[0], c[3], "**" if c[1] < 1 and c[3] == "built" else "", c[1],
+                                    " (below 1)**" if c[1] < 1 and c[3] == "built" else "", c[2]) for c in cases]
+L += ["", "Built design below 1.0: %s. Options that were analysed and not built, and a load applied outside its "
+      "zone, are listed for the record." % (", ".join(c[0].split(",")[0] for c in below) if below else "**none**"), "",
       "## Bought parts (`aircraft/FIXED_MASSES.md`)", "", "| Part | Qty | Model | g each | Weighed | Status |", "|---|---|---|---|---|---|"]
 L += ["| %s | %s | %s | %s | %s | %s |" % (b["part"], b["qty"], b["model"], b["mass_each"], b["weighed"], b["status"]) for b in bought]
 L += ["", "## Not known yet", "",

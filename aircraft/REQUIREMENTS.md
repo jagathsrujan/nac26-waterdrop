@@ -19,7 +19,7 @@ Frame: origin at the wing leading edge on the centreline; X aft, Y right wing, Z
 | R5 | Hand launch | palm grip under the belly at the CG (D-054) | design |
 | R6 | Loaded stall ≤ 9.0 m/s at ρ 1.05 kg/m³ | 9.22 m/s (AVL, trimmed CLmax 1.35); 8.81 m/s at the venue (ρ 1.15) | **not met** (accepted for the test flights; decide before the zonal) |
 | R7 | Controlled flight in 6 m/s mean wind, 10 m/s gusts (10 m height) | loaded cruise 14 m/s; gust response not analysed | open |
-| R8 | Survives a hard landing ("light but robust"); design loads D-064 | FEA: wing box, grip zone, 3-sheet front stop pass; pod side outside the grip zone (0.58) and the 2-sheet front stop as built (0.86) below 1.0 | **open** |
+| R8 | Survives a hard landing ("light but robust"); design loads D-064 | FEA, every built part ≥ 1.0: wing box 1.37, grip zone 1.87, side outside the grip zone 1.17 (solid, M4-2), front stop 1.13 (22 mm spokes, M4-1) | met (FEA; drop test open) |
 | R9 | Ailerons only on the wing | ailerons | met |
 | R10 | Take-off to landing ≤ 3 min; ≥ 30 s before the release | endurance not computed | open |
 | R11 | No gyro, no programming, release on one channel | one servo, one channel | design |
@@ -34,7 +34,7 @@ Frame: origin at the wing leading edge on the centreline; X aft, Y right wing, Z
 | R20 | Fuselage–reservoir interface (belly, floor, saddles, front stop, servo wall, flag hole) | Fusion interference check: contacts only | met |
 | R21 | Vh ≥ 0.50, Vv ≥ 0.035, static margin ≥ 7 % with the CG at X ≤ 80 | Vh 0.508, Vv 0.037, static margin 12.6 % (CG X 81) | met |
 | R22 | Conventional tail control: elevator + rudder | cruciform tail | met |
-| R23 | Belly landing with full water without load into the valve; prop may strike (spares) | valve recessed 3.5 mm; front stop margin 0.86 (2 sheets) | **open** (see R8) |
+| R23 | Belly landing with full water without load into the valve; prop may strike (spares) | valve recessed 3.5 mm; front stop margin 1.13 at the nose-in load (M4-1) | met (FEA; drop test open) |
 | R24 | Reservoir comes out up through the top with the wing off; fill with the nose hatch off | as modelled | met |
 | R25 | Parts flown at the zonal meet R12 | see R12 | met |
 | R26 | Electronics positions trim the CG | battery and receiver forward (P2-12); receiver and wiring not selected | open |

@@ -2,8 +2,9 @@
 # control linkages and hinges, then the assembly set-up (rigid airframe + hinge joints on the control surfaces).
 import time
 _t0 = time.time()
-for _d in list(app.documents):
-    _d.close(False)
+if globals().get("CLOSE_OTHERS", True):    # False: leave the open documents alone (they are not saved!)
+    for _d in list(app.documents):
+        _d.close(False)
 NEW_DOC = True
 import os
 _S = os.path.dirname(os.path.abspath(__file__))

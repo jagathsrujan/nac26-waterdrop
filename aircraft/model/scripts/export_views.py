@@ -45,7 +45,7 @@ if globals().get("DO_VIEWS", True):
     cam = vp.camera
     cam.viewExtents = 22.0
     vp.camera = cam
-    F.refresh()
+    F.refresh(force=True)
     vp.saveAsImageFile(os.path.join(IMG, "wing_structure_root.png"), 1600, 1000)
     # tail
     only(["Tail"])

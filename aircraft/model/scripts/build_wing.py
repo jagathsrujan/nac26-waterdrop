@@ -17,6 +17,6 @@ for kind, name, (x0, x1, y0, y1, z0, z1) in boxes:
         F.box(sv, name, x0, x1, y0, y1, z0, z1, "elec")
     except Exception as e:
         fails.append((name, str(e)[:160]))
-F.app.activeViewport.fit()
+F.fit()
 print("wing parts built:", F.STATS["parts"] - n0, "in %.0f s" % (time.time() - t0))
 print("FAILED:", fails)

@@ -36,6 +36,6 @@ for it in T.electronics(servo):
             F.tube(el, it[1], it[2], it[3], it[4], it[5], "elec")
     except Exception as e:
         fails.append((it[1], str(e)[:160]))
-F.app.activeViewport.fit()
+F.fit()
 print("built in %.0f s" % (time.time() - t0))
 print("FAILED:", fails)
