@@ -1,6 +1,6 @@
 # Hand-off — NAC 2026-27 abstract (for the next agent: Claude Code, Codex, …)
 
-Kept current by the working session; last update: 2026-12-01 ~22:20 IST. Branch `abstract-v1` (main untouched).
+Kept current by the working session; last update: 2026-12-01 ~23:59 IST (abstract v2). Branch `abstract-v1` (main untouched).
 Read `CLAUDE.md` (workspace rules) and `KEY_NUMBERS.md` first. Every number in the abstract must come from
 `aircraft/key_numbers.json` or an analysis `results.json` — never typed by hand.
 
@@ -81,6 +81,56 @@ Rulebook text: `C:\Projects\water-drop-rc-wing\59c2d6ac-19d1-4625-8aea-40c3a1c44
    PDF (+ QR via `qrcode`). Pushing to a public repo needs the user's OK.
 5. Update `abstract/REQUIREMENTS_MATRIX.md`, `aircraft/REQUIREMENTS.md` (R3 met with 9 × 6, R16 met 14.3 s, R26
    receiver selected), `RULES.md` T/W row; commit.
+
+## Abstract v2 (2026-12-01): changelog
+`python abstract/make_abstract.py` → `abstract/out/NAC26_Abstract.pdf` (**15 pages**, A4, checked with pypdf; page 15
+has about a third of a page free for the team-expertise text). v1 is kept as `abstract/out/NAC26_Abstract_v1.pdf`.
+`make_abstract.py` stays the only source of the PDF (no Google Doc copy, user's choice).
+- **Voice:** all prose rewritten as the team ("we"), with reasons, dropped options (printed pod ≥ 150 g, 10 × 5 prop,
+  14 mm front-stop spokes, hex-cell pod sides, sharp bore entry) and open points (nothing weighed, CLmax and drain to
+  be tested). No em dashes or bold inside sentences; numbered sub-sections (4.1 …, 7.1 …).
+- **Worked equations:** 17 numbered MathML equations (score, d(score)/dm, S and AR, W/S, V_H, V_V, SM, V_s, C_L*,
+  V_md, cruise C_L and L/D, D and P, T/W, drain hand check, p at 10 g, seal margin, loaded CG). Values are inserted from
+  the JSON files and `check()` warns if an equation does not reproduce the stored result (no warnings now).
+  Equations, figures and tables are numbered in a first pass and referred to by number in the text.
+- **Format:** UVCE cover (emblem `abstract/brand/uvce_emblem.png`, institution "University of Visvesvaraya College of
+  Engineering (UVCE), Bengaluru", member college column "UVCE"), team table, key data + QR beside the link, contents
+  with page numbers read back from the PDF; running header with a gold rule, "Page n of N"; nomenclature (Table 2);
+  table captions above, figure captions below. Placeholders kept: team name, members, pilot, mentor, §11, 4 photos.
+- **Colours (user: UVCE college colours):** dark gold `#5e3c00`/`#724700` headings, emblem gold `#b78414` rules,
+  slate `#2f4a66`, greys; same palette in `abstract/style/figstyle.py` / `figstyle.m` (Calibri, light grid, no chart
+  titles, "(a) …" panel labels).
+- **Tables:** three rules (top, under the head, bottom), no shading, units in headers, numbers right-aligned; short
+  tables never split across pages.
+- **Figures re-plotted** with the new style: `performance.m`, `release_analysis.m` (MATLAB MCP), `schematics.py`,
+  `cg_diagram.py`, `mfg_figures.py`, `three_view.py`, `airfoil_select.py`, `avl_stability.py --figures` (no AVL run).
+  No `results.json` changed; the side-effect rewrite of `analysis/aero/airfoil_decision.*` was reverted (see below).
+  CAD renders and FEA screenshots unchanged.
+- Hand-typed numbers in v1 now read from data where a source exists (T/W in the design-choice table, motor rating,
+  servo and receiver masses, vent holes, outlet recess, Cd, limits, FEA minimum, CFD panel size).
+
+### Number inconsistencies found (not changed; please resolve)
+1. **Static margin / neutral point:** `key_numbers.json` (run_avl.py) has NP X 116.3 mm, SM 12.6 % loaded;
+   `analysis/aero/stability.json` (avl_stability.py, run at 702.4 g, CG X 81.0, 15 m/s) has NP X 119.3 mm, SM 13.7 %
+   loaded / 12.3 % empty. v1 quoted both (cover and §4: 13.7 %; three-view: 12.6 %). v2 uses the key numbers
+   everywhere (12.6 % loaded, 12.2 % empty from the same NP). After the Fusion rebuild, rerun `avl_stability.py` and
+   `tools/make_key_numbers.py` so the two agree.
+2. **Trimmed CLmax:** key numbers / performance 1.347, stability.json 1.333. v2 uses 1.347 (the value behind the stall
+   speeds).
+3. **Mass basis:** stability.json and `analysis/cg/results.json` are at 702.4 g (CG X 82.4); key numbers are 708.0 g
+   (CG X 82.1, pending M4 parts). The CG band and drain-CG values in §8 come from the 702.4 g analysis.
+4. `analysis/aero/airfoil_decision.*` was made at 703.8 g; rerunning `airfoil_select.py` raises its comparison stall
+   speeds by 0.01–0.02 m/s (ranking unchanged). Reverted to keep results unchanged; regenerate after the rebuild.
+5. Worst-case drain (0.8 g, rounded bore) is 16.2 s, above the D-045 target of 15 s; the abstract says so and asks for
+   level flight during the drop.
+6. Still typed in the text (literature or procedure values, not design results): material properties (Table 6),
+   FEA cantilever check −0.9 %, UIUC SD7062 clmax 1.63, Raymer typical tail volumes (0.5 and 0.02–0.04), the prop
+   mass 14 g (est.), the load set of D-064 and the checklist values.
+
+### Follow-ups for the abstract
+- Fill in team details, §11 and the 4 construction photos; rebuild and check the page count stays ≤ 15.
+- `docs/analysis/` (webpage) still has the old-palette copies of the figures: rerun `python abstract/make_webpage.py`
+  (and re-plot `analysis/aero/plots.py`, which hard-codes the old colours, and `cfd_post.py`).
 
 ## Tools and quirks
 - MATLAB via the `matlab` MCP (`run_matlab_file`); never `restoredefaultpath`. Python 3.13 (numpy, matplotlib,
