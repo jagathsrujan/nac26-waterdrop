@@ -1,174 +1,345 @@
-<!doctype html><html><head><meta charset="utf-8"><title>NAC 2026-27 Design Abstract</title><style>/* NAC 2026-27 abstract: A4, 1.5 line spacing (body text), Calibri 11 pt, numbered figures with action captions. */
+<!doctype html><html><head><meta charset="utf-8"><title>NAC 2026-27 Design Abstract, UVCE</title><style>/* NAC 2026-27 design abstract, UVCE. A4, 1.5 line spacing, Calibri 11 pt (organisers' template font).
+   Palette from the UVCE emblem, the same as the figures (style/figstyle.py): dark gold headings, gold rules, slate,
+   greys. Tables: rules only (top, below the head, bottom), no shading, numbers right-aligned. */
+:root {
+  --head: #5e3c00;    /* emblem dark gold, deepened for text: headings, table rules */
+  --gold: #b78414;    /* emblem gold: heading rules, key-data frame */
+  --tint: #faf5e8;    /* pale gold: key-data box */
+  --slate: #2f4a66;
+  --ink: #1a1a1a;
+  --ink2: #555555;
+  --line: #d9d9d9;
+}
 @page {
   size: A4;
   margin: 17mm 16mm 15mm 16mm;
-  @top-left { content: "NAC 2026-27 · Zonal round, IIT Madras · Design abstract"; font: 8pt Calibri, Arial, sans-serif; color: #52514e; }
-  @top-right { content: "[Team name]"; font: 8pt Calibri, Arial, sans-serif; color: #52514e; }
-  @bottom-center { content: "Page " counter(page) " of " counter(pages); font: 8pt Calibri, Arial, sans-serif; color: #52514e; }
+  @top-left { content: "Boeing National Aeromodelling Competition 2026-27  |  Zonal Round, IIT Madras";
+    font: 8pt Calibri, Carlito, Arial, sans-serif; color: #555555; vertical-align: bottom; padding-bottom: 2.5mm;
+    border-bottom: 0.6pt solid #b78414; }
+  @top-right { content: "Design Abstract  |  [Team name], UVCE Bengaluru";
+    font: 8pt Calibri, Carlito, Arial, sans-serif; color: #555555; vertical-align: bottom; padding-bottom: 2.5mm;
+    border-bottom: 0.6pt solid #b78414; }
+  @bottom-center { content: "Page " counter(page) " of " counter(pages); font: 8pt Calibri, Carlito, Arial, sans-serif;
+    color: #555555; }
 }
-@page :first { @top-left { content: none; } @top-right { content: none; } }
+@page :first { @top-left { content: none; border: none; } @top-right { content: none; border: none; } }
 html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
-body { font-family: Calibri, Carlito, Arial, sans-serif; font-size: 11pt; line-height: 1.5; color: #0b0b0b; margin: 0; }
-p { margin: 0 0 5pt 0; text-align: justify; hyphens: auto; }
-h1, h2, h3 { font-weight: 700; line-height: 1.2; color: #0b0b0b; }
-h2 { font-size: 13pt; margin: 9pt 0 4pt 0; padding-bottom: 2pt; border-bottom: 1.2pt solid #2a78d6; break-after: avoid; }
-h3 { font-size: 11pt; margin: 4pt 0 2pt 0; }
-h2.pb { break-before: page; margin-top: 0; }
-ul.tight { margin: 0 0 5pt 0; padding-left: 14pt; }
-ul.tight li { margin: 0; }
-a { color: #1d5fae; text-decoration: none; }
-figure { margin: 4pt auto 6pt auto; break-inside: avoid; text-align: center; }
+body { font-family: Calibri, Carlito, Arial, sans-serif; font-size: 11pt; line-height: 1.5; color: var(--ink); margin: 0; }
+p { margin: 0 0 6pt 0; text-align: justify; hyphens: auto; orphans: 2; widows: 2; }
+h1, h2, h3 { line-height: 1.2; color: var(--head); }
+h2 { font-size: 13pt; font-weight: 700; margin: 10pt 0 4pt 0; padding-bottom: 2pt; border-bottom: 1pt solid var(--gold);
+  break-after: avoid; }
+h3 { font-size: 11pt; font-weight: 700; margin: 7pt 0 2pt 0; break-after: avoid; }
+a { color: var(--slate); text-decoration: none; }
+sub, sup { line-height: 0; }
+
+/* figures */
+figure { margin: 4pt auto 7pt auto; break-inside: avoid; }
 figure img { width: 100%; height: auto; display: block; }
-figcaption { font-size: 8.5pt; line-height: 1.25; text-align: left; color: #2b2a28; margin-top: 2pt; }
+figcaption { font-size: 9pt; line-height: 1.3; text-align: left; color: var(--ink); margin-top: 3pt; }
+.lab { font-weight: 700; color: var(--head); }
 .two { display: flex; justify-content: space-between; align-items: flex-start; gap: 2%; break-inside: avoid; }
-.two figure { margin: 3pt 0 5pt 0; }
-table { border-collapse: collapse; width: 100%; font-size: 8.6pt; line-height: 1.25; margin: 3pt 0 7pt 0; break-inside: avoid; }
-th { background: #eef3fb; text-align: left; font-weight: 700; }
-th, td { border: 0.5pt solid #b9c4d4; padding: 1.6pt 4pt; vertical-align: top; }
+.two figure { margin: 4pt 0 8pt 0; }
+figure.right { float: right; margin: 2pt 0 6pt 5mm; }
+.eq, h2, h3.clear { clear: both; }
+
+/* tables: engineering-report style, three rules, no shading */
+table { border-collapse: collapse; width: 100%; font-size: 9pt; line-height: 1.3; margin: 3pt 0 9pt 0;
+  break-inside: auto; border-top: 1.1pt solid var(--head); border-bottom: 1.1pt solid var(--head); }
+caption { caption-side: top; text-align: left; font-size: 9pt; line-height: 1.3; padding: 0 0 3pt 0; color: var(--ink); }
+th { text-align: left; font-weight: 700; vertical-align: bottom; padding: 2.2pt 5pt; border-bottom: 0.6pt solid var(--head); }
+td { padding: 1.8pt 5pt; vertical-align: top; border-bottom: 0.3pt solid var(--line); }
+tbody tr:last-child td { border-bottom: none; }
+tr { break-inside: avoid; }
+thead { display: table-header-group; }
+table.keep, table.nom, table.mass, table.team, table.members, .keybox table { break-inside: avoid; }
+th.n, td.n { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+tr.total td { border-top: 0.6pt solid var(--head); font-weight: 700; }
 table.comp td:nth-child(2), table.comp td:nth-child(3) { white-space: nowrap; }
-table.comp td:last-child { text-align: center; }
-table.mass { width: 55%; float: right; margin-left: 10pt; }
-table.mass td:last-child { text-align: right; }
-table.kv3 td:first-child { width: 34%; }
-.missing { color: #c62828; font-size: 9pt; }
-.photo { width: 49%; height: 52mm; border: 1pt dashed #52514e; display: flex; align-items: center; justify-content: center;
-  text-align: center; font-size: 9pt; color: #52514e; background: #f6f5f2; }
-ol.refs { font-size: 8.6pt; line-height: 1.3; padding-left: 16pt; margin: 0; }
+table.comp td:last-child, table.comp th:last-child { text-align: center; }
+table.kv3 td:first-child { width: 30%; }
+table.check td:last-child, table.check th:last-child { width: 8%; text-align: center; }
+table.speeds td:nth-child(2), table.speeds th:nth-child(2) { text-align: center; }
+table.mass { width: 56%; margin-left: auto; margin-right: auto; }
+table.nom { font-size: 8.5pt; }
+table.nom td { border-bottom: none; padding: 1pt 4pt; }
+table.nom td:nth-child(1), table.nom td:nth-child(4) { white-space: nowrap; width: 11%; }
+table.nom td:nth-child(3), table.nom td:nth-child(6) { white-space: nowrap; color: var(--ink2); }
+table.nom td:nth-child(4), table.nom th:nth-child(4) { border-left: 0.3pt solid var(--line); padding-left: 8pt; }
+
+/* worked equations */
+.eq { display: flex; align-items: center; justify-content: space-between; margin: 1pt 0 5pt 7mm; line-height: 1.15;
+  break-inside: avoid; }
+.eq math { font-family: "Cambria Math", "STIX Two Math", math; font-size: 10.5pt; }
+.eqno { font-size: 10pt; padding-left: 10pt; color: var(--ink); }
+
+.missing { color: #b0302a; font-size: 9pt; }
+.photo { width: 49%; height: 36mm; border: 0.8pt dashed var(--ink2); display: flex; align-items: center;
+  justify-content: center; text-align: center; font-size: 9pt; color: var(--ink2); background: #fafafa; padding: 0 4mm;
+  box-sizing: border-box; margin-bottom: 3mm; }
+h2.refs { break-before: auto; }
+ol.refs { font-size: 9pt; line-height: 1.35; padding-left: 16pt; margin: 0; }
+
 /* cover */
-.cover .kicker { font-size: 9pt; color: #52514e; letter-spacing: 0.3pt; margin-top: 2mm; }
-.cover h1.title { font-size: 20pt; margin: 3pt 0 8pt 0; }
-.cover h1.title span { font-size: 13pt; font-weight: 400; color: #2a78d6; }
-table.team th { width: 18%; }
+.cover { break-after: page; }
+.masthead { display: flex; align-items: center; gap: 6mm; padding-bottom: 3mm; border-bottom: 1.6pt solid var(--gold); }
+.masthead .emblem { width: 22mm; height: auto; }
+.inst { font-size: 15pt; font-weight: 700; color: var(--head); line-height: 1.2; }
+.inst2 { font-size: 11pt; color: var(--ink2); line-height: 1.3; }
+.cover .kicker { font-size: 9.5pt; color: var(--ink2); letter-spacing: 0.4pt; text-transform: uppercase; margin-top: 5mm; }
+.cover h1.title { font-size: 22pt; font-weight: 700; margin: 3pt 0 3pt 0; }
+.cover .subtitle { font-size: 12.5pt; color: var(--slate); margin-bottom: 4mm; }
+.cover h2.plain { font-size: 11.5pt; border-bottom: none; margin: 0 0 3pt 0; text-transform: uppercase; letter-spacing: 0.4pt; }
+table.team th { width: 17%; border-bottom: 0.3pt solid var(--line); vertical-align: top; }
+table.team td { width: 33%; }
 table.members td, table.members th { font-size: 8.6pt; }
-.cover-grid { display: flex; gap: 3%; align-items: flex-start; }
-.cover-grid > div:first-child { width: 60%; }
-.keybox { width: 37%; border: 1pt solid #2a78d6; padding: 4pt 6pt; border-radius: 3pt; }
-.keybox h3 { margin: 0 0 3pt 0; color: #2a78d6; }
-.keybox table { font-size: 8.4pt; }
+.cover-grid { display: flex; gap: 4%; align-items: flex-start; margin-top: 2mm; }
+.cover-grid > div:first-child { width: 58%; }
+.keybox { width: 38%; border: 0.8pt solid var(--gold); background: var(--tint); padding: 5pt 7pt; }
+.keybox h3 { margin: 0 0 3pt 0; text-transform: uppercase; letter-spacing: 0.4pt; font-size: 10pt; }
+.keybox table { font-size: 8.6pt; border-top: none; border-bottom: none; margin: 0; }
 .keybox table thead { display: none; }
-.keybox .link { font-size: 8pt; line-height: 1.25; margin-top: 4pt; text-align: left; word-break: break-all; }
-img.qr { width: 26mm; display: block; margin: 3pt auto 0 auto; }
+.keybox td { border-bottom: 0.3pt solid #e6dcc0; padding: 1.6pt 2pt; }
+.keybox td:first-child { color: var(--ink2); }
+.keybox .link { font-size: 8pt; line-height: 1.3; margin: 5pt 0 0 0; text-align: left; word-break: break-all; }
+img.qr { width: 19mm; display: block; margin: 0; flex: none; }
+.qrrow { display: flex; align-items: center; gap: 3mm; margin-top: 4pt; }
+.qrrow .link { margin: 0; flex: 1; }
+table.team tr:last-child th { border-bottom: none; }
+.cover h2.plain + ul.toc { margin-top: 0; }
+ul.toc { columns: 2; column-gap: 8mm; list-style: none; margin: 0; padding: 0; font-size: 9pt; line-height: 1.3; }
+ul.toc li { display: flex; align-items: baseline; break-inside: avoid; }
+ul.toc .dots { flex: 1; border-bottom: 0.6pt dotted #999999; margin: 0 3pt; }
+ul.toc .pg { min-width: 12pt; text-align: right; }
+.cover h2.plain:last-of-type { margin-top: 4mm; }
 </style></head><body>
 <section class="cover">
-<div class="kicker">Boeing · IITs · KIIT — National Aeromodelling Competition 2026-27</div>
-<h1 class="title">Abstract for the Zonal Round at IIT Madras<br><span>Aerial Firefighting Challenge — “rev B” water-drop aircraft</span></h1>
+<div class="masthead"><img class="emblem" src="../brand/uvce_emblem.png">
+<div><div class="inst">University of Visvesvaraya College of Engineering</div>
+<div class="inst2">UVCE, Bengaluru</div></div></div>
+<div class="kicker">Boeing · IITs · KIIT National Aeromodelling Competition 2026-27</div>
+<h1 class="title">Abstract for the Zonal Round at IIT Madras</h1>
+<div class="subtitle">Aerial Firefighting Challenge: design of our water-drop aircraft, revision B</div>
+<h2 class="plain">Team details</h2>
 <table class="team">
 <tr><th>Team name</th><td>[Team name]</td><th>Zone</th><td>IIT Madras</td></tr>
-<tr><th>Institution</th><td colspan="3">[College / university, city, state]</td></tr>
-<tr><th>Pilot (flyer)</th><td>[Name]</td><th>Mentor (optional)</th><td>[Name]</td></tr>
+<tr><th>Institution</th><td colspan="3">University of Visvesvaraya College of Engineering (UVCE), Bengaluru</td></tr>
+<tr><th>Pilot (flyer)</th><td>[Name]</td><th>Faculty mentor</th><td>[Name]</td></tr>
 </table>
-<table class="members"><thead><tr><th>#</th><th>Name</th><th>Phone</th><th>E-mail</th><th>College</th><th>Branch</th><th>Year</th></tr></thead>
-<tbody><tr><td>1</td><td>[Name]</td><td>[+91 …]</td><td>[e-mail]</td><td>[College]</td><td>[Branch]</td><td>[Year]</td></tr><tr><td>2</td><td>[Name]</td><td>[+91 …]</td><td>[e-mail]</td><td>[College]</td><td>[Branch]</td><td>[Year]</td></tr><tr><td>3</td><td>[Name]</td><td>[+91 …]</td><td>[e-mail]</td><td>[College]</td><td>[Branch]</td><td>[Year]</td></tr><tr><td>4</td><td>[Name]</td><td>[+91 …]</td><td>[e-mail]</td><td>[College]</td><td>[Branch]</td><td>[Year]</td></tr></tbody></table>
-<div class="cover-grid"><div><figure style="width:100%"><img src="../fig/cover_iso.png"><figcaption><b>Fig. 1.</b> Rev B in CAD: laser-cut balsa high wing on a balsa pod, twin carbon booms, cruciform tail; the 1 L bottle lies in the pod on the CG.</figcaption></figure></div>
-<div class="keybox"><h3>Key data</h3><table class="kv"><thead><tr><th></th><th></th></tr></thead><tbody><tr><td>Span / chord / area</td><td>990 / 280 mm / 0.2772 m²</td></tr><tr><td>Length / height</td><td>996 / 254 mm</td></tr><tr><td>Empty / loaded mass</td><td>708.0 / 1704.0 g (est.)</td></tr><tr><td>Est. flight speed</td><td>14 m/s loaded, 11 m/s empty</td></tr><tr><td>Stall (venue)</td><td>8.82 / 5.69 m/s</td></tr><tr><td>T/W (no payload)</td><td>1.17 (rule ≤ 1.5)</td></tr><tr><td>Static margin</td><td>13.7 % MAC</td></tr><tr><td>Predicted score</td><td>140.7 (qualifier)</td></tr></tbody></table><p class="link">Detailed analysis (all data, scripts, figures):<br><a href="https://jagathsrujan.github.io/nac26-waterdrop/analysis/">https://jagathsrujan.github.io/nac26-waterdrop/analysis/</a></p><img class="qr" src="../fig/_qr.png"></div></div>
-</section>
+<table class="members"><thead><tr><th>No.</th><th>Name</th><th>Phone</th><th>E-mail</th><th>College</th><th>Branch</th><th>Year</th></tr></thead>
+<tbody><tr><td>1</td><td>[Name]</td><td>[+91 …]</td><td>[e-mail]</td><td>UVCE</td><td>[Branch]</td><td>[Year]</td></tr><tr><td>2</td><td>[Name]</td><td>[+91 …]</td><td>[e-mail]</td><td>UVCE</td><td>[Branch]</td><td>[Year]</td></tr><tr><td>3</td><td>[Name]</td><td>[+91 …]</td><td>[e-mail]</td><td>UVCE</td><td>[Branch]</td><td>[Year]</td></tr><tr><td>4</td><td>[Name]</td><td>[+91 …]</td><td>[e-mail]</td><td>UVCE</td><td>[Branch]</td><td>[Year]</td></tr></tbody></table>
+<div class="cover-grid"><div><figure class="" style="width:100%"><img src="../fig/cover_iso.png"><figcaption><span class="lab">Figure 1.</span> Our aircraft in CAD: laser-cut balsa high wing on a balsa pod, twin carbon booms and a cruciform tail. The 1 L bottle lies inside the pod, on the centre of gravity.</figcaption></figure></div>
+<div class="keybox"><h3>Key data</h3><table class="kv"><thead><tr><th></th><th></th></tr></thead><tbody><tr><td>Span / chord</td><td>990 / 280 mm</td></tr><tr><td>Wing area / aspect ratio</td><td>0.2772 m² / 3.54</td></tr><tr><td>Length / height</td><td>996 / 254 mm</td></tr><tr><td>Empty / loaded mass</td><td>708.0 / 1704.0 g (est.)</td></tr><tr><td>Est. flight speed</td><td>14 m/s loaded, 11 m/s empty</td></tr><tr><td>Stall speed (venue)</td><td>8.82 / 5.69 m/s</td></tr><tr><td>T/W without payload</td><td>1.17 (rule ≤ 1.5)</td></tr><tr><td>Static margin, loaded</td><td>12.6 % MAC</td></tr><tr><td>Predicted score</td><td>140.7 (qualifier)</td></tr></tbody></table><div class="qrrow"><p class="link">Detailed analysis (data, scripts, figures):<br><a href="https://jagathsrujan.github.io/nac26-waterdrop/analysis/">https://jagathsrujan.github.io/nac26-waterdrop/analysis/</a></p><img class="qr" src="../fig/_qr.png"></div></div></div>
+
+<h2 class="plain">Contents</h2><ul class="toc"><li><span class="t">1. Summary and rules compliance</span><span class="dots"></span><span class="pg">2</span></li><li><span class="t">2. Plane configuration and how it helps in the competition</span><span class="dots"></span><span class="pg">3</span></li><li><span class="t">3. Model details: dimensions and wing area</span><span class="dots"></span><span class="pg">4</span></li><li><span class="t">4. Aerodynamics, stability and estimated flight speed</span><span class="dots"></span><span class="pg">5</span></li><li><span class="t">5. Construction materials and structure</span><span class="dots"></span><span class="pg">7</span></li><li><span class="t">6. Electronics and propulsion</span><span class="dots"></span><span class="pg">9</span></li><li><span class="t">7. Dropping mechanism: reservoir, mounting, release and leakage prevention</span><span class="dots"></span><span class="pg">10</span></li><li><span class="t">8. Weight build-up and centre-of-gravity management</span><span class="dots"></span><span class="pg">12</span></li><li><span class="t">9. Manufacturing and photographs of the model</span><span class="dots"></span><span class="pg">13</span></li><li><span class="t">10. Safe operation, risks and tests</span><span class="dots"></span><span class="pg">14</span></li><li><span class="t">11. Level of team expertise</span><span class="dots"></span><span class="pg">15</span></li><li><span class="t">References</span><span class="dots"></span><span class="pg">15</span></li></ul></section>
 <h2>1. Summary and rules compliance</h2>
-<p>The score is the water mass × 100 / empty mass, so every gram of structure costs 0.20 points. Rev B is therefore
-the lightest aircraft we could show to survive every flight: a laser-cut balsa high wing (SD7062, 990 × 280 mm) on a
-balsa box pod that carries a 1 L PET bottle <b>on the centre of gravity</b>, so the CG moves only 2.5 mm when the water
-goes. One servo on one transmitter channel pulls a latch pin; a rear-hinged trap door opens and the bottle drains in
-14.3 s through a vented cap. The empty mass is <b>708.0 g</b> (estimate from the CAD bodies and catalogue masses), giving a
-predicted qualifier score of <b>140.7</b>. Every number below is generated from the design data and the analyses
-(AVL, XFOIL, MATLAB, SOLIDWORKS Simulation and Flow Simulation); the full data set is on the analysis page.</p>
-<table class="comp"><thead><tr><th>Rule (problem statement)</th><th>Rev B</th><th>Margin / evidence</th><th>§</th></tr></thead><tbody><tr><td>Fixed-wing RC, designed and built by the team (no RTF/ARF/BNF)</td><td>own design, laser kit + printed jigs</td><td>CAD, build photos</td><td>3, 9</td></tr><tr><td>Wingspan ≤ 1 m</td><td>990 mm</td><td>10 mm</td><td>3</td></tr><tr><td>Propeller ≤ 13 in, not metal</td><td>9 in plastic</td><td>4 in</td><td>6</td></tr><tr><td>T/W ≤ 1.5 without payload</td><td>1.17 (fresh pack, venue)</td><td>28 %</td><td>6</td></tr><tr><td>Electric motor only</td><td>brushless 1000 KV</td><td>—</td><td>6</td></tr><tr><td>No gyro, FPV, programming; receiver mode only, 2.4 GHz</td><td>plain 6-ch PWM receiver</td><td>no mixes, no timers</td><td>6, 10</td></tr><tr><td>Release by the pilot on one channel, no automation</td><td>1 servo, 1 switch</td><td>§7.3 command chain</td><td>7</td></tr><tr><td>Sealed, securely mounted, removable interior reservoir; counted in empty mass</td><td>1 L PET bottle, 2 saddles + straps + front stop</td><td>included: 43.0 g</td><td>7</td></tr><tr><td>≥ 30 s loaded flight; ≤ 3 min take-off to landing</td><td>45 s loaded, 124 s total</td><td>56 s spare</td><td>4</td></tr><tr><td>No visible leakage before the commanded release</td><td>flange + gasket, latched door, vented cap, safety pin</td><td>seal margin 2.7 at 10 g</td><td>7.4</td></tr></tbody></table>
+<p>This abstract describes the aircraft we designed for the Aerial Firefighting Challenge. The aircraft has to
+carry 1 L of water in a sealed reservoir and release it over the drop zone when the pilot flips one switch. The score
+is the water carried divided by the empty mass of the aircraft (Eq. (1)), so the empty mass ended up driving almost every
+decision we made. At our present mass, each extra gram costs about 0.20 points (Eq. (2)).</p>
+<div class="eq"><math displaystyle="true"><mrow><mtext>score</mtext><mo>=</mo><mfrac><mrow><mrow><mn>100</mn><mo>&#8290;</mo><msub><mi>m</mi><mi mathvariant="normal">w</mi></msub></mrow></mrow><mrow><msub><mi>m</mi><mi mathvariant="normal">e</mi></msub></mrow></mfrac><mo>=</mo><mfrac><mrow><mrow><mn>100</mn><mo>×</mo><mn>996.0</mn><mspace width="0.18em"/><mtext>g</mtext></mrow></mrow><mrow><mn>708.0</mn><mspace width="0.18em"/><mtext>g</mtext></mrow></mfrac><mo>=</mo><mn>140.7</mn></mrow></math><span class="eqno">(1)</span></div>
+<div class="eq"><math displaystyle="true"><mrow><mfrac><mrow><mtext>d(score)</mtext></mrow><mrow><mrow><mi>d</mi><msub><mi>m</mi><mi mathvariant="normal">e</mi></msub></mrow></mrow></mfrac><mo>=</mo><mo>−</mo><mfrac><mrow><mrow><mn>100</mn><msub><mi>m</mi><mi mathvariant="normal">w</mi></msub></mrow></mrow><mrow><msup><mrow><msub><mi>m</mi><mi mathvariant="normal">e</mi></msub></mrow><mn>2</mn></msup></mrow></mfrac><mo>=</mo><mo>−</mo><mfrac><mrow><mrow><mn>100</mn><mo>×</mo><mn>996.0</mn><mspace width="0.18em"/><mtext>g</mtext></mrow></mrow><mrow><msup><mrow><mo>(</mo><mn>708.0</mn><mspace width="0.18em"/><mtext>g</mtext><mo>)</mo></mrow><mn>2</mn></msup></mrow></mfrac><mo>=</mo><mo>−</mo><mn>0.20</mn><mspace width="0.18em"/><mtext>points per gram</mtext></mrow></math><span class="eqno">(2)</span></div>
+<p>We call the design rev B (the second full layout). It has a built-up balsa high wing with the SD7062 airfoil,
+990 × 280 mm, on a balsa box pod. A standard 1 L PET bottle lies inside the pod with its water centre on the aircraft's
+centre of gravity (CG), so the CG moves only 2.5 mm while the water runs out. To drop the water, one servo pulls a
+latch pin and a rear-hinged trap door falls open; the bottle empties in about 14.3 s through a vented cap. From the CAD
+bodies and catalogue masses we estimate the empty mass at 708.0 g, which gives a predicted qualifier score of 140.7.
+Nothing has been weighed yet, so both numbers will change once the first aircraft is built.</p>
+<p>We used AVL and XFOIL for the aerodynamics, MATLAB for performance, release and CG calculations, and
+SOLIDWORKS Simulation and Flow Simulation for the structure and a CFD check. The scripts and the full results are on
+our analysis page (link and QR code on the cover). Table 1 lists each rule of the problem statement next to our value and
+the margin we have.</p>
+<table class="comp"><caption><span class="lab">Table 1.</span> Rules of the problem statement and how rev B meets them.</caption><thead><tr><th>Rule (problem statement)</th><th>Rev B</th><th>Margin or evidence</th><th>Section</th></tr></thead><tbody><tr><td>Fixed-wing RC aircraft designed and built by the team (no RTF, ARF or BNF kits)</td><td>our own design, laser-cut kit and printed jigs</td><td>CAD, build photos</td><td>3, 9</td></tr><tr><td>Wingspan ≤ 1 m</td><td>990 mm</td><td>10 mm</td><td>3</td></tr><tr><td>Propeller ≤ 13 in, not metal</td><td>9 in, plastic</td><td>4 in</td><td>6</td></tr><tr><td>Thrust-to-weight ratio ≤ 1.5 without payload</td><td>1.17 (fresh pack, venue air)</td><td>28 %</td><td>6</td></tr><tr><td>Electric motor only</td><td>brushless outrunner, 1000 KV</td><td>met</td><td>6</td></tr><tr><td>No gyro, FPV or programming; 2.4 GHz, receiver mode only</td><td>plain 6-channel PWM receiver</td><td>no mixes, no timers</td><td>6, 10</td></tr><tr><td>Release by the pilot on one channel, no automation</td><td>one switch, one servo</td><td>command chain in 7.3</td><td>7</td></tr><tr><td>Sealed, securely mounted, removable reservoir inside the aircraft, counted in the empty mass</td><td>1 L PET bottle in two saddles with straps and a front stop</td><td>included: 43.0 g</td><td>7</td></tr><tr><td>At least 30 s of loaded flight; at most 3 min from take-off to landing</td><td>45 s loaded, 124 s in total</td><td>56 s spare</td><td>4</td></tr><tr><td>No visible leakage before the commanded release</td><td>gasketed outlet, latched door, vented cap, safety pin</td><td>seal margin 2.7 at 10 g</td><td>7.4</td></tr></tbody></table>
+<table class="nom"><caption><span class="lab">Table 2.</span> Nomenclature.</caption><thead><tr><th>Symbol</th><th>Meaning</th><th>Unit</th><th>Symbol</th><th>Meaning</th><th>Unit</th></tr></thead><tbody><tr><td><i>AR</i></td><td>aspect ratio</td><td>–</td><td><i>P</i>, <i>p</i></td><td>power, pressure</td><td>W, Pa</td></tr><tr><td><i>b</i></td><td>wing span</td><td>m</td><td><i>S</i></td><td>wing area</td><td>m²</td></tr><tr><td><i>c</i></td><td>wing chord (= MAC)</td><td>m</td><td><i>S</i><sub>h</sub>, <i>S</i><sub>v</sub></td><td>horizontal, vertical tail area</td><td>m²</td></tr><tr><td><i>C</i><sub>L</sub>, <i>C</i><sub>L,max</sub></td><td>lift coefficient, trimmed maximum</td><td>–</td><td><i>l</i><sub>h</sub>, <i>l</i><sub>v</sub></td><td>tail arms</td><td>m</td></tr><tr><td><i>C</i><sub>D0</sub>, <i>K</i></td><td>drag polar: zero-lift drag, induced factor</td><td>–</td><td>SM</td><td>static margin</td><td>% MAC</td></tr><tr><td><i>C</i><sub>d</sub></td><td>discharge coefficient of the outlet</td><td>–</td><td><i>T</i><sub>0</sub></td><td>static thrust</td><td>N</td></tr><tr><td><i>D</i></td><td>drag</td><td>N</td><td><i>V</i>, <i>V</i><sub>s</sub></td><td>airspeed, stall speed</td><td>m/s</td></tr><tr><td><i>g</i></td><td>gravitational acceleration (9.81)</td><td>m/s²</td><td><i>V</i><sub>H</sub>, <i>V</i><sub>V</sub></td><td>tail volume coefficients</td><td>–</td></tr><tr><td><i>h</i><sub>0</sub></td><td>water head above the outlet</td><td>m</td><td><i>W</i></td><td>weight</td><td>N</td></tr><tr><td><i>L</i>/<i>D</i></td><td>lift-to-drag ratio</td><td>–</td><td><i>x</i><sub>cg</sub>, <i>x</i><sub>np</sub></td><td>CG, neutral point (aft of wing LE)</td><td>mm</td></tr><tr><td><i>m</i><sub>e</sub>, <i>m</i><sub>w</sub></td><td>empty mass, water mass</td><td>g</td><td>ρ, ρ<sub>w</sub></td><td>density of air, of water</td><td>kg/m³</td></tr><tr><td><i>n</i></td><td>load factor</td><td>–</td><td></td><td></td><td></td></tr></tbody></table>
 <h2>2. Plane configuration and how it helps in the competition</h2>
-<div class="two"><figure style="width:49%"><img src="../fig/score.png"><figcaption><b>Fig. 2.</b> Score against empty mass for the 996 g of water: 0.20 points per gram at the rev B mass, so mass drives every choice.</figcaption></figure><figure style="width:49%"><img src="../fig/mission.png"><figcaption><b>Fig. 3.</b> Planned mission: hand launch, climb to 20 m, ≥ 30 s loaded, release over the zone ≈ 40 m out, land in 124 s using 132 mAh of 800 mAh usable.</figcaption></figure></div>
-<ul class="tight">
-<li><b>High wing on rubber bands</b>: the bottle sits under the wing on the CG and lifts out through the top for the
-weigh-in; the bands let the wing knock off in a crash instead of breaking.</li>
-<li><b>Balsa box pod, twin carbon booms</b>: the only pod that met the landing and launch loads at low mass (a strong printed
-pod was ≥ 150 g); the booms keep a 610 mm tail arm with Vh 0.508 and Vv 0.037.</li>
-<li><b>Cruciform tail</b> above the wing wake; <b>tractor motor</b> clear of the water jet; <b>hand launch</b> (no undercarriage mass).</li>
-<li><b>One 1.5 mm balsa stock and one 1.5 mm birch-ply stock</b>, laminated where thicker parts are needed: two items to buy,
-self-locating laser parts, jigs that need no measuring.</li></ul>
-<table class="kv3"><thead><tr><th>Choice</th><th>Options studied</th><th>Chosen — why (decision record)</th></tr></thead><tbody><tr><td>Wing structure</td><td>foam-block XPS wing; built-up balsa</td><td>built-up balsa: lightest wing that meets n = 6 ultimate and is repairable (D-003, D-024…D-032)</td></tr><tr><td>Fuselage</td><td>3-D printed PLA/ASA pod; balsa box</td><td>balsa box: printed pod ≥ 150 g for the same loads (D-052 → D-068)</td></tr><tr><td>Reservoir</td><td>custom tank; bottle upright; bottle along the pod</td><td>1 L PET bottle along the pod, neck aft: sealed, light, water centroid on the CG (D-035, D-037)</td></tr><tr><td>Release</td><td>valve/butterfly; side door; rear-hinged trap door + pin latch</td><td>trap door + pin: one servo pulls one pin; door trails open out of the stream (D-034, D-040)</td></tr><tr><td>Wood stock</td><td>21 sheet types; one balsa + one ply stock</td><td>one 1.5 mm balsa + one 1.5 mm birch ply, laminated: same mass, two items to buy (P1)</td></tr><tr><td>Propeller</td><td>10 × 5; 9 × 6; 9 × 5</td><td>9 × 6: T/W 1.18 ≤ 1.5 with margin, motor inside its rating (M5-2)</td></tr></tbody></table>
-<h2 class="pb">3. Model details: dimensions and wing area</h2>
-<figure style="width:100%"><img src="../fig/threeview.png"><figcaption><b>Fig. 4.</b> Dimensioned three-view and principal data (mm). Wing area 0.2772 m², aspect ratio 3.54; CG and neutral point marked.</figcaption></figure>
+<div class="two"><figure class="" style="width:49%"><img src="../fig/score.png"><figcaption><span class="lab">Figure 2.</span> Score against empty mass for 996 g of water. At our estimated mass the curve falls by 0.20 points per gram.</figcaption></figure><figure class="" style="width:49%"><img src="../fig/mission.png"><figcaption><span class="lab">Figure 3.</span> Planned mission for the 10 × 5 and 9 × 6 propellers: (a) height, climb to 20 m and release about 40 m out; (b) charge used, 132 mAh of the 800 mAh we allow ourselves.</figcaption></figure></div>
+<p>Since the score drops by about 0.20 points for every gram (Figure 2), we looked for the lightest structure that can
+still survive a hand launch and a belly landing with 1 kg of water on board. Figure 3 shows the flight we plan: a hand
+launch, a climb to 20 m, at least 30 s of loaded flight, the release over the zone about 40 m out, and the landing
+after 124 s.</p>
+<p>We put the wing on top of the pod. The bottle can then sit directly under the wing on the CG, and it lifts
+out through the top for the weigh-in. The wing is held on with rubber bands, so in a crash it knocks off instead of
+breaking. For the fuselage we first designed a 3-D printed pod, but a printed pod strong enough for the landing and
+launch loads came out at 150 g or more. We changed to a balsa box with two carbon booms to the tail. The booms give a
+610 mm tail arm, which lets the tail surfaces stay small (Section 3). The cruciform tail sits above the wing wake, the
+motor pulls from the front where it is well clear of the water jet, and since the aircraft is hand-launched there is
+no undercarriage to carry.</p>
+<p>We also cut down the material list. An earlier version used 21 different sheet types. Rev B uses one 1.5 mm
+balsa stock and one 1.5 mm birch-ply stock, glued in layers where a part has to be thicker. Only two items have to be
+bought, and the laser-cut parts locate themselves with tabs and slots, so the build needs almost no measuring. Table 3
+lists the options we compared and why we chose each one; the D- and M- numbers refer to our decision log.</p>
+<table class="kv3 keep"><caption><span class="lab">Table 3.</span> Main design choices.</caption><thead><tr><th>Item</th><th>Options we studied</th><th>Chosen, and why</th><th>Decision</th></tr></thead><tbody><tr><td>Wing structure</td><td>foam-block (XPS) wing; built-up balsa</td><td>built-up balsa: the lightest wing we found that carries the n = 6 ultimate load and can be repaired</td><td>D-003, D-024 to D-032</td></tr><tr><td>Fuselage</td><td>3-D printed PLA or ASA pod; balsa box</td><td>balsa box: a printed pod for the same loads weighed 150 g or more</td><td>D-052 to D-068</td></tr><tr><td>Reservoir</td><td>custom tank; bottle upright; bottle along the pod</td><td>1 L PET bottle along the pod, neck aft: sealed, light, water centre on the CG</td><td>D-035, D-037</td></tr><tr><td>Release</td><td>valve or butterfly; side door; rear-hinged trap door with pin latch</td><td>trap door with a pin: one servo pulls one pin and the door trails open, out of the stream</td><td>D-034, D-040</td></tr><tr><td>Wood stock</td><td>21 sheet types; one balsa and one ply stock</td><td>one 1.5 mm balsa and one 1.5 mm birch ply, laminated: same mass, two items to buy</td><td>P1</td></tr><tr><td>Propeller</td><td>10 × 5; 9 × 6; 9 × 5</td><td>9 × 6: T/W 1.17 keeps clear of the 1.5 limit and the motor stays inside its rating</td><td>M5-2</td></tr></tbody></table>
+<h2>3. Model details: dimensions and wing area</h2>
+<figure class="" style="width:72%"><img src="../fig/threeview.png"><figcaption><span class="lab">Figure 4.</span> Three-view with the main dimensions in mm and the principal data. CG and neutral point (NP) are marked on the top view.</figcaption></figure>
+<p>Figure 4 gives the three-view. The wing is a plain rectangle without taper or twist, so nearly all ribs are the
+same part, and it stalls at the root first, which keeps the ailerons working near the stall (Section 4.4). The wing
+area and aspect ratio follow from the span and chord:</p>
+<div class="eq"><math displaystyle="true"><mrow><mi>S</mi><mo>=</mo><mi>b</mi><mo>&#8290;</mo><mi>c</mi><mo>=</mo><mn>0.990</mn><mspace width="0.18em"/><mtext>m</mtext><mo>×</mo><mn>0.280</mn><mspace width="0.18em"/><mtext>m</mtext><mo>=</mo><mn>0.2772</mn><mspace width="0.18em"/><mtext>m²</mtext>,<mspace width="1.6em"/><mi>AR</mi><mo>=</mo><mfrac><mrow><msup><mrow><mi>b</mi></mrow><mn>2</mn></msup></mrow><mrow><mi>S</mi></mrow></mfrac><mo>=</mo><mfrac><mrow><msup><mrow><mo>(</mo><mn>0.990</mn><mspace width="0.18em"/><mtext>m</mtext><mo>)</mo></mrow><mn>2</mn></msup></mrow><mrow><mn>0.2772</mn><mspace width="0.18em"/><mtext>m²</mtext></mrow></mfrac><mo>=</mo><mn>3.54</mn></mrow></math><span class="eqno">(3)</span></div>
+<p>With the full bottle the wing loading follows from Eq. (4); empty, it is 25.1 N/m². This is low for a model that carries a
+kilogram of water, and it is what gives the low stall speed in Section 4.3.</p>
+<div class="eq"><math displaystyle="true"><mrow><mfrac><mrow><mi>W</mi></mrow><mrow><mi>S</mi></mrow></mfrac><mo>=</mo><mfrac><mrow><mrow><mi>m</mi><mo>&#8290;</mo><mi>g</mi></mrow></mrow><mrow><mi>S</mi></mrow></mfrac><mo>=</mo><mfrac><mrow><mrow><mn>1.704</mn><mspace width="0.18em"/><mtext>kg</mtext><mo>×</mo><mn>9.81</mn><mspace width="0.18em"/><mtext>m/s²</mtext></mrow></mrow><mrow><mn>0.2772</mn><mspace width="0.18em"/><mtext>m²</mtext></mrow></mfrac><mo>=</mo><mn>60.3</mn><mspace width="0.18em"/><mtext>N/m²</mtext></mrow></math><span class="eqno">(4)</span></div>
+<p>We sized the tail with the usual volume coefficients, Eq. (5) and Eq. (6). Both are close to the typical values that
+Raymer gives for sailplanes and home-built aircraft (about 0.5 for the horizontal tail and 0.02 to 0.04 for the fin).
+AVL confirms the result: the aircraft is statically stable in pitch and yaw and the Dutch roll is well damped.</p>
+<div class="eq"><math displaystyle="true"><mrow><msub><mi>V</mi><mi mathvariant="normal">H</mi></msub><mo>=</mo><mfrac><mrow><mrow><msub><mi>S</mi><mi mathvariant="normal">h</mi></msub><mo>&#8290;</mo><msub><mi>l</mi><mi mathvariant="normal">h</mi></msub></mrow></mrow><mrow><mrow><mi>S</mi><mo>&#8290;</mo><mi>c</mi></mrow></mrow></mfrac><mo>=</mo><mfrac><mrow><mrow><mn>0.0647</mn><mspace width="0.18em"/><mtext>m²</mtext><mo>×</mo><mn>0.610</mn><mspace width="0.18em"/><mtext>m</mtext></mrow></mrow><mrow><mrow><mn>0.2772</mn><mspace width="0.18em"/><mtext>m²</mtext><mo>×</mo><mn>0.280</mn><mspace width="0.18em"/><mtext>m</mtext></mrow></mrow></mfrac><mo>=</mo><mn>0.508</mn></mrow></math><span class="eqno">(5)</span></div>
+<div class="eq"><math displaystyle="true"><mrow><msub><mi>V</mi><mi mathvariant="normal">V</mi></msub><mo>=</mo><mfrac><mrow><mrow><msub><mi>S</mi><mi mathvariant="normal">v</mi></msub><mo>&#8290;</mo><msub><mi>l</mi><mi mathvariant="normal">v</mi></msub></mrow></mrow><mrow><mrow><mi>S</mi><mo>&#8290;</mo><mi>b</mi></mrow></mrow></mfrac><mo>=</mo><mfrac><mrow><mrow><mn>0.0161</mn><mspace width="0.18em"/><mtext>m²</mtext><mo>×</mo><mn>0.6305</mn><mspace width="0.18em"/><mtext>m</mtext></mrow></mrow><mrow><mrow><mn>0.2772</mn><mspace width="0.18em"/><mtext>m²</mtext><mo>×</mo><mn>0.990</mn><mspace width="0.18em"/><mtext>m</mtext></mrow></mrow></mfrac><mo>=</mo><mn>0.037</mn></mrow></math><span class="eqno">(6)</span></div>
 <h2>4. Aerodynamics, stability and estimated flight speed</h2>
-<p><b>Airfoil.</b> Six low-Reynolds sections were run in XFOIL at Re 1.5–3 × 10⁵ and scored on stall speed, cruise drag,
-pitching moment, stall behaviour and spar depth; SD7062 ranked first under every weighting (14 % thick, gentle stall,
-Cm ≈ −0.09). <b>Aircraft.</b> AVL 3.52 (vortex lattice, the CAD planform, SD7062 camber) gives CLα 3.83 /rad (hand
-estimate within 2.9 %), trimmed CLmax 1.33, neutral point X 119.3 mm and a static margin of <b>13.7 %</b> loaded /
-12.3 % empty. The drag polar with parasite drag is CD = 0.0311 + 0.0988 CL² (L/Dmax 9.0).</p>
-<div class="two"><figure style="width:49%"><img src="../fig/polars.png"><figcaption><b>Fig. 5.</b> Candidate airfoils at Re 2 × 10⁵ (XFOIL): SD7062 combines a high clmax with low drag across the cruise cl range.</figcaption></figure><figure style="width:49%"><img src="../fig/power.png"><figcaption><b>Fig. 6.</b> Power required and available (9 × 6 prop, venue air): the loaded aircraft has climb power from 1.1 Vs to 19.9 m/s.</figcaption></figure></div>
-<table class="kv3"><thead><tr><th>Speed (venue ρ 1.15 kg/m³)</th><th>Loaded 1704 g</th><th>Empty 708 g</th></tr></thead><tbody><tr><td>Stall speed Vs (trimmed CLmax 1.33)</td><td>8.82</td><td>5.69</td></tr><tr><td>Best L/D speed</td><td>13.7</td><td>8.8</td></tr><tr><td><b>Estimated flight (cruise) speed</b></td><td><b>14</b> (1.59 Vs)</td><td><b>11</b> (1.93 Vs)</td></tr><tr><td>Cruise: L/D, battery current</td><td>9.0, 4.7 A</td><td>8.2, 1.8 A</td></tr><tr><td>Max level speed / max climb rate</td><td>19.9 m/s / 2.02 m/s</td><td>20.7 m/s / 6.54 m/s</td></tr><tr><td>Minimum hand-launch throw (2-D launch simulation)</td><td>7.3 m/s</td><td>—</td></tr></tbody></table>
-<p><b>Dynamic stability</b> (AVL eigenmodes with CAD inertias): short period ζ 0.79, phugoid ζ 0.09 (period 8.8 s),
-Dutch roll ζ 0.24, roll τ 0.06 s — Level 1 for a small aircraft after Froude scaling. With 0° dihedral the spiral
-mode is slowly divergent (time to double 5.3 s for the bare wing, ≈ 53 s with the high-wing effect ≈ 3.0° of
-effective dihedral); the pilot holds it easily. Full aileron gives pb/2V 0.22; trimming at CLmax needs -6.2° of
-elevator out of 15°.</p>
-<div class="two"><figure style="width:49%"><img src="../fig/span.png"><figcaption><b>Fig. 7.</b> Span loading at cruise and at CLmax (AVL): the rectangular wing stalls first at the root, keeping aileron control.</figcaption></figure><figure style="width:49%"><img src="../fig/launch.png"><figcaption><b>Fig. 8.</b> Hand-launch simulation, loaded, full throttle: throws above 7.3 m/s reach climb speed without touching the ground.</figcaption></figure></div>
-<p><b>CFD check.</b> SOLIDWORKS Flow Simulation 2026 (finite-volume, k-ε with wall functions, 326 iterations,
-goals converged) was driven through its API on a 495 × 280 mm SD7062 wing panel at α 3° and 14 m/s. It gives
-CL 0.250 against 0.305 from AVL for the same panel (-18 %) and CD 0.043 against 0.028 (AVL induced + XFOIL profile). The lower
-CFD lift is the expected low-Reynolds laminar-separation effect at this mesh level; we design with the AVL/XFOIL
-values and will calibrate CLmax in the throw and flight tests. Pressure and velocity plots are on the analysis page.</p>
-<table class="kv3"><thead><tr><th>Tool (what for)</th><th>Check against</th><th>Agreement</th></tr></thead><tbody><tr><td>AVL 3.52 vortex lattice (lift, stability, trim)</td><td>finite-wing lift slope (Helmbold) and Oswald e (Raymer)</td><td>CLα -2.9 %, e 0.95 vs 0.95</td></tr><tr><td>XFOIL (section polars)</td><td>UIUC wind-tunnel data for SD7062 (Selig et al.)</td><td>clmax 1.61 (Re 1.5 × 10⁵) vs 1.63 measured at 2 × 10⁵</td></tr><tr><td>MATLAB propulsion model</td><td>DYS static thrust test, 10 × 5 and 9 × 6</td><td>fitted to both points (953 g, 820 g)</td></tr><tr><td>SOLIDWORKS Simulation (FEA)</td><td>cantilever beam, hand solution</td><td>tip deflection −0.9 %</td></tr><tr><td>SOLIDWORKS Flow Simulation (CFD)</td><td>AVL + XFOIL on the same wing panel</td><td>CL -18 %</td></tr></tbody></table>
-<h2 class="pb">5. Construction materials and structure</h2>
-<table class="kv3"><thead><tr><th>Material (one stock each)</th><th>Design values used</th><th>Source</th></tr></thead><tbody><tr><td>Balsa 1.5 mm, generic local grade</td><td>strength at 0.12 g/cm³ (E ≈ 2.4 GPa, MOR ≈ 15 MPa, shear ≈ 1.5 MPa); mass at 0.14 g/cm³</td><td>USDA Wood Handbook FPL-GTR-190, scaled by density</td></tr><tr><td>Birch ply 1.5 mm (3-ply)</td><td>bending 65.9 MPa, E 16.5 GPa, 0.65–0.68 g/cm³</td><td>Handbook of Finnish Plywood</td></tr><tr><td>Carbon tube 10 × 8 mm, strip caps</td><td>E ≥ 100 GPa (est., to be checked by a bend test)</td><td>supplier datasheets</td></tr><tr><td>PETG (servo frames, hatches)</td><td>survives 45–60 °C sun (PLA only in jigs)</td><td>BCN3D / Prusament TDS</td></tr></tbody></table>
-<p><b>Load set</b> (limit, ultimate = 1.5 × limit): manoeuvre n = +4/−2, belly landing 10 g with full water,
-nose-in 10 g + 5 g down, hand launch 5 g with a 20 N finger squeeze, motor 12 N + 0.3 N·m, band preload 50 N. The
-V-n diagram (gust 5 m/s) stays inside the limits for the loaded aircraft; empty, gusts are kept inside below the
-rough-air speed of 17.7 m/s. Every built part was analysed in SOLIDWORKS Simulation with orthotropic laminate
-properties; the smallest margins (allowable / stress at ultimate load) are:</p>
-<table class="kv3"><thead><tr><th>FEA case (ultimate load)</th><th>Min. margin</th><th>Where</th></tr></thead><tbody><tr><td>Wing box, n = 6 ultimate (50.0 N per half wing, uniform)</td><td>1.37</td><td>front web, shear (web alone)</td></tr><tr><td>Pod side, grip zone (balsa 1.5 + birch 1.5), 30 N finger squeeze (ultimate)</td><td>1.87</td><td>IN-V1 (birch, 90 deg) stress across grain</td></tr><tr><td>Pod side outside the grip zone (balsa 1.5 + balsa 1.5 crossed), solid, 15 N thumb press (LC8 10 N x 1.5) (ultimate)</td><td>1.17</td><td>OUT (balsa, 0 deg) stress across grain</td></tr><tr><td>Front stop FS, nose-in 10 g (152 N ultimate), 2 x 1.5 birch</td><td>1.13</td><td>sheet 1 (face grain X)</td></tr></tbody></table>
-<div class="two"><figure style="width:49%"><img src="../fig/fea_wing.png"><figcaption><b>Fig. 9.</b> Wing box at n = 6 ultimate: peak stress in the front shear web; margin 1.37.</figcaption></figure><figure style="width:49%"><img src="../fig/fea_stop.png"><figcaption><b>Fig. 10.</b> Birch front stop under the 10 g nose-in load of the full bottle (152 N ultimate): 22 mm spokes give margin ≥ 1.1.</figcaption></figure></div>
-<div class="two"><figure style="width:49%"><img src="../fig/vn.png"><figcaption><b>Fig. 11.</b> V-n diagrams, loaded and empty, with 5 m/s gust lines and the wing-box capacity.</figcaption></figure><figure style="width:49%"><img src="../fig/wingstruct.png"><figcaption><b>Fig. 12.</b> Wing structure: ribs on a carbon-capped spar, sheeted D-box, servo bays (CAD).</figcaption></figure></div>
+<h3>4.1 Airfoil</h3>
+<p>We compared six low-Reynolds-number airfoils in XFOIL 6.99 at Re 1.5 to 3 × 10⁵ (Figure 5). Each one was scored on
+stall speed, cruise drag, pitching moment, stall behaviour and the spar depth it allows. SD7062 came first under every
+weighting we tried: it is 14 % thick, stalls gently and has a pitching moment of only about −0.09. The high-lift S1223
+would have given a lower stall speed, but its drag and nose-down moment were too high for us.</p>
+<figure class="" style="width:90%"><img src="../fig/polars.png"><figcaption><span class="lab">Figure 5.</span> XFOIL polars of the six candidate airfoils at Re 2 × 10⁵, Ncrit 9: (a) lift curve, (b) drag polar with our loaded cruise cl, (c) pitching moment about the quarter chord.</figcaption></figure>
+<h3>4.2 Lift, drag and static stability</h3>
+<p>For the whole aircraft we used AVL 3.52 (vortex lattice) with the CAD planform and the SD7062 camber line. It
+gives a lift-curve slope of 3.83 per radian, within 2.9 % of our hand estimate, and a trimmed maximum lift coefficient of
+1.35. We added the parasite drag of the pod, booms and tail to the AVL induced drag and fitted the polar
+<i>C</i><sub>D</sub> = 0.0311 + 0.0988 <i>C</i><sub>L</sub><sup>2</sup>, which gives a best lift-to-drag ratio of 9.0. The neutral point is 116.3 mm behind the wing leading
+edge. With the loaded CG at 80.9 mm, Eq. (7) gives the static margin; empty, it is 12.2 %. We kept the margin between 5 and
+15 % of the chord so that the aircraft is stable but still easy to rotate at the launch.</p>
+<div class="eq"><math displaystyle="true"><mrow><mi>SM</mi><mo>=</mo><mfrac><mrow><mrow><msub><mi>x</mi><mi mathvariant="normal">np</mi></msub><mo>−</mo><msub><mi>x</mi><mi mathvariant="normal">cg</mi></msub></mrow></mrow><mrow><mi>c</mi></mrow></mfrac><mo>=</mo><mfrac><mrow><mrow><mn>116.3</mn><mspace width="0.18em"/><mtext>mm</mtext><mo>−</mo><mn>80.9</mn><mspace width="0.18em"/><mtext>mm</mtext></mrow></mrow><mrow><mn>280</mn><mspace width="0.18em"/><mtext>mm</mtext></mrow></mfrac><mo>=</mo><mn>12.6</mn><mspace width="0.18em"/><mtext>%</mtext></mrow></math><span class="eqno">(7)</span></div>
+<h3>4.3 Stall speed and estimated flight speed</h3>
+<p>The competition is at Chennai, where we take the air density as 1.15 kg/m³. The stall speed follows from the
+weight, the wing area and the trimmed maximum lift coefficient, Eq. (8). Empty, the same formula gives 5.69 m/s.</p>
+<div class="eq"><math displaystyle="true"><mrow><msub><mi>V</mi><mi mathvariant="normal">s</mi></msub><mo>=</mo><msqrt><mfrac><mrow><mrow><mn>2</mn><mo>&#8290;</mo><mi>W</mi></mrow></mrow><mrow><mrow><mi>ρ</mi><mo>&#8290;</mo><mi>S</mi><mo>&#8290;</mo><msub><mi>C</mi><mi mathvariant="normal">L,max</mi></msub></mrow></mrow></mfrac></msqrt><mo>=</mo><msqrt><mfrac><mrow><mrow><mn>2</mn><mo>×</mo><mn>16.72</mn><mspace width="0.18em"/><mtext>N</mtext></mrow></mrow><mrow><mrow><mn>1.15</mn><mspace width="0.18em"/><mtext>kg/m³</mtext><mo>×</mo><mn>0.2772</mn><mspace width="0.18em"/><mtext>m²</mtext><mo>×</mo><mn>1.347</mn></mrow></mrow></mfrac></msqrt><mo>=</mo><mn>8.82</mn><mspace width="0.18em"/><mtext>m/s</mtext></mrow></math><span class="eqno">(8)</span></div>
+<p>The speed for the best lift-to-drag ratio comes from the drag polar: the lift coefficient there follows from
+Eq. (9) and the speed from Eq. (10).</p>
+<div class="eq"><math displaystyle="true"><mrow><msub><mi>C</mi><mi mathvariant="normal">L*</mi></msub><mo>=</mo><msqrt><mfrac><mrow><msub><mi>C</mi><mi mathvariant="normal">D0</mi></msub></mrow><mrow><mi>K</mi></mrow></mfrac></msqrt><mo>=</mo><msqrt><mfrac><mrow><mn>0.0311</mn></mrow><mrow><mn>0.0988</mn></mrow></mfrac></msqrt><mo>=</mo><mn>0.561</mn></mrow></math><span class="eqno">(9)</span></div>
+<div class="eq"><math displaystyle="true"><mrow><msub><mi>V</mi><mi mathvariant="normal">md</mi></msub><mo>=</mo><msqrt><mfrac><mrow><mrow><mn>2</mn><mo>&#8290;</mo><mi>W</mi></mrow></mrow><mrow><mrow><mi>ρ</mi><mo>&#8290;</mo><mi>S</mi><mo>&#8290;</mo><msub><mi>C</mi><mi mathvariant="normal">L*</mi></msub></mrow></mrow></mfrac></msqrt><mo>=</mo><msqrt><mfrac><mrow><mrow><mn>2</mn><mo>×</mo><mn>16.72</mn><mspace width="0.18em"/><mtext>N</mtext></mrow></mrow><mrow><mrow><mn>1.15</mn><mspace width="0.18em"/><mtext>kg/m³</mtext><mo>×</mo><mn>0.2772</mn><mspace width="0.18em"/><mtext>m²</mtext><mo>×</mo><mn>0.561</mn></mrow></mrow></mfrac></msqrt><mo>=</mo><mn>13.7</mn><mspace width="0.18em"/><mtext>m/s</mtext></mrow></math><span class="eqno">(10)</span></div>
+<p>We chose to cruise at 14 m/s loaded, slightly above the best L/D speed and 1.59 times the stall speed. In a
+45° banked turn the stall speed rises to 10.5 m/s, so 14 m/s still leaves a margin of 33 % for turns near the ground.
+Empty, we cruise at 11 m/s. At 14 m/s loaded, the lift coefficient, drag and power are given by Eq. (11) and Eq. (12); the motor
+supplies this at about 76 % throttle and 4.7 A. Table 4 lists the speeds and Figure 6 shows the power curves.</p>
+<div class="eq"><math displaystyle="true"><mrow><msub><mi>C</mi><mi mathvariant="normal">L</mi></msub><mo>=</mo><mfrac><mrow><mrow><mn>2</mn><mo>&#8290;</mo><mi>W</mi></mrow></mrow><mrow><mrow><mi>ρ</mi><mo>&#8290;</mo><msup><mrow><mi>V</mi></mrow><mn>2</mn></msup><mo>&#8290;</mo><mi>S</mi></mrow></mrow></mfrac><mo>=</mo><mfrac><mrow><mrow><mn>2</mn><mo>×</mo><mn>16.72</mn><mspace width="0.18em"/><mtext>N</mtext></mrow></mrow><mrow><mrow><mn>1.15</mn><mspace width="0.18em"/><mtext>kg/m³</mtext><mo>×</mo><msup><mrow><mo>(</mo><mn>14</mn><mspace width="0.18em"/><mtext>m/s</mtext><mo>)</mo></mrow><mn>2</mn></msup><mo>×</mo><mn>0.2772</mn><mspace width="0.18em"/><mtext>m²</mtext></mrow></mrow></mfrac><mo>=</mo><mn>0.535</mn>,<mspace width="1.6em"/><mfrac><mrow><mi>L</mi></mrow><mrow><mi>D</mi></mrow></mfrac><mo>=</mo><mfrac><mrow><msub><mi>C</mi><mi mathvariant="normal">L</mi></msub></mrow><mrow><mrow><msub><mi>C</mi><mi mathvariant="normal">D0</mi></msub><mo>+</mo><mi>K</mi><mo>&#8290;</mo><msup><mrow><msub><mi>C</mi><mi mathvariant="normal">L</mi></msub></mrow><mn>2</mn></msup></mrow></mrow></mfrac><mo>=</mo><mn>9.01</mn></mrow></math><span class="eqno">(11)</span></div>
+<div class="eq"><math displaystyle="true"><mrow><mi>D</mi><mo>=</mo><mfrac><mrow><mi>W</mi></mrow><mrow><mrow><mi>L</mi><mo>/</mo><mi>D</mi></mrow></mrow></mfrac><mo>=</mo><mfrac><mrow><mn>16.72</mn><mspace width="0.18em"/><mtext>N</mtext></mrow><mrow><mn>9.01</mn></mrow></mfrac><mo>=</mo><mn>1.86</mn><mspace width="0.18em"/><mtext>N</mtext>,<mspace width="1.6em"/><mi>P</mi><mo>=</mo><mi>D</mi><mo>&#8290;</mo><mi>V</mi><mo>=</mo><mn>1.86</mn><mspace width="0.18em"/><mtext>N</mtext><mo>×</mo><mn>14</mn><mspace width="0.18em"/><mtext>m/s</mtext><mo>=</mo><mn>26.0</mn><mspace width="0.18em"/><mtext>W</mtext></mrow></math><span class="eqno">(12)</span></div>
+<table class="speeds"><caption><span class="lab">Table 4.</span> Speeds and performance at the venue (ρ = 1.15 kg/m³).</caption><thead><tr><th>Quantity</th><th>Unit</th><th class="n">Loaded, 1704 g</th><th class="n">Empty, 708 g</th><th>Source</th></tr></thead><tbody><tr><td>Stall speed, trimmed C<sub>L,max</sub> 1.35</td><td>m/s</td><td class="n">8.82</td><td class="n">5.69</td><td>Eq. (8)</td></tr><tr><td>Best L/D speed</td><td>m/s</td><td class="n">13.7</td><td class="n">8.8</td><td>Eq. (10)</td></tr><tr><td>Estimated flight (cruise) speed</td><td>m/s</td><td class="n">14.0</td><td class="n">11.0</td><td>chosen</td></tr><tr><td>Cruise speed / stall speed</td><td>–</td><td class="n">1.59</td><td class="n">1.93</td><td></td></tr><tr><td>Lift-to-drag ratio at cruise</td><td>–</td><td class="n">9.0</td><td class="n">8.2</td><td>Eq. (11)</td></tr><tr><td>Battery current at cruise</td><td>A</td><td class="n">4.7</td><td class="n">1.8</td><td>motor model</td></tr><tr><td>Maximum level speed</td><td>m/s</td><td class="n">19.9</td><td class="n">20.7</td><td>motor model</td></tr><tr><td>Maximum rate of climb</td><td>m/s</td><td class="n">2.02</td><td class="n">6.54</td><td>motor model</td></tr><tr><td>Minimum hand-launch throw speed</td><td>m/s</td><td class="n">7.3</td><td class="n">–</td><td>launch simulation</td></tr></tbody></table>
+<figure class="" style="width:80%"><img src="../fig/power.png"><figcaption><span class="lab">Figure 6.</span> Power required and power available with the 9 × 6 propeller, (a) loaded and (b) empty. Loaded, there is spare power for climbing from just above the stall up to 19.9 m/s.</figcaption></figure>
+<h3>4.4 Dynamic stability and hand launch</h3>
+<p>We ran the AVL eigenmodes with the inertias from the CAD model. The short period has a damping ratio of 0.79,
+the phugoid 0.09 with a period of 8.8 s, the Dutch roll 0.24, and the roll mode has a time constant of 0.06 s. After Froude
+scaling to full size these all fall in Level 1 flying qualities. Because the wing has no dihedral, the spiral mode is
+slowly divergent. For the bare wing it doubles in 5.3 s; with the stabilising effect of the high wing (about 3.0° of
+effective dihedral) this becomes 53 s, which a pilot corrects without noticing. Full aileron gives a roll rate of
+pb/2V = 0.22, and trimming at the maximum lift coefficient needs −6.2° of the 15° elevator travel. Figure 7 shows the lift
+along the span.</p>
+<p>The hand launch worried us most, since the loaded aircraft weighs 1.7 kg. We simulated the first seconds
+after the throw at full throttle (Figure 8). With the 9 × 6 propeller a throw of 7.3 m/s is enough to reach climb speed
+without losing more than the 0.3 m clearance we allow. We will practise throws with a dummy of the same mass before
+the first flight.</p>
+<div class="two"><figure class="" style="width:49%"><img src="../fig/span.png"><figcaption><span class="lab">Figure 7.</span> Lift along the span from AVL at cruise and at the trimmed maximum: (a) section lift coefficient, (b) span loading. The rectangular wing reaches the section maximum at the root first.</figcaption></figure><figure class="" style="width:49%"><img src="../fig/launch.png"><figcaption><span class="lab">Figure 8.</span> Height after a hand launch, loaded, at full throttle, for throws of 6 to 10 m/s with (a) the 10 × 5 and (b) the 9 × 6 propeller.</figcaption></figure></div>
+<h3>4.5 Checking the tools</h3>
+<p>We did not want to rely on one program, so each tool was checked against something independent (Table 5). As a
+CFD check we drove SOLIDWORKS Flow Simulation 2026 through its API (finite volume, k-ε turbulence model with wall
+functions, 326 iterations, goals converged) on a 495 × 280 mm SD7062 wing panel at α = 3° and 14 m/s. It gives
+C<sub>L</sub> = 0.250 against 0.305 from AVL for the same panel (−18 %), and C<sub>D</sub> = 0.043 against 0.028 from AVL
+induced drag plus XFOIL profile drag. We think the lower CFD lift comes from laminar separation at this low Reynolds
+number and mesh level. For the design we keep the AVL and XFOIL values and will check the maximum lift in the throw
+and flight tests. Pressure and velocity plots are on the analysis page.</p>
+<table class="kv3 keep"><caption><span class="lab">Table 5.</span> How we checked each analysis tool.</caption><thead><tr><th>Tool, used for</th><th>Checked against</th><th>Agreement</th></tr></thead><tbody><tr><td>AVL 3.52 vortex lattice: lift, stability, trim</td><td>finite-wing lift slope (Helmbold) and Oswald factor (Raymer)</td><td>lift slope −2.9 %; e 0.95 against 0.95</td></tr><tr><td>XFOIL 6.99: section polars</td><td>UIUC wind-tunnel data for SD7062 (Selig et al.)</td><td>c<sub>l,max</sub> 1.61 at Re 1.5 × 10⁵ against 1.63 measured at 2 × 10⁵</td></tr><tr><td>MATLAB propulsion model</td><td>DYS static thrust tests, 10 × 5 and 9 × 6</td><td>matches both points (953 g, 820 g)</td></tr><tr><td>SOLIDWORKS Simulation (FEA)</td><td>cantilever beam, hand solution</td><td>tip deflection −0.9 %</td></tr><tr><td>SOLIDWORKS Flow Simulation (CFD)</td><td>AVL and XFOIL on the same wing panel</td><td>C<sub>L</sub> −18 %</td></tr></tbody></table>
+<h2>5. Construction materials and structure</h2>
+<p>We limited ourselves to one stock of each wood and to generic local balsa, since we cannot rely on buying
+light, sorted sheets. For strength we use the values of balsa at 0.12 g/cm³ and for mass the values at 0.14 g/cm³, so
+the estimate errs on the heavy and weak side. Table 6 lists the values and their sources.</p>
+<table class="kv3 keep"><caption><span class="lab">Table 6.</span> Materials and the design values we used.</caption><thead><tr><th>Material (one stock each)</th><th>Design values</th><th>Source</th></tr></thead><tbody><tr><td>Balsa 1.5 mm, generic local grade</td><td>strength at 0.12 g/cm³ (E ≈ 2.4 GPa, MOR ≈ 15 MPa, shear ≈ 1.5 MPa); mass at 0.14 g/cm³</td><td>USDA Wood Handbook FPL-GTR-190, scaled by density</td></tr><tr><td>Birch plywood 1.5 mm (3-ply)</td><td>bending strength 65.9 MPa, E 16.5 GPa, 0.65 to 0.68 g/cm³</td><td>Handbook of Finnish Plywood</td></tr><tr><td>Carbon tube 10 × 8 mm, carbon strip spar caps</td><td>E ≥ 100 GPa (estimate, to be checked with a bend test)</td><td>supplier datasheets</td></tr><tr><td>PETG (servo frames, hatches)</td><td>survives 45 to 60 °C in the sun; PLA only for jigs</td><td>BCN3D and Prusament data sheets</td></tr></tbody></table>
+<p>The load set uses limit loads, with ultimate = 1.5 × limit: manoeuvres at n = +4 / −2; a belly landing at
+10 g with full water; a nose-in landing at 10 g plus 5 g downwards; a hand launch at 5 g with a 20 N finger squeeze;
+motor thrust 12 N with 0.3 N·m torque; and a 50 N preload from the wing bands. The V-n diagram with 5 m/s gusts
+(Figure 11) stays inside these limits for the loaded aircraft. Empty, the gust lines cross the limit above the rough-air
+speed of 17.7 m/s, so we stay below that speed when flying empty in gusty air. We analysed every built part in
+SOLIDWORKS Simulation with orthotropic laminate properties; Table 7 gives the smallest margin (allowable stress divided by
+the stress at ultimate load) for each case.</p>
+<table class="kv3 keep"><caption><span class="lab">Table 7.</span> Smallest FEA margins of the built parts at ultimate load.</caption><thead><tr><th>FEA case (ultimate load)</th><th class="n">Min. margin</th><th>Where</th></tr></thead><tbody><tr><td>Wing box, n = 6 ultimate (50.0 N per half wing, uniform)</td><td class="n">1.37</td><td>front web, shear (web alone)</td></tr><tr><td>Pod side, grip zone (balsa 1.5 + birch 1.5), 30 N finger squeeze (ultimate)</td><td class="n">1.87</td><td>IN-V1 (birch, 90 deg) stress across grain</td></tr><tr><td>Pod side outside the grip zone (balsa 1.5 + balsa 1.5 crossed), solid, 15 N thumb press (LC8 10 N x 1.5) (ultimate)</td><td class="n">1.17</td><td>OUT (balsa, 0 deg) stress across grain</td></tr><tr><td>Front stop FS, nose-in 10 g (152 N ultimate), 2 x 1.5 birch</td><td class="n">1.13</td><td>sheet 1 (face grain X)</td></tr></tbody></table>
+<p>Two parts changed because of these results. The birch front stop that holds the bottle in a nose-in landing
+first had 14 mm spokes and a margin of only 0.86; with 22 mm spokes it reaches 1.13 (Figure 10). We also tried hexagonal
+lightening cells in the pod sides, but the margin under a thumb press dropped to 0.15, so the sides stay solid.</p>
+<div class="two"><figure class="" style="width:49%"><img src="../fig/fea_wing.png"><figcaption><span class="lab">Figure 9.</span> Wing box at n = 6 (ultimate). The highest stress is in the front shear web; margin 1.37.</figcaption></figure><figure class="" style="width:49%"><img src="../fig/fea_stop.png"><figcaption><span class="lab">Figure 10.</span> Birch front stop with 22 mm spokes under the 10 g nose-in load of the full bottle; margin 1.13.</figcaption></figure></div>
+<div class="two"><figure class="" style="width:49%"><img src="../fig/vn.png"><figcaption><span class="lab">Figure 11.</span> V-n diagrams, (a) loaded and (b) empty, with the 5 m/s gust lines and the ultimate capacity of the wing box.</figcaption></figure><figure class="" style="width:49%"><img src="../fig/wingstruct.png"><figcaption><span class="lab">Figure 12.</span> Wing structure in CAD: ribs on a spar with carbon caps, sheeted leading-edge D-box and servo bays.</figcaption></figure></div>
 <h2>6. Electronics and propulsion</h2>
-<table class="kv3"><thead><tr><th>Item</th><th>Selected part (Robu.in placeholder)</th><th>Mass</th><th>₹</th></tr></thead><tbody><tr><td>Motor</td><td>DYS D2830 1000 KV 2-4S Brushless Motor (Robu SKU R100696)</td><td>52 g</td><td>1379</td></tr><tr><td>Propeller</td><td>APC 9 × 6E type, plastic (decision M5-2)</td><td>14 g (est.)</td><td>—</td></tr><tr><td>ESC</td><td>Hobbywing SKYWALKER-40A-V2 ESC Fixed Wing (Robu)</td><td>36 g</td><td>1829</td></tr><tr><td>Battery</td><td>Pro-Range 11.1V 1000mAh 30C 3S XT60 (Robu)</td><td>85 g</td><td>1049</td></tr><tr><td>Servos (2 aileron, elevator, rudder, release)</td><td>TowerPro MG90S Mini Digital Servo 180 deg - Normal Quality (Robu) × 5</td><td>13.4 g each</td><td>126</td></tr><tr><td>Radio</td><td>FlySky FS-i6 2.4G 6CH with FS-iA6B (Robu) — failsafe: throttle off, surfaces neutral</td><td>14.9 g (Rx)</td><td>5749</td></tr></tbody></table>
-<p><b>T/W compliance.</b> The motor/propeller model is calibrated to the maker's static test (10 × 5: 953 g at 16.8 A;
-9 × 6: 820 g at 13.7 A, 11.7 V). With the chosen <b>9 × 6</b> the static thrust is 831 g on a fresh pack at the venue,
-T/W = <b>1.17</b> at 708 g empty (rule ≤ 1.5), against 1.35 for a 10 × 5 that would also run the motor above its 210 W
-rating. The loaded aircraft still climbs at 2.02 m/s. Static thrust will be measured on a scale with a fresh pack before
-the event; no throttle limit or programming is used.</p>
-<figure style="width:80%"><img src="../fig/prop.png"><figcaption><b>Fig. 13.</b> Thrust and current against airspeed for 10 × 5 and 9 × 6, with drag loaded and empty, and the T/W 1.5 line.</figcaption></figure>
-<h2 class="pb">7. Water system: reservoir, mounting, release and leakage prevention</h2>
-<p><b>7.1 Reservoir.</b> A standard 1 L PET water bottle (inner volume 1014 mL, 14 mL air) lies along the pod with its
-neck aft, its water centroid at X 80 mm — the empty-aircraft CG. A moulded oval flange through the bottle wall holds
-a Ø14 mm outlet with a rounded entry and an outer gasket; the cap carries the fill port and a one-way vent. Reservoir
-and release parts weigh 43.0 g and are counted in the empty mass. It is filled in place through the magnetic nose hatch.</p>
-<div class="two"><figure style="width:49%"><img src="../fig/podopen.png"><figcaption><b>Fig. 14.</b> Pod with the wing off: bottle saddles, straps, birch front stop and the release unit at the belly (CAD).</figcaption></figure><figure style="width:49%"><img src="../fig/unit.png"><figcaption><b>Fig. 15.</b> Release unit: flange, gasket, rear-hinged door, latch pin, servo, safety pin and vented cap; parts that stay in the pod marked.</figcaption></figure></div>
-<p><b>7.2 Mounting.</b> Two laser-cut saddles and two straps hold the bottle; a crossed birch-ply front stop takes the
-10 g nose-in load (152 N ultimate, FEA margin ≥ 1.1) so no load goes through the outlet, which sits recessed 3.5 mm
-inside the belly. With the wing off, the straps open and the bottle lifts straight up for the before/after weighing.</p>
-<p><b>7.3 Release mechanism.</b> One transmitter switch → one receiver channel → one servo; nothing is timed or
-programmed. The servo arm (9 mm) pulls a straight latch pin 12.7 mm (needed 9.3 mm); the pull force margin is 13.0
-nominal and 3.4 with the servo torque halved and worst friction. From the switch to a fully open door takes 0.21 s
-(3.0 m of flight), so the release starts over the zone. The vent (6 × Ø2 mm under a low-pressure umbrella flap,
-18.8 mm²) keeps air flowing in: the bottle drains in <b>14.3 s</b> at 1 g (16.2 s at 0.8 g) and leaves 2.8 / 5.4 g at
-0° / 3° pitch — under the 10 g residual target.</p>
-<figure style="width:72%"><img src="../fig/states.png"><figcaption><b>Fig. 16.</b> Working of the release: (1) on the ground, safety pin with red flag in; (2) armed in flight, latch pin holds the door; (3) pilot flips the switch, the servo pulls the pin, the door swings to its 157° stop and the vent admits air; (4) empty.</figcaption></figure>
-<div class="two"><figure style="width:49%"><img src="../fig/chain.png"><figcaption><b>Fig. 17.</b> Command chain from the pilot's switch to the water, with timing and the safety-pin lock.</figcaption></figure><figure style="width:49%"><img src="../fig/drain.png"><figcaption><b>Fig. 18.</b> Water left against time for the drain cases (rounded entry, vent per M5-1), with the 15 s and 10 g targets.</figcaption></figure></div>
-<div class="two"><figure style="width:49%"><img src="../fig/margins.png"><figcaption><b>Fig. 19.</b> Release and seal margins (allowable / load): every item ≥ 1 with the M5-1 vent, bore entry and 0.4 mm gasket squeeze.</figcaption></figure><figure style="width:49%"><img src="../fig/vent.png"><figcaption><b>Fig. 20.</b> Drain time against vent area and vent opening pressure: ≥ 17 mm² opening at ≤ 50 Pa keeps the drain near 14 s.</figcaption></figure></div>
-<p><b>7.4 Leakage prevention.</b> Visible leakage before the commanded release scores zero, so every leak path has a
-closure and a test:</p>
-<table class="kv3"><thead><tr><th>Leak path</th><th>How it is closed</th><th>Check</th></tr></thead><tbody><tr><td>Outlet / door</td><td>door gasket at 0.4 mm squeeze, preload 5.2 N; holds 23 kPa; margin 2.7 at a 10 g belly landing (1.8 ultimate)</td><td>T1 tilt 90° × 4, T3 10 g drop</td></tr><tr><td>Flange through the bottle wall</td><td>moulded flange, outer gasket, clamp nut</td><td>T2 30 min static, dry tissue</td></tr><tr><td>Cap and vent</td><td>cap seal ring; umbrella flap shuts under inside pressure</td><td>T4 squeeze bottle 5 kPa</td></tr><tr><td>Door opening by mistake</td><td>latch pin + second safety pin with red flag (pulled only before the main-round launch)</td><td>pre-flight checklist</td></tr><tr><td>Sun soak (warm water expands)</td><td>fill late, keep shaded; thin PET wall flexes</td><td>T5 30 min in sun</td></tr></tbody></table>
-<h2 class="pb">8. Weight build-up and centre-of-gravity management</h2>
-<table class="mass"><thead><tr><th>Group</th><th>Mass (g)</th></tr></thead><tbody><tr><td>Electronics</td><td>247.1</td></tr><tr><td>Wing</td><td>186.9</td></tr><tr><td>Pod</td><td>139.8</td></tr><tr><td>Tail</td><td>75.7</td></tr><tr><td>Reservoir</td><td>43.0</td></tr><tr><td>Aileron-R</td><td>4.9</td></tr><tr><td>Aileron-L</td><td>4.9</td></tr><tr><td>Elevator</td><td>4.5</td></tr><tr><td>Rudder</td><td>1.2</td></tr><tr><td><b>Empty aircraft</b> (reservoir and release included)</td><td><b>708.0</b></td></tr><tr><td>Water (1000 mL)</td><td>996</td></tr><tr><td><b>Loaded</b></td><td><b>1704.0</b></td></tr></tbody></table>
-<p>Masses come from the CAD bodies at design densities plus catalogue electronics (all estimates until weighed).
-The water centroid is placed on the empty CG, so the CG is X 82.1 mm empty and X 80.9 mm loaded; during the drain it moves
-from 81.3 to at most 83.8 mm and back to 82.7 mm, inside the allowed band X 74.3–102.3 mm (static margin 15–5 %); the static
-margin never falls below 11.6 % (8.5 % allowing for slosh). Slosh modes (≈ 1.0 Hz half full) are separated from the short
-period, so no baffles are needed. The battery slides on its tray to trim: 10 mm of travel moves the empty CG 1.21 mm.
-Before every flight the aircraft is balanced on two fingertips at the marked CG points under the wing.</p>
-<div class="two"><figure style="width:49%"><img src="../fig/cgside.png"><figcaption><b>Fig. 21.</b> Side view with the main masses, empty / loaded / mid-drain CG and the allowed CG band.</figcaption></figure><figure style="width:49%"><img src="../fig/cgtime.png"><figcaption><b>Fig. 22.</b> CG and water centroid during the drain: the CG moves 2.5 mm at most.</figcaption></figure></div>
-<h2>9. Manufacturing</h2>
-<p>Every wooden part is its own flat CAD component, so the laser files come straight from the model: <b>226 parts on 45
-sheets</b> (112 m of cut, ≈ 3.5 h on a shop laser), names engraved on each part. Tabs and slots make every part self-locating;
-printed jigs on a pinned base hold the pod and wing parts square, so nothing is measured during the build. 86 printed
-pieces (1.28 kg PLA for jigs, 51 g PETG for flight parts, ≈ 47 h printing). The build takes ≈ 60 labour-hours —
-11 working days for a team of two. Estimated cost ₹49,850 including 15 % contingency (Robu.in placeholder prices).</p>
-<div class="two"><figure style="width:49%"><img src="../fig/flow.png"><figcaption><b>Fig. 23.</b> Build flow with the quality check that closes each stage.</figcaption></figure><figure style="width:49%"><img src="../fig/jig.png"><figcaption><b>Fig. 24.</b> Printed jigs on a pinned jig base: pod formers and sides drop onto pins (CAD).</figcaption></figure></div>
-<div class="two"><div class="photo">Construction photo 1 — laser-cut parts laid out, names engraved (to be inserted)</div><div class="photo">Construction photo 2 — pod sides laminated on the jig base (to be inserted)</div></div>
-<div class="two"><div class="photo">Construction photo 3 — bottle in its saddles with the release unit (to be inserted)</div><div class="photo">Construction photo 4 — wing ribs on the spar on the cradles (to be inserted)</div></div>
-<figure style="width:100%"><img src="../fig/gantt.png"><figcaption><b>Fig. 25.</b> Build schedule for teams of two and four (about 60 labour-hours).</figcaption></figure>
-<h2 class="pb">10. Safe operation, risks and tests</h2>
-<table class="kv3"><thead><tr><th>Pre-flight checklist (read aloud, one member)</th><th>Done</th></tr></thead><tbody><tr><td>Battery voltage ≥ 12.4 V; LiPo in a fire-safe bag until fitted; CG on the marks</td><td>☐</td></tr><tr><td>Range check (receiver mode, no mixes); failsafe test: switch the Tx off → motor stops, surfaces neutral</td><td>☐</td></tr><tr><td>All five servos move the right way; release servo latches; door closed; safety pin + red flag in</td><td>☐</td></tr><tr><td>Reservoir filled by the organisers, cap tight, exterior dry, judges' inspection of reservoir, mounting, release</td><td>☐</td></tr><tr><td>Wing bands (8 per side) and booms checked; prop and spinner tight; take-off zone clear</td><td>☐</td></tr><tr><td>Main round only: remove the safety pin, show it to the judge, then launch</td><td>☐</td></tr></tbody></table>
-<table class="kv3"><thead><tr><th>Risk</th><th>Effect</th><th>Mitigation</th></tr></thead><tbody><tr><td>Weak hand launch at 1.7 kg</td><td>stall, crash</td><td>throws ≥ 7.3 m/s practised with a 1.7 kg dummy; full throttle; launch into wind</td></tr><tr><td>Leak before release</td><td>zero score</td><td>gasket margin 2.7, safety pin, tests T1–T5</td></tr><tr><td>Release does not open</td><td>no main-round score</td><td>servo margin 3.4, pin travel margin 1.37, bench test 20 cycles</td></tr><tr><td>Signal loss</td><td>fly-away</td><td>failsafe throttle off; stay out of the organisers' area; safety pilot may take over</td></tr><tr><td>Hard landing</td><td>damage</td><td>FEA margins ≥ 1.1; laser kit and jigs for repairs; spares carried</td></tr></tbody></table>
-<p><b>Tests before the zonal:</b> throw test with a 1.7 kg dummy; static thrust with a fresh pack (T/W ≤ 1.5);
-leak tests T1–T5; 20-cycle release bench test with a full bottle (drain time and residual); CG check empty and
-loaded; first flights empty, then 500 mL, then 1 L.</p>
-<h2>11. Team expertise and experience</h2>
-<p>[Team members, roles (design, build, pilot, analysis), earlier RC aircraft built and flown, competitions entered — to be completed by the team.]</p>
-<h2>References</h2><ol class="refs"><li>Boeing / IITs / KIIT, <i>National Aeromodelling Competition 2026-27 — Zonal Round Problem Statement</i>.</li><li>M. Drela, H. Youngren, <i>AVL 3.52</i>, MIT, 2025; M. Drela, <i>XFOIL 6.99</i>, MIT.</li><li>C. A. Lyon, A. P. Broeren, P. Giguère, A. Gopalarathnam, M. S. Selig, <i>Summary of Low-Speed Airfoil Data</i>, vol. 3, SoarTech, 1998.</li><li>Forest Products Laboratory, <i>Wood Handbook</i>, FPL-GTR-190, USDA, 2010; <i>Handbook of Finnish Plywood</i>, 2002.</li><li>D. P. Raymer, <i>Aircraft Design: A Conceptual Approach</i>, 6th ed., AIAA, 2018; R. C. Nelson, <i>Flight Stability and Automatic Control</i>, 1998.</li><li>14 CFR Part 23, §§ 23.333, 23.341 (V-n and gust loads); MIL-F-8785C flying qualities.</li><li>UIUC Propeller Data Site, APC Thin Electric 10 × 5 and 9 × 6; DYS D2830 test sheet.</li><li>D. Legendre, “Fluid dynamics of airtanker firefighting,” <i>Annu. Rev. Fluid Mech.</i> 56, 2024; Air Tractor AT-802F FRDS brochure.</li><li>H. N. Abramson (ed.), <i>The Dynamic Behavior of Liquids in Moving Containers</i>, NASA SP-106, 1966.</li><li>Dassault Systèmes, <i>SOLIDWORKS Simulation and Flow Simulation 2026</i> technical reference.</li><li>Full analysis, data and scripts: https://jagathsrujan.github.io/nac26-waterdrop/analysis/</li></ol>
+<p>Table 8 lists the electronics. The parts are placeholders from Robu.in that we may still change; the masses are
+catalogue values. The radio is a FlySky FS-i6 with the FS-iA6B receiver, set so that on signal loss the motor stops
+and the control surfaces go to neutral.</p>
+<table class="kv3 keep"><caption><span class="lab">Table 8.</span> Electronics and propulsion parts (Robu.in placeholders, catalogue masses).</caption><thead><tr><th>Item</th><th>Selected part</th><th class="n">Mass (g)</th><th class="n">Price (₹)</th></tr></thead><tbody><tr><td>Motor</td><td>DYS D2830 1000 KV 2-4S Brushless Motor (Robu SKU R100696)</td><td class="n">52</td><td class="n">1379</td></tr><tr><td>Propeller</td><td>APC 9 × 6E type, plastic (decision M5-2)</td><td class="n">14 (est.)</td><td class="n">n/a</td></tr><tr><td>ESC</td><td>Hobbywing SKYWALKER-40A-V2 ESC Fixed Wing (Robu)</td><td class="n">36</td><td class="n">1829</td></tr><tr><td>Battery</td><td>Pro-Range 11.1V 1000mAh 30C 3S XT60 (Robu)</td><td class="n">85</td><td class="n">1049</td></tr><tr><td>Servos: 2 aileron, elevator, rudder, release</td><td>TowerPro MG90S Mini Digital Servo 180 deg - Normal Quality (Robu) × 5</td><td class="n">13.4 each</td><td class="n">126</td></tr><tr><td>Radio and receiver</td><td>FlySky FS-i6 2.4G 6CH with FS-iA6B (Robu)</td><td class="n">14.9 (Rx)</td><td class="n">5749</td></tr></tbody></table>
+<p>The rules limit the static thrust to 1.5 times the empty weight. We calibrated our motor and propeller model
+with the maker's static thrust tests (10 × 5: 953 g at 16.8 A; 9 × 6: 820 g at 13.7 A, both at about 11.7 V). We first planned
+a 10 × 5 propeller, but it gave T/W = 1.35 and ran the motor above its 210 W rating, so we changed to the 9 × 6. With a
+fresh pack in the venue air it gives 831 g of static thrust, and with our 708.0 g empty mass:</p>
+<div class="eq"><math displaystyle="true"><mrow><mfrac><mrow><mi>T</mi></mrow><mrow><mi>W</mi></mrow></mfrac><mo>=</mo><mfrac><mrow><msub><mi>T</mi><mi mathvariant="normal">0</mi></msub></mrow><mrow><mrow><msub><mi>m</mi><mi mathvariant="normal">e</mi></msub><mo>&#8290;</mo><mi>g</mi></mrow></mrow></mfrac><mo>=</mo><mfrac><mrow><mrow><mn>0.831</mn><mspace width="0.18em"/><mtext>kg</mtext><mo>×</mo><mn>9.81</mn><mspace width="0.18em"/><mtext>m/s²</mtext></mrow></mrow><mrow><mrow><mn>0.708</mn><mspace width="0.18em"/><mtext>kg</mtext><mo>×</mo><mn>9.81</mn><mspace width="0.18em"/><mtext>m/s²</mtext></mrow></mrow></mfrac><mo>=</mo><mfrac><mrow><mn>8.15</mn><mspace width="0.18em"/><mtext>N</mtext></mrow><mrow><mn>6.95</mn><mspace width="0.18em"/><mtext>N</mtext></mrow></mfrac><mo>=</mo><mn>1.17</mn><mo>≤</mo><mn>1.5</mn></mrow></math><span class="eqno">(13)</span></div>
+<p>The loaded aircraft still climbs at 2.02 m/s (Figure 13). We will measure the static thrust on a scale with a fresh
+pack before the event. No throttle limit or programming is used to meet the rule.</p>
+<figure class="" style="width:78%"><img src="../fig/prop.png"><figcaption><span class="lab">Figure 13.</span> Full-throttle (a) thrust and drag and (b) battery current against airspeed for the 10 × 5 and 9 × 6 propellers. The dots are the static thrust with a fresh pack; the dashed line is the T/W = 1.5 limit.</figcaption></figure>
+<h2>7. Dropping mechanism: reservoir, mounting, release and leakage prevention</h2>
+<h3>7.1 Reservoir</h3>
+<p>The reservoir is a standard 1 L PET water bottle (inner volume 1014 mL, so 14 mL of air above 1 L). It lies
+along the pod with the neck aft and its water centre at X = 80 mm, which is the CG of the empty aircraft. A moulded
+oval flange through the bottle wall holds a Ø14 mm outlet with a rounded entry and an outer gasket. The cap carries
+the fill port and a one-way vent. The reservoir and release parts weigh 43.0 g and are counted in the empty mass. The
+bottle is filled in place through the magnetic nose hatch (Figure 14).</p>
+<div class="two"><figure class="" style="width:49%"><img src="../fig/podopen.png"><figcaption><span class="lab">Figure 14.</span> Pod with the wing removed (CAD): bottle saddles, straps, birch front stop and the release unit in the belly.</figcaption></figure><figure class="" style="width:49%"><img src="../fig/unit.png"><figcaption><span class="lab">Figure 15.</span> Release unit, exploded: flange, gaskets, rear-hinged door, latch pin, servo, safety pin and vented cap. Parts that stay in the pod are marked.</figcaption></figure></div>
+<h3>7.2 Mounting</h3>
+<p>Two laser-cut saddles and two straps hold the bottle. A crossed birch-ply front stop takes the 10 g nose-in
+load (FEA margin 1.13, Section 5), so no load passes through the outlet, which sits 3.5 mm inside the belly. With the wing
+off, the straps open and the bottle lifts straight up for weighing before and after the flight.</p>
+<h3>7.3 Release mechanism</h3>
+<figure class="right" style="width:47%"><img src="../fig/states.png"><figcaption><span class="lab">Figure 16.</span> How the release works: (1) on the ground the safety pin with its red flag is in; (2) armed in flight, the latch pin holds the door; (3) the pilot flips the switch, the servo pulls the pin, the door swings to its 157° stop and the vent lets air in; (4) empty.</figcaption></figure>
+<p>We kept the release as simple as we could. One switch on the transmitter drives one receiver channel and one
+servo, with no timer, mixer or program in between (Figure 17). The servo arm (9 mm) pulls a straight latch pin 12.7 mm; the
+pin needs 9.3 mm to clear the door tab. The servo can pull 13.0 times the force the pin needs, and still 3.4 times with
+its torque halved and the worst friction we expect. From the switch to a fully open door takes 0.21 s, which is 3.0 m of
+flight at 14 m/s, so the water starts to fall over the zone. Figure 16 shows the four states of the mechanism.</p>
+<p>Air has to enter the bottle as fast as water leaves it, otherwise the flow glugs and takes 38.5 s. The vent is
+6 holes of Ø2 mm under a low-pressure umbrella flap (18.8 mm² open). Even with this vent, a sharp-edged outlet bore
+gave 17.1 s in our drain model, above the 15 s we had set ourselves. Rounding the bore entry raises the discharge
+coefficient from about 0.6 to 0.8, and the model now gives 14.3 s at 1 g (Figure 18). If the aircraft is at 0.8 g during the drop
+it takes 16.2 s, so the pilot should hold level flight. The bottle then holds 2.8 g at 0° pitch and 5.4 g at 3°, under our
+10 g limit. As a hand check we treat the bottle as a straight-sided tank with the same volume and starting head
+(<i>h</i><sub>0</sub> = 86.7 mm, outflow speed √(2gh<sub>0</sub>) = 1.30 m/s at the start):</p>
+<div class="eq"><math displaystyle="true"><mrow><mi>t</mi><mo>≈</mo><mfrac><mrow><mrow><mn>2</mn><mo>&#8290;</mo><msub><mi>V</mi><mi mathvariant="normal">w</mi></msub></mrow></mrow><mrow><mrow><msub><mi>C</mi><mi mathvariant="normal">d</mi></msub><mo>&#8290;</mo><msub><mi>A</mi><mi mathvariant="normal">o</mi></msub><mo>&#8290;</mo><msqrt><mn>2</mn><mi>g</mi><msub><mi>h</mi><mi mathvariant="normal">0</mi></msub></msqrt></mrow></mrow></mfrac><mo>=</mo><mfrac><mrow><mrow><mn>2</mn><mo>×</mo><mrow><mn>1.00</mn><mo>×</mo><msup><mrow><mn>10</mn></mrow><mn>−3</mn></msup></mrow><mspace width="0.18em"/><mtext>m³</mtext></mrow></mrow><mrow><mrow><mn>0.8</mn><mo>×</mo><mrow><mn>1.54</mn><mo>×</mo><msup><mrow><mn>10</mn></mrow><mn>−4</mn></msup></mrow><mspace width="0.18em"/><mtext>m²</mtext><mo>×</mo><mn>1.30</mn><mspace width="0.18em"/><mtext>m/s</mtext></mrow></mrow></mfrac><mo>=</mo><mn>12.5</mn><mspace width="0.18em"/><mtext>s</mtext></mrow></math><span class="eqno">(14)</span></div>
+<p>The hand value is shorter than the model because it leaves out the pressure drop across the vent and the
+slow trickle of the last few grams. We design with the model value and will time the real drain on the bench.</p>
+<div class="two"><figure class="" style="width:49%"><img src="../fig/chain.png"><figcaption><span class="lab">Figure 17.</span> Command chain from the pilot's switch to the water, with the timing of each step and the safety-pin lock.</figcaption></figure><figure class="" style="width:49%"><img src="../fig/drain.png"><figcaption><span class="lab">Figure 18.</span> Water left in the bottle against time for the drain cases (rounded entry, M5-1 vent), with the 15 s and 10 g limits.</figcaption></figure></div>
+<div class="two"><figure class="" style="width:49%"><img src="../fig/margins.png"><figcaption><span class="lab">Figure 19.</span> Release and seal margins (capability divided by demand). Every item is at least 1 with the M5-1 vent, the rounded bore and 0.4 mm gasket squeeze; the red bars are the options we dropped.</figcaption></figure><figure class="" style="width:49%"><img src="../fig/vent.png"><figcaption><span class="lab">Figure 20.</span> Drain time against vent area for four opening pressures of the vent flap. Above about 16.5 mm² of open area the vent no longer slows the drain.</figcaption></figure></div>
+<h3>7.4 Leakage prevention</h3>
+<p>Any visible leak before the commanded release scores zero, so we gave every leak path a closure and a test
+(Table 9). The worst load on the door seal is a 10 g belly landing with a full bottle. The water pressure at the outlet
+is then given by Eq. (15). The gasket at 0.4 mm squeeze holds 23 kPa, which gives the margin in Eq. (16).</p>
+<div class="eq"><math displaystyle="true"><mrow><mi>p</mi><mo>=</mo><mi>n</mi><mo>&#8290;</mo><msub><mi>ρ</mi><mi mathvariant="normal">w</mi></msub><mo>&#8290;</mo><mi>g</mi><mo>&#8290;</mo><msub><mi>h</mi><mi mathvariant="normal">0</mi></msub><mo>=</mo><mn>10</mn><mo>×</mo><mn>996</mn><mspace width="0.18em"/><mtext>kg/m³</mtext><mo>×</mo><mn>9.81</mn><mspace width="0.18em"/><mtext>m/s²</mtext><mo>×</mo><mn>0.0867</mn><mspace width="0.18em"/><mtext>m</mtext><mo>=</mo><mn>8.47</mn><mspace width="0.18em"/><mtext>kPa</mtext></mrow></math><span class="eqno">(15)</span></div>
+<div class="eq"><math displaystyle="true"><mrow><mtext>seal margin</mtext><mo>=</mo><mfrac><mrow><msub><mi>p</mi><mi mathvariant="normal">seal</mi></msub></mrow><mrow><mi>p</mi></mrow></mfrac><mo>=</mo><mfrac><mrow><mn>23</mn><mspace width="0.18em"/><mtext>kPa</mtext></mrow><mrow><mn>8.47</mn><mspace width="0.18em"/><mtext>kPa</mtext></mrow></mfrac><mo>=</mo><mn>2.7</mn></mrow></math><span class="eqno">(16)</span></div>
+<table class="kv3 keep"><caption><span class="lab">Table 9.</span> Leak paths, how each is closed, and the test.</caption><thead><tr><th>Leak path</th><th>How it is closed</th><th>Test</th></tr></thead><tbody><tr><td>Outlet and door</td><td>door gasket at 0.4 mm squeeze, preload 5.2 N, holds 23 kPa; margin 2.7 at a 10 g belly landing (1.8 at ultimate load)</td><td>T1: tilt 90° four ways; T3: 10 g drop</td></tr><tr><td>Flange through the bottle wall</td><td>moulded flange, outer gasket, clamp nut</td><td>T2: 30 min standing, dry tissue</td></tr><tr><td>Cap and vent</td><td>seal ring in the cap; the umbrella flap closes under inside pressure</td><td>T4: squeeze bottle to 5 kPa</td></tr><tr><td>Door opened by mistake</td><td>latch pin plus a second safety pin with a red flag, pulled only just before the main-round launch</td><td>pre-flight checklist</td></tr><tr><td>Sun soak (warm water expands)</td><td>fill late and keep in the shade; the thin PET wall flexes</td><td>T5: 30 min in the sun</td></tr></tbody></table>
+<h2>8. Weight build-up and centre-of-gravity management</h2>
+<table class="mass"><caption><span class="lab">Table 10.</span> Mass build-up (estimate, nothing weighed yet).</caption><thead><tr><th>Group</th><th class="n">Mass (g)</th></tr></thead><tbody><tr><td>Electronics</td><td class="n">247.1</td></tr><tr><td>Wing</td><td class="n">186.9</td></tr><tr><td>Pod</td><td class="n">139.8</td></tr><tr><td>Tail</td><td class="n">75.7</td></tr><tr><td>Reservoir</td><td class="n">43.0</td></tr><tr><td>Aileron-R</td><td class="n">4.9</td></tr><tr><td>Aileron-L</td><td class="n">4.9</td></tr><tr><td>Elevator</td><td class="n">4.5</td></tr><tr><td>Rudder</td><td class="n">1.2</td></tr><tr class="total"><td>Empty aircraft, reservoir and release included</td><td class="n">708.0</td></tr><tr><td>Water, 1000 mL</td><td class="n">996.0</td></tr><tr class="total"><td>Loaded aircraft</td><td class="n">1704.0</td></tr></tbody></table>
+<p>The masses in Table 10 come from the CAD bodies at our design densities plus catalogue masses for the
+electronics. Since the water is about 58 % of the loaded mass, we placed its centre on the empty CG. The loaded CG
+then follows from the moment sum in Eq. (17).</p>
+<div class="eq"><math displaystyle="true"><mrow><msub><mi>x</mi><mi mathvariant="normal">cg,loaded</mi></msub><mo>=</mo><mfrac><mrow><mrow><msub><mi>m</mi><mi mathvariant="normal">e</mi></msub><mo>&#8290;</mo><msub><mi>x</mi><mi mathvariant="normal">e</mi></msub><mo>+</mo><msub><mi>m</mi><mi mathvariant="normal">w</mi></msub><mo>&#8290;</mo><msub><mi>x</mi><mi mathvariant="normal">w</mi></msub></mrow></mrow><mrow><mrow><msub><mi>m</mi><mi mathvariant="normal">e</mi></msub><mo>+</mo><msub><mi>m</mi><mi mathvariant="normal">w</mi></msub></mrow></mrow></mfrac><mo>=</mo><mfrac><mrow><mrow><mn>708.0</mn><mspace width="0.18em"/><mtext>g</mtext><mo>×</mo><mn>82.1</mn><mspace width="0.18em"/><mtext>mm</mtext><mo>+</mo><mn>996.0</mn><mspace width="0.18em"/><mtext>g</mtext><mo>×</mo><mn>80.0</mn><mspace width="0.18em"/><mtext>mm</mtext></mrow></mrow><mrow><mn>1704.0</mn><mspace width="0.18em"/><mtext>g</mtext></mrow></mfrac><mo>=</mo><mn>80.9</mn><mspace width="0.18em"/><mtext>mm</mtext></mrow></math><span class="eqno">(17)</span></div>
+<p>The CG is at X = 82.1 mm empty and 80.9 mm loaded. During the drain it moves from 81.3 mm to at most 83.8 mm and ends
+at 82.7 mm (Figure 22). All of these lie inside the band we allow, X = 74.3 to 102.3 mm, which corresponds to a static margin of 15
+to 5 %. The lowest static margin during the drain is 11.6 %, or 8.5 % if we allow for the free surface of the moving
+water. The first slosh mode (about 1.0 Hz when half full) is well away from the short-period frequency, so we do not
+need baffles. For trimming, the battery slides on its tray: 10 mm of travel moves the empty CG by 1.21 mm. Before
+every flight we balance the aircraft on two fingertips at the CG marks under the wing (Figure 21).</p>
+<div class="two"><figure class="" style="width:49%"><img src="../fig/cgside.png"><figcaption><span class="lab">Figure 21.</span> Side view with the main masses (circle area proportional to mass), the empty, loaded and mid-drain CG and the allowed CG band; X is measured aft of the wing leading edge.</figcaption></figure><figure class="" style="width:49%"><img src="../fig/cgtime.png"><figcaption><span class="lab">Figure 22.</span> Aircraft CG and water centre during the drain. The CG moves 2.5 mm at most.</figcaption></figure></div>
+<h2>9. Manufacturing and photographs of the model</h2>
+<p>Every wooden part is its own flat component in the CAD model, so the laser files come straight from it: 226
+parts on 45 sheets, 112 m of cutting, about 3.5 h on a workshop laser. Each part has its name engraved on it. Tabs and
+slots make the parts self-locating, and printed jigs on a pinned base hold the pod and wing parts square, so nothing
+has to be measured during the build (Figure 23). We print 86 pieces: 1.28 kg of PLA for jigs and 51 g of PETG for flight parts,
+about 47 h of printing. We estimate about 60 hours of work, or 11 working days for a team of two (Figure 25). The estimated
+cost is ₹49,850 including 15 % contingency, with Robu.in placeholder prices.</p>
+<div class="two"><figure class="" style="width:49%"><img src="../fig/flow.png"><figcaption><span class="lab">Figure 23.</span> Build process for the laser-cut balsa kit on printed jigs (stages 1 to 9), with the quality check that closes each stage.</figcaption></figure><figure class="" style="width:49%"><img src="../fig/jig.png"><figcaption><span class="lab">Figure 24.</span> Printed jigs on the pinned jig base (CAD): pod formers and sides drop onto the pins.</figcaption></figure></div>
+<p>The photographs below will show the real aircraft being built; the renders above are from CAD.</p>
+<div class="two"><div class="photo">Construction photo 1: laser-cut parts laid out, names engraved (to be inserted)</div><div class="photo">Construction photo 2: pod sides laminated on the jig base (to be inserted)</div></div>
+<div class="two"><div class="photo">Construction photo 3: bottle in its saddles with the release unit (to be inserted)</div><div class="photo">Construction photo 4: wing ribs on the spar in the cradles (to be inserted)</div></div>
+<figure class="" style="width:62%"><img src="../fig/gantt.png"><figcaption><span class="lab">Figure 25.</span> Build schedule for (a) a team of two and (b) a team of four, about 60 hours of work in total.</figcaption></figure>
+<h2>10. Safe operation, risks and tests</h2>
+<p>One team member reads the checklist in Table 11 aloud before every flight, and another does each step. Table 12 lists
+the risks we see and what we do about them.</p>
+<table class="check keep"><caption><span class="lab">Table 11.</span> Pre-flight checklist.</caption><thead><tr><th>Step</th><th>Done</th></tr></thead><tbody><tr><td>Battery at 12.4 V or more; LiPo kept in a fire-safe bag until fitted; CG on the marks</td><td>☐</td></tr><tr><td>Range check (receiver mode, no mixes); failsafe test: switch the transmitter off, the motor stops and the surfaces go to neutral</td><td>☐</td></tr><tr><td>All five servos move the right way; release servo latches; door closed; safety pin with red flag in</td><td>☐</td></tr><tr><td>Reservoir filled by the organisers, cap tight, outside dry; judges inspect the reservoir, mounting and release</td><td>☐</td></tr><tr><td>Wing bands (8 per side) and booms checked; propeller and spinner tight; take-off zone clear</td><td>☐</td></tr><tr><td>Main round only: remove the safety pin, show it to the judge, then launch</td><td>☐</td></tr></tbody></table>
+<table class="kv3 keep"><caption><span class="lab">Table 12.</span> Risks and how we reduce them.</caption><thead><tr><th>Risk</th><th>Effect</th><th>What we do</th></tr></thead><tbody><tr><td>Weak hand launch at 1.7 kg</td><td>stall, crash</td><td>practise throws of 7.3 m/s or more with a dummy of the same mass; full throttle; launch into the wind</td></tr><tr><td>Leak before the release</td><td>zero score</td><td>gasket margin 2.7, safety pin, tests T1 to T5</td></tr><tr><td>Release does not open</td><td>no main-round score</td><td>servo margin 3.4, pin travel margin 1.37, 20-cycle bench test</td></tr><tr><td>Signal loss</td><td>fly-away</td><td>failsafe cuts the throttle; we stay clear of the organisers' area; the safety pilot may take over</td></tr><tr><td>Hard landing</td><td>damage</td><td>FEA margins of at least 1.1; laser kit and jigs for repairs; spare parts carried</td></tr></tbody></table>
+<p>Before the zonal round we will do a throw test with a 1.7 kg dummy, measure the static thrust with a fresh
+pack (T/W ≤ 1.5), run the leak tests T1 to T5, run the release 20 times on the bench with a full bottle (drain time
+and water left), and check the CG empty and loaded. The first flights will be empty, then with 500 mL, then with the
+full 1 L.</p>
+<h2>11. Level of team expertise</h2>
+<p>[Team members and their roles (design, build, pilot, analysis); RC aircraft built and flown before; competitions entered. To be completed by the team.]</p>
+<h2 class="refs">References</h2><ol class="refs"><li>Boeing, IITs and KIIT, <i>National Aeromodelling Competition 2026-27, Zonal Round Problem Statement</i>.</li><li>M. Drela, H. Youngren, <i>AVL 3.52</i>, MIT, 2025; M. Drela, <i>XFOIL 6.99</i>, MIT.</li><li>C. A. Lyon, A. P. Broeren, P. Giguère, A. Gopalarathnam, M. S. Selig, <i>Summary of Low-Speed Airfoil Data</i>, vol. 3, SoarTech, 1998.</li><li>Forest Products Laboratory, <i>Wood Handbook</i>, FPL-GTR-190, USDA, 2010; <i>Handbook of Finnish Plywood</i>, 2002.</li><li>D. P. Raymer, <i>Aircraft Design: A Conceptual Approach</i>, 6th ed., AIAA, 2018; R. C. Nelson, <i>Flight Stability and Automatic Control</i>, 1998.</li><li>14 CFR Part 23, §§ 23.333, 23.341 (V-n and gust loads); MIL-F-8785C flying qualities.</li><li>UIUC Propeller Data Site, APC Thin Electric 10 × 5 and 9 × 6; DYS D2830 test sheet.</li><li>D. Legendre, “Fluid dynamics of airtanker firefighting,” <i>Annu. Rev. Fluid Mech.</i> 56, 2024; Air Tractor AT-802F FRDS brochure.</li><li>H. N. Abramson (ed.), <i>The Dynamic Behavior of Liquids in Moving Containers</i>, NASA SP-106, 1966.</li><li>Dassault Systèmes, <i>SOLIDWORKS Simulation and Flow Simulation 2026</i> technical reference.</li><li>Our analysis page with all data and scripts: https://jagathsrujan.github.io/nac26-waterdrop/analysis/</li></ol>
 </body></html>

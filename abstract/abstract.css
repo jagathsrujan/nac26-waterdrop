@@ -1,50 +1,114 @@
-/* NAC 2026-27 abstract: A4, 1.5 line spacing (body text), Calibri 11 pt, numbered figures with action captions. */
+/* NAC 2026-27 design abstract, UVCE. A4, 1.5 line spacing, Calibri 11 pt (organisers' template font).
+   Palette from the UVCE emblem, the same as the figures (style/figstyle.py): dark gold headings, gold rules, slate,
+   greys. Tables: rules only (top, below the head, bottom), no shading, numbers right-aligned. */
+:root {
+  --head: #5e3c00;    /* emblem dark gold, deepened for text: headings, table rules */
+  --gold: #b78414;    /* emblem gold: heading rules, key-data frame */
+  --tint: #faf5e8;    /* pale gold: key-data box */
+  --slate: #2f4a66;
+  --ink: #1a1a1a;
+  --ink2: #555555;
+  --line: #d9d9d9;
+}
 @page {
   size: A4;
   margin: 17mm 16mm 15mm 16mm;
-  @top-left { content: "NAC 2026-27 · Zonal round, IIT Madras · Design abstract"; font: 8pt Calibri, Arial, sans-serif; color: #52514e; }
-  @top-right { content: "[Team name]"; font: 8pt Calibri, Arial, sans-serif; color: #52514e; }
-  @bottom-center { content: "Page " counter(page) " of " counter(pages); font: 8pt Calibri, Arial, sans-serif; color: #52514e; }
+  @top-left { content: "Boeing National Aeromodelling Competition 2026-27  |  Zonal Round, IIT Madras";
+    font: 8pt Calibri, Carlito, Arial, sans-serif; color: #555555; vertical-align: bottom; padding-bottom: 2.5mm;
+    border-bottom: 0.6pt solid #b78414; }
+  @top-right { content: "Design Abstract  |  [Team name], UVCE Bengaluru";
+    font: 8pt Calibri, Carlito, Arial, sans-serif; color: #555555; vertical-align: bottom; padding-bottom: 2.5mm;
+    border-bottom: 0.6pt solid #b78414; }
+  @bottom-center { content: "Page " counter(page) " of " counter(pages); font: 8pt Calibri, Carlito, Arial, sans-serif;
+    color: #555555; }
 }
-@page :first { @top-left { content: none; } @top-right { content: none; } }
+@page :first { @top-left { content: none; border: none; } @top-right { content: none; border: none; } }
 html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
-body { font-family: Calibri, Carlito, Arial, sans-serif; font-size: 11pt; line-height: 1.5; color: #0b0b0b; margin: 0; }
-p { margin: 0 0 5pt 0; text-align: justify; hyphens: auto; }
-h1, h2, h3 { font-weight: 700; line-height: 1.2; color: #0b0b0b; }
-h2 { font-size: 13pt; margin: 9pt 0 4pt 0; padding-bottom: 2pt; border-bottom: 1.2pt solid #2a78d6; break-after: avoid; }
-h3 { font-size: 11pt; margin: 4pt 0 2pt 0; }
-h2.pb { break-before: page; margin-top: 0; }
-ul.tight { margin: 0 0 5pt 0; padding-left: 14pt; }
-ul.tight li { margin: 0; }
-a { color: #1d5fae; text-decoration: none; }
-figure { margin: 4pt auto 6pt auto; break-inside: avoid; text-align: center; }
+body { font-family: Calibri, Carlito, Arial, sans-serif; font-size: 11pt; line-height: 1.5; color: var(--ink); margin: 0; }
+p { margin: 0 0 6pt 0; text-align: justify; hyphens: auto; orphans: 2; widows: 2; }
+h1, h2, h3 { line-height: 1.2; color: var(--head); }
+h2 { font-size: 13pt; font-weight: 700; margin: 10pt 0 4pt 0; padding-bottom: 2pt; border-bottom: 1pt solid var(--gold);
+  break-after: avoid; }
+h3 { font-size: 11pt; font-weight: 700; margin: 7pt 0 2pt 0; break-after: avoid; }
+a { color: var(--slate); text-decoration: none; }
+sub, sup { line-height: 0; }
+
+/* figures */
+figure { margin: 4pt auto 7pt auto; break-inside: avoid; }
 figure img { width: 100%; height: auto; display: block; }
-figcaption { font-size: 8.5pt; line-height: 1.25; text-align: left; color: #2b2a28; margin-top: 2pt; }
+figcaption { font-size: 9pt; line-height: 1.3; text-align: left; color: var(--ink); margin-top: 3pt; }
+.lab { font-weight: 700; color: var(--head); }
 .two { display: flex; justify-content: space-between; align-items: flex-start; gap: 2%; break-inside: avoid; }
-.two figure { margin: 3pt 0 5pt 0; }
-table { border-collapse: collapse; width: 100%; font-size: 8.6pt; line-height: 1.25; margin: 3pt 0 7pt 0; break-inside: avoid; }
-th { background: #eef3fb; text-align: left; font-weight: 700; }
-th, td { border: 0.5pt solid #b9c4d4; padding: 1.6pt 4pt; vertical-align: top; }
+.two figure { margin: 4pt 0 8pt 0; }
+figure.right { float: right; margin: 2pt 0 6pt 5mm; }
+.eq, h2, h3.clear { clear: both; }
+
+/* tables: engineering-report style, three rules, no shading */
+table { border-collapse: collapse; width: 100%; font-size: 9pt; line-height: 1.3; margin: 3pt 0 9pt 0;
+  break-inside: auto; border-top: 1.1pt solid var(--head); border-bottom: 1.1pt solid var(--head); }
+caption { caption-side: top; text-align: left; font-size: 9pt; line-height: 1.3; padding: 0 0 3pt 0; color: var(--ink); }
+th { text-align: left; font-weight: 700; vertical-align: bottom; padding: 2.2pt 5pt; border-bottom: 0.6pt solid var(--head); }
+td { padding: 1.8pt 5pt; vertical-align: top; border-bottom: 0.3pt solid var(--line); }
+tbody tr:last-child td { border-bottom: none; }
+tr { break-inside: avoid; }
+thead { display: table-header-group; }
+table.keep, table.nom, table.mass, table.team, table.members, .keybox table { break-inside: avoid; }
+th.n, td.n { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+tr.total td { border-top: 0.6pt solid var(--head); font-weight: 700; }
 table.comp td:nth-child(2), table.comp td:nth-child(3) { white-space: nowrap; }
-table.comp td:last-child { text-align: center; }
-table.mass { width: 55%; float: right; margin-left: 10pt; }
-table.mass td:last-child { text-align: right; }
-table.kv3 td:first-child { width: 34%; }
-.missing { color: #c62828; font-size: 9pt; }
-.photo { width: 49%; height: 52mm; border: 1pt dashed #52514e; display: flex; align-items: center; justify-content: center;
-  text-align: center; font-size: 9pt; color: #52514e; background: #f6f5f2; }
-ol.refs { font-size: 8.6pt; line-height: 1.3; padding-left: 16pt; margin: 0; }
+table.comp td:last-child, table.comp th:last-child { text-align: center; }
+table.kv3 td:first-child { width: 30%; }
+table.check td:last-child, table.check th:last-child { width: 8%; text-align: center; }
+table.speeds td:nth-child(2), table.speeds th:nth-child(2) { text-align: center; }
+table.mass { width: 56%; margin-left: auto; margin-right: auto; }
+table.nom { font-size: 8.5pt; }
+table.nom td { border-bottom: none; padding: 1pt 4pt; }
+table.nom td:nth-child(1), table.nom td:nth-child(4) { white-space: nowrap; width: 11%; }
+table.nom td:nth-child(3), table.nom td:nth-child(6) { white-space: nowrap; color: var(--ink2); }
+table.nom td:nth-child(4), table.nom th:nth-child(4) { border-left: 0.3pt solid var(--line); padding-left: 8pt; }
+
+/* worked equations */
+.eq { display: flex; align-items: center; justify-content: space-between; margin: 1pt 0 5pt 7mm; line-height: 1.15;
+  break-inside: avoid; }
+.eq math { font-family: "Cambria Math", "STIX Two Math", math; font-size: 10.5pt; }
+.eqno { font-size: 10pt; padding-left: 10pt; color: var(--ink); }
+
+.missing { color: #b0302a; font-size: 9pt; }
+.photo { width: 49%; height: 36mm; border: 0.8pt dashed var(--ink2); display: flex; align-items: center;
+  justify-content: center; text-align: center; font-size: 9pt; color: var(--ink2); background: #fafafa; padding: 0 4mm;
+  box-sizing: border-box; margin-bottom: 3mm; }
+h2.refs { break-before: auto; }
+ol.refs { font-size: 9pt; line-height: 1.35; padding-left: 16pt; margin: 0; }
+
 /* cover */
-.cover .kicker { font-size: 9pt; color: #52514e; letter-spacing: 0.3pt; margin-top: 2mm; }
-.cover h1.title { font-size: 20pt; margin: 3pt 0 8pt 0; }
-.cover h1.title span { font-size: 13pt; font-weight: 400; color: #2a78d6; }
-table.team th { width: 18%; }
+.cover { break-after: page; }
+.masthead { display: flex; align-items: center; gap: 6mm; padding-bottom: 3mm; border-bottom: 1.6pt solid var(--gold); }
+.masthead .emblem { width: 22mm; height: auto; }
+.inst { font-size: 15pt; font-weight: 700; color: var(--head); line-height: 1.2; }
+.inst2 { font-size: 11pt; color: var(--ink2); line-height: 1.3; }
+.cover .kicker { font-size: 9.5pt; color: var(--ink2); letter-spacing: 0.4pt; text-transform: uppercase; margin-top: 5mm; }
+.cover h1.title { font-size: 22pt; font-weight: 700; margin: 3pt 0 3pt 0; }
+.cover .subtitle { font-size: 12.5pt; color: var(--slate); margin-bottom: 4mm; }
+.cover h2.plain { font-size: 11.5pt; border-bottom: none; margin: 0 0 3pt 0; text-transform: uppercase; letter-spacing: 0.4pt; }
+table.team th { width: 17%; border-bottom: 0.3pt solid var(--line); vertical-align: top; }
+table.team td { width: 33%; }
 table.members td, table.members th { font-size: 8.6pt; }
-.cover-grid { display: flex; gap: 3%; align-items: flex-start; }
-.cover-grid > div:first-child { width: 60%; }
-.keybox { width: 37%; border: 1pt solid #2a78d6; padding: 4pt 6pt; border-radius: 3pt; }
-.keybox h3 { margin: 0 0 3pt 0; color: #2a78d6; }
-.keybox table { font-size: 8.4pt; }
+.cover-grid { display: flex; gap: 4%; align-items: flex-start; margin-top: 2mm; }
+.cover-grid > div:first-child { width: 58%; }
+.keybox { width: 38%; border: 0.8pt solid var(--gold); background: var(--tint); padding: 5pt 7pt; }
+.keybox h3 { margin: 0 0 3pt 0; text-transform: uppercase; letter-spacing: 0.4pt; font-size: 10pt; }
+.keybox table { font-size: 8.6pt; border-top: none; border-bottom: none; margin: 0; }
 .keybox table thead { display: none; }
-.keybox .link { font-size: 8pt; line-height: 1.25; margin-top: 4pt; text-align: left; word-break: break-all; }
-img.qr { width: 26mm; display: block; margin: 3pt auto 0 auto; }
+.keybox td { border-bottom: 0.3pt solid #e6dcc0; padding: 1.6pt 2pt; }
+.keybox td:first-child { color: var(--ink2); }
+.keybox .link { font-size: 8pt; line-height: 1.3; margin: 5pt 0 0 0; text-align: left; word-break: break-all; }
+img.qr { width: 19mm; display: block; margin: 0; flex: none; }
+.qrrow { display: flex; align-items: center; gap: 3mm; margin-top: 4pt; }
+.qrrow .link { margin: 0; flex: 1; }
+table.team tr:last-child th { border-bottom: none; }
+.cover h2.plain + ul.toc { margin-top: 0; }
+ul.toc { columns: 2; column-gap: 8mm; list-style: none; margin: 0; padding: 0; font-size: 9pt; line-height: 1.3; }
+ul.toc li { display: flex; align-items: baseline; break-inside: avoid; }
+ul.toc .dots { flex: 1; border-bottom: 0.6pt dotted #999999; margin: 0 3pt; }
+ul.toc .pg { min-width: 12pt; text-align: right; }
+.cover h2.plain:last-of-type { margin-top: 4mm; }
