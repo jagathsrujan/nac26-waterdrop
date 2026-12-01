@@ -17,7 +17,7 @@ come from [`../KEY_NUMBERS.md`](../KEY_NUMBERS.md), and its evidence is not mark
 | A5 | Leakage prevention | 10 Leakage | D-042, D-043, D-050, D-051 | design ready; leak / drop / tilt tests open |
 | A6 | Centre-of-gravity management | 11 CG | `KEY_NUMBERS.md` (CG empty / loaded, 1.4 mm shift), D-037, battery trim | ready |
 | A7 | Safe operation | 14 Safe operation | D-044 / D-058 safety pin, D-054 launch grip, rules checklist `RULES.md` | open: pre-flight checklist and failsafe to write |
-| — | Rule compliance (span, prop, T/W, electric, no gyro, 2.4 GHz) | 3 Compliance | `RULES.md` | open: T/W ≤ 1.5 not shown |
+| — | Rule compliance (span, prop, T/W, electric, no gyro, 2.4 GHz) | 1 Summary and compliance | `RULES.md`, `analysis/performance/` | ready: T/W 1.18 with the 9 × 6 |
 | — | Mass and predicted score | 12 Mass budget | `KEY_NUMBERS.md` | ready (estimates; weighed values better) |
 | — | Structure | 7 Structure | `analysis/structure/margins.md`, case plots | ready: every built part ≥ 1.0 (M4) |
 | — | Submission ≥ 20 days before the zonal, by e-mail | — | — | open: zonal date |

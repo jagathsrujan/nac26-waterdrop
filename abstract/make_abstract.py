@@ -307,7 +307,6 @@ A(F2(("podopen", "aircraft/model/img/pod_open_iso.png", "Pod with the wing off: 
 A('''<p><b>7.2 Mounting.</b> Two laser-cut saddles and two straps hold the bottle; a crossed birch-ply front stop takes the
 10 g nose-in load (152 N ultimate, FEA margin ≥ 1.1) so no load goes through the outlet, which sits recessed %s mm
 inside the belly. With the wing off, the straps open and the bottle lifts straight up for the before/after weighing.</p>''' % "3.5")
-A(F("states", "analysis/release/fig/release_states.png", width="72%", cap="Working of the release: (1) on the ground, safety pin with red flag in; (2) armed in flight, latch pin holds the door; (3) pilot flips the switch, the servo pulls the pin, the door swings to its 157° stop and the vent admits air; (4) empty."))
 A('''<p><b>7.3 Release mechanism.</b> One transmitter switch → one receiver channel → one servo; nothing is timed or
 programmed. The servo arm (%s mm) pulls a straight latch pin %s mm (needed %s mm); the pull force margin is %s
 nominal and %s with the servo torque halved and worst friction. From the switch to a fully open door takes %s s
@@ -317,8 +316,11 @@ nominal and %s with the servo torque halved and worst friction. From the switch 
     f0(sv["arm_mm"]), f1(sv["travel_avail_mm"]), f1(sv["travel_need_mm"]), f1(sv["margin_start_nom"]), f1(sv["margin_derated50_worst"]),
     f2(door["command_to_open_s"]), f1(door["distance_at_14ms_m"]), f1(dr["vent_area_mm2"]), f1(dr["nominal_t_s"]), f1(dr["worst_t_s"]),
     f1(RL["residual"]["at"]["p0"]), f1(RL["residual"]["at"]["p3"])))
+A(F("states", "analysis/release/fig/release_states.png", width="72%", cap="Working of the release: (1) on the ground, safety pin with red flag in; (2) armed in flight, latch pin holds the door; (3) pilot flips the switch, the servo pulls the pin, the door swings to its 157° stop and the vent admits air; (4) empty."))
 A(F2(("chain", "analysis/release/fig/release_command_chain.png", "Command chain from the pilot's switch to the water, with timing and the safety-pin lock."),
      ("drain", "analysis/release/fig/release_drain_mass_time.png", "Water left against time for the drain cases (rounded entry, vent per M5-1), with the 15 s and 10 g targets.")))
+A(F2(("margins", "analysis/release/fig/release_margins.png", "Release and seal margins (allowable / load): every item ≥ 1 with the M5-1 vent, bore entry and 0.4 mm gasket squeeze."),
+     ("vent", "analysis/release/fig/release_vent_check.png", "Drain time against vent area and vent opening pressure: ≥ 17 mm² opening at ≤ 50 Pa keeps the drain near 14 s.")))
 A('''<p><b>7.4 Leakage prevention.</b> Visible leakage before the commanded release scores zero, so every leak path has a
 closure and a test:</p>''')
 A(table(["Leak path", "How it is closed", "Check"], [

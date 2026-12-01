@@ -20,8 +20,10 @@
 | 16 | `fig/states.png` | `analysis/release/fig/release_states.png` | Working of the release: (1) on the ground, safety pin with red flag in; (2) armed in flight, latch pin holds the door; (3) pilot flips the switch, the servo pulls the pin, the door swings to its 157° stop and the vent admits air; (4) empty. |
 | 17 | `fig/chain.png` | `analysis/release/fig/release_command_chain.png` | Command chain from the pilot's switch to the water, with timing and the safety-pin lock. |
 | 18 | `fig/drain.png` | `analysis/release/fig/release_drain_mass_time.png` | Water left against time for the drain cases (rounded entry, vent per M5-1), with the 15 s and 10 g targets. |
-| 19 | `fig/cgside.png` | `analysis/cg/fig/cg_side_view.png` | Side view with the main masses, empty / loaded / mid-drain CG and the allowed CG band. |
-| 20 | `fig/cgtime.png` | `analysis/release/fig/release_cg_time.png` | CG and water centroid during the drain: the CG moves 2.5 mm at most. |
-| 21 | `fig/flow.png` | `analysis/manufacturing/fig/build_process_flow.png` | Build flow with the quality check that closes each stage. |
-| 22 | `fig/jig.png` | `aircraft/model/img/jig_base_iso.png` | Printed jigs on a pinned jig base: pod formers and sides drop onto pins (CAD). |
-| 23 | `fig/gantt.png` | `analysis/manufacturing/fig/build_gantt.png` | Build schedule for teams of two and four (about 60 labour-hours). |
+| 19 | `fig/margins.png` | `analysis/release/fig/release_margins.png` | Release and seal margins (allowable / load): every item ≥ 1 with the M5-1 vent, bore entry and 0.4 mm gasket squeeze. |
+| 20 | `fig/vent.png` | `analysis/release/fig/release_vent_check.png` | Drain time against vent area and vent opening pressure: ≥ 17 mm² opening at ≤ 50 Pa keeps the drain near 14 s. |
+| 21 | `fig/cgside.png` | `analysis/cg/fig/cg_side_view.png` | Side view with the main masses, empty / loaded / mid-drain CG and the allowed CG band. |
+| 22 | `fig/cgtime.png` | `analysis/release/fig/release_cg_time.png` | CG and water centroid during the drain: the CG moves 2.5 mm at most. |
+| 23 | `fig/flow.png` | `analysis/manufacturing/fig/build_process_flow.png` | Build flow with the quality check that closes each stage. |
+| 24 | `fig/jig.png` | `aircraft/model/img/jig_base_iso.png` | Printed jigs on a pinned jig base: pod formers and sides drop onto pins (CAD). |
+| 25 | `fig/gantt.png` | `analysis/manufacturing/fig/build_gantt.png` | Build schedule for teams of two and four (about 60 labour-hours). |

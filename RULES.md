@@ -20,7 +20,7 @@ on the day). Numbers: `KEY_NUMBERS.md`.
 | Rule | How we meet it | Status |
 |---|---|---|
 | At least 30 s of safe flight with the full 1000 mL (both rounds; release only after 30 s) | Static margin 12.6 %, loaded cruise 14 m/s at L/D ≈ 11 | met by analysis |
-| Take-off to landing ≤ 3 min | Battery 3S 1000 mAh; endurance to be estimated with the motor data | open (propulsion check) |
+| Take-off to landing ≤ 3 min | Mission 125 s using 132 of 800 mAh usable | met by analysis |
 | Release begins over the marked zone, commanded by the pilot on **one transmitter channel**; no automatic or programmed release | One servo pulls the latch pin (D-041); safety pin out before the main-round launch (D-044) | met in design |
 | Leakage visible before the commanded release (or before landing in the qualifier) scores zero for the attempt | Sealed bottle, flange + gasket outlet, recessed valve, one-way vent in the cap (D-042, D-043, D-051) | met in design; leak, drop and tilt tests open |
 | Reservoir sealed, securely mounted, removable, inside the aircraft; its exterior dry at inspection | Bottle in saddles with 2 straps, lifts out through the top (D-046); filled in place (D-049) | met in design |
@@ -35,9 +35,9 @@ on the day). Numbers: `KEY_NUMBERS.md`.
 |---|---|---|
 | Fixed-wing RC aircraft designed and built by the team; no RTF / ARF / BNF | Own design, laser-cut balsa kit and printed jigs | met |
 | Wingspan ≤ 1 m | 990 mm | met |
-| Propeller ≤ 13 in, not metal | HQProp 10 × 5, plastic | met |
+| Propeller ≤ 13 in, not metal | APC 9 × 6E type, plastic (M5-2) | met |
 | Electric motors only | DYS D2830 brushless | met |
-| **T/W ≤ 1.5 without payload** (excess thrust is neutralised with ballast at the CG) | Not shown: needs the static thrust of the D2830 + 10 × 5 on 3S | **open** |
+| **T/W ≤ 1.5 without payload** (excess thrust is neutralised with ballast at the CG) | 9 × 6 prop: T/W 1.18 (fresh pack, venue), model fitted to the DYS static test | met by analysis; static-thrust test open |
 | No gyros, no programming of any mission step, no FPV or flying aids | Plain receiver in receiver mode, no stabiliser | met in design (receiver not selected yet) |
 | 2.4 GHz radio; receiver in "receiver mode only" | 2.4 GHz set | open (receiver selection) |
 | Hand launch or powered take-off | Hand launch, palm grip under the belly at the CG (D-054) | met |

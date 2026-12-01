@@ -197,7 +197,7 @@ L = ["# Key numbers — rev B", "",
      "| Fin | %.0f mm high, %.4f m² | `revB.avl` |" % (d["fin_height_mm"], Sv),
      "| Tail arms (wing ¼c to tail ¼ MAC), horizontal / vertical | %.0f / %.0f mm | `revB.avl` |" % (d["tail_arm_h_mm"], d["tail_arm_v_mm"]),
      "| Tail volume Vh / Vv | %.3f / %.4f (brief R21: ≥ 0.50 / ≥ 0.035) | computed |" % (Vh, Vv),
-     "| Propeller | %.0f × 5 in, plastic (rule ≤ %.0f in, not metal) | `aircraft/FIXED_MASSES.md` |" % (prop_in, RULE_PROP_IN),
+     "| Propeller | %.0f × 6 in, plastic (rule ≤ %.0f in, not metal) | `aircraft/FIXED_MASSES.md` |" % (prop_in, RULE_PROP_IN),
      "", "## Mass and CG (frame: X aft from the wing LE)", "", "| Group | g |", "|---|---|"]
 L += ["| %s | %.1f |" % (k, v) for k, v in m["groups_g"].items()]
 L += ["| **Empty aircraft** (reservoir and release mechanism included, as the rules require) | **%.1f** |" % m["empty_g"],
@@ -231,9 +231,24 @@ L += ["", "Built design below 1.0: %s. Options that were analysed and not built,
       "zone, are listed for the record." % (", ".join(c[0].split(",")[0] for c in below) if below else "**none**"), "",
       "## Bought parts (`aircraft/FIXED_MASSES.md`)", "", "| Part | Qty | Model | g each | Weighed | Status |", "|---|---|---|---|---|---|"]
 L += ["| %s | %s | %s | %s | %s | %s |" % (b["part"], b["qty"], b["model"], b["mass_each"], b["weighed"], b["status"]) for b in bought]
+PERF = rel("analysis", "performance", "results.json")
+if os.path.exists(PERF):
+    PR = json.load(open(PERF, encoding="utf-8"))
+    pl, pe = PR["performance"]["loaded_rho115"], PR["performance"]["empty_rho115"]
+    cl_, ce_ = PR["cruise"]["loaded"], PR["cruise"]["empty"]
+    tw96 = next((r for r in PR["TW_table"] if r.get("prop") in ("p9x6", "9x6")), {})
+    L += ["", "## Performance with parasite drag and the 9 × 6 prop (MATLAB; `analysis/performance/results.json`)", "",
+          "The AVL table above has no pod/boom parasite drag; these values do, and they are the ones the abstract uses.", "",
+          "| | Loaded | Empty |", "|---|---|---|",
+          "| **Estimated flight speed** (≈ best L/D) | **%.0f m/s** (%.2f Vs) | %.0f m/s |" % (cl_["V_rec"], cl_["V_over_Vs"], ce_["V_rec"]),
+          "| L/D at that speed, battery current | %.1f, %.1f A | %.1f, %.1f A |" % (cl_["LD"], cl_["I_batt_A"], ce_["LD"], ce_["I_batt_A"]),
+          "| Max level speed, max climb rate | %.1f m/s, %.2f m/s | %.1f m/s, %.2f m/s |" % (pl["V_max_level"], pl["ROC_max"], pe["V_max_level"], pe["ROC_max"]),
+          "| **T/W without payload** (9 × 6, fresh pack, venue; rule ≤ %.1f) | — | **%.2f** (static %.0f g) |" % (RULE_TW, tw96.get("venue_fresh_TW", float("nan")), tw96.get("venue_fresh_g", float("nan"))),
+          "| Mission (launch to landing, ≤ 180 s) | %.0f s, %.0f mAh of 800 usable | |" % (PR["mission"]["total_s"], PR["mission"]["mAh_used"]),
+          "| Minimum hand-launch throw | %.1f m/s | |" % PR["launch"]["min_throw_rho115"]]
 L += ["", "## Not known yet", "",
-      "- **T/W without payload** (rule ≤ %.1f): needs the static thrust of the D2830 + 10 × 5 on 3S (datasheet or a thrust stand)." % RULE_TW,
-      "- Weighed masses (all values above are design-density estimates); receiver and wiring not selected.", ""]
+      "- Measured static thrust with a fresh pack (rule T/W ≤ %.1f; predicted above)." % RULE_TW,
+      "- Weighed masses (all values above are design-density estimates); wiring not selected.", ""]
 open(rel("KEY_NUMBERS.md"), "w", encoding="utf-8").write("\n".join(L))
 print("empty %.1f g, score %.1f, CG %.1f / %.1f, Vh %.3f Vv %.4f, length %.0f, pod %.0f, FEA cases below 1: %d" % (
     tot, q_score, x_cg_e, x_cg_l, Vh, Vv, d["overall_length_mm"], d["pod_length_mm"], len(below)))
