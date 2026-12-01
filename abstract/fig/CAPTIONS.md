@@ -4,7 +4,7 @@
 |---|---|---|---|
 | 1 | `fig/cover_iso.png` | `aircraft/model/img/aircraft_iso.png` | Rev B in CAD: laser-cut balsa high wing on a balsa pod, twin carbon booms, cruciform tail; the 1 L bottle lies in the pod on the CG. |
 | 2 | `fig/score.png` | `abstract/fig/_score_sens.png` | Score against empty mass for the 996 g of water: 0.20 points per gram at the rev B mass, so mass drives every choice. |
-| 3 | `fig/mission.png` | `analysis/performance/fig/mission_timeline.png` | Planned mission: hand launch, climb to 20 m, ≥ 30 s loaded, release over the zone ≈ 40 m out, land in 125 s using 132 mAh of 800 mAh usable. |
+| 3 | `fig/mission.png` | `analysis/performance/fig/mission_timeline.png` | Planned mission: hand launch, climb to 20 m, ≥ 30 s loaded, release over the zone ≈ 40 m out, land in 124 s using 132 mAh of 800 mAh usable. |
 | 4 | `fig/threeview.png` | `abstract/fig/three_view.png` | Dimensioned three-view and principal data (mm). Wing area 0.2772 m², aspect ratio 3.54; CG and neutral point marked. |
 | 5 | `fig/polars.png` | `analysis/aero/fig/airfoil_polars.png` | Candidate airfoils at Re 2 × 10⁵ (XFOIL): SD7062 combines a high clmax with low drag across the cruise cl range. |
 | 6 | `fig/power.png` | `analysis/performance/fig/power_vs_speed.png` | Power required and available (9 × 6 prop, venue air): the loaded aircraft has climb power from 1.1 Vs to 19.9 m/s. |

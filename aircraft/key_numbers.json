@@ -23,13 +23,13 @@
   "prop_in": 9.0
  },
  "mass": {
-  "empty_g": 703.8,
+  "empty_g": 708.0,
   "water_g": 996.0,
-  "loaded_g": 1699.8,
+  "loaded_g": 1704.0,
   "groups_g": {
    "Electronics": 247.1,
    "Wing": 186.9,
-   "Pod": 135.6,
+   "Pod": 139.8,
    "Tail": 75.7,
    "Reservoir": 43.0,
    "Aileron-R": 4.9,
@@ -43,11 +43,11 @@
   "note": "design densities (balsa 0.14, birch 0.65 g/cm3), catalogue electronics, receiver placeholder; not weighed"
  },
  "score": {
-  "qualifier": 141.5,
-  "main_all_released": 141.5,
-  "main_10g_left": 140.1,
-  "final_best": 141.5,
-  "final_10g_left": 140.5
+  "qualifier": 140.7,
+  "main_all_released": 140.7,
+  "main_10g_left": 139.3,
+  "final_best": 140.7,
+  "final_10g_left": 139.6
  },
  "aero": {
   "CL_alpha_per_rad": 3.818529,

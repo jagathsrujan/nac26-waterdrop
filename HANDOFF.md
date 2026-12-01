@@ -61,7 +61,9 @@ Rulebook text: `C:\Projects\water-drop-rc-wing\59c2d6ac-19d1-4625-8aea-40c3a1c44
   (or a separate public Pages repo) and the user's OK to push.
 
 ## In progress / not done — next steps in order
-1. **Fusion rebuild** (M4 solid pod sides, 22 mm front-stop spokes, 9 in prop disc): `python tools/fusion_bridge/fx.py
+1. **Fusion rebuild** — two fast rebuilds on 2026-12-01 stopped (Fusion closed) right after wing part `AIL-TE-R`
+   (125 wing parts); try `build_all.py` in slow mode or build the wing group alone to find the crash. Until then
+   `tools/make_key_numbers.py` adds the pending M4 masses by hand (`PENDING`, +4.2 g → empty 708.0 g). Changes: (M4 solid pod sides, 22 mm front-stop spokes, 9 in prop disc): `python tools/fusion_bridge/fx.py
    tools/fusion_bridge/rebuild_all.py` (Fusion open with the ClaudeBridge add-in; ~1.5 h). Then
    `python aircraft/model/scripts/mass_summary.py`, `python tools/make_key_numbers.py`,
    `python tools/build_kit/make_build_kit.py`. Re-export renders (`export_views.py` runs inside the rebuild).

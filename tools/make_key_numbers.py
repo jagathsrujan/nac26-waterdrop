@@ -87,11 +87,19 @@ Vv = Sv * lv / (S * span / 1000)
 
 # ---------------------------------------------------------------- mass and CG
 tot, mx, mz, asm = p2_cg.empty()
+# Changes decided after the last Fusion export (check/bodies.json) and not yet in the CAD bodies: added here at the pod
+# side / front-stop positions until the model is rebuilt (two fast rebuilds on 2026-12-01 stopped at wing part AIL-TE-R).
+PENDING = []
+if not RV.SIDE_HEX and os.path.getmtime(rel("aircraft", "model", "check", "bodies.json")) < 1796000000:
+    PENDING = [("Pod", 3.8, 100.0, "M4-2 solid pod side laminates (no hex cells)"),
+               ("Pod", 0.4, -150.0, "M4-1 front-stop spokes 14 -> 22 mm")]
+for g_, m_, x_, _ in PENDING:
+    tot += m_; mx += m_ * x_
 x_cg_e = mx / tot
 x_cg_l = (mx + WATER_G * 80.0) / (tot + WATER_G)        # water centroid at X 80 (brief R18)
 groups = {}
 for k, (m, _, _) in sorted(asm.items(), key=lambda kv: -kv[1][0]):
-    groups[k] = round(m + p2_cg.EXTRA.get(k, 0.0), 1)
+    groups[k] = round(m + p2_cg.EXTRA.get(k, 0.0) + sum(p_[1] for p_ in PENDING if p_[0] == k), 1)
 loaded = tot + WATER_G
 q_score = WATER_G * 100 / tot
 # main round: water released; brief R16 allows < 10 g left in the reservoir
@@ -203,6 +211,7 @@ L += ["| %s | %.1f |" % (k, v) for k, v in m["groups_g"].items()]
 L += ["| **Empty aircraft** (reservoir and release mechanism included, as the rules require) | **%.1f** |" % m["empty_g"],
       "| Water (1000 mL) | %.0f |" % WATER_G,
       "| Loaded | %.1f |" % m["loaded_g"], "",
+      ("Pending CAD update (added by hand, rebuild the Fusion model to replace): " + "; ".join("%s +%.1f g" % (p_[3], p_[1]) for p_ in PENDING) + ".") if PENDING else "", "",
       "CG: empty X %.1f mm, loaded X %.1f mm; the water centroid is at X 80, so releasing the water moves the CG by "
       "%.1f mm. Group masses include film and glue lines; sum from `analysis/optimisation/p2_cg.py`." % (
           x_cg_e, x_cg_l, x_cg_e - x_cg_l), "",

@@ -89,7 +89,7 @@ same CAD parameter files and analysis scripts. Masses are design estimates until
 </tr>
 <tr>
 <td>Propeller</td>
-<td>9 × 5 in, plastic (rule ≤ 13 in, not metal)</td>
+<td>9 × 6 in, plastic (rule ≤ 13 in, not metal)</td>
 <td><code>aircraft/FIXED_MASSES.md</code></td>
 </tr>
 </tbody>
@@ -113,7 +113,7 @@ same CAD parameter files and analysis scripts. Masses are design estimates until
 </tr>
 <tr>
 <td>Pod</td>
-<td>135.6</td>
+<td>139.8</td>
 </tr>
 <tr>
 <td>Tail</td>
@@ -141,7 +141,7 @@ same CAD parameter files and analysis scripts. Masses are design estimates until
 </tr>
 <tr>
 <td><strong>Empty aircraft</strong> (reservoir and release mechanism included, as the rules require)</td>
-<td><strong>703.8</strong></td>
+<td><strong>708.0</strong></td>
 </tr>
 <tr>
 <td>Water (1000 mL)</td>
@@ -149,10 +149,11 @@ same CAD parameter files and analysis scripts. Masses are design estimates until
 </tr>
 <tr>
 <td>Loaded</td>
-<td>1699.8</td>
+<td>1704.0</td>
 </tr>
 </tbody>
 </table>
+<p>Pending CAD update (added by hand, rebuild the Fusion model to replace): M4-2 solid pod side laminates (no hex cells) +3.8 g; M4-1 front-stop spokes 14 -&gt; 22 mm +0.4 g.</p>
 <p>CG: empty X 82.1 mm, loaded X 80.9 mm; the water centroid is at X 80, so releasing the water moves the CG by 1.2 mm. Group masses include film and glue lines; sum from <code>analysis/optimisation/p2_cg.py</code>.</p>
 <h2>Score (rules: water × 100 / empty mass)</h2>
 <table>
@@ -165,15 +166,15 @@ same CAD parameter files and analysis scripts. Masses are design estimates until
 <tbody>
 <tr>
 <td>Qualifier (996 g carried)</td>
-<td>141.5</td>
+<td>140.7</td>
 </tr>
 <tr>
 <td>Main round, all water released / 10 g left in the reservoir (brief R16)</td>
-<td>141.5 / 140.1</td>
+<td>140.7 / 139.3</td>
 </tr>
 <tr>
 <td>Zonal final = 0.25 Q + 0.75 M</td>
-<td>141.5 / 140.5</td>
+<td>140.7 / 139.6</td>
 </tr>
 </tbody>
 </table>
@@ -395,10 +396,53 @@ same CAD parameter files and analysis scripts. Masses are design estimates until
 </tr>
 </tbody>
 </table>
+<h2>Performance with parasite drag and the 9 × 6 prop (MATLAB; <code>analysis/performance/results.json</code>)</h2>
+<p>The AVL table above has no pod/boom parasite drag; these values do, and they are the ones the abstract uses.</p>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>Loaded</th>
+<th>Empty</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Estimated flight speed</strong> (≈ best L/D)</td>
+<td><strong>14 m/s</strong> (1.59 Vs)</td>
+<td>11 m/s</td>
+</tr>
+<tr>
+<td>L/D at that speed, battery current</td>
+<td>9.0, 4.7 A</td>
+<td>8.2, 1.8 A</td>
+</tr>
+<tr>
+<td>Max level speed, max climb rate</td>
+<td>19.9 m/s, 2.02 m/s</td>
+<td>20.7 m/s, 6.54 m/s</td>
+</tr>
+<tr>
+<td><strong>T/W without payload</strong> (9 × 6, fresh pack, venue; rule ≤ 1.5)</td>
+<td>—</td>
+<td><strong>1.17</strong> (static 831 g)</td>
+</tr>
+<tr>
+<td>Mission (launch to landing, ≤ 180 s)</td>
+<td>124 s, 132 mAh of 800 usable</td>
+<td></td>
+</tr>
+<tr>
+<td>Minimum hand-launch throw</td>
+<td>7.3 m/s</td>
+<td></td>
+</tr>
+</tbody>
+</table>
 <h2>Not known yet</h2>
 <ul>
-<li><strong>T/W without payload</strong> (rule ≤ 1.5): needs the static thrust of the D2830 + 10 × 5 on 3S (datasheet or a thrust stand).</li>
-<li>Weighed masses (all values above are design-density estimates); receiver and wiring not selected.</li>
+<li>Measured static thrust with a fresh pack (rule T/W ≤ 1.5; predicted above).</li>
+<li>Weighed masses (all values above are design-density estimates); wiring not selected.</li>
 </ul></div></section><section id="rules"><h2>Rules checklist and requirements</h2><p class="src">Source: <a href="https://github.com/jagathsrujan/nac26-waterdrop/blob/abstract-v1/RULES.md"><code>RULES.md</code></a></p><div class="md"><h1>Rules checklist — NAC 2026-27, zonal round (IIT Madras zone)</h1>
 <p>From the <em>National Aeromodelling Competition 2026-27 — Zonal Round Problem Statement</em> (Boeing, IITs, KIIT). The PDF
 is not in this repository (<code>.gitignore</code>); keep your copy next to it. This is a summary for checking the design: the
@@ -458,8 +502,8 @@ on the day). Numbers: <code>KEY_NUMBERS.md</code>.</p>
 </tr>
 <tr>
 <td>Take-off to landing ≤ 3 min</td>
-<td>Battery 3S 1000 mAh; endurance to be estimated with the motor data</td>
-<td>open (propulsion check)</td>
+<td>Mission 125 s using 132 of 800 mAh usable</td>
+<td>met by analysis</td>
 </tr>
 <tr>
 <td>Release begins over the marked zone, commanded by the pilot on <strong>one transmitter channel</strong>; no automatic or programmed release</td>
@@ -520,7 +564,7 @@ on the day). Numbers: <code>KEY_NUMBERS.md</code>.</p>
 </tr>
 <tr>
 <td>Propeller ≤ 13 in, not metal</td>
-<td>HQProp 10 × 5, plastic</td>
+<td>APC 9 × 6E type, plastic (M5-2)</td>
 <td>met</td>
 </tr>
 <tr>
@@ -530,8 +574,8 @@ on the day). Numbers: <code>KEY_NUMBERS.md</code>.</p>
 </tr>
 <tr>
 <td><strong>T/W ≤ 1.5 without payload</strong> (excess thrust is neutralised with ballast at the CG)</td>
-<td>Not shown: needs the static thrust of the D2830 + 10 × 5 on 3S</td>
-<td><strong>open</strong></td>
+<td>9 × 6 prop: T/W 1.18 (fresh pack, venue), model fitted to the DYS static test</td>
+<td>met by analysis; static-thrust test open</td>
 </tr>
 <tr>
 <td>No gyros, no programming of any mission step, no FPV or flying aids</td>
