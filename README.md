@@ -5,7 +5,7 @@ on one command from the pilot. Built for the **Boeing National Aeromodelling Com
 (IIT Madras zone)**. The score is the water mass × 100 / the empty mass, so the aircraft is as light as it can be
 while still surviving every flight.
 
-The current design, **rev B**, is a laser-cut balsa aircraft: about **703 g empty, score about 142** (estimates until
+The current design, **rev B**, is a laser-cut balsa aircraft: about **708 g empty, score about 141** (estimates until
 the parts are weighed; all numbers in [`KEY_NUMBERS.md`](KEY_NUMBERS.md)).
 
 ![Rev B: balsa wing, balsa pod, twin carbon booms, cruciform tail](aircraft/model/img/aircraft_iso.png)
@@ -21,7 +21,9 @@ the parts are weighed; all numbers in [`KEY_NUMBERS.md`](KEY_NUMBERS.md)).
 | Build it | [`build-kit/`](build-kit/) (laser DXF, STL, BOM PDF, build guide) and the 3D build game, [`docs/build-game/index.html`](docs/build-game/index.html) (works offline) |
 | See the analysis | [`analysis/`](analysis/): aerodynamics (AVL), structure (FEA), optimisation; [`analysis/TOOLS.md`](analysis/TOOLS.md) |
 | Ask a coding agent about the build | [`ASK_AN_AGENT.md`](ASK_AN_AGENT.md) |
-| See what is left to do for the abstract | [`history/NEW_WORKSPACE_PLAN.md`](history/NEW_WORKSPACE_PLAN.md) |
+| Continue the work with any coding agent | [`AGENTS.md`](AGENTS.md) (rules, setup), then [`HANDOFF.md`](HANDOFF.md) (status, next steps) |
+| Read the abstract | [`abstract/out/NAC26_Abstract.pdf`](abstract/out/NAC26_Abstract.pdf), built by `python abstract/make_abstract.py` |
+| See the plan for the abstract | [`history/NEW_WORKSPACE_PLAN.md`](history/NEW_WORKSPACE_PLAN.md) |
 
 ## The aircraft
 
@@ -31,7 +33,7 @@ the parts are weighed; all numbers in [`KEY_NUMBERS.md`](KEY_NUMBERS.md)).
 | **Pod** | Laser-cut balsa box laminated from one 1.5 mm balsa stock, birch-ply grip zone and front stop, hex lightening; open at the top so the bottle lifts out. |
 | **Water reservoir** | A 1 L PET bottle lying along the pod on the CG, in laser-cut saddles, with a flanged outlet and a trap door that one servo opens. Filled in place under the nose hatch. |
 | **Tail** | Two Ø10 carbon tubes to a cruciform built-up balsa tail (fin, stabiliser, elevator, rudder). |
-| **Electronics** | DYS D2830 1000 KV motor, 10 × 5 prop, 40 A ESC, 3S 1000 mAh battery, 5 × MG90S servos. |
+| **Electronics** | DYS D2830 1000 KV motor, 9 × 6 prop, 40 A ESC, 3S 1000 mAh battery, 5 × MG90S servos. |
 | **Jigs** | Printed PLA jigs on a pinned, printed jig base: every pod part drops onto pins, no measuring. |
 
 | | |
@@ -49,7 +51,7 @@ the parts are weighed; all numbers in [`KEY_NUMBERS.md`](KEY_NUMBERS.md)).
 | [`docs/`](docs/) | Generated: 3D build game, BOM checklist, build-kit zip |
 | [`history/`](history/) | Design history, decisions, how this workspace was made from the old one |
 | [`tools/`](tools/) | Build-kit generator, Fusion bridge, key-numbers generator |
-| `abstract/` | The competition abstract (to be written) |
+| [`abstract/`](abstract/) | The competition abstract: generator, figures, output PDF and the analysis webpage source |
 
 ## Making the generated files again
 

@@ -1,5 +1,30 @@
 # Hand-off — NAC 2026-27 abstract (for the next agent: Claude Code, Codex, …)
 
+## Start here (updated 2026-12-02 by Claude Code)
+Keep this block current at the end of every session (protocol in [`AGENTS.md`](AGENTS.md)); older notes follow,
+newest first.
+
+- **Repository:** https://github.com/jagathsrujan/nac26-waterdrop (private). Work on **`abstract-v1`** (the default
+  branch); `main` stays at M3 (`138d705`) until the user says otherwise. Rules and fresh-clone setup: `AGENTS.md`.
+- **Last done:** abstract v2.1, 15 pages (`dc38cb2`); repository put on GitHub with `AGENTS.md` (rules for every
+  agent; `CLAUDE.md` imports it) and `requirements.txt`.
+- **Next, in order** (details under "In progress / not done" below):
+  1. **Fusion rebuild** with the M4 changes — stops after wing part `AIL-TE-R`; then `mass_summary.py`,
+     `tools/make_key_numbers.py`, `tools/build_kit/make_build_kit.py`, `abstract/make_abstract.py`. *User's PC.*
+  2. **CFD pictures** in the Flow Simulation GUI → `analysis/aero/cfd/fig/`. *User's PC.*
+  3. After 1: resolve the number inconsistencies 1–4 (rerun `avl_stability.py` and `make_key_numbers.py` so the
+     static margin, CLmax and mass basis agree), then rebuild the abstract and check ≤ 15 pages.
+  4. Abstract placeholders, from the user: team name, members, pilot, mentor, §11 team expertise, 2–4 construction
+     photos (`abstract/photos/`, real build photos only).
+  5. Webpage: rerun `abstract/make_webpage.py` (old-palette figures; re-plot `analysis/aero/plots.py`,
+     `cfd_post.py`). The PDF links to `https://jagathsrujan.github.io/nac26-waterdrop/analysis/`, which needs
+     GitHub Pages: the repo is private, so the user must decide (make it public, or a separate public Pages repo)
+     before submission.
+  6. Check `abstract/REQUIREMENTS_MATRIX.md` against the v2.1 text (R3, R16, R26 and the `RULES.md` T/W row are
+     already updated).
+- **Runs anywhere:** 3 (AVL exe needed), 4, 5, 6. **Needs the user's Windows PC** (Fusion, SOLIDWORKS): 1, 2.
+- **Blocked / waiting on the user:** team details and photos (4); public or private Pages (5).
+
 ## Abstract v2.1 (2026-12-02): water-system pictures and release section
 Finished after the 90 % watcher snapshots (`516a189`, `82364f4`); final build **15 pages** (pypdf), page 15 about a
 third empty for §11.
@@ -25,7 +50,8 @@ A competition **abstract PDF** for the Boeing NAC 2026-27 zonal round (IIT Madra
 reservoir, mounting, release mechanism, leakage prevention, CG management, safe operation — plus detailed CFD / FEA /
 structures / manufacturing / payload-mechanism / aero analysis. The PDF links (URL + QR) to a **detailed-analysis
 webpage hosted on GitHub Pages** (user's choice). Components: Robu.in placeholders (user will change them later).
-Rulebook text: `C:\Projects\water-drop-rc-wing\59c2d6ac-19d1-4625-8aea-40c3a1c44cb7.pdf` (not committed).
+Rulebook text: `C:\Projects\water-drop-rc-wing\59c2d6ac-19d1-4625-8aea-40c3a1c44cb7.pdf` (on the user's PC only, not
+in any repository; `RULES.md` is the checklist made from it).
 
 ## User decisions (2026-12-01)
 | Topic | Decision |

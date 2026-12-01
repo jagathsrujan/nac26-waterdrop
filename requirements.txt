@@ -1,0 +1,8 @@
+# Python 3.11+ packages for the scripts in this repository (tested with Python 3.13)
+numpy>=2.0
+matplotlib>=3.9
+pypdf>=5.0        # abstract page count
+qrcode>=8.0       # QR code on the abstract cover
+markdown>=3.6     # analysis webpage
+# optional, only for analysis/airfoil/airfoil_study.py:
+# neuralfoil
