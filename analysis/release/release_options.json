@@ -1,0 +1,22 @@
+{
+  "generated_by": "hand transcription of the concept study; read by abstract/make_abstract.py",
+  "source": "old repository C:/Projects/water-drop-rc-wing (tag archive/pre-migration-2026-11-27): design/logs/reservoir_log.md sections 8-10 (2026-11-22) and design/studies/release_valves.html; decisions D-034, D-035, D-040 (history/DECISIONS.md)",
+  "note": "Scores are the team's concept-stage judgement on a 1-5 scale per criterion, weighted to /100 (leak-tight until command 30, mass 20, opens every time 20, full bore 10, simple and cheap 10, re-arm < 120 s 5, open state survives the landing 5). They are not test results. The concept used a 22 mm outlet, a 200 mm head and the bottle neck down; rev B has a 14 mm outlet through the bottle wall.",
+  "criteria_weights": {"leak_tight": 30, "mass": 20, "opens_every_time": 20, "full_bore": 10, "simple_cheap": 10, "rearm_120s": 5, "open_after_landing": 5},
+  "valves": [
+    {"id": "V2", "name": "Pin-latched trap door (chosen)", "how": "a steel pin through the door tab holds the door on its gasket; the servo pulls the pin and the door swings open", "score": 87, "verdict": "water load goes into the pin and hinge, never the servo; opens the full bore; one straight pull"},
+    {"id": "V1", "name": "Rotary disc gate", "how": "the servo turns a disc with a face seal off the outlet", "score": 78, "verdict": "seal friction takes 17-34 % of the servo torque (wet friction unknown), so it may stick"},
+    {"id": "V7", "name": "Inside flapper", "how": "water pressure holds a flap shut; the servo lifts it", "score": 78, "verdict": "self-sealing, but heavier and the hardest to build"},
+    {"id": "V4", "name": "Film seal cut by a blade", "how": "a servo blade cuts a film over the outlet", "score": 77, "verdict": "new film every flight and the cut may not open the full bore"},
+    {"id": "V3", "name": "Radial O-ring plug", "how": "the servo pulls an O-ring plug out of the bore", "score": 74, "verdict": "plug friction varies; less sure to open every time"},
+    {"id": "V6", "name": "Printed butterfly valve", "how": "the servo turns a disc on a shaft across the bore", "score": 68, "verdict": "the printed edge seal is likely to weep before the release"},
+    {"id": "V5", "name": "Pinch valve on a silicone tube", "how": "the servo pinches a tube shut", "score": 64, "verdict": "the servo must hold the tube shut all the time; narrow bore leaves water behind"},
+    {"id": "-", "name": "Commercial ball valve", "how": "a 3/4 in plastic valve turned by the servo", "score": null, "verdict": "40-60 g, and its dry torque of 0.3-1 N·m is above the MG90S stall torque of 0.177 N·m"},
+    {"id": "-", "name": "Dropping the whole reservoir", "how": "the bottle is released from the aircraft", "score": null, "verdict": "the reservoir must be weighed after the flight, and a falling 1 kg mass is a safety risk"}
+  ],
+  "containers": {
+    "bottle": {"name": "1 L PET bottle (chosen)", "mass_g_est": 25, "cost_inr": "20-30", "notes": "rigid for a secure mount, sealed, sold in any shop"},
+    "pouch": {"name": "1 L spout pouch", "mass_g_est": 12, "spout_mm": [10, 16], "drain_s_concept": [22, 8.5],
+              "notes": "collapses, so it needs no vent; needs a cradle that takes back part of the saving; folds can close before it is empty; stock pouches sold from 100 pieces, delivery before 10 Dec uncertain"}
+  }
+}

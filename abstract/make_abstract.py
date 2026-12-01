@@ -32,6 +32,7 @@ RI = J("analysis", "release", "inputs.json")
 CG = J("analysis", "cg", "results.json")
 MF = J("analysis", "manufacturing", "results.json")
 CFD = J("analysis", "aero", "cfd", "results", "summary.json")
+OPT = J("analysis", "release", "release_options.json")   # release / container concept study (D-034, D-035)
 ANALYSIS_URL = "https://jagathsrujan.github.io/nac26-waterdrop/analysis/"   # GitHub Pages (planned)
 INSTITUTION = "University of Visvesvaraya College of Engineering (UVCE), Bengaluru"
 G0 = 9.81            # standard gravity, m/s^2 (constant)
@@ -178,6 +179,22 @@ def F(key, src, cap="", width="100%", cls=""):
             '</figcaption></figure>' % (cls, width, key, ext, n, cap))
 
 
+def F3(key, srcs, cap):
+    """One numbered figure with three images side by side, labelled (a), (b), (c)."""
+    cells = []
+    for i, src in enumerate(srcs):
+        sp = os.path.join(REPO, src)
+        if not os.path.exists(sp):
+            return '<p class="missing">[figure %s not available: %s]</p>' % (E(key), E(src))
+        name = "%s_%s%s" % (key, "abc"[i], os.path.splitext(sp)[1])
+        shutil.copyfile(sp, os.path.join(FIG, name))
+        cells.append('<div><img src="../fig/%s"><span class="sub">(%s)</span></div>' % (name, "abc"[i]))
+    n = D.new("fig", key)
+    D.figs.append((n, key, ", ".join(srcs), cap))
+    return ('<figure class="row3"><div class="imgs">%s</div><figcaption><span class="lab">Figure %d.</span> %s'
+            '</figcaption></figure>' % ("".join(cells), n, cap))
+
+
 def F2(a, b):
     return '<div class="two">%s%s</div>' % (F(*a, width="49%"), F(*b, width="49%"))
 
@@ -191,7 +208,7 @@ def T(key, cap, head, rows, cls="", num=(), total=()):
                                    "".join("<td%s>%s</td>" % (cl(i), x) for i, x in enumerate(r)))
                 for j, r in enumerate(rows))
     c = '<caption><span class="lab">Table %d.</span> %s</caption>' % (n, cap) if n else ""
-    if len(rows) <= 7:
+    if len(rows) <= 5:
         cls += " keep"                     # short tables never split across pages
     return '<table class="%s">%s<thead><tr>%s</tr></thead><tbody>%s</tbody></table>' % (cls, c, h, b)
 
@@ -392,17 +409,15 @@ the margin we have.</p>''' % tab_("rules"))
 
     # ---------- 2 plane configuration ----------
     A(H2("2. Plane configuration and how it helps in the competition"))
-    A(F2(("score", "abstract/fig/_score_sens.png",
-          "Score against empty mass for %s g of water. At our estimated mass the curve falls by %s points per gram." % (
-              f0(mass["water_g"]), f2(dSdm))),
-         ("mission", "analysis/performance/fig/mission_timeline.png",
-          "Planned mission for the 10 × 5 and 9 × 6 propellers: (a) height, climb to %s m and release about %s m "
-          "out; (b) charge used, %s mAh of the %s mAh we allow ourselves." % (
-              f0(mi_["circuit_height_m"]), f0(mi_["release_zone_m"]), f0(mi_["mAh_used"]), f0(mi_["mAh_available_80pct"])))))
+    A(F("mission", "analysis/performance/fig/mission_timeline.png",
+        "Planned mission for the 10 × 5 and 9 × 6 propellers: (a) height, climb to %s m and release about %s m "
+        "out; (b) charge used, %s mAh of the %s mAh we allow ourselves." % (
+            f0(mi_["circuit_height_m"]), f0(mi_["release_zone_m"]), f0(mi_["mAh_used"]), f0(mi_["mAh_available_80pct"])),
+        width="50%", cls="right"))
     A('''<p>Since the score drops by about %s points for every gram (%s), we looked for the lightest structure that can
 still survive a hand launch and a belly landing with 1 kg of water on board. %s shows the flight we plan: a hand
 launch, a climb to %s m, at least 30 s of loaded flight, the release over the zone about %s m out, and the landing
-after %s s.</p>''' % (f2(dSdm), fig_("score"), fig_("mission"), f0(mi_["circuit_height_m"]), f0(mi_["release_zone_m"]),
+after %s s.</p>''' % (f2(dSdm), eq_("dscore"), fig_("mission"), f0(mi_["circuit_height_m"]), f0(mi_["release_zone_m"]),
                       f0(mi_["total_s"])))
     A('''<p>We put the wing on top of the pod. The bottle can then sit directly under the wing on the CG, and it lifts
 out through the top for the weigh-in. The wing is held on with rubber bands, so in a crash it knocks off instead of
@@ -428,7 +443,7 @@ lists the options we compared and why we chose each one; the D- and M- numbers r
     A(H2("3. Model details: dimensions and wing area"))
     A(F("threeview", "abstract/fig/three_view.png",
         "Three-view with the main dimensions in mm and the principal data. CG and neutral point (NP) are marked on the top view.",
-        width="72%"))
+        width="66%"))
     A('''<p>%s gives the three-view. The wing is a plain rectangle without taper or twist, so nearly all ribs are the
 same part, and it stalls at the root first, which keeps the ailerons working near the stall (Section 4.4). The wing
 area and aspect ratio follow from the span and chord:</p>''' % fig_("threeview"))
@@ -459,7 +474,7 @@ weighting we tried: it is 14 %% thick, stalls gently and has a pitching moment o
 would have given a lower stall speed, but its drag and nose-down moment were too high for us.</p>''' % fig_("polars"))
     A(F("polars", "analysis/aero/fig/airfoil_polars.png",
         "XFOIL polars of the six candidate airfoils at Re 2 × 10⁵, Ncrit 9: (a) lift curve, (b) drag polar with our "
-        "loaded cruise cl, (c) pitching moment about the quarter chord.", width="90%"))
+        "loaded cruise cl, (c) pitching moment about the quarter chord.", width="82%"))
     A('<h3>4.2 Lift, drag and static stability</h3>')
     A('''<p>For the whole aircraft we used AVL 3.52 (vortex lattice) with the CAD planform and the SD7062 camber line. It
 gives a lift-curve slope of %s per radian, within %s %% of our hand estimate, and a trimmed maximum lift coefficient of
@@ -515,7 +530,7 @@ supplies this at about %s %% throttle and %s A. %s lists the speeds and %s shows
         ], "speeds", num=(2, 3)))
     A(F("power", "analysis/performance/fig/power_vs_speed.png",
         "Power required and power available with the 9 × 6 propeller, (a) loaded and (b) empty. Loaded, there is "
-        "spare power for climbing from just above the stall up to %s m/s." % f1(perfL["V_max_level"]), width="80%"))
+        "spare power for climbing from just above the stall up to %s m/s." % f1(perfL["V_max_level"]), width="72%"))
     md = Ld["modes"]
     hw = Ld["high_wing"]["modes"]["spiral"]
     A('<h3>4.4 Dynamic stability and hand launch</h3>')
@@ -620,48 +635,69 @@ fresh pack in the venue air it gives %s g of static thrust, and with our %s g em
 pack before the event. No throttle limit or programming is used to meet the rule.</p>''' % (f2(perfL["ROC_max"]), fig_("prop")))
     A(F("prop", "analysis/performance/fig/propulsion.png",
         "Full-throttle (a) thrust and drag and (b) battery current against airspeed for the 10 × 5 and 9 × 6 "
-        "propellers. The dots are the static thrust with a fresh pack; the dashed line is the T/W = 1.5 limit.", width="78%"))
+        "propellers. The dots are the static thrust with a fresh pack; the dashed line is the T/W = 1.5 limit.", width="70%"))
 
     # ---------- 7 dropping mechanism ----------
     A(H2("7. Dropping mechanism: reservoir, mounting, release and leakage prevention"))
     A('<h3>7.1 Reservoir</h3>')
+    A(F3("reservoir", ["aircraft/model/img/reservoir_iso.png", "aircraft/model/img/reservoir_below.png",
+                       "aircraft/model/img/reservoir_in_pod.png"],
+         "The water system in the CAD model (Fusion), bottle shown see-through: (a) from above, with the birch front "
+         "stop, the saddles and the fill unit; (b) from below, with the outlet plate over the door and the release "
+         "servo; (c) in the pod floor and formers, with the pod sides and top removed."))
+    A(F("unit", "analysis/release/fig/release_unit_annotated.png", width="48%", cls="right",
+        cap="Release unit, exploded: flange, gaskets, rear-hinged door, latch pin, servo, safety pin and vented cap. "
+            "Parts that stay in the pod are marked."))
     A('''<p>The reservoir is a standard 1 L PET water bottle (inner volume %s mL, so %s mL of air above 1 L). It lies
-along the pod with the neck aft and its water centre at X = %s mm, which is the CG of the empty aircraft. A moulded
-oval flange through the bottle wall holds a Ø%s mm outlet with a rounded entry and an outer gasket. The cap carries
-the fill port and a one-way vent. The reservoir and release parts weigh %s g and are counted in the empty mass. The
-bottle is filled in place through the magnetic nose hatch (%s).</p>''' % (
+along the pod with the neck aft and its water centre at X = %s mm, which is the CG of the empty aircraft (%s). A
+moulded oval flange through the bottle wall holds a Ø%s mm outlet with a rounded entry and an outer gasket (%s). A
+fill unit on top of the bottle at its front end carries the fill port and the one-way vent, and the normal screw cap
+closes the neck. The reservoir and release parts weigh %s g and are counted in the empty mass. The bottle is filled
+in place through the magnetic nose hatch.</p>''' % (
         f0(RL["bottle"]["inner_volume_ml"]), f0(RL["bottle"]["ullage_ml"]), f0(mass["water_centroid_x_mm"]),
-        f0(RI["outlet"]["bore_d"]), f1(mass["groups_g"]["Reservoir"]), fig_("podopen")))
-    A(F2(("podopen", "aircraft/model/img/pod_open_iso.png",
-           "Pod with the wing removed (CAD): bottle saddles, straps, birch front stop and the release unit in the belly."),
-          ("unit", "analysis/release/fig/release_unit_annotated.png",
-           "Release unit, exploded: flange, gaskets, rear-hinged door, latch pin, servo, safety pin and vented cap. "
-           "Parts that stay in the pod are marked.")))
+        fig_("reservoir"), f0(RI["outlet"]["bore_d"]), fig_("unit"), f1(mass["groups_g"]["Reservoir"])))
     A('<h3>7.2 Mounting</h3>')
     A('''<p>Two laser-cut saddles and two straps hold the bottle. A crossed birch-ply front stop takes the 10 g nose-in
 load (FEA margin %s, Section 5), so no load passes through the outlet, which sits %s mm inside the belly. With the wing
 off, the straps open and the bottle lifts straight up for weighing before and after the flight.</p>''' % (
         f2(stop22["min_margin"]), f1(recess_mm)))
-    A('<h3>7.3 Release mechanism</h3>')
+    A('<h3>7.3 How the release works</h3>')
     A(F("states", "analysis/release/fig/release_states.png", width="47%", cls="right",
-        cap="How the release works: (1) on the ground the safety pin with its red flag is in; (2) armed in flight, the "
-            "latch pin holds the door; (3) the pilot flips the switch, the servo pulls the pin, the door swings to its "
-            "%s° stop and the vent lets air in; (4) empty." % f0(door["stop_deg"])))
+        cap="The four states of the release: (1) on the ground the safety pin with its red flag is in; (2) armed in "
+            "flight, the latch pin holds the door; (3) the pilot flips the switch, the servo pulls the pin, the door "
+            "swings to its %s° stop and the vent lets air in; (4) empty." % f0(door["stop_deg"])))
     A('''<p>We kept the release as simple as we could. One switch on the transmitter drives one receiver channel and one
-servo, with no timer, mixer or program in between (%s). The servo arm (%s mm) pulls a straight latch pin %s mm; the
-pin needs %s mm to clear the door tab. The servo can pull %s times the force the pin needs, and still %s times with
-its torque halved and the worst friction we expect. From the switch to a fully open door takes %s s, which is %s m of
-flight at %s m/s, so the water starts to fall over the zone. %s shows the four states of the mechanism.</p>''' % (
-        fig_("chain"), f0(sv["arm_mm"]), f1(sv["travel_avail_mm"]), f1(sv["travel_need_mm"]), f1(sv["margin_start_nom"]),
-        f1(sv["margin_derated50_worst"]), f2(door["command_to_open_s"]), f1(door["distance_at_14ms_m"]), f0(crL["V_rec"]),
+servo, with no timer, mixer or program in between. %s shows the states; step by step:</p>''' % (
         fig_("states")))
-    A('''<p>Air has to enter the bottle as fast as water leaves it, otherwise the flow glugs and takes %s s. The vent is
-%s holes of Ø%s mm under a low-pressure umbrella flap (%s mm² open). Even with this vent, a sharp-edged outlet bore
-gave %s s in our drain model, above the %s s we had set ourselves. Rounding the bore entry raises the discharge
-coefficient from about %s to %s, and the model now gives %s s at 1 g (%s). If the aircraft is at 0.8 g during the drop
-it takes %s s, so the pilot should hold level flight. The bottle then holds %s g at 0° pitch and %s g at 3°, under our
-%s g limit. As a hand check we treat the bottle as a straight-sided tank with the same volume and starting head
-(<i>h</i><sub>0</sub> = %s mm, outflow speed √(2gh<sub>0</sub>) = %s m/s at the start):</p>''' % (
+    A('''<ol class="steps">
+<li>On the ground and in the qualifier round, a second pin with a red flag goes through the same lugs as the latch
+pin. The door cannot open then, even if the servo twitches when the receiver is powered up.</li>
+<li>Just before the main-round launch we pull the safety pin and show it to the judge. Now only the latch pin holds the
+door. It passes through a tab on the front edge of the door, so the water load goes into this steel pin and the rear
+hinge and never into the servo.</li>
+<li>Over the drop zone the pilot flips the switch. The servo arm (%s mm) pulls the pin %s mm, of which %s mm are needed
+to clear the tab, and the pin is out after %s s.</li>
+<li>The water pressure and the airflow swing the door about its rear hinge to the %s° stop in %s s. Because the hinge
+is at the rear, the door trails behind the outlet, out of the water stream.</li>
+<li>As the water runs out, the pressure in the bottle drops below the outside pressure, the umbrella flap of the vent
+lifts and air comes in, so the water leaves in one steady stream instead of glugging.</li>
+</ol>''' % (f0(sv["arm_mm"]), f1(sv["travel_avail_mm"]), f1(sv["travel_need_mm"]), f2(sv["time_to_unlatch_s"]),
+            f0(door["stop_deg"]), f2(door["t_to_stop_s"])))
+    A('''<p>From the switch to a fully open door takes %s s, which is %s m of flight at %s m/s, so the water starts to
+fall over the zone. The servo can pull %s times the force the pin needs, and still %s times with its torque halved and
+the worst friction we expect.</p>''' % (
+        f2(door["command_to_open_s"]), f1(door["distance_at_14ms_m"]), f0(crL["V_rec"]), f1(sv["margin_start_nom"]),
+        f1(sv["margin_derated50_worst"])))
+    A(F("drain", "analysis/release/fig/release_drain_mass_time.png", width="48%", cls="right",
+        cap="Water left in the bottle against time for the drain cases (rounded entry, M5-1 vent), with the 15 s and "
+            "10 g limits."))
+    A('''<p>Without a vent the flow glugs and the bottle takes %s s to empty. Our vent is %s holes of Ø%s mm under a
+low-pressure umbrella flap (%s mm² open). Even with this vent, a sharp-edged outlet bore gave %s s in our drain model,
+above the %s s we had set ourselves. Rounding the bore entry raises the discharge coefficient from about %s to %s, and
+the model now gives %s s at 1 g (%s). If the aircraft is at 0.8 g during the drop it takes %s s, so the pilot should
+hold level flight. The bottle then holds %s g at 0° pitch and %s g at 3°, under our %s g limit. As a hand check we
+treat the bottle as a straight-sided tank with the same volume and starting head (<i>h</i><sub>0</sub> = %s mm,
+outflow speed √(2gh<sub>0</sub>) = %s m/s at the start):</p>''' % (
         f1(RL["vent"]["no_vent_t_s"]), vent["holes"], f0(vent["hole_d"]), f1(dr["vent_area_mm2"]),
         f1(dr["before_sharp_entry_nominal_t_s"]), f0(dr["limit_s"]), f1(RL["inputs"]["Cd_range"][0]),
         f1(nominal_drain["Cd"]), f1(dr["nominal_t_s"]), fig_("drain"), f1(dr["worst_t_s"]),
@@ -672,18 +708,49 @@ it takes %s s, so the pilot should hold level flight. The bottle then holds %s g
           EQ, Q(f1(t_hand), "s")))
     A('''<p>The hand value is shorter than the model because it leaves out the pressure drop across the vent and the
 slow trickle of the last few grams. We design with the model value and will time the real drain on the bench.</p>''')
-    A(F2(("chain", "analysis/release/fig/release_command_chain.png",
-           "Command chain from the pilot's switch to the water, with the timing of each step and the safety-pin lock."),
-          ("drain", "analysis/release/fig/release_drain_mass_time.png",
-           "Water left in the bottle against time for the drain cases (rounded entry, M5-1 vent), with the 15 s and "
-           "10 g limits.")))
-    A(F2(("margins", "analysis/release/fig/release_margins.png",
-           "Release and seal margins (capability divided by demand). Every item is at least 1 with the M5-1 vent, the "
-           "rounded bore and 0.4 mm gasket squeeze; the red bars are the options we dropped."),
-          ("vent", "analysis/release/fig/release_vent_check.png",
-           "Drain time against vent area for four opening pressures of the vent flap. Above about %s mm² of open area "
-           "the vent no longer slows the drain." % f1(RL["vent"]["area_for_5pct_loss_mm2"]))))
-    A('<h3>7.4 Leakage prevention</h3>')
+
+    # ---------- 7.4 why this release ----------
+    V = {v["name"]: v for v in OPT["valves"]}
+    vs = [v for v in OPT["valves"] if v["score"] is not None]
+    best, nxt = vs[0], sorted({v["score"] for v in vs[1:]}, reverse=True)[0]
+    w = OPT["criteria_weights"]
+    bt, po = OPT["containers"]["bottle"], OPT["containers"]["pouch"]
+    A('<h3>7.4 Why a pin-latched trap door and a bottle</h3>')
+    A(F("margins", "analysis/release/fig/release_margins.png", width="48%", cls="right",
+        cap="Release and seal margins (capability divided by demand). Every item is at least 1 with the M5-1 vent, the "
+            "rounded bore and 0.4 mm gasket squeeze; the red bars are the options we dropped."))
+    A(F("vent", "analysis/release/fig/release_vent_check.png", width="48%", cls="right",
+        cap="Drain time against vent area for four opening pressures of the vent flap. Above about %s mm² of open area "
+            "the vent no longer slows the drain." % f1(RL["vent"]["area_for_5pct_loss_mm2"])))
+    A('''<p>Before choosing, we compared seven ways to open the outlet with one servo, and two more ideas we ruled out
+early (%s). We scored each concept from 1 to 5 on what matters in this competition and weighted the scores: no leak
+until the command (%d), mass (%d), opening every time (%d), full bore (%d), simplicity and cost (%d), re-arming in
+under 2 minutes (%d) and staying open after the landing (%d). The pin-latched trap door came first with %d of 100; the
+next best scored %d. The main reason is the leak case. A leak before the release scores zero, and in the trap door the
+water load sits on a steel pin and the hinge, so the servo never holds the water back and a twitch cannot open it.
+The door also clears the whole Ø%s mm bore, with nothing left in the stream, and the servo only pulls one pin in a
+straight line, which still works when everything is wet. These scores are our own judgement from the concept stage,
+not test results; the 20-cycle bench test with a full bottle will check the choice.</p>''' % (
+        tab_("options"), w["leak_tight"], w["mass"], w["opens_every_time"], w["full_bore"], w["simple_cheap"],
+        w["rearm_120s"], w["open_after_landing"], best["score"], nxt, f0(RI["outlet"]["bore_d"])))
+    A('''<p>We also looked at a 1 L spout pouch in place of the bottle. On paper the pouch is lighter (about %d g against
+%d g for the bottle, both estimates) and, because it collapses as it empties, it needs no vent. We still chose the
+bottle. A soft pouch needs a cradle to hold it, which takes back part of the saving, and it is harder to hold and seal
+in a 10 g landing. The stock spouts we could find are %d or %d mm, which drained in %s s and %s s in our concept
+estimate, and folds in the pouch can close before it is empty and trap water, which counts against the score. Pouches
+are sold in lots of 100 or more, and we could not be sure of delivery before 10 December. A bottle costs ₹%s in any
+shop, is rigid, and has a shape we can measure and model exactly.</p>''' % (
+        po["mass_g_est"], bt["mass_g_est"], po["spout_mm"][0], po["spout_mm"][1], f0(po["drain_s_concept"][0]),
+        f1(po["drain_s_concept"][1]), bt["cost_inr"].replace("-", " to ")))
+    A(T("options", "Release mechanisms and containers we compared (concept study; scores are our judgement, not tests).",
+        ["Option", "Score /100", "Result"],
+        [(E(v["name"]), str(v["score"]) if v["score"] is not None else "ruled out",
+          E(v["verdict"]).replace("-", "–") if v["score"] is None or v is not best else E(v["verdict"]))
+         for v in OPT["valves"]] +
+        [(E(po["name"]), "–",
+          "lighter, needs no vent; but needs a cradle, slow stock spouts, folds can trap water, supply risk")],
+        "opts", num=(1,)))
+    A('<h3>7.5 Leakage prevention</h3>')
     A('''<p>Any visible leak before the commanded release scores zero, so we gave every leak path a closure and a test
 (%s). The worst load on the door seal is a 10 g belly landing with a full bottle. The water pressure at the outlet
 is then given by %s. The gasket at 0.4 mm squeeze holds %s kPa, which gives the margin in %s.</p>''' % (
@@ -735,6 +802,9 @@ every flight we balance the aircraft on two fingertips at the CG marks under the
     # ---------- 9 manufacturing ----------
     lt = MF["laser"]["total"]; pt = MF["prints"]["total"]; co = MF["cost"]
     A(H2("9. Manufacturing and photographs of the model"))
+    A(F("gantt", "analysis/manufacturing/fig/build_gantt.png",
+        "Build schedule for (a) a team of two and (b) a team of four, about %s hours of work in total." % f0(MF["build"]["total_labour_h"]),
+        width="50%", cls="right"))
     A('''<p>Every wooden part is its own flat component in the CAD model, so the laser files come straight from it: %d
 parts on %d sheets, %s m of cutting, about %s h on a workshop laser. Each part has its name engraved on it. Tabs and
 slots make the parts self-locating, and printed jigs on a pinned base hold the pod and wing parts square, so nothing
@@ -749,15 +819,9 @@ cost is ₹%s including %s %% contingency, with Robu.in placeholder prices.</p>'
           ("jig", "aircraft/model/img/jig_base_iso.png",
            "Printed jigs on the pinned jig base (CAD): pod formers and sides drop onto the pins.")))
     A('<p>The photographs below will show the real aircraft being built; the renders above are from CAD.</p>')
-    A('<div class="two">%s%s</div>' % (
-        '<div class="photo">Construction photo 1: laser-cut parts laid out, names engraved (to be inserted)</div>',
-        '<div class="photo">Construction photo 2: pod sides laminated on the jig base (to be inserted)</div>'))
-    A('<div class="two">%s%s</div>' % (
-        '<div class="photo">Construction photo 3: bottle in its saddles with the release unit (to be inserted)</div>',
-        '<div class="photo">Construction photo 4: wing ribs on the spar in the cradles (to be inserted)</div>'))
-    A(F("gantt", "analysis/manufacturing/fig/build_gantt.png",
-        "Build schedule for (a) a team of two and (b) a team of four, about %s hours of work in total." % f0(MF["build"]["total_labour_h"]),
-        width="62%"))
+    A('<div class="photos">%s</div>' % "".join('<div class="photo">%s (to be inserted)</div>' % t for t in (
+        "Photo 1: laser-cut parts laid out, names engraved", "Photo 2: pod sides laminated on the jig base",
+        "Photo 3: bottle in its saddles with the release unit", "Photo 4: wing ribs on the spar in the cradles")))
 
     # ---------- 10 safe operation ----------
     A(H2("10. Safe operation, risks and tests"))
@@ -844,7 +908,7 @@ for tag in ("Figure ?", "Table ?", "Eq. (?)"):
 with open(os.path.join(FIG, "CAPTIONS.md"), "w", encoding="utf-8") as fc:
     fc.write("# Figures used in the abstract (generated by make_abstract.py)\n\n| Fig. | File | Source | Caption |\n|---|---|---|---|\n")
     for n, k, src, cap in d2.figs:
-        fc.write("| %d | `fig/%s%s` | `%s` | %s |\n" % (n, k, os.path.splitext(src)[1], src, cap))
+        fc.write("| %d | `fig/%s%s` | `%s` | %s |\n" % (n, k, os.path.splitext(src.split(", ")[0])[1], src, cap))
 
 # ---------------------------------------------------------------- checks
 for w in WARN:
