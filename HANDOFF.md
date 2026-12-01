@@ -1,57 +1,23 @@
 # Hand-off — NAC 2026-27 abstract (for the next agent: Claude Code, Codex, …)
 
-## Snapshot at 90 % usage (2026-12-02 00:02 IST, watcher session)
-The 5-hour limit reached 90 % (resets 2026-12-02 about 02:40 IST). This is a snapshot of the disk while the working
-session was **still editing**; the watcher did not review the content.
-
-**Uncommitted before the snapshot commit** (branch `abstract-v1`, on top of `45abd97`):
-- Modified: `abstract/abstract.css`, `abstract/make_abstract.py`, `abstract/fig/CAPTIONS.md`,
-  `abstract/out/NAC26_Abstract.pdf`, `abstract/out/abstract.html`.
-- New: `abstract/fig/reservoir_{a,b,c}.png`, `aircraft/model/img/reservoir_{iso,below,in_pod}.png`,
-  `aircraft/model/scripts/reservoir_views_fusion.py` (a FreeCAD variant, `reservoir_views.py`, was removed while the
-  snapshot was being taken), `analysis/release/release_options.json` (hand-transcribed concept study, read by
-  `make_abstract.py`). Committed as `516a189`; a second commit holds the PDF/HTML rebuild that landed just after.
-- What the change is: a three-view water-system figure and a rework of section 7 (sub-sections such as 7.3 "How the
-  release works", 7.4 "Why a pin-latched trap door and a bottle", 7.5 "Leakage prevention").
-- Page count: the 00:00 build had **16 pages** (over the limit), the 00:01 build **15** (pypdf). Rebuild and check again.
-
-**Last 5 commits before the snapshot**
-- `45abd97` HANDOFF: abstract v2 changelog and the number inconsistencies to resolve
-- `1a72719` Abstract v2: team voice, worked equations, UVCE report format (15 pages)
-- `11ec8eb` Figures: UVCE palette, Calibri, plain panel labels; re-plot the abstract figures
-- `687a9f2` Key numbers: carry the M4 mass changes until the Fusion rebuild works (empty 708.0 g)
-- `d5c0bbf` Abstract: reflow section 7, release margin and vent figures; requirement statuses (R3, R10, R16, R26)
-
-**"Next steps in order" (below) checked against the disk**
-- First: finish the section 7 / reservoir edit above, rebuild the PDF, keep it at 15 pages or fewer.
-- Step 1, Fusion rebuild: **open** (`KEY_NUMBERS.md` still has the "Pending CAD update" line; the export is dated 11-27).
-- Step 2, Flow Simulation GUI pictures: **no new files**. `analysis/aero/cfd/fig/` holds only `cfd_cp_span`,
-  `cfd_cp_streamlines`, `cfd_wake_vortices` (from `cfd_post.py`, commit `7a86901`); check their data source there.
-- Step 3, abstract: **built** (`abstract/out/NAC26_Abstract.pdf`, v2 plus the edit above); placeholders remain.
-- Step 4, webpage: `docs/analysis/index.html` **exists** but is older than v2 (commit `687a9f2`): rerun
-  `make_webpage.py`. Not published.
-- Step 5, requirement files: updated in `d5c0bbf`; re-check after the rebuild.
-- Also open: `analysis/release/README.md` still gives the old 18.1 s drain time.
-
-**GitHub: NOT pushed.** The repo has no remote and the GitHub CLI is not installed (`gh: command not found` in Git
-Bash; not on the PowerShell PATH or in the usual install folders). To push (private, this branch only), in PowerShell,
-one at a time, opening a new terminal after the install:
-```powershell
-winget install --id GitHub.cli
-```
-```powershell
-gh auth login
-```
-```powershell
-gh repo create nac26-waterdrop --private --source "C:/Projects/nac26-waterdrop" --remote origin
-```
-```powershell
-git -C "C:/Projects/nac26-waterdrop" push -u origin abstract-v1
-```
-
-Kept current by the working session; last update: 2026-12-01 ~23:59 IST (abstract v2). Branch `abstract-v1` (main untouched).
-Read `CLAUDE.md` (workspace rules) and `KEY_NUMBERS.md` first. Every number in the abstract must come from
-`aircraft/key_numbers.json` or an analysis `results.json` — never typed by hand.
+## Abstract v2.1 (2026-12-02): water-system pictures and release section
+Finished after the 90 % watcher snapshots (`516a189`, `82364f4`); final build **15 pages** (pypdf), page 15 about a
+third empty for §11.
+- **Reservoir CAD pictures** rendered in **Fusion** (user's choice over FreeCAD: sharper):
+  `python tools/fusion_bridge/fx.py aircraft/model/scripts/reservoir_views_fusion.py` imports
+  `aircraft/model/export/WaterDrop_revB_fusion.f3d` (2026-11-27 export, like the other renders) into a new, unsaved
+  document, shows only the reservoir parts with the bottle at 45 % opacity, and writes
+  `aircraft/model/img/reservoir_{iso,below,in_pod}.png` (2400 × 1500). Used as Figure 13 (a)(b)(c) in §7.1.
+- **§7 reworked:** 7.3 "How the release works" (five numbered steps, data from `analysis/release/results.json`),
+  7.4 "Why a pin-latched trap door and a bottle" (the concept study: V2 trap door 87/100 against six other valves,
+  ball valve and dropping the reservoir ruled out, spout pouch against the bottle; Table 9), 7.5 leakage.
+  The study is transcribed into `analysis/release/release_options.json` (source: old repo
+  `design/logs/reservoir_log.md` §8–10 and `design/studies/release_valves.html`, 2026-11-22); its scores are the
+  team's judgement at the concept stage (22 mm outlet, neck down), not tests, and the abstract says so.
+- **Removed to stay within 15 pages:** the score-against-mass plot (Eq. 1–2 carry it) and the command-chain diagram
+  (the step list replaces it); both stay on the analysis page. Mission, drain, margin, vent, release-unit and Gantt
+  figures are floated beside the text; tables of 6+ rows may split across pages; the four photo frames are in one row.
+- Fusion and FreeCAD were left open (unsaved imports of the rev B model); close them without saving.
 
 ## Goal
 A competition **abstract PDF** for the Boeing NAC 2026-27 zonal round (IIT Madras zone): A4, 1.5 line spacing,
