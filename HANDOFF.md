@@ -8,8 +8,9 @@ session was **still editing**; the watcher did not review the content.
 - Modified: `abstract/abstract.css`, `abstract/make_abstract.py`, `abstract/fig/CAPTIONS.md`,
   `abstract/out/NAC26_Abstract.pdf`, `abstract/out/abstract.html`.
 - New: `abstract/fig/reservoir_{a,b,c}.png`, `aircraft/model/img/reservoir_{iso,below,in_pod}.png`,
-  `aircraft/model/scripts/reservoir_views.py` and `reservoir_views_fusion.py`,
-  `analysis/release/release_options.json` (hand-transcribed concept study, read by `make_abstract.py`).
+  `aircraft/model/scripts/reservoir_views_fusion.py` (a FreeCAD variant, `reservoir_views.py`, was removed while the
+  snapshot was being taken), `analysis/release/release_options.json` (hand-transcribed concept study, read by
+  `make_abstract.py`). Committed as `516a189`; a second commit holds the PDF/HTML rebuild that landed just after.
 - What the change is: a three-view water-system figure and a rework of section 7 (sub-sections such as 7.3 "How the
   release works", 7.4 "Why a pin-latched trap door and a bottle", 7.5 "Leakage prevention").
 - Page count: the 00:00 build had **16 pages** (over the limit), the 00:01 build **15** (pypdf). Rebuild and check again.
