@@ -1,0 +1,483 @@
+{
+ "generated_by": "analysis/aero/avl_stability.py",
+ "units": "mm",
+ "note": "pod outer lines from bal_params PLAN / TOP / BOTTOM; the pod top between X 0 and the wing TE is under the wing (not wetted); other parts are Fusion bounding boxes (aircraft/model/check/bodies.json)",
+ "pod": {
+  "x_front": -170.0,
+  "x_end": 305.0,
+  "stations": [
+   {
+    "x": -170.0,
+    "half_width": 28.0,
+    "z_top": -22.0,
+    "z_bottom": -78.0,
+    "top_under_wing": false
+   },
+   {
+    "x": -162.08333333333334,
+    "half_width": 29.518354416046606,
+    "z_top": -21.043999071378064,
+    "z_bottom": -80.1931786009562,
+    "top_under_wing": false
+   },
+   {
+    "x": -154.16666666666666,
+    "half_width": 31.036708832093215,
+    "z_top": -20.087998142756124,
+    "z_bottom": -82.38635720191242,
+    "top_under_wing": false
+   },
+   {
+    "x": -146.25,
+    "half_width": 32.55506324813982,
+    "z_top": -19.131997214134188,
+    "z_bottom": -84.57953580286863,
+    "top_under_wing": false
+   },
+   {
+    "x": -138.33333333333334,
+    "half_width": 34.07341766418642,
+    "z_top": -18.17599628551225,
+    "z_bottom": -86.77271440382484,
+    "top_under_wing": false
+   },
+   {
+    "x": -130.41666666666666,
+    "half_width": 35.591772080233035,
+    "z_top": -17.219995356890312,
+    "z_bottom": -88.96589300478105,
+    "top_under_wing": false
+   },
+   {
+    "x": -122.5,
+    "half_width": 37.11012649627964,
+    "z_top": -16.263994428268376,
+    "z_bottom": -91.15907160573725,
+    "top_under_wing": false
+   },
+   {
+    "x": -114.58333333333334,
+    "half_width": 38.628480912326246,
+    "z_top": -15.30799349964644,
+    "z_bottom": -93.35225020669347,
+    "top_under_wing": false
+   },
+   {
+    "x": -106.66666666666666,
+    "half_width": 40.14683532837286,
+    "z_top": -14.3519925710245,
+    "z_bottom": -95.54542880764969,
+    "top_under_wing": false
+   },
+   {
+    "x": -98.75,
+    "half_width": 41.665189744419465,
+    "z_top": -13.395991642402562,
+    "z_bottom": -97.73860740860589,
+    "top_under_wing": false
+   },
+   {
+    "x": -90.83333333333333,
+    "half_width": 43.18354416046607,
+    "z_top": -12.439990713780624,
+    "z_bottom": -99.9317860095621,
+    "top_under_wing": false
+   },
+   {
+    "x": -82.91666666666667,
+    "half_width": 44.701898576512676,
+    "z_top": -11.483989785158688,
+    "z_bottom": -102.1249646105183,
+    "top_under_wing": false
+   },
+   {
+    "x": -75.0,
+    "half_width": 46.22025299255928,
+    "z_top": -10.52798885653675,
+    "z_bottom": -104.31814321147452,
+    "top_under_wing": false
+   },
+   {
+    "x": -67.08333333333333,
+    "half_width": 47.73860740860589,
+    "z_top": -9.57198792791481,
+    "z_bottom": -106.51132181243072,
+    "top_under_wing": false
+   },
+   {
+    "x": -59.16666666666667,
+    "half_width": 49.25696182465249,
+    "z_top": -8.615986999292875,
+    "z_bottom": -108.70450041338694,
+    "top_under_wing": false
+   },
+   {
+    "x": -51.25,
+    "half_width": 50.7753162406991,
+    "z_top": -7.659986070670936,
+    "z_bottom": -110.89767901434314,
+    "top_under_wing": false
+   },
+   {
+    "x": -43.33333333333333,
+    "half_width": 52.293670656745704,
+    "z_top": -6.703985142048998,
+    "z_bottom": -113.09085761529936,
+    "top_under_wing": false
+   },
+   {
+    "x": -35.41666666666666,
+    "half_width": 53.812025072792316,
+    "z_top": -5.74798421342706,
+    "z_bottom": -115.28403621625557,
+    "top_under_wing": false
+   },
+   {
+    "x": -27.5,
+    "half_width": 55.0,
+    "z_top": -5.0,
+    "z_bottom": -117.0,
+    "top_under_wing": false
+   },
+   {
+    "x": -19.583333333333343,
+    "half_width": 55.0,
+    "z_top": -5.0,
+    "z_bottom": -117.0,
+    "top_under_wing": false
+   },
+   {
+    "x": -11.666666666666657,
+    "half_width": 55.0,
+    "z_top": -5.0,
+    "z_bottom": -117.0,
+    "top_under_wing": false
+   },
+   {
+    "x": -3.75,
+    "half_width": 55.0,
+    "z_top": -5.0,
+    "z_bottom": -117.0,
+    "top_under_wing": false
+   },
+   {
+    "x": 4.166666666666657,
+    "half_width": 55.0,
+    "z_top": -6.083333333333329,
+    "z_bottom": -117.0,
+    "top_under_wing": true
+   },
+   {
+    "x": 12.083333333333343,
+    "half_width": 55.0,
+    "z_top": -8.537500000000001,
+    "z_bottom": -117.0,
+    "top_under_wing": true
+   },
+   {
+    "x": 20.0,
+    "half_width": 55.0,
+    "z_top": -10.2,
+    "z_bottom": -117.0,
+    "top_under_wing": true
+   },
+   {
+    "x": 27.916666666666657,
+    "half_width": 55.0,
+    "z_top": -11.070833333333333,
+    "z_bottom": -117.0,
+    "top_under_wing": true
+   },
+   {
+    "x": 35.83333333333334,
+    "half_width": 55.0,
+    "z_top": -11.941666666666668,
+    "z_bottom": -117.0,
+    "top_under_wing": true
+   },
+   {
+    "x": 43.75,
+    "half_width": 55.0,
+    "z_top": -12.606250000000001,
+    "z_bottom": -117.0,
+    "top_under_wing": true
+   },
+   {
+    "x": 51.66666666666666,
+    "half_width": 55.0,
+    "z_top": -13.041666666666666,
+    "z_bottom": -117.0,
+    "top_under_wing": true
+   },
+   {
+    "x": 59.58333333333334,
+    "half_width": 55.0,
+    "z_top": -13.477083333333335,
+    "z_bottom": -117.0,
+    "top_under_wing": true
+   },
+   {
+    "x": 67.5,
+    "half_width": 55.0,
+    "z_top": -13.6875,
+    "z_bottom": -117.0,
+    "top_under_wing": true
+   },
+   {
+    "x": 75.41666666666666,
+    "half_width": 55.0,
+    "z_top": -13.885416666666666,
+    "z_bottom": -117.0,
+    "top_under_wing": true
+   },
+   {
+    "x": 83.33333333333334,
+    "half_width": 55.0,
+    "z_top": -14.016666666666667,
+    "z_bottom": -117.0,
+    "top_under_wing": true
+   },
+   {
+    "x": 91.25,
+    "half_width": 55.0,
+    "z_top": -14.05625,
+    "z_bottom": -117.0,
+    "top_under_wing": true
+   },
+   {
+    "x": 99.16666666666669,
+    "half_width": 55.0,
+    "z_top": -14.095833333333333,
+    "z_bottom": -117.0,
+    "top_under_wing": true
+   },
+   {
+    "x": 107.08333333333331,
+    "half_width": 55.0,
+    "z_top": -14.052777777777777,
+    "z_bottom": -117.0,
+    "top_under_wing": true
+   },
+   {
+    "x": 115.0,
+    "half_width": 55.0,
+    "z_top": -14.0,
+    "z_bottom": -117.0,
+    "top_under_wing": true
+   },
+   {
+    "x": 122.91666666666669,
+    "half_width": 55.0,
+    "z_top": -13.947222222222223,
+    "z_bottom": -117.0,
+    "top_under_wing": true
+   },
+   {
+    "x": 130.83333333333331,
+    "half_width": 55.0,
+    "z_top": -13.886111111111111,
+    "z_bottom": -117.0,
+    "top_under_wing": true
+   },
+   {
+    "x": 138.75,
+    "half_width": 55.0,
+    "z_top": -13.754166666666666,
+    "z_bottom": -117.0,
+    "top_under_wing": true
+   },
+   {
+    "x": 146.66666666666669,
+    "half_width": 55.0,
+    "z_top": -13.622222222222222,
+    "z_bottom": -117.0,
+    "top_under_wing": true
+   },
+   {
+    "x": 154.58333333333331,
+    "half_width": 55.0,
+    "z_top": -13.490277777777779,
+    "z_bottom": -117.0,
+    "top_under_wing": true
+   },
+   {
+    "x": 162.5,
+    "half_width": 55.0,
+    "z_top": -13.36875,
+    "z_bottom": -117.0,
+    "top_under_wing": true
+   },
+   {
+    "x": 170.41666666666669,
+    "half_width": 55.0,
+    "z_top": -13.269791666666666,
+    "z_bottom": -117.0,
+    "top_under_wing": true
+   },
+   {
+    "x": 178.33333333333331,
+    "half_width": 55.0,
+    "z_top": -13.170833333333334,
+    "z_bottom": -117.0,
+    "top_under_wing": true
+   },
+   {
+    "x": 186.25,
+    "half_width": 55.0,
+    "z_top": -13.071875,
+    "z_bottom": -117.0,
+    "top_under_wing": true
+   },
+   {
+    "x": 194.16666666666669,
+    "half_width": 55.0,
+    "z_top": -12.972916666666666,
+    "z_bottom": -117.0,
+    "top_under_wing": true
+   },
+   {
+    "x": 202.08333333333331,
+    "half_width": 55.0,
+    "z_top": -12.915625,
+    "z_bottom": -117.0,
+    "top_under_wing": true
+   },
+   {
+    "x": 210.0,
+    "half_width": 55.0,
+    "z_top": -12.975,
+    "z_bottom": -117.0,
+    "top_under_wing": true
+   },
+   {
+    "x": 217.91666666666669,
+    "half_width": 55.0,
+    "z_top": -13.034375,
+    "z_bottom": -117.0,
+    "top_under_wing": true
+   },
+   {
+    "x": 225.83333333333331,
+    "half_width": 55.0,
+    "z_top": -13.09375,
+    "z_bottom": -117.0,
+    "top_under_wing": true
+   },
+   {
+    "x": 233.75,
+    "half_width": 55.0,
+    "z_top": -13.153125,
+    "z_bottom": -117.0,
+    "top_under_wing": true
+   },
+   {
+    "x": 241.66666666666669,
+    "half_width": 52.946859903381636,
+    "z_top": -13.266666666666667,
+    "z_bottom": -112.4830917874396,
+    "top_under_wing": true
+   },
+   {
+    "x": 249.58333333333331,
+    "half_width": 50.07850241545894,
+    "z_top": -13.583333333333332,
+    "z_bottom": -106.17270531400968,
+    "top_under_wing": true
+   },
+   {
+    "x": 257.5,
+    "half_width": 47.210144927536234,
+    "z_top": -13.9,
+    "z_bottom": -99.86231884057972,
+    "top_under_wing": true
+   },
+   {
+    "x": 265.4166666666667,
+    "half_width": 44.34178743961352,
+    "z_top": -14.460416666666669,
+    "z_bottom": -93.55193236714975,
+    "top_under_wing": true
+   },
+   {
+    "x": 273.3333333333333,
+    "half_width": 41.47342995169083,
+    "z_top": -15.133333333333331,
+    "z_bottom": -87.24154589371983,
+    "top_under_wing": true
+   },
+   {
+    "x": 281.25,
+    "half_width": 38.60507246376812,
+    "z_top": -15.739999999999998,
+    "z_bottom": -80.93115942028984,
+    "top_under_wing": false
+   },
+   {
+    "x": 289.1666666666667,
+    "half_width": 35.7367149758454,
+    "z_top": -15.993333333333334,
+    "z_bottom": -74.62077294685989,
+    "top_under_wing": false
+   },
+   {
+    "x": 297.0833333333333,
+    "half_width": 32.86835748792271,
+    "z_top": -16.246666666666666,
+    "z_bottom": -68.31038647342997,
+    "top_under_wing": false
+   },
+   {
+    "x": 305.0,
+    "half_width": 30.0,
+    "z_top": -16.5,
+    "z_bottom": -62.0,
+    "top_under_wing": false
+   }
+  ]
+ },
+ "boom": {
+  "n": 2,
+  "bb": [
+   235.1,
+   725.0,
+   11.0,
+   21.0,
+   -45.0,
+   -35.0
+  ],
+  "outer_diameter": 10.0
+ },
+ "tail_block": {
+  "bb": [
+   667.0,
+   738.0,
+   -16.0,
+   16.0,
+   -31.6,
+   -22.0
+  ]
+ },
+ "motor": {
+  "bb": [
+   -203.0,
+   -173.0,
+   -17.5,
+   17.5,
+   -67.5,
+   -32.5
+  ]
+ },
+ "wing": {
+  "span": 990.0,
+  "chord": 280.0
+ },
+ "stab": {
+  "span": 490.0,
+  "chord": 132.0
+ },
+ "fin": {
+  "root_chord": 110.0,
+  "tip_chord": 85.0,
+  "height": 165.0
+ }
+}

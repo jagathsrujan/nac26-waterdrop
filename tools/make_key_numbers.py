@@ -150,7 +150,7 @@ for ln in open(rel("aircraft", "FIXED_MASSES.md"), encoding="utf-8"):
     c = [x.strip() for x in ln.strip().strip("|").split("|")]
     if len(c) >= 8 and c[0] not in ("Part", "---") and not c[0].startswith("-"):
         bought.append(dict(part=c[0], qty=c[1], model=c[2], mass_each=c[3], weighed=c[5], status=c[7]))
-prop_in = 10.0                                            # HQProp 10 x 5 (FIXED_MASSES.md, D-066)
+prop_in = 9.0                                             # APC 9 x 6E type (FIXED_MASSES.md, M5-2; was 10 x 5, D-066)
 
 K = dict(
     generated_by="tools/make_key_numbers.py",

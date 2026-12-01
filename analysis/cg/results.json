@@ -1,0 +1,223 @@
+{
+  "empty": {
+    "mass_g": 702.4,
+    "x_cg": 82.39,
+    "z_cg": -44.01,
+    "key_numbers_mass_g": 702.4,
+    "key_numbers_x_cg": 82.4
+  },
+  "groups": [
+    {
+      "group": "Pod",
+      "mass_g": 135.6,
+      "x": 45.7,
+      "z": -67.5,
+      "moment_gmm": 6194,
+      "share_pct": 19.3
+    },
+    {
+      "group": "Wing",
+      "mass_g": 186.9,
+      "x": 103.9,
+      "z": 1,
+      "moment_gmm": 19416,
+      "share_pct": 26.6
+    },
+    {
+      "group": "Tail",
+      "mass_g": 75.7,
+      "x": 544.6,
+      "z": -27,
+      "moment_gmm": 41237,
+      "share_pct": 10.8
+    },
+    {
+      "group": "Reservoir",
+      "mass_g": 43,
+      "x": 105.1,
+      "z": -63.8,
+      "moment_gmm": 4526,
+      "share_pct": 6.1
+    },
+    {
+      "group": "Electronics",
+      "mass_g": 245.7,
+      "x": -82.1,
+      "z": -70.5,
+      "moment_gmm": -20168,
+      "share_pct": 35
+    },
+    {
+      "group": "Aileron-R",
+      "mass_g": 4.9,
+      "x": 241.4,
+      "z": -8.7,
+      "moment_gmm": 1180,
+      "share_pct": 0.7
+    },
+    {
+      "group": "Aileron-L",
+      "mass_g": 4.9,
+      "x": 241.4,
+      "z": -8.7,
+      "moment_gmm": 1180,
+      "share_pct": 0.7
+    },
+    {
+      "group": "Elevator",
+      "mass_g": 4.5,
+      "x": 753.5,
+      "z": 44.7,
+      "moment_gmm": 3398,
+      "share_pct": 0.6
+    },
+    {
+      "group": "Rudder",
+      "mass_g": 1.2,
+      "x": 757.8,
+      "z": 50.4,
+      "moment_gmm": 907,
+      "share_pct": 0.2
+    }
+  ],
+  "loaded": {
+    "mass_g": 1698.4,
+    "x_cg_water_at_80": 80.99,
+    "x_cg_water_geometry": 81.28,
+    "z_cg": -53.69,
+    "water_x_geometry": 80.49
+  },
+  "items": [
+    {
+      "item": "Battery",
+      "mass_g": 85,
+      "x": -120,
+      "z": -71.5
+    },
+    {
+      "item": "Motor + collet + prop",
+      "mass_g": 71,
+      "x": -193.7,
+      "z": -50
+    },
+    {
+      "item": "ESC",
+      "mass_g": 36,
+      "x": -62,
+      "z": -87
+    },
+    {
+      "item": "Receiver",
+      "mass_g": 13.5,
+      "x": -53.5,
+      "z": -74
+    },
+    {
+      "item": "Release servo",
+      "mass_g": 13.4,
+      "x": 69.9,
+      "z": -93.8
+    },
+    {
+      "item": "Tail servos",
+      "mass_g": 26.8,
+      "x": 216.5,
+      "z": -86.5
+    },
+    {
+      "item": "Wing servos",
+      "mass_g": 27.4,
+      "x": 133,
+      "z": -3.9
+    },
+    {
+      "item": "Pod structure",
+      "mass_g": 135.6,
+      "x": 45.7,
+      "z": -67.5
+    },
+    {
+      "item": "Wing structure",
+      "mass_g": 169.3,
+      "x": 107.1,
+      "z": 1.2
+    },
+    {
+      "item": "Tail structure",
+      "mass_g": 81.4,
+      "x": 559.3,
+      "z": -21.9
+    },
+    {
+      "item": "Reservoir structure",
+      "mass_g": 43,
+      "x": 105.1,
+      "z": -63.8
+    },
+    {
+      "item": "Water (1000 mL)",
+      "mass_g": 996,
+      "x": 80.5,
+      "z": -60.5
+    }
+  ],
+  "range": {
+    "x_np": 116.3,
+    "mac_mm": 280,
+    "x_fwd_SM15": 74.3,
+    "x_aft_SM5": 102.3,
+    "x_aft_R21_SM7": 96.7,
+    "SM_empty_pct": 12.11,
+    "SM_loaded_pct": 12.61,
+    "cg_pct_mac_empty": 29.4,
+    "cg_pct_mac_loaded": 28.9
+  },
+  "release": {
+    "x_cg_start": 81.28,
+    "x_cg_end": 82.7,
+    "x_cg_min": 81.28,
+    "x_cg_max": 83.77,
+    "SM_min_pct": 11.62,
+    "SM_eff_min_pct": 8.54
+  },
+  "battery": {
+    "mass_g": 85,
+    "x_now": -120,
+    "range_x": [
+      -120,
+      -68.5
+    ],
+    "dx_cg_per_10mm_empty": 1.21,
+    "dx_cg_per_10mm_loaded": 0.5,
+    "cg_empty_span": [
+      82.39,
+      88.62
+    ],
+    "cg_loaded_span": [
+      80.99,
+      83.57
+    ],
+    "move_for_x80_empty_mm": -19.8,
+    "move_for_x80_loaded_mm": -19.8
+  },
+  "trim_levers": {
+    "receiver_per_10mm_empty": 0.192,
+    "nose_ballast_1g_at_x_minus180_empty": -0.373,
+    "tail_1g_at_x690_empty": 0.864
+  },
+  "check": {
+    "mark_fwd_limit": 74.3,
+    "mark_target_loaded": 81,
+    "mark_target_empty": 82.4,
+    "mark_aft_limit": 96.7,
+    "accept_band": [
+      77,
+      85
+    ],
+    "note": "balance under the wing lower surface at Y +-80 mm (outboard of the pod); band = design +-4 mm (SM 11.2-14.1 %)",
+    "accept_SM_pct": [
+      14,
+      11.2
+    ]
+  }
+}

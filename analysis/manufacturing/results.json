@@ -1,0 +1,1599 @@
+{
+  "laser": {
+    "materials": [
+      {
+        "material": "balsa medium",
+        "thickness_mm": 1.5,
+        "sheets": 44,
+        "sheet_size_mm": [
+          300,
+          100
+        ],
+        "parts": 198,
+        "sheet_area_m2": 1.32,
+        "part_area_m2": 0.536,
+        "utilisation_pct": 40.6,
+        "cut_m": 105.6,
+        "engrave_m": 9.6,
+        "cut_loops": 1065,
+        "engrave_strokes": 2092,
+        "cut_speed_mm_s_est": [
+          40,
+          20,
+          8
+        ],
+        "time_min_fast_nom_slow": [
+          122,
+          194,
+          382
+        ]
+      },
+      {
+        "material": "birch ply",
+        "thickness_mm": 1.5,
+        "sheets": 1,
+        "sheet_size_mm": [
+          300,
+          300
+        ],
+        "parts": 28,
+        "sheet_area_m2": 0.09,
+        "part_area_m2": 0.039,
+        "utilisation_pct": 43.7,
+        "cut_m": 6.4,
+        "engrave_m": 1.1,
+        "cut_loops": 70,
+        "engrave_strokes": 251,
+        "cut_speed_mm_s_est": [
+          15,
+          8,
+          4
+        ],
+        "time_min_fast_nom_slow": [
+          10,
+          17,
+          33
+        ]
+      }
+    ],
+    "total": {
+      "sheets": 45,
+      "parts": 226,
+      "cut_m": 112,
+      "engrave_m": 10.7,
+      "time_h_fast_nom_slow": [
+        2.19,
+        3.52,
+        6.92
+      ],
+      "inner_loops": 909,
+      "rect_slots": 161
+    },
+    "rates_est": {
+      "cut": {
+        "balsa_medium": [
+          40,
+          20,
+          8
+        ],
+        "birch_ply": [
+          15,
+          8,
+          4
+        ]
+      },
+      "eng": [
+        150,
+        80,
+        40
+      ],
+      "pierce": [
+        0.2,
+        0.3,
+        0.5
+      ],
+      "handle": [
+        1.5,
+        2,
+        3
+      ]
+    }
+  },
+  "prints": {
+    "groups": [
+      {
+        "group": "Aircraft (PETG)",
+        "material": "PETG",
+        "files": 9,
+        "pieces": 9,
+        "filament_g": 26,
+        "plates": 1,
+        "print_h": 1.5
+      },
+      {
+        "group": "Pod jigs",
+        "material": "PLA",
+        "files": 12,
+        "pieces": 12,
+        "filament_g": 474,
+        "plates": 3,
+        "print_h": 16.1
+      },
+      {
+        "group": "Jig base",
+        "material": "PLA",
+        "files": 5,
+        "pieces": 5,
+        "filament_g": 391,
+        "plates": 4,
+        "print_h": 13.4
+      },
+      {
+        "group": "Jig base pins",
+        "material": "PLA",
+        "files": 1,
+        "pieces": 24,
+        "filament_g": 9,
+        "plates": 1,
+        "print_h": 0.4
+      },
+      {
+        "group": "Tail jigs",
+        "material": "PLA",
+        "files": 5,
+        "pieces": 5,
+        "filament_g": 112,
+        "plates": 1,
+        "print_h": 3.8
+      },
+      {
+        "group": "Wing cradles",
+        "material": "PLA",
+        "files": 20,
+        "pieces": 20,
+        "filament_g": 289,
+        "plates": 2,
+        "print_h": 9.8
+      },
+      {
+        "group": "Reservoir (PETG)",
+        "material": "PETG",
+        "files": 9,
+        "pieces": 9,
+        "filament_g": 24,
+        "plates": 1,
+        "print_h": 1.4
+      },
+      {
+        "group": "Wing (PETG)",
+        "material": "PETG",
+        "files": 2,
+        "pieces": 2,
+        "filament_g": 1,
+        "plates": 1,
+        "print_h": 0.2
+      }
+    ],
+    "total": {
+      "filament_PLA_g": 1276,
+      "filament_PETG_g": 51,
+      "print_h": 46.6,
+      "pieces": 86,
+      "files": 63
+    },
+    "files": [
+      {
+        "file": "aircraft/AIL-HORN-L.stl",
+        "material": "PETG",
+        "qty": 1,
+        "mass_each_g": 0.4,
+        "box_mm": [
+          26.4,
+          18.4,
+          1.5
+        ]
+      },
+      {
+        "file": "aircraft/AIL-HORN-R.stl",
+        "material": "PETG",
+        "qty": 1,
+        "mass_each_g": 0.4,
+        "box_mm": [
+          26.4,
+          18.4,
+          1.5
+        ]
+      },
+      {
+        "file": "aircraft/NOSE-RING.stl",
+        "material": "PETG",
+        "qty": 1,
+        "mass_each_g": 5.8,
+        "box_mm": [
+          57.5,
+          56,
+          13
+        ]
+      },
+      {
+        "file": "aircraft/SERVO-FRAME-L.stl",
+        "material": "PETG",
+        "qty": 1,
+        "mass_each_g": 0.9,
+        "box_mm": [
+          49,
+          46.2,
+          1.7
+        ]
+      },
+      {
+        "file": "aircraft/SERVO-FRAME-R.stl",
+        "material": "PETG",
+        "qty": 1,
+        "mass_each_g": 0.9,
+        "box_mm": [
+          49,
+          46.2,
+          1.7
+        ]
+      },
+      {
+        "file": "aircraft/SERVO-HATCH-L.stl",
+        "material": "PETG",
+        "qty": 1,
+        "mass_each_g": 2.2,
+        "box_mm": [
+          49,
+          46.1,
+          1.5
+        ]
+      },
+      {
+        "file": "aircraft/SERVO-HATCH-R.stl",
+        "material": "PETG",
+        "qty": 1,
+        "mass_each_g": 2.2,
+        "box_mm": [
+          49,
+          46.1,
+          1.5
+        ]
+      },
+      {
+        "file": "aircraft/SERVO-MOUNT.stl",
+        "material": "PETG",
+        "qty": 1,
+        "mass_each_g": 1.4,
+        "box_mm": [
+          35.2,
+          26.1,
+          18.7
+        ]
+      },
+      {
+        "file": "aircraft/TAIL-BLOCK.stl",
+        "material": "PETG",
+        "qty": 1,
+        "mass_each_g": 11.6,
+        "box_mm": [
+          71,
+          44.7,
+          24.3
+        ]
+      },
+      {
+        "file": "jigs/J1a-NOSE-WEDGE.stl",
+        "material": "PLA",
+        "qty": 1,
+        "mass_each_g": 67.8,
+        "box_mm": [
+          129.4,
+          52,
+          38.9
+        ]
+      },
+      {
+        "file": "jigs/J1b-TAIL-WEDGE.stl",
+        "material": "PLA",
+        "qty": 1,
+        "mass_each_g": 47.6,
+        "box_mm": [
+          64.7,
+          54.6,
+          52
+        ]
+      },
+      {
+        "file": "jigs/J2-1L-SQUARE.stl",
+        "material": "PLA",
+        "qty": 1,
+        "mass_each_g": 8.4,
+        "box_mm": [
+          40,
+          30,
+          20
+        ]
+      },
+      {
+        "file": "jigs/J2-1R-SQUARE.stl",
+        "material": "PLA",
+        "qty": 1,
+        "mass_each_g": 8.4,
+        "box_mm": [
+          40,
+          30,
+          20
+        ]
+      },
+      {
+        "file": "jigs/J2-2L-SQUARE.stl",
+        "material": "PLA",
+        "qty": 1,
+        "mass_each_g": 8.4,
+        "box_mm": [
+          40,
+          30,
+          20
+        ]
+      },
+      {
+        "file": "jigs/J2-2R-SQUARE.stl",
+        "material": "PLA",
+        "qty": 1,
+        "mass_each_g": 8.4,
+        "box_mm": [
+          40,
+          30,
+          20
+        ]
+      },
+      {
+        "file": "jigs/J3-L-NOSE-TAPER.stl",
+        "material": "PLA",
+        "qty": 1,
+        "mass_each_g": 71.1,
+        "box_mm": [
+          130,
+          72,
+          36.9
+        ]
+      },
+      {
+        "file": "jigs/J3-R-NOSE-TAPER.stl",
+        "material": "PLA",
+        "qty": 1,
+        "mass_each_g": 71.1,
+        "box_mm": [
+          130,
+          72,
+          36.9
+        ]
+      },
+      {
+        "file": "jigs/J4a-BOOM-CRADLE.stl",
+        "material": "PLA",
+        "qty": 1,
+        "mass_each_g": 44.5,
+        "box_mm": [
+          83,
+          60,
+          25
+        ]
+      },
+      {
+        "file": "jigs/J4b-BOOM-CRADLE.stl",
+        "material": "PLA",
+        "qty": 1,
+        "mass_each_g": 37.3,
+        "box_mm": [
+          83,
+          60,
+          20
+        ]
+      },
+      {
+        "file": "jigs/J5a-SEAT-GAUGE.stl",
+        "material": "PLA",
+        "qty": 1,
+        "mass_each_g": 50.6,
+        "box_mm": [
+          140,
+          116,
+          21.1
+        ]
+      },
+      {
+        "file": "jigs/J5b-SEAT-GAUGE.stl",
+        "material": "PLA",
+        "qty": 1,
+        "mass_each_g": 50.5,
+        "box_mm": [
+          140,
+          116,
+          14.8
+        ]
+      },
+      {
+        "file": "jigs/JB-A.stl",
+        "material": "PLA",
+        "qty": 1,
+        "mass_each_g": 127.5,
+        "box_mm": [
+          176,
+          173,
+          6
+        ]
+      },
+      {
+        "file": "jigs/JB-B.stl",
+        "material": "PLA",
+        "qty": 1,
+        "mass_each_g": 99.7,
+        "box_mm": [
+          190,
+          176,
+          6
+        ]
+      },
+      {
+        "file": "jigs/JB-C.stl",
+        "material": "PLA",
+        "qty": 1,
+        "mass_each_g": 118.9,
+        "box_mm": [
+          190,
+          176,
+          6
+        ]
+      },
+      {
+        "file": "jigs/JB-D1.stl",
+        "material": "PLA",
+        "qty": 1,
+        "mass_each_g": 19.2,
+        "box_mm": [
+          150,
+          28,
+          6
+        ]
+      },
+      {
+        "file": "jigs/JB-D2.stl",
+        "material": "PLA",
+        "qty": 1,
+        "mass_each_g": 26,
+        "box_mm": [
+          145,
+          70,
+          6
+        ]
+      },
+      {
+        "file": "jigs/PIN-6x11.stl",
+        "material": "PLA",
+        "qty": 24,
+        "mass_each_g": 0.4,
+        "box_mm": [
+          11,
+          5.9,
+          5.9
+        ]
+      },
+      {
+        "file": "jigs/TJ1-LD-SQUARE.stl",
+        "material": "PLA",
+        "qty": 1,
+        "mass_each_g": 11.1,
+        "box_mm": [
+          50,
+          25,
+          25
+        ]
+      },
+      {
+        "file": "jigs/TJ1-LU-SQUARE.stl",
+        "material": "PLA",
+        "qty": 1,
+        "mass_each_g": 11.1,
+        "box_mm": [
+          50,
+          25,
+          25
+        ]
+      },
+      {
+        "file": "jigs/TJ1-RD-SQUARE.stl",
+        "material": "PLA",
+        "qty": 1,
+        "mass_each_g": 11.1,
+        "box_mm": [
+          50,
+          25,
+          25
+        ]
+      },
+      {
+        "file": "jigs/TJ1-RU-SQUARE.stl",
+        "material": "PLA",
+        "qty": 1,
+        "mass_each_g": 11.1,
+        "box_mm": [
+          50,
+          25,
+          25
+        ]
+      },
+      {
+        "file": "jigs/TJ2-STAB-LEVEL.stl",
+        "material": "PLA",
+        "qty": 1,
+        "mass_each_g": 67.9,
+        "box_mm": [
+          240,
+          89.5,
+          15
+        ]
+      },
+      {
+        "file": "jigs/WC1L-F.stl",
+        "material": "PLA",
+        "qty": 1,
+        "mass_each_g": 12.9,
+        "box_mm": [
+          154,
+          18,
+          12
+        ]
+      },
+      {
+        "file": "jigs/WC1L-R.stl",
+        "material": "PLA",
+        "qty": 1,
+        "mass_each_g": 16.1,
+        "box_mm": [
+          140,
+          16.5,
+          12
+        ]
+      },
+      {
+        "file": "jigs/WC1R-F.stl",
+        "material": "PLA",
+        "qty": 1,
+        "mass_each_g": 12.9,
+        "box_mm": [
+          154,
+          18,
+          12
+        ]
+      },
+      {
+        "file": "jigs/WC1R-R.stl",
+        "material": "PLA",
+        "qty": 1,
+        "mass_each_g": 16.1,
+        "box_mm": [
+          140,
+          16.5,
+          12
+        ]
+      },
+      {
+        "file": "jigs/WC2L-F.stl",
+        "material": "PLA",
+        "qty": 1,
+        "mass_each_g": 12.9,
+        "box_mm": [
+          154,
+          18,
+          12
+        ]
+      },
+      {
+        "file": "jigs/WC2L-R.stl",
+        "material": "PLA",
+        "qty": 1,
+        "mass_each_g": 16.1,
+        "box_mm": [
+          140,
+          16.5,
+          12
+        ]
+      },
+      {
+        "file": "jigs/WC2R-F.stl",
+        "material": "PLA",
+        "qty": 1,
+        "mass_each_g": 12.9,
+        "box_mm": [
+          154,
+          18,
+          12
+        ]
+      },
+      {
+        "file": "jigs/WC2R-R.stl",
+        "material": "PLA",
+        "qty": 1,
+        "mass_each_g": 16.1,
+        "box_mm": [
+          140,
+          16.5,
+          12
+        ]
+      },
+      {
+        "file": "jigs/WC3L-F.stl",
+        "material": "PLA",
+        "qty": 1,
+        "mass_each_g": 12.9,
+        "box_mm": [
+          154,
+          18,
+          12
+        ]
+      },
+      {
+        "file": "jigs/WC3L-R.stl",
+        "material": "PLA",
+        "qty": 1,
+        "mass_each_g": 16.1,
+        "box_mm": [
+          140,
+          16.5,
+          12
+        ]
+      },
+      {
+        "file": "jigs/WC3R-F.stl",
+        "material": "PLA",
+        "qty": 1,
+        "mass_each_g": 12.9,
+        "box_mm": [
+          154,
+          18,
+          12
+        ]
+      },
+      {
+        "file": "jigs/WC3R-R.stl",
+        "material": "PLA",
+        "qty": 1,
+        "mass_each_g": 16.1,
+        "box_mm": [
+          140,
+          16.5,
+          12
+        ]
+      },
+      {
+        "file": "jigs/WC4L-F.stl",
+        "material": "PLA",
+        "qty": 1,
+        "mass_each_g": 12.9,
+        "box_mm": [
+          154,
+          18,
+          12
+        ]
+      },
+      {
+        "file": "jigs/WC4L-R.stl",
+        "material": "PLA",
+        "qty": 1,
+        "mass_each_g": 16.1,
+        "box_mm": [
+          140,
+          16.5,
+          12
+        ]
+      },
+      {
+        "file": "jigs/WC4R-F.stl",
+        "material": "PLA",
+        "qty": 1,
+        "mass_each_g": 12.9,
+        "box_mm": [
+          154,
+          18,
+          12
+        ]
+      },
+      {
+        "file": "jigs/WC4R-R.stl",
+        "material": "PLA",
+        "qty": 1,
+        "mass_each_g": 16.1,
+        "box_mm": [
+          140,
+          16.5,
+          12
+        ]
+      },
+      {
+        "file": "jigs/WC5L-F.stl",
+        "material": "PLA",
+        "qty": 1,
+        "mass_each_g": 12.9,
+        "box_mm": [
+          154,
+          18,
+          12
+        ]
+      },
+      {
+        "file": "jigs/WC5L-R.stl",
+        "material": "PLA",
+        "qty": 1,
+        "mass_each_g": 16.1,
+        "box_mm": [
+          140,
+          16.5,
+          12
+        ]
+      },
+      {
+        "file": "jigs/WC5R-F.stl",
+        "material": "PLA",
+        "qty": 1,
+        "mass_each_g": 12.9,
+        "box_mm": [
+          154,
+          18,
+          12
+        ]
+      },
+      {
+        "file": "jigs/WC5R-R.stl",
+        "material": "PLA",
+        "qty": 1,
+        "mass_each_g": 16.1,
+        "box_mm": [
+          140,
+          16.5,
+          12
+        ]
+      },
+      {
+        "file": "reservoir/P11a_fill_flange.stl",
+        "material": "PETG",
+        "qty": 1,
+        "mass_each_g": 0.9,
+        "box_mm": [
+          16.5,
+          16.5,
+          12.6
+        ]
+      },
+      {
+        "file": "reservoir/P11c_fill_nut.stl",
+        "material": "PETG",
+        "qty": 1,
+        "mass_each_g": 0.4,
+        "box_mm": [
+          18,
+          18,
+          3.5
+        ]
+      },
+      {
+        "file": "reservoir/P11d_fill_cap.stl",
+        "material": "PETG",
+        "qty": 1,
+        "mass_each_g": 1.5,
+        "box_mm": [
+          18,
+          18,
+          9
+        ]
+      },
+      {
+        "file": "reservoir/P14_servo_arm.stl",
+        "material": "PETG",
+        "qty": 1,
+        "mass_each_g": 0.1,
+        "box_mm": [
+          11.4,
+          11.4,
+          1.8
+        ]
+      },
+      {
+        "file": "reservoir/P15_funnel.stl",
+        "material": "PETG",
+        "qty": 1,
+        "mass_each_g": 9.7,
+        "box_mm": [
+          75,
+          70,
+          70
+        ]
+      },
+      {
+        "file": "reservoir/P2_inner_flange.stl",
+        "material": "PETG",
+        "qty": 1,
+        "mass_each_g": 1.3,
+        "box_mm": [
+          34,
+          18.5,
+          9.3
+        ]
+      },
+      {
+        "file": "reservoir/P4_base_plate.stl",
+        "material": "PETG",
+        "qty": 1,
+        "mass_each_g": 6.6,
+        "box_mm": [
+          52.5,
+          32,
+          15.8
+        ]
+      },
+      {
+        "file": "reservoir/P5_nut.stl",
+        "material": "PETG",
+        "qty": 1,
+        "mass_each_g": 0.6,
+        "box_mm": [
+          22,
+          22,
+          3.2
+        ]
+      },
+      {
+        "file": "reservoir/P6_flap.stl",
+        "material": "PETG",
+        "qty": 1,
+        "mass_each_g": 2.6,
+        "box_mm": [
+          51,
+          34,
+          4.5
+        ]
+      },
+      {
+        "file": "wing/RubPlate_LE.stl",
+        "material": "PETG",
+        "qty": 1,
+        "mass_each_g": 0.7,
+        "box_mm": [
+          30,
+          25.1,
+          20.5
+        ]
+      },
+      {
+        "file": "wing/RubPlate_TE.stl",
+        "material": "PETG",
+        "qty": 1,
+        "mass_each_g": 0.6,
+        "box_mm": [
+          30,
+          29,
+          6.6
+        ]
+      }
+    ],
+    "rates_est": {
+      "rho": {
+        "PLA": 1.24,
+        "PETG": 1.27
+      },
+      "wall_mm": {
+        "PLA": 1.26,
+        "PETG": 1.68
+      },
+      "infill": {
+        "PLA": 0.25,
+        "PETG": 0.3
+      },
+      "rate_g_per_h": {
+        "PLA": 30,
+        "PETG": 18
+      },
+      "plate_overhead_h": 0.1
+    }
+  },
+  "parts": {
+    "bodies": [
+      {
+        "assembly": "Aileron-L",
+        "material": "Balsa medium",
+        "bodies": 10
+      },
+      {
+        "assembly": "Aileron-L",
+        "material": "PETG",
+        "bodies": 1
+      },
+      {
+        "assembly": "Aileron-R",
+        "material": "Balsa medium",
+        "bodies": 10
+      },
+      {
+        "assembly": "Aileron-R",
+        "material": "PETG",
+        "bodies": 1
+      },
+      {
+        "assembly": "Electronics",
+        "material": "Electronics (lumped)",
+        "bodies": 15
+      },
+      {
+        "assembly": "Elevator",
+        "material": "Balsa medium",
+        "bodies": 4
+      },
+      {
+        "assembly": "Elevator",
+        "material": "Birch ply",
+        "bodies": 1
+      },
+      {
+        "assembly": "Elevator",
+        "material": "Steel",
+        "bodies": 3
+      },
+      {
+        "assembly": "Jigs",
+        "material": "PLA jig",
+        "bodies": 62
+      },
+      {
+        "assembly": "Pod",
+        "material": "Balsa medium",
+        "bodies": 122
+      },
+      {
+        "assembly": "Pod",
+        "material": "Birch dowel",
+        "bodies": 1
+      },
+      {
+        "assembly": "Pod",
+        "material": "Birch ply",
+        "bodies": 26
+      },
+      {
+        "assembly": "Pod",
+        "material": "Carbon",
+        "bodies": 2
+      },
+      {
+        "assembly": "Pod",
+        "material": "PETG",
+        "bodies": 7
+      },
+      {
+        "assembly": "Reservoir",
+        "material": "PET bottle",
+        "bodies": 1
+      },
+      {
+        "assembly": "Reservoir",
+        "material": "PETG",
+        "bodies": 4
+      },
+      {
+        "assembly": "Rudder",
+        "material": "Balsa medium",
+        "bodies": 2
+      },
+      {
+        "assembly": "Rudder",
+        "material": "Birch ply",
+        "bodies": 1
+      },
+      {
+        "assembly": "Tail",
+        "material": "Balsa medium",
+        "bodies": 6
+      },
+      {
+        "assembly": "Tail",
+        "material": "Carbon",
+        "bodies": 4
+      },
+      {
+        "assembly": "Tail",
+        "material": "Electronics (lumped)",
+        "bodies": 2
+      },
+      {
+        "assembly": "Tail",
+        "material": "PET bottle",
+        "bodies": 9
+      },
+      {
+        "assembly": "Tail",
+        "material": "PETG",
+        "bodies": 5
+      },
+      {
+        "assembly": "Tail",
+        "material": "Steel",
+        "bodies": 8
+      },
+      {
+        "assembly": "Wing",
+        "material": "Balsa medium",
+        "bodies": 120
+      },
+      {
+        "assembly": "Wing",
+        "material": "Carbon",
+        "bodies": 2
+      },
+      {
+        "assembly": "Wing",
+        "material": "Electronics (lumped)",
+        "bodies": 4
+      },
+      {
+        "assembly": "Wing",
+        "material": "PET bottle",
+        "bodies": 8
+      },
+      {
+        "assembly": "Wing",
+        "material": "PETG",
+        "bodies": 6
+      },
+      {
+        "assembly": "Wing",
+        "material": "Steel",
+        "bodies": 6
+      }
+    ],
+    "summary": {
+      "laser_parts": 226,
+      "laser_balsa": 198,
+      "laser_birch": 28,
+      "strip_pieces": 80,
+      "print_pieces_aircraft": 19,
+      "print_pieces_jigs": 66,
+      "model_bodies_flight": 391
+    }
+  },
+  "build": {
+    "task_names": [
+      "Buy material, slice prints",
+      "Print jigs and PETG parts (printer)",
+      "Laser cutting (shop)",
+      "Lamination (sides, thick parts)",
+      "Pod on the jig base",
+      "Wing on the cradles",
+      "Ailerons",
+      "Tail surfaces",
+      "Reservoir and release unit",
+      "Covering, skids, hinges",
+      "Linkages",
+      "Electronics, CG",
+      "Checks (leak, drop, drain, release)"
+    ],
+    "labour_h": [
+      3,
+      1.9,
+      1.9,
+      6.6,
+      10.9,
+      13.3,
+      2.6,
+      2.3,
+      6.2,
+      4.5,
+      2.7,
+      2.4,
+      6
+    ],
+    "crew": [
+      2,
+      0.25,
+      0.25,
+      2,
+      2,
+      2,
+      1,
+      1,
+      1,
+      2,
+      2,
+      2,
+      2
+    ],
+    "total_labour_h": 60,
+    "labour_h_at_9min_per_step": 91,
+    "machine_tasks": [
+      "Print jigs and PETG parts (printer)",
+      "Laser cutting (shop)"
+    ],
+    "minutes_per_step_est": 6,
+    "day_h_est": 4,
+    "team2": {
+      "start_day": [
+        0,
+        0.38,
+        0.38,
+        2.31,
+        4.88,
+        3.19,
+        6.25,
+        6.25,
+        7.56,
+        7,
+        7.56,
+        9.13,
+        9.44
+      ],
+      "end_day": [
+        0.38,
+        2.38,
+        2.31,
+        4,
+        7,
+        5,
+        7,
+        7,
+        9.13,
+        7.56,
+        8.25,
+        9.44,
+        11
+      ],
+      "calendar_days": 11
+    },
+    "team3": {
+      "start_day": [
+        0,
+        0.38,
+        0.38,
+        2.31,
+        4,
+        2.38,
+        5,
+        4.5,
+        6,
+        6,
+        6.56,
+        7.56,
+        7.88
+      ],
+      "end_day": [
+        0.38,
+        2.38,
+        2.31,
+        4,
+        6,
+        5,
+        6,
+        6,
+        7.56,
+        6.56,
+        6.94,
+        7.88,
+        9
+      ],
+      "calendar_days": 9
+    },
+    "team4": {
+      "start_day": [
+        0,
+        0.38,
+        0.38,
+        2.31,
+        4,
+        2.38,
+        5,
+        4.06,
+        6,
+        6,
+        6.56,
+        7.56,
+        7.88
+      ],
+      "end_day": [
+        0.38,
+        2.38,
+        2.31,
+        4,
+        6,
+        5,
+        6,
+        5,
+        7.56,
+        6.56,
+        6.94,
+        7.88,
+        9
+      ],
+      "calendar_days": 9
+    }
+  },
+  "cost": {
+    "by_category": [
+      {
+        "category": "propulsion",
+        "inr": 1759
+      },
+      {
+        "category": "electronics",
+        "inr": 4557
+      },
+      {
+        "category": "radio",
+        "inr": 5749
+      },
+      {
+        "category": "wiring",
+        "inr": 1139
+      },
+      {
+        "category": "ground",
+        "inr": 1838
+      },
+      {
+        "category": "materials",
+        "inr": 19071
+      },
+      {
+        "category": "tools",
+        "inr": 4521
+      },
+      {
+        "category": "services",
+        "inr": 3180
+      },
+      {
+        "category": "spares",
+        "inr": 1532
+      }
+    ],
+    "lines": [
+      {
+        "category": "propulsion",
+        "item": "motor",
+        "qty": 1,
+        "unit_inr": 1379,
+        "line_inr": 1379,
+        "source": "components_robu.csv"
+      },
+      {
+        "category": "propulsion",
+        "item": "prop",
+        "qty": 2,
+        "unit_inr": 140,
+        "line_inr": 280,
+        "source": "components_robu.csv"
+      },
+      {
+        "category": "propulsion",
+        "item": "prop adapter",
+        "qty": 1,
+        "unit_inr": 100,
+        "line_inr": 100,
+        "source": "placeholder (price not captured) (est.)"
+      },
+      {
+        "category": "electronics",
+        "item": "ESC",
+        "qty": 1,
+        "unit_inr": 1829,
+        "line_inr": 1829,
+        "source": "components_robu.csv"
+      },
+      {
+        "category": "electronics",
+        "item": "LiPo",
+        "qty": 2,
+        "unit_inr": 1049,
+        "line_inr": 2098,
+        "source": "components_robu.csv"
+      },
+      {
+        "category": "electronics",
+        "item": "servo",
+        "qty": 5,
+        "unit_inr": 126,
+        "line_inr": 630,
+        "source": "components_robu.csv"
+      },
+      {
+        "category": "radio",
+        "item": "transmitter + receiver",
+        "qty": 1,
+        "unit_inr": 5749,
+        "line_inr": 5749,
+        "source": "components_robu.csv"
+      },
+      {
+        "category": "wiring",
+        "item": "servo extension",
+        "qty": 3,
+        "unit_inr": 102,
+        "line_inr": 306,
+        "source": "components_robu.csv"
+      },
+      {
+        "category": "wiring",
+        "item": "XT60 male",
+        "qty": 3,
+        "unit_inr": 31,
+        "line_inr": 93,
+        "source": "components_robu.csv"
+      },
+      {
+        "category": "wiring",
+        "item": "XT60 female",
+        "qty": 3,
+        "unit_inr": 33,
+        "line_inr": 99,
+        "source": "components_robu.csv"
+      },
+      {
+        "category": "wiring",
+        "item": "bullet 3.5 mm male",
+        "qty": 3,
+        "unit_inr": 22,
+        "line_inr": 66,
+        "source": "components_robu.csv"
+      },
+      {
+        "category": "wiring",
+        "item": "bullet 3.5 mm female",
+        "qty": 3,
+        "unit_inr": 18,
+        "line_inr": 54,
+        "source": "components_robu.csv"
+      },
+      {
+        "category": "wiring",
+        "item": "heat-shrink",
+        "qty": 1,
+        "unit_inr": 521,
+        "line_inr": 521,
+        "source": "components_robu.csv"
+      },
+      {
+        "category": "ground",
+        "item": "LiPo checker",
+        "qty": 1,
+        "unit_inr": 149,
+        "line_inr": 149,
+        "source": "components_robu.csv"
+      },
+      {
+        "category": "ground",
+        "item": "charger",
+        "qty": 1,
+        "unit_inr": 1689,
+        "line_inr": 1689,
+        "source": "components_robu.csv"
+      },
+      {
+        "category": "materials",
+        "item": "balsa 1.5 mm",
+        "qty": 25,
+        "unit_inr": 275,
+        "line_inr": 6875,
+        "source": "components_robu.csv; qty from build-kit/MATERIALS.md (25 sheets)"
+      },
+      {
+        "category": "materials",
+        "item": "birch ply 1.5 mm",
+        "qty": 1,
+        "unit_inr": 3351,
+        "line_inr": 3351,
+        "source": "components_robu.csv"
+      },
+      {
+        "category": "materials",
+        "item": "CF tube 10x8x1000",
+        "qty": 1,
+        "unit_inr": 1209,
+        "line_inr": 1209,
+        "source": "components_robu.csv"
+      },
+      {
+        "category": "materials",
+        "item": "CF strip 3x1",
+        "qty": 2,
+        "unit_inr": 489,
+        "line_inr": 978,
+        "source": "components_robu.csv"
+      },
+      {
+        "category": "materials",
+        "item": "covering film",
+        "qty": 1,
+        "unit_inr": 1320,
+        "line_inr": 1320,
+        "source": "components_robu.csv"
+      },
+      {
+        "category": "materials",
+        "item": "CA thin",
+        "qty": 1,
+        "unit_inr": 398,
+        "line_inr": 398,
+        "source": "components_robu.csv"
+      },
+      {
+        "category": "materials",
+        "item": "CA thin (alt)",
+        "qty": 1,
+        "unit_inr": 185,
+        "line_inr": 185,
+        "source": "components_robu.csv"
+      },
+      {
+        "category": "materials",
+        "item": "epoxy",
+        "qty": 1,
+        "unit_inr": 250,
+        "line_inr": 250,
+        "source": "components_robu.csv"
+      },
+      {
+        "category": "materials",
+        "item": "dowel 3 mm (sub)",
+        "qty": 1,
+        "unit_inr": 275,
+        "line_inr": 275,
+        "source": "components_robu.csv"
+      },
+      {
+        "category": "materials",
+        "item": "rubber bands",
+        "qty": 1,
+        "unit_inr": 115,
+        "line_inr": 115,
+        "source": "components_robu.csv"
+      },
+      {
+        "category": "materials",
+        "item": "PETG filament",
+        "qty": 1,
+        "unit_inr": 869,
+        "line_inr": 869,
+        "source": "components_robu.csv"
+      },
+      {
+        "category": "materials",
+        "item": "magnets 6x2",
+        "qty": 1,
+        "unit_inr": 269,
+        "line_inr": 269,
+        "source": "components_robu.csv"
+      },
+      {
+        "category": "materials",
+        "item": "control horns + pushrods",
+        "qty": 1,
+        "unit_inr": 399,
+        "line_inr": 399,
+        "source": "components_robu.csv"
+      },
+      {
+        "category": "materials",
+        "item": "hinges",
+        "qty": 1,
+        "unit_inr": 290,
+        "line_inr": 290,
+        "source": "components_robu.csv"
+      },
+      {
+        "category": "tools",
+        "item": "covering iron",
+        "qty": 1,
+        "unit_inr": 1500,
+        "line_inr": 1500,
+        "source": "components_robu.csv (est.)"
+      },
+      {
+        "category": "tools",
+        "item": "knife/sanding/solder/tape",
+        "qty": 1,
+        "unit_inr": 1400,
+        "line_inr": 1400,
+        "source": "components_robu.csv (est.)"
+      },
+      {
+        "category": "tools",
+        "item": "battery strap",
+        "qty": 2,
+        "unit_inr": 56,
+        "line_inr": 112,
+        "source": "components_robu.csv"
+      },
+      {
+        "category": "tools",
+        "item": "thrust-test scale",
+        "qty": 1,
+        "unit_inr": 600,
+        "line_inr": 600,
+        "source": "components_robu.csv (est.)"
+      },
+      {
+        "category": "tools",
+        "item": "LiPo bag",
+        "qty": 1,
+        "unit_inr": 909,
+        "line_inr": 909,
+        "source": "components_robu.csv"
+      },
+      {
+        "category": "materials",
+        "item": "PLA filament for the jigs (1 kg spools)",
+        "qty": 2,
+        "unit_inr": 869,
+        "line_inr": 1738,
+        "source": "placeholder: priced as the PETG spool (est.)"
+      },
+      {
+        "category": "materials",
+        "item": "PVA wood glue (Fevicol SH, 500 g)",
+        "qty": 1,
+        "unit_inr": 150,
+        "line_inr": 150,
+        "source": "placeholder (est.)"
+      },
+      {
+        "category": "materials",
+        "item": "hook-and-loop strap 20 mm, 1 m",
+        "qty": 1,
+        "unit_inr": 100,
+        "line_inr": 100,
+        "source": "placeholder (est.)"
+      },
+      {
+        "category": "materials",
+        "item": "spring-steel wire 1.2 / 1.5 mm, carbon rod 2 / 4 mm",
+        "qty": 1,
+        "unit_inr": 300,
+        "line_inr": 300,
+        "source": "placeholder (est.)"
+      },
+      {
+        "category": "services",
+        "item": "laser cutting (shop), nominal time",
+        "qty": 212,
+        "unit_inr": 15,
+        "line_inr": 3180,
+        "source": "placeholder: INR 15 per laser minute (est.)"
+      },
+      {
+        "category": "spares",
+        "item": "spare MG90S servos",
+        "qty": 2,
+        "unit_inr": 126,
+        "line_inr": 252,
+        "source": "components_robu.csv unit price"
+      },
+      {
+        "category": "spares",
+        "item": "spare propellers (GemFan 10x5)",
+        "qty": 2,
+        "unit_inr": 140,
+        "line_inr": 280,
+        "source": "components_robu.csv unit price"
+      },
+      {
+        "category": "spares",
+        "item": "spare balsa / ply for repairs",
+        "qty": 1,
+        "unit_inr": 1000,
+        "line_inr": 1000,
+        "source": "placeholder (est.)"
+      }
+    ],
+    "subtotal_inr": 43346,
+    "contingency_pct": 15,
+    "contingency_inr": 6500,
+    "total_inr": 49850,
+    "aircraft_only_inr": 42540
+  }
+}

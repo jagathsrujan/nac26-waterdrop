@@ -40,6 +40,8 @@ FL_TOP_R = 38.5                  # top = cylinder R 38.5 (1.2 above the inner wa
 FL_RIM_H = 0.4                   # rim height above the wall
 FL_RAMP_LEN = 1.5                # ramp length (horizontal)
 BORE_D = 14.0
+BORE_ENTRY_R = 2.0               # M5-1 (2026-12-01): rounded bore entry, Cd ~0.8 (was a sharp edge, Cd ~0.6)
+GASKET_SQUEEZE = 0.4             # M5-1: door gasket squeeze at assembly, mm (was 0.2)
 STEM_OD = 17.0
 SEAT_Z = -107.0                  # seat face, stem end
 
@@ -117,7 +119,7 @@ F_STEM_TOP_Z = -9.5
 F_GK_OD, F_GK_ID = 18.0, FILL_HOLE_D   # rev A.2: OD 20 -> 18 (overhung the base heel)
 F_NUT_D, F_NUT_TOP_Z, F_NUT_ID = 18.0, -16.5, 13.0
 F_CAP_D, F_CAP_Z0, F_CAP_Z1, F_CAP_WALL, F_CAP_ID = 18.0, -16.0, -7.0, 1.5, 13.0
-F_VHOLE_D, F_VHOLE_PCD, F_VHOLES = 1.5, 6.0, 6       # vent holes in the cap top wall (+ one centre hole)
+F_VHOLE_D, F_VHOLE_PCD, F_VHOLES = 2.0, 6.0, 6       # vent holes in the cap top wall (+ one centre hole); M5-1: D1.5 -> 2.0 (18.8 mm2 >= 17)
 F_FLUTES, F_FLUTE_R, F_FLUTE_AT = 12, 1.0, 9.3        # knurl flutes: radius, centre radius (T2)
 F_SEAL_ID, F_SEAL_OD, F_SEAL_T = 10.0, 13.0, 1.0       # cap seal ring under the cap top wall
 F_FLAP_D, F_FLAP_T = 8.5, 0.8                          # vent flap (umbrella)

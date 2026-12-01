@@ -17,8 +17,8 @@ The design optimizes only the parts that the team makes (wing, fuselage, tail, r
 | Prop adapter | 1 | A2212 collet type, 3.17 mm | 5 | *(interp.)* | — | 5 | selected (D-066) |
 | ESC | 1 | Hobbywing Skywalker 40A V2, 5 V / 5 A switching BEC, 60 × 25 × 8 mm | 36 | Robu specification | — | 36 | selected (D-066) |
 | Battery (LiPo) | 1 | Pro-Range 3S 1000 mAh 30C, XT60, 75 × 34 × 17 mm | 85 | Robu specification | — | 85 | selected (D-066); out of stock on Robu 2026-11-23 |
-| Propeller (≤ 13 in, not metal) | 1 | HQProp 10 × 5 thin electric, fixed (not folding, D-066) | 14 | Robu: 28 g per pair | — | 14 | selected (D-066); out of stock on Robu 2026-11-23 |
-| Receiver | 1 | not selected | — | — | — | — | stage 3 |
+| Propeller (≤ 13 in, not metal) | 1 | APC 9 × 6E type (or GemFan 9 × 6), fixed, not folding (M5-2; was HQProp 10 × 5) | 14 | *(est.: kept the 10 × 5 value until weighed)* | — | 14 | selected (M5-2, 2026-12-01): T/W ≈ 1.17 at 702 g (DYS test 820 g) |
+| Receiver | 1 | FlySky FS-iA6B, 6 ch PWM, failsafe from the Tx (with FS-i6 transmitter) | 14.9 | Robu listing | — | 14.9 | selected (M5-4, 2026-12-01) |
 | Servo extension leads | 2 | 30 cm, 22 AWG | — | — | — | — | selected (wing BOM) |
 | Wiring, connectors | — | not selected | — | — | — | — | stage 3 |
 

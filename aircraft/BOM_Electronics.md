@@ -6,7 +6,7 @@ Prices and stock as listed on Robu.in on 23 Nov 2026 (INR, incl. GST). Check bef
 |---|---|---|---|---|---|---|---|
 | Motor | DYS D2830 1000 KV 2–4S | 1 | 1379 | 1379 | 52 g *(interp.)* | in stock | https://robu.in/product/dys-d2830-1000-kv-2-4s-brushless-motor/ |
 | Prop adapter | A2212 motor prop adapter (collet type), 3.17 mm | 2 | 69 | 138 | 5 g *(interp.)* | in stock | https://robu.in/?s=A2212+Motor+Prop+Adapater |
-| Propeller | HQProp thin electric 10 × 5 (2 pcs, standard rotation "CCW") | 2 | 329 | 658 | 14 g | **out of stock** | https://robu.in/product/hqprop-thin-electric-prop-10x5-2ccw-propeller/ |
+| Propeller | APC 9 × 6E type tractor (M5-2; Robu placeholder until stocked — 10 × 5 listing kept for reference: HQProp 10 × 5, ₹329/2) | 2 | 329 | 658 | 14 g (est.) | 9 × 6 not in stock in India 2026-12-01 | https://robu.in/product/hqprop-thin-electric-prop-10x5-2ccw-propeller/ |
 | ESC | Hobbywing Skywalker 40A V2 (5 V / 5 A SBEC) | 1 | 1819 | 1819 | 36 g | in stock | https://robu.in/product/hobbywing-skywalker-40a-v2-esc-fixed-wing/ |
 | Battery | Pro-Range 11.1 V 1000 mAh 30C 3S, XT60 | 1 | 1049 | 1049 | 85 g | **out of stock** | https://robu.in/product/pro-range-11-1v-1000mah-30c-3s-lithium-polymer-battery-pack/ |
 | Tail servos | MG90S metal gear, 180° | 2 | 296 | 592 | 13.4 g | in stock | https://robu.in/product/mg90s-9g-servo-metal-gear/ |

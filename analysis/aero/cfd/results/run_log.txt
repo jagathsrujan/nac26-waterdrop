@@ -1,0 +1,246 @@
+﻿16:50:18 opened source C:\Projects\waterdrop-cfd\wdwing.SLDPRT err 0
+16:50:20 mirror True bodies before 1
+16:50:21 saved as C:\Projects\waterdrop-cfd\wing_full.SLDPRT err 0
+16:50:21 solid bodies 1
+16:50:21 project Project(1) dir C:\Projects\waterdrop-cfd\1
+16:50:39 goal code 8 auto name 'SG Force (X) 1' faces 482 refs 482
+16:50:52 goal code 9 auto name 'SG Force (Y) 2' faces 482 refs 482
+16:51:06 goal code 23 auto name 'SG Torque (Z) 3' faces 482 refs 482
+16:51:06 alpha 0: Vx 14.000 Vy 0.000; solving
+16:51:07 solve False in 1 s
+16:51:08 EXC System.NullReferenceException: Object reference not set to an instance of an object.
+   at SwCfd.Body(String casePath)
+   at SwCfd.Run(String casePath)
+
+16:51:43 opened target C:\Projects\waterdrop-cfd\wing_full.SLDPRT err 0
+16:51:43 solid bodies 1
+16:51:43 project Project(1) dir C:\Projects\waterdrop-cfd\1
+16:52:01 goal code 8 auto name 'SG Force (X) 1' faces 482 refs 482
+16:52:15 goal code 9 auto name 'SG Force (Y) 2' faces 482 refs 482
+16:52:29 goal code 23 auto name 'SG Torque (Z) 3' faces 482 refs 482
+16:52:29 alpha 0: Vx 14.000 Vy 0.000; solving
+17:00:19 solve2 True code 3
+17:00:19 solve True in 470 s
+17:00:20 EXC System.NullReferenceException: Object reference not set to an instance of an object.
+   at SwCfd.Body(String casePath)
+   at SwCfd.Run(String casePath)
+
+17:00:49 opened target C:\Projects\waterdrop-cfd\wing_full.SLDPRT err 0
+17:00:49 solid bodies 1
+17:00:49 project Project(1) dir C:\Projects\waterdrop-cfd\1
+17:00:51 has feature SG Force (X) 1 type 3
+17:00:51 has feature SG Force (Y) 2 type 3
+17:00:51 has feature SG Torque (Z) 3 type 3
+17:01:12 goal code 8 auto name 'SG Force (X) 4' faces 482 refs 482
+17:01:17 goal code 9 auto name 'SG Force (Y) 5' faces 482 refs 482
+17:01:22 goal code 23 auto name 'SG Torque (Z) 6' faces 482 refs 482
+17:01:22 alpha 0: Vx 14.000 Vy 0.000; solving
+17:01:22 post try 0 True
+17:01:23 LoadLastResults ok
+17:01:23 EXC System.NullReferenceException: Object reference not set to an instance of an object.
+   at SwCfd.Body(String casePath)
+   at SwCfd.Run(String casePath)
+
+17:01:46 opened target C:\Projects\waterdrop-cfd\wing_full.SLDPRT err 0
+17:01:46 solid bodies 1
+17:01:47 project Project(1) dir C:\Projects\waterdrop-cfd\1
+17:01:49 has feature SG Force (X) 1 type 3
+17:01:49 has feature SG Force (Y) 2 type 3
+17:01:49 has feature SG Torque (Z) 3 type 3
+17:01:49 alpha 0: Vx 14.000 Vy 0.000; solving
+17:01:49 post try 0 True
+17:01:50 LoadLastResults ok
+17:01:50 goals handler True
+17:01:50 goals 9 iterations 160
+17:01:50   goal SG Force (X) 1 service False value 0 av 0
+17:01:50   goal SG Force (Y) 2 service False value 0 av 0
+17:01:50   goal SG Torque (Z) 3 service False value 0 av 0
+17:01:50   goal dm/m service True value 0 av 0
+17:01:50   goal Calculate_inc time/NC_Fluid service True value ∞ av ∞
+17:01:50   goal Serv Press service True value 0 av 0
+17:01:50   goal Serv Temp service True value 0 av 0
+17:01:50   goal Serv Heatf service True value 0 av 0
+17:01:50 EXC System.Runtime.InteropServices.COMException (0x80004005): Error HRESULT E_FAIL has been returned from a call to a COM component.
+   at FloWorksInterop.IPostDocApiHandler.IGetParamInterpolator2(Double x, Double y, Double z)
+   at SwCfd.Slices(IPostDocApiHandler post, Dictionary`2 C)
+   at SwCfd.Body(String casePath)
+   at SwCfd.Run(String casePath)
+
+17:02:45 opened target C:\Projects\waterdrop-cfd\wing_full.SLDPRT err 0
+17:02:45 solid bodies 1
+17:02:45 project Project(1) dir C:\Projects\waterdrop-cfd\1
+17:02:47 has feature SG Force (X) 1 type 3
+17:02:47 has feature SG Force (Y) 2 type 3
+17:02:47 has feature SG Torque (Z) 3 type 3
+17:02:47 alpha 0: Vx 14.000 Vy 0.000; solving
+17:02:49 Rebuild3 True
+17:02:51 domain now X -0.250..1.300 Y -0.450..0.450 Z -0.850..0.850
+17:03:06 solve2 True code 3
+17:03:06 solve True in 18 s
+17:03:06 post try 0 True
+17:03:10 LoadLastResults ok
+17:03:10 goals handler True
+17:03:10 goals 9 iterations 160
+17:03:10   goal SG Force (X) 1 service False value 0 av 0
+17:03:10   goal SG Force (Y) 2 service False value 0 av 0
+17:03:10   goal SG Torque (Z) 3 service False value 0 av 0
+17:03:10   goal dm/m service True value 0 av 0
+17:03:10   goal Calculate_inc time/NC_Fluid service True value ∞ av ∞
+17:03:10   goal Serv Press service True value 0 av 0
+17:03:10   goal Serv Temp service True value 0 av 0
+17:03:10   goal Serv Heatf service True value 0 av 0
+17:03:10 EXC System.Runtime.InteropServices.COMException (0x80004005): Error HRESULT E_FAIL has been returned from a call to a COM component.
+   at FloWorksInterop.IPostDocApiHandler.IGetParamInterpolator2(Double x, Double y, Double z)
+   at SwCfd.Slices(IPostDocApiHandler post, Dictionary`2 C)
+   at SwCfd.Body(String casePath)
+   at SwCfd.Run(String casePath)
+
+17:03:23 opened target C:\Projects\waterdrop-cfd\wdwing.SLDPRT err 0
+17:03:23 solid bodies 1
+17:03:23 project Project(1) dir C:\Projects\waterdrop-cfd\2
+17:03:42 goal code 8 auto name 'SG Force (X) 1' faces 482 refs 482
+17:03:44 goal code 9 auto name 'SG Force (Y) 2' faces 482 refs 482
+17:03:45 goal code 23 auto name 'SG Torque (Z) 3' faces 482 refs 482
+17:03:45 alpha 0: Vx 14.000 Vy 0.000; solving
+17:03:47 Rebuild3 True
+17:03:49 domain now X 0.000..1.300 Y -0.450..0.450 Z -0.850..0.850
+17:30:59 solve2 True code 3
+17:30:59 solve True in 1634 s
+17:30:59 post try 0 True
+17:31:06 LoadLastResults ok
+17:31:06 goals handler True
+17:31:06 goals 9 iterations 326
+17:31:06   goal SG Force (X) 1 service False value 0.669015441889845 av 0.670337071040473
+17:31:06   goal SG Force (Y) 2 service False value 3.90249884234321 av 3.89645666730617
+17:31:06   goal SG Torque (Z) 3 service False value 1.46730198797791 av 1.46671242755098
+17:31:06   goal dm/m service True value 0 av 0
+17:31:06   goal Calculate_inc time/NC_Fluid service True value 5.71560555558391E-06 av 5.6699407559599E-06
+17:31:06   goal Serv Press service True value 99999.9632532979 av 99999.9632066872
+17:31:06   goal Serv Temp service True value 303.149497854225 av 303.149498517798
+17:31:06   goal Serv Heatf service True value 0 av 0
+17:31:24 alpha 0 written; goals {"SG Force (X) 1":{"value":0.66901544188984452,"av":0.6703370710404728,"progress":100,"delta":0.0022660815615247465},"SG Force (Y) 2":{"value":3.9024988423432103,"av":3.8964566673061665,"progress":100,"delta":0.03115824769787956},"SG Torque (Z) 3":{"value":1.4673019879779086,"av":1.4667124275509813,"progress":100,"delta":0.011677165051293237}}
+
+21:43:57 opened target C:\Projects\waterdrop-cfd\wdwing.SLDPRT err 0
+21:43:59 extrude made mid-plane, depth 0.99 m: True
+21:43:59 body box X 0.250..0.530 Y -0.015..0.026 Z -0.495..0.495
+21:43:59 solid bodies 1
+21:43:59 project Project(1) dir C:\Projects\waterdrop-cfd\2
+21:43:59 has feature SG Force (X) 1 type 3
+21:43:59 has feature SG Force (Y) 2 type 3
+21:43:59 has feature SG Torque (Z) 3 type 3
+21:43:59 alpha 0: Vx 14.000 Vy 0.000; solving
+21:43:59 Rebuild3 False
+21:44:05 domain now X 0.050..1.000 Y -0.300..0.350 Z -0.750..0.750
+21:44:06 solve2 False code 8
+21:44:07 solve(True,True,True,False) False
+21:44:09 solve(True,False,True,False) False
+21:44:11 solve(False,True,True,False) False
+21:44:11 solve False in 12 s
+21:44:11 last rebuild error: 
+
+21:44:43 opened target C:\Projects\waterdrop-cfd\wdwing.SLDPRT err 0
+21:44:43 extrude already mid-plane
+21:44:44 body box X 0.250..0.530 Y -0.015..0.026 Z -0.495..0.495
+21:44:44 solid bodies 1
+21:44:44 project Project(1) dir C:\Projects\waterdrop-cfd\2
+21:44:44 has feature SG Force (X) 1 type 3
+21:44:44 has feature SG Force (Y) 2 type 3
+21:44:44 has feature SG Torque (Z) 3 type 3
+21:44:44 deleted goal SG Force (X) 1 False
+21:44:44 deleted goal SG Force (Y) 2 False
+21:44:44 deleted goal SG Torque (Z) 3 False
+21:44:49 goal code 8 auto name 'SG Force (X) 4' faces 482 refs 482
+21:44:52 goal code 9 auto name 'SG Force (Y) 5' faces 482 refs 482
+21:44:54 goal code 23 auto name 'SG Torque (Z) 6' faces 482 refs 482
+21:44:54 alpha 0: Vx 14.000 Vy 0.000; solving
+21:44:54 Rebuild3 False
+21:45:00 domain now X 0.050..1.000 Y -0.300..0.350 Z -0.750..0.750
+21:45:00 solve2 False code 8
+21:45:02 solve(True,True,True,False) False
+21:45:04 solve(True,False,True,False) False
+21:45:06 solve(False,True,True,False) False
+21:45:06 solve False in 12 s
+21:45:06 last rebuild error: 
+
+21:45:45 opened target C:\Projects\waterdrop-cfd\wdwing.SLDPRT err 0
+21:45:46 extrude already mid-plane
+21:45:46 body box X 0.250..0.530 Y -0.015..0.026 Z -0.495..0.495
+21:45:46 solid bodies 1
+21:45:46 project Project(1) dir C:\Projects\waterdrop-cfd\2
+21:45:46 has feature SG Force (X) 1 type 3
+21:45:46 has feature SG Force (Y) 2 type 3
+21:45:46 has feature SG Torque (Z) 3 type 3
+21:45:46 has feature SG Force (X) 4 type 3
+21:45:46 has feature SG Force (Y) 5 type 3
+21:45:46 has feature SG Torque (Z) 6 type 3
+21:45:46 deleted goal SG Force (X) 1 (c4f053a6-222c-4622-936a-a641dead4831) True
+21:45:46 deleted goal SG Force (Y) 2 (f250fcb3-a524-4464-b1c6-6ffbc78d5d15) True
+21:45:46 deleted goal SG Torque (Z) 3 (83363ca1-e531-4836-b5ff-047d6ca51682) True
+21:45:46 deleted goal SG Force (X) 4 (41bf72b5-c59b-4a75-84f2-5cfda923730b) True
+21:45:46 deleted goal SG Force (Y) 5 (c9cb1b52-9b9f-494c-8ced-d7e19780edd2) True
+21:45:46 deleted goal SG Torque (Z) 6 (cb4f1304-4dff-43e5-a5a3-948b395182ab) True
+21:45:52 goal code 8 auto name 'SG Force (X) 1' faces 482 refs 482
+21:45:54 goal code 9 auto name 'SG Force (Y) 2' faces 482 refs 482
+21:45:56 goal code 23 auto name 'SG Torque (Z) 3' faces 482 refs 482
+21:45:56 alpha 0: Vx 14.000 Vy 0.000; solving
+21:45:57 Rebuild3 False
+21:46:02 domain now X 0.050..1.000 Y -0.300..0.350 Z -0.750..0.750
+21:46:02 solve2 False code 8
+21:46:04 solve(True,True,True,False) False
+21:46:06 solve(True,False,True,False) False
+21:46:08 solve(False,True,True,False) False
+21:46:08 solve False in 12 s
+21:46:08 last rebuild error: 
+
+21:48:09 opened target C:\Projects\waterdrop-cfd\wdwing.SLDPRT err 0
+21:48:11 extrude set blind, depth 0.495 m: True
+21:48:11 body box X 0.250..0.530 Y -0.015..0.026 Z 0.000..0.495
+21:48:11 solid bodies 1
+21:48:11 project Project(1) dir C:\Projects\waterdrop-cfd\2
+21:48:11 has feature SG Force (X) 1 type 3
+21:48:11 has feature SG Force (Y) 2 type 3
+21:48:11 has feature SG Torque (Z) 3 type 3
+21:48:11 deleted goal SG Force (X) 1 (7762bd1e-773b-442c-8fed-0007bf46e125) True
+21:48:11 deleted goal SG Force (Y) 2 (80aba7be-9710-4307-b654-8283e926df7b) True
+21:48:11 deleted goal SG Torque (Z) 3 (f90c174d-4c23-43b4-aaed-387b58a751e4) True
+21:48:17 goal code 8 auto name 'SG Force (X) 1' faces 482 refs 482
+21:48:20 goal code 9 auto name 'SG Force (Y) 2' faces 482 refs 482
+21:48:22 goal code 23 auto name 'SG Torque (Z) 3' faces 482 refs 482
+21:48:22 alpha 0: Vx 14.000 Vy 0.000; solving
+21:48:22 Rebuild3 False
+21:48:27 domain now X 0.000..1.300 Y -0.450..0.450 Z -0.850..0.850
+21:48:28 solve2 False code 8
+21:48:30 solve(True,True,True,False) False
+21:48:31 solve(True,False,True,False) False
+21:48:33 solve(False,True,True,False) False
+21:48:33 solve False in 11 s
+21:48:33 last rebuild error: 
+
+21:49:30 opened target C:\Projects\waterdrop-cfd\wdwing.SLDPRT err 0
+21:49:31 body box X 0.250..0.530 Y -0.015..0.026 Z 0.000..0.495
+21:49:31 solid bodies 1
+21:49:31 project Project(1) dir C:\Projects\waterdrop-cfd\2
+21:49:31 has feature SG Force (X) 1 type 3
+21:49:31 has feature SG Force (Y) 2 type 3
+21:49:31 has feature SG Torque (Z) 3 type 3
+21:49:31 deleted goal SG Force (X) 1 (f14ee583-e6ef-4c28-a7c5-c9094598eedc) True
+21:49:31 deleted goal SG Force (Y) 2 (ac9fb395-6f81-4936-8e77-f21a46898bbd) True
+21:49:31 deleted goal SG Torque (Z) 3 (9209aef8-5738-41d6-876a-4cb22c960b27) True
+21:49:36 goal code 8 auto name 'SG Force (X) 1' faces 482 refs 482
+21:49:38 goal code 9 auto name 'SG Force (Y) 2' faces 482 refs 482
+21:49:40 goal code 23 auto name 'SG Torque (Z) 3' faces 482 refs 482
+21:49:41 alpha 0: Vx 14.000 Vy 0.000; solving
+21:49:41 post try 0 True
+21:49:44 LoadLastResults ok
+21:49:44 goals handler True
+21:49:44 goals 9 iterations 326
+21:49:44   goal SG Force (X) 1 service False value 0.669015441889845 av 0.670337071040473
+21:49:44   goal SG Force (Y) 2 service False value 3.90249884234321 av 3.89645666730617
+21:49:44   goal SG Torque (Z) 3 service False value 1.46730198797791 av 1.46671242755098
+21:49:44   goal dm/m service True value 0 av 0
+21:49:44   goal Calculate_inc time/NC_Fluid service True value 5.71560555558391E-06 av 5.6699407559599E-06
+21:49:44   goal Serv Press service True value 99999.9632532979 av 99999.9632066872
+21:49:44   goal Serv Temp service True value 303.149497854225 av 303.149498517798
+21:49:44   goal Serv Heatf service True value 0 av 0
+21:51:33 alpha 0 written; goals {"SG Force (X) 1":{"value":0.66901544188984452,"av":0.6703370710404728,"progress":100,"delta":0.0022660815615247465},"SG Force (Y) 2":{"value":3.9024988423432103,"av":3.8964566673061665,"progress":100,"delta":0.03115824769787956},"SG Torque (Z) 3":{"value":1.4673019879779086,"av":1.4667124275509813,"progress":100,"delta":0.011677165051293237}}
+

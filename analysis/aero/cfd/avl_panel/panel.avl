@@ -1,0 +1,17 @@
+Isolated half-span panel (CFD check)
+0.0
+0 0 0.0
+0.13860 0.280 0.495
+0.07 0 0
+0.0
+SURFACE
+Panel
+12 1.0 24 1.0
+SECTION
+0 0 0 0.280 3.0
+AFILE
+../../avl/sd7062.dat
+SECTION
+0 0.495 0 0.280 3.0
+AFILE
+../../avl/sd7062.dat

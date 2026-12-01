@@ -19,7 +19,7 @@ WATER = 996.0
 FIXED = {  # placeholder name: catalogue mass g (FIXED_MASSES.md)
     "MOTOR": 52.0, "COLLET": 5.0, "PROP-DISC": 14.0, "ESC": 36.0, "BATTERY": 85.0, "TSERVO-R": 13.4, "TSERVO-L": 13.4,
     "RELEASE-SERVO": 13.4, "SERVO-W-R": 13.7, "SERVO-W-L": 13.7,   # wing: 2 x MG90S + arms = 27.4 g
-    "RECEIVER": 13.5,                                               # not selected: placeholder mass kept (estimate)
+    "RECEIVER": 14.9,                                               # FlySky FS-iA6B (Robu listing, M5-4)
 }
 sys.path.insert(0, os.path.join(HERE, "..", "..", "aircraft", "model", "scripts"))
 import mass_summary as MS  # noqa: E402  same film / glue / lamination-glue lines as mass_table.md

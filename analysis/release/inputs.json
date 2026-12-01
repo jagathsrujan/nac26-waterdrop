@@ -1,0 +1,460 @@
+{
+ "generated_by": "analysis/release/export_inputs.py",
+ "frame": "X aft from the wing LE, Y right, Z up; mm",
+ "bottle": {
+  "profile_outer": [
+   [
+    0,
+    36
+   ],
+   [
+    6,
+    40
+   ],
+   [
+    185,
+    40
+   ],
+   [
+    228,
+    12.5
+   ],
+   [
+    235,
+    10.8
+   ],
+   [
+    255,
+    10.8
+   ]
+  ],
+  "wall": 0.3,
+  "base_x": -25.72,
+  "axis_z": -60.0,
+  "length": 255.0,
+  "punt_h": 6.0,
+  "punt_r": 30.0,
+  "neck_bore_d": 21.0,
+  "neck_y": [
+   233.0,
+   255.0
+  ],
+  "water_ml": 1000.0,
+  "water_g": 996.0,
+  "bottle_mass_g": 22.0,
+  "x_cg_target": 80.0,
+  "note": "bottle profile (interp.) until measured"
+ },
+ "outlet": {
+  "x": 80.0,
+  "bore_d": 14.0,
+  "stem_od": 17.0,
+  "flange_top_r": 38.5,
+  "flange_l": 34.0,
+  "flange_w": 18.5,
+  "seat_z": -107.0,
+  "out_hole_d": 17.3,
+  "gasket_od": 30.0,
+  "gasket_id": 17.3,
+  "plate_body_d": 32.0,
+  "pocket_d": 23.0,
+  "nut_od": 22.0,
+  "nut_id": 17.0
+ },
+ "flap": {
+  "d": 34.0,
+  "t": 2.5,
+  "z_top": -109.0,
+  "z_bot": -111.5,
+  "skin": 1.2,
+  "rib_w": 1.2,
+  "rib_pitch": 8.0,
+  "mass_g": 2.878,
+  "x_range": [
+   63.0,
+   97.0
+  ],
+  "tab_x": [
+   51.5,
+   66.0
+  ],
+  "tab_half_y": 3.3,
+  "tab_bottom_z": -113.0,
+  "gasket_d": 32.0,
+  "gasket_t": 2.0,
+  "gasket_note": "EVA closed-cell foam 2.0 mm, 0.10 g/cm3 (interp.)",
+  "open_angle_stop_deg": 157.0,
+  "open_angle_param": 150.0,
+  "open_angle_note": "D-061: flap stop at the aft edge of the belly opening, flap stops at 157 deg"
+ },
+ "hinge": {
+  "x": 100.0,
+  "z": -111.0,
+  "pin_d": 1.5,
+  "knuckle_d": 5.0,
+  "spring_g": 0.2
+ },
+ "latch": {
+  "release_pin": [
+   58.0,
+   -110.5
+  ],
+  "safety_pin": [
+   54.0,
+   -110.5
+  ],
+  "pin_d": 2.0,
+  "hole_d": 2.1,
+  "lug_x": [
+   51.0,
+   61.0
+  ],
+  "lug_y": [
+   [
+    -9.0,
+    -4.0
+   ],
+   [
+    4.0,
+    9.0
+   ]
+  ],
+  "lug_bottom_z": -113.5,
+  "rp_tip_y": -6.0,
+  "rp_eng_end_y": 15.0,
+  "rp_retract": 12.0,
+  "sp_tip_y": 9.0,
+  "flag": [
+   40.0,
+   20.0,
+   0.2
+  ]
+ },
+ "servo": {
+  "model": "MG90S",
+  "mass_g": 13.4,
+  "shaft_x": 64.364,
+  "shaft_y": 44.9,
+  "arm_r": 9.0,
+  "arm_closed_deg": -45.0,
+  "link_wire_d": 0.8,
+  "arm_z": -110.5,
+  "dims": {
+   "L": 22.8,
+   "W": 12.2,
+   "H": 22.7,
+   "H_TOP": 28.5,
+   "TAB_L": 32.5,
+   "TAB_T": 2.5,
+   "TAB_Z": 18.5,
+   "SHAFT_FROM_END": 5.9,
+   "SPLINE_D": 4.8,
+   "SPLINE_H": 3.0,
+   "TAB_HOLE_PITCH": 27.5
+  }
+ },
+ "vent": {
+  "x": -11.0,
+  "hole_d": 2.0,
+  "holes": 6,
+  "hole_pcd": 6.0,
+  "umbrella_d": 8.5,
+  "umbrella_t": 0.8,
+  "cap_d": 18.0,
+  "cap_z": [
+   -16.0,
+   -7.0
+  ],
+  "fill_bore": 10.0,
+  "seal": [
+   10.0,
+   13.0,
+   1.0
+  ]
+ },
+ "belly": {
+  "z": -117.0,
+  "t": 1.5,
+  "floor_z": -115.5,
+  "hole": [
+   47.0,
+   115.0,
+   -20.0,
+   20.0
+  ],
+  "flap_stop": [
+   115.0,
+   125.0,
+   24.0,
+   1.5
+  ]
+ },
+ "saddles": {
+  "s1_yu": [
+   31.7,
+   43.7
+  ],
+  "s2_yu": [
+   183.7,
+   195.7
+  ],
+  "strap1_yu": [
+   27.7,
+   47.7
+  ],
+  "strap2_yu": [
+   165.0,
+   185.0
+  ],
+  "stop_t": 3.0,
+  "stop_gap": 0.5,
+  "stop_hole_d": 50.0,
+  "stop_z": [
+   -111.0,
+   -25.0
+  ]
+ },
+ "mass": {
+  "empty_g": 702.4,
+  "water_g": 996.0,
+  "loaded_g": 1698.4,
+  "cg_empty_x": 82.4,
+  "cg_loaded_x": 81.0,
+  "reservoir_group_g": 43.0
+ },
+ "aero": {
+  "x_np": 116.3,
+  "sm_pct": 12.6,
+  "chord": 280.0,
+  "S": 0.2772,
+  "CLa": 3.818529,
+  "Cma": -0.48171,
+  "Cmq": -7.929986,
+  "Vh": 0.508,
+  "tail_arm_h_mm": 610.0,
+  "stab_area": 0.0647,
+  "stab_span_mm": 490.0,
+  "cruise_loaded": {
+   "V": 14.0,
+   "LD": 11.4,
+   "power_W": 20.5,
+   "rho": 1.15
+  },
+  "cruise_empty": {
+   "V": 10.0,
+   "LD": 11.4,
+   "power_W": 6.0,
+   "rho": 1.15
+  },
+  "trim": [
+   {
+    "site": "Bengaluru (design)",
+    "mass_g": 1698.6,
+    "rho": 1.05,
+    "V": 10.0,
+    "CL": 1.1450055658627087,
+    "alpha": 12.59222,
+    "elevator": -2.77336,
+    "CD": 0.14862,
+    "LD": 7.70424953480493,
+    "drag_N": 2.1628668600000003,
+    "power_W": 21.6286686
+   },
+   {
+    "site": "Bengaluru (design)",
+    "mass_g": 1698.6,
+    "rho": 1.05,
+    "V": 12.0,
+    "CL": 0.7951427540713254,
+    "alpha": 6.54537,
+    "elevator": -0.22438,
+    "CD": 0.08035,
+    "LD": 9.895989471951777,
+    "drag_N": 1.6838403120000003,
+    "power_W": 20.206083744
+   },
+   {
+    "site": "Bengaluru (design)",
+    "mass_g": 1698.6,
+    "rho": 1.05,
+    "V": 14.0,
+    "CL": 0.5841865131952595,
+    "alpha": 3.0943,
+    "elevator": 1.19007,
+    "CD": 0.05223,
+    "LD": 11.18488441882557,
+    "drag_N": 1.4898022524,
+    "power_W": 20.8572315336
+   },
+   {
+    "site": "Bengaluru (design)",
+    "mass_g": 1698.6,
+    "rho": 1.05,
+    "V": 16.0,
+    "CL": 0.44726779916512055,
+    "alpha": 0.90314,
+    "elevator": 2.07942,
+    "CD": 0.03908,
+    "LD": 11.444928330734918,
+    "drag_N": 1.4559519744,
+    "power_W": 23.2952315904
+   },
+   {
+    "site": "Bengaluru (design)",
+    "mass_g": 702.6,
+    "rho": 1.05,
+    "V": 10.0,
+    "CL": 0.47361410018552874,
+    "alpha": 1.32177,
+    "elevator": 1.90987,
+    "CD": 0.04129,
+    "LD": 11.470431101611256,
+    "drag_N": 0.6008933700000001,
+    "power_W": 6.0089337
+   },
+   {
+    "site": "Bengaluru (design)",
+    "mass_g": 702.6,
+    "rho": 1.05,
+    "V": 12.0,
+    "CL": 0.32889868068439493,
+    "alpha": -0.97073,
+    "elevator": 2.83704,
+    "CD": 0.03091,
+    "LD": 10.640526712532997,
+    "drag_N": 0.6477598512,
+    "power_W": 7.7731182144
+   },
+   {
+    "site": "Bengaluru (design)",
+    "mass_g": 702.6,
+    "rho": 1.05,
+    "V": 14.0,
+    "CL": 0.24163984703343303,
+    "alpha": -2.34374,
+    "elevator": 3.39143,
+    "CD": 0.02677,
+    "LD": 9.026516512268698,
+    "drag_N": 0.7635842676,
+    "power_W": 10.6901797464
+   },
+   {
+    "site": "Bengaluru (design)",
+    "mass_g": 702.6,
+    "rho": 1.05,
+    "V": 16.0,
+    "CL": 0.18500550788497214,
+    "alpha": -3.23128,
+    "elevator": 3.74981,
+    "CD": 0.02494,
+    "LD": 7.418023571971617,
+    "drag_N": 0.9291566592000001,
+    "power_W": 14.866506547200002
+   },
+   {
+    "site": "Chennai (venue)",
+    "mass_g": 1698.6,
+    "rho": 1.15,
+    "V": 10.0,
+    "CL": 1.0454398644833427,
+    "alpha": 10.81812,
+    "elevator": -2.01341,
+    "CD": 0.12638,
+    "LD": 8.272193895263038,
+    "drag_N": 2.01437082,
+    "power_W": 20.1437082
+   },
+   {
+    "site": "Chennai (venue)",
+    "mass_g": 1698.6,
+    "rho": 1.15,
+    "V": 12.0,
+    "CL": 0.7259999058912102,
+    "alpha": 5.40247,
+    "elevator": 0.24642,
+    "CD": 0.07007,
+    "LD": 10.361066160856433,
+    "drag_N": 1.6082578511999999,
+    "power_W": 19.299094214399997
+   },
+   {
+    "site": "Chennai (venue)",
+    "mass_g": 1698.6,
+    "rho": 1.15,
+    "V": 14.0,
+    "CL": 0.5333876859608893,
+    "alpha": 2.27756,
+    "elevator": 1.52216,
+    "CD": 0.04688,
+    "LD": 11.37772367664013,
+    "drag_N": 1.4645518271999998,
+    "power_W": 20.503725580799998
+   },
+   {
+    "site": "Chennai (venue)",
+    "mass_g": 1698.6,
+    "rho": 1.15,
+    "V": 16.0,
+    "CL": 0.40837494706380584,
+    "alpha": 0.28567,
+    "elevator": 2.32928,
+    "CD": 0.03606,
+    "LD": 11.324873739983522,
+    "drag_N": 1.4713864704,
+    "power_W": 23.5421835264
+   },
+   {
+    "site": "Chennai (venue)",
+    "mass_g": 702.6,
+    "rho": 1.15,
+    "V": 10.0,
+    "CL": 0.43243026538678714,
+    "alpha": 0.6664,
+    "elevator": 2.17525,
+    "CD": 0.03788,
+    "LD": 11.415793700812756,
+    "drag_N": 0.6037693199999999,
+    "power_W": 6.0376932
+   },
+   {
+    "site": "Chennai (venue)",
+    "mass_g": 702.6,
+    "rho": 1.15,
+    "V": 12.0,
+    "CL": 0.30029879540749105,
+    "alpha": -1.4212,
+    "elevator": 3.01896,
+    "CD": 0.02938,
+    "LD": 10.221197937627334,
+    "drag_N": 0.6743344607999999,
+    "power_W": 8.092013529599999
+   },
+   {
+    "site": "Chennai (venue)",
+    "mass_g": 702.6,
+    "rho": 1.15,
+    "V": 14.0,
+    "CL": 0.2206276864218302,
+    "alpha": -2.67323,
+    "elevator": 3.52446,
+    "CD": 0.02602,
+    "LD": 8.479157817902774,
+    "drag_N": 0.8128762488,
+    "power_W": 11.3802674832
+   },
+   {
+    "site": "Chennai (venue)",
+    "mass_g": 702.6,
+    "rho": 1.15,
+    "V": 16.0,
+    "CL": 0.16891807241671375,
+    "alpha": -3.48347,
+    "elevator": 3.85168,
+    "CD": 0.02455,
+    "LD": 6.8805732145300915,
+    "drag_N": 1.0017342719999998,
+    "power_W": 16.027748351999996
+   }
+  ]
+ }
+}

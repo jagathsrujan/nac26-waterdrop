@@ -20,16 +20,16 @@
   "tail_arm_v_mm": 630.5,
   "Vh": 0.508,
   "Vv": 0.037,
-  "prop_in": 10.0
+  "prop_in": 9.0
  },
  "mass": {
-  "empty_g": 702.6,
+  "empty_g": 703.8,
   "water_g": 996.0,
-  "loaded_g": 1698.6,
+  "loaded_g": 1699.8,
   "groups_g": {
-   "Electronics": 245.7,
+   "Electronics": 247.1,
    "Wing": 186.9,
-   "Pod": 135.8,
+   "Pod": 135.6,
    "Tail": 75.7,
    "Reservoir": 43.0,
    "Aileron-R": 4.9,
@@ -37,17 +37,17 @@
    "Elevator": 4.5,
    "Rudder": 1.2
   },
-  "cg_empty_x_mm": 82.4,
-  "cg_loaded_x_mm": 81.0,
+  "cg_empty_x_mm": 82.1,
+  "cg_loaded_x_mm": 80.9,
   "water_centroid_x_mm": 80.0,
   "note": "design densities (balsa 0.14, birch 0.65 g/cm3), catalogue electronics, receiver placeholder; not weighed"
  },
  "score": {
-  "qualifier": 141.8,
-  "main_all_released": 141.8,
-  "main_10g_left": 140.3,
-  "final_best": 141.8,
-  "final_10g_left": 140.7
+  "qualifier": 141.5,
+  "main_all_released": 141.5,
+  "main_10g_left": 140.1,
+  "final_best": 141.5,
+  "final_10g_left": 140.5
  },
  "aero": {
   "CL_alpha_per_rad": 3.818529,
@@ -80,33 +80,53 @@
    {
     "case": "Wing box, n = 6 ultimate (50.0 N per half wing, uniform)",
     "min_margin": 1.37,
-    "at": "front web, shear (web alone)"
+    "at": "front web, shear (web alone)",
+    "status": "built"
    },
    {
     "case": "Pod side, grip zone (balsa 1.5 + birch 1.5), 30 N finger squeeze (ultimate), edges clamped",
     "min_margin": 1.87,
-    "at": "IN-V1 (birch, 90 deg) stress across grain"
+    "at": "IN-V1 (birch, 90 deg) stress across grain",
+    "status": "built"
    },
    {
-    "case": "Pod side outside the grip zone (balsa 1.5 + balsa 1.5 crossed), 30 N finger squeeze (ultimate), edges clamped",
+    "case": "Pod side outside the grip zone (balsa 1.5 + balsa 1.5 crossed), solid, grip load (not a design case: D-064 applies the squeeze to the grip zone only), 30 N finger squeeze (ultimate), edges clamped",
     "min_margin": 0.58,
-    "at": "OUT (balsa, 0 deg) stress across grain"
+    "at": "OUT (balsa, 0 deg) stress across grain",
+    "status": "not a design case"
+   },
+   {
+    "case": "Pod side outside the grip zone (balsa 1.5 + balsa 1.5 crossed), solid, 15 N thumb press (LC8 10 N x 1.5) (ultimate), edges clamped",
+    "min_margin": 1.17,
+    "at": "OUT (balsa, 0 deg) stress across grain",
+    "status": "built"
+   },
+   {
+    "case": "Pod side outside the grip zone (balsa 1.5 + balsa 1.5 crossed), hex cells, 15 N thumb press (LC8 10 N x 1.5) (ultimate), edges clamped",
+    "min_margin": 0.15,
+    "at": "OUT (balsa, 0 deg) stress across grain",
+    "status": "option (not built)"
    },
    {
     "case": "Front stop FS, nose-in 10 g (152 N ultimate), 2 x 1.5 birch, crossed, 14 mm spokes, window corners r 2, edges glued",
     "min_margin": 0.86,
-    "at": "sheet 1 (face grain X)"
+    "at": "sheet 1 (face grain X)",
+    "status": "option (not built)"
    },
    {
     "case": "Front stop FS, nose-in 10 g (152 N ultimate), 3 x 1.5 birch, crossed, 14 mm spokes, window corners r 2, edges glued",
     "min_margin": 1.99,
-    "at": "sheet 1 (face grain Y)"
+    "at": "sheet 1 (face grain Y)",
+    "status": "option (not built)"
+   },
+   {
+    "case": "Front stop FS, nose-in 10 g (152 N ultimate), 2 x 1.5 birch, crossed, 22 mm spokes, window corners r 2, edges glued",
+    "min_margin": 1.13,
+    "at": "sheet 1 (face grain X)",
+    "status": "built"
    }
   ],
-  "below_1": [
-   "Pod side outside the grip zone (balsa 1.5 + balsa 1.5 crossed), 30 N finger squeeze (ultimate), edges clamped",
-   "Front stop FS, nose-in 10 g (152 N ultimate), 2 x 1.5 birch, crossed, 14 mm spokes, window corners r 2, edges glued"
-  ]
+  "below_1": []
  },
  "bought": [
   {
@@ -168,18 +188,18 @@
   {
    "part": "Propeller (\u2264 13 in, not metal)",
    "qty": "1",
-   "model": "HQProp 10 \u00d7 5 thin electric, fixed (not folding, D-066)",
+   "model": "APC 9 \u00d7 6E type (or GemFan 9 \u00d7 6), fixed, not folding (M5-2; was HQProp 10 \u00d7 5)",
    "mass_each": "14",
    "weighed": "\u2014",
-   "status": "selected (D-066); out of stock on Robu 2026-11-23"
+   "status": "selected (M5-2, 2026-12-01): T/W \u2248 1.17 at 702 g (DYS test 820 g)"
   },
   {
    "part": "Receiver",
    "qty": "1",
-   "model": "not selected",
-   "mass_each": "\u2014",
+   "model": "FlySky FS-iA6B, 6 ch PWM, failsafe from the Tx (with FS-i6 transmitter)",
+   "mass_each": "14.9",
    "weighed": "\u2014",
-   "status": "stage 3"
+   "status": "selected (M5-4, 2026-12-01)"
   },
   {
    "part": "Servo extension leads",

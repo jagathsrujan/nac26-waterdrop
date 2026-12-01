@@ -37,3 +37,6 @@ fluent-*.log
 
 # AVL executable (download: https://web.mit.edu/drela/Public/web/avl/avl352.exe)
 tools/avl/*.exe
+
+# XFOIL 6.99 for Windows (download: https://web.mit.edu/drela/Public/web/xfoil/XFOIL6.99.zip)
+tools/xfoil/

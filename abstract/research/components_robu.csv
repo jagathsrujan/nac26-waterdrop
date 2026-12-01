@@ -1,0 +1,61 @@
+category,item,product,url,price_inr,mass_g,qty,stock,notes
+propulsion,motor,DYS D2830 1000 KV 2-4S Brushless Motor (Robu SKU R100696),https://robu.in/product/dys-d2830-1000-kv-2-4s-brushless-motor/,1379,52,1,In stock,"Rm 127 mOhm, 210 W, 30 A ESC; EVO version 69.4 g incl. leads - weigh on arrival; 953 g / 16.8 A / 197 W on 10x5 3S (DYS EVO sheet)"
+propulsion,prop,GemFan 1050 CCW knife-edge 10x5 (FlyingMachines),https://flyingmachines.in/product/gemfan-1050-propeller-ccw/,140,14 (est.),2,In stock,Substitute for out-of-stock HQProp 10x5; predicted T/W 1.34 at 700 g (est.)
+propulsion,prop (selected; OOS),HQProp Thin Electric Prop 10x5 (2CCW) (Robu),https://robu.in/product/hqprop-thin-electric-prop-10x5-2ccw-propeller/,329,14,0,Out of stock,Price for 2; Robu lists 28 g per 2
+propulsion,prop (compliance option),9x6 electric prop (APC 9x6E or GemFan 9x6),,,,0,Not found in stock in India,"Predicted 822 g, T/W 1.17 at 700 g (est.); needed if empty mass < ~690 g"
+propulsion,prop (alt in stock),Pro-Range 1045 Carbon Fiber 1CW+1CCW (Robu),https://robu.in/product/orange-hd-propellers-114711x4-7-carbon-fiber-props-1cw1ccw-1pair-black/,999,not listed,0,In stock,10x4.5 predicted ~936 g (est.); carbon (non-metal)
+propulsion,prop adapter,Aluminum propeller adapter 3.17 mm (FlyingMachines),https://flyingmachines.in/product/aluminum-bullet-propeller-adapter-3-17mm/,not captured,5,1,In stock,Collet adapter likely supplied with motor (est.)
+electronics,ESC,Hobbywing SKYWALKER-40A-V2 ESC Fixed Wing (Robu),https://robu.in/product/hobbywing-skywalker-40a-v2-esc-fixed-wing/,1829,36,1,In stock,"SBEC 5V/5A switch-mode, 3-4S, 60x25x8 mm"
+electronics,ESC (lighter alt),Hobbywing SKYWALKER-30A-V2 ESC Fixed Wing (Robu),https://robu.in/product/hobbywing-skywalker-30a-v2-esc-fixed-wing/,1579,33,0,In stock,BEC 5V/3A (listed as linear)
+electronics,ESC (lighter alt),EMAX BLHeli-20A ESC (Robu),https://robu.in/product/emax-blheli-20a-esc/,749,22,0,In stock,"BEC 5V/2A; only with 9 in prop (13.7 A); 2 A BEC marginal for 5 servos"
+electronics,ESC (alt),SURPASS Flier 30A ESC SBEC 5.5V/4A (Robu),https://robu.in/product/surpass-flier-30a-esc-li2-4s-ninh5-12nc-bec5-5v-4a-602510mm-3-5-connector/,1319,not listed,0,In stock,60x25x10 mm
+electronics,LiPo,Pro-Range 11.1V 1000mAh 30C 3S XT60 (Robu),https://robu.in/product/pro-range-11-1v-1000mah-30c-3s-lithium-polymer-battery-pack/,1049,85,2,Out of stock,"30 A cont / 60 A burst, 75x34 mm; no <=1500 mAh 3S in stock on Robu today"
+electronics,LiPo (alt),Pro-Range 11.1V 1000mAh 40C 3S (Robu),https://robu.in/product/pro-range-1000mah-3s-40c80c-lithium-polymer-battery-pack-lipo/,1399,85,0,Out of stock,40 A cont
+electronics,LiPo (lighter alt),Pro-Range 11.1V 850mAh 30C 3S (Robu),https://robu.in/product/orange-850mah-3s-30c-60c-lithium-polymer-battery-pack-lipo/,1159,75,0,Out of stock,"25.5 A cont, T-connector"
+electronics,LiPo (lighter alt),Orange 11.1V 600mAh 25C 3S (Robu),https://robu.in/product/orange-600mah-3s-25c-11-1-v-lithium-polymer-battery-pack-li-po/,1069,55,0,Out of stock,15 A cont - 9 in prop only
+electronics,LiPo (in-stock fallback),Pro-Range 11.1V 1800mAh 30C 3S XT60 (Robu),https://robu.in/product/orange-11-1v-1800mah-3s-30c-lipo-battery-pack-xt60-connector/,1739,150 (est.),0,In stock,105x34 mm; heavy
+electronics,servo,TowerPro MG90S Mini Digital Servo 180 deg - Normal Quality (Robu),https://robu.in/product/towerpro-mg90s-mini-digital-servo-motor-180-rotation-standard-quality/,126,13,5,In stock,"1.8/2.2 kg.cm @4.8/6.6 V, metal gear"
+electronics,servo (lighter alt),FEETECH FS90MG metal gear analog servo (Robu),https://robu.in/product/feetech-fs90mg-6v-180-degree-micro-9g-remote-control-model-analog-servo-motor-torque18kg/,549,12.5,0,In stock,1.8 kg.cm @4.8 V
+electronics,servo (lighter alt),Emax ES08MD II digital metal gear servo (Robu),https://robu.in/product/emax-es08md-ii-servo/,1499,12 (est.),0,In stock,"1.6/2.0 kg.cm @4.8/6 V, 0.12/0.10 s/60 deg"
+electronics,servo (alt),Emax ES08MA II metal gear servo (Robu),https://robu.in/product/emax-es08ma-ii-servo/,1049,12 (est.),0,Out of stock,1.6/2.0 kg.cm
+radio,transmitter + receiver,FlySky FS-i6 2.4G 6CH with FS-iA6B (Robu),https://robu.in/product/flysky-fs-i6-2-4g-6ch-ppm-rc-transmitter-with-fs-ia6b-receiver/,5749,14.9 (Rx),1,In stock,"AFHDS 2A, 6 ch PWM, failsafe set from Tx, plain receiver mode"
+radio,transmitter + receiver (alt),Flysky FS-i6X with FS-iA10B (Robu),https://robu.in/product/flysky-fs-i6x-2-4ghz-10ch-afhds-2a-rc-transmitter-with-fs-ia10b-2-4ghz-10ch-receiver/,6499,not listed,0,In stock,10 ch Rx (heavier)
+radio,receiver (lighter alt),FS-IA6 6CH AFHDS 2A receiver (Robu),https://robu.in/product/fs-ia6-6ch-afhds-2a-2-4g-radio-receiver/,1736,6.2,0,In stock,"6 ch PWM, dual antenna, 4-6.5 V"
+radio,receiver (spare),FlySky FS-iA6B receiver (Robu),https://robu.in/product/fly-sky-fs-ia6b-rf-2-4ghz-6ch-ppm-output-ibus-port-receiver/,1599,14.9,0,In stock,6 ch PWM + PPM/i-BUS
+radio,receiver (not suitable),FlySky FS-A8S Mini Receiver Rev 2 (Robu),https://robu.in/product/flysky-fs-a8s-2-4g-8ch-mini-receiver-module-rev-2/,1302,1.2,0,In stock,No PWM outputs (PPM/i-BUS/S.BUS only) - needs decoder; FS-X6B not listed on Robu
+wiring,servo extension,SafeConnect Twisted 45 cm 22AWG servo extension JR (Robu),https://robu.in/product/safeconnect-twisted-45cm-22awg-servo-lead-extension-jr-cable/,102,7 (est.),3,In stock,Other lengths out of stock
+wiring,XT60 male,Amass XT60H male with housing (Robu),https://robu.in/product/xt60h-connector-with-housing-male/,31,3.5 (est.),3,In stock,
+wiring,XT60 female,Amass XT60H female with housing (Robu),https://robu.in/product/xt60h-connector-with-housing-female/,33,3.5 (est.),3,In stock,
+wiring,bullet 3.5 mm male,Amass 3.5mm bullet male GC3510-M (Robu),https://robu.in/product/amass-3-5mm-bullet-male-connector-gc3510-m/,22,1 (est.),3,In stock,
+wiring,bullet 3.5 mm female,Amass 3.5mm bullet female GC3510-F (Robu),https://robu.in/product/amass-3-5mm-bullet-female-connector-gc3510-f/,18,1 (est.),3,In stock,
+wiring,heat-shrink,Pro-Range 12 sizes heat shrink tube kit 850 pcs (Robu),https://robu.in/product/pro-range-12-sizes-heat-shrink-tube-kit-850pcs/,521,,1,In stock,
+ground,LiPo checker,Lipo Voltage Checker 1S-8S with buzzer (Robu),https://robu.in/product/lipo-battery-voltage-checker-1s-8s-with-buzzer/,149,9 (est.),1,In stock,
+ground,charger,SkyRC E3 AC 2-3S compact balance charger (Robu),https://robu.in/product/skyrc-e3-ac-2s-3s-li-po-battery-charger-v2-original/,1689,,1,In stock,AC input
+ground,charger (alt),SkyRC S65 65W 6A AC 2-4S balance charger (Robu),https://robu.in/product/skyrc-s65-65w-6a-ac-balance-charger-discharger-for-2-4s-lipo-battery-charger/,4279,,0,In stock,Faster
+ground,charger (alt),SkyRC iMAX B6 V2 60W 6A (Robu),https://robu.in/product/imax-b6-50w-5a-chargerdischarger-1-6-cells-genuine/,2949,,0,In stock,DC input - needs PSU
+motor alt,motor (lighter alt),EMAX XA2212 980KV outrunner (Robu),https://robu.in/product/emax-xa2212-980kv-brushless-outrunner-motor-9-10inches-propeller-accessories/,1727,49-55 (listings),0,In stock,830-880 g max on 3S per listings
+motor alt,motor (lighter alt),Sunnysky X2305 V3 1850KV (Robu),https://robu.in/product/sunnysky-s2305-v3-fixed-wing-motor-1850kv/,1809,25 (ReadyMadeRC),0,In stock,"210 W, 25 A/30 s, Rm 64.5 mOhm, props 8043/9047; thrust untested (est.)"
+motor alt,motor (alt),EMAX MT2213 935KV with 1045 props (Robu),https://robu.in/product/emax-mt2213-935kv-bldc-motor-ccw-prop1045-combo-original/,1299,53,0,In stock,670-860 g max on 3S per listings - too weak
+motor alt,motor (cheap spare),A2212 1000KV (Robu),https://robu.in/product/a2212-10t-13t-1000kv-brushless-motor-with-soldered-connector/,415,47-52 (est.),0,In stock,"150 W, Rm 90 mOhm"
+materials,balsa 1.5 mm,Balsa sheet 915 x 102 x 1.5 mm (FlyingMachines),https://flyingmachines.in/product/balsa-sheet-915mm-x-102mm/,275,19.6 (est. at 0.14 g/cm3),10,Out of stock,Robu has no balsa; 1 mm 260 and 2 mm 285 in stock
+materials,balsa 1 mm (alt),Eoast 1 mm balsa 100 x 1000 mm pack of 4 (Amazon.in),https://www.amazon.in/dp/B099XC5D6G,1380,,0,In stock,1.5 mm 100x1000 not found on Amazon.in
+materials,birch ply 1.5 mm,1.5 mm 1/16 x 12 x 12 in aircraft plywood Baltic birch pack of 3 (Amazon.in),https://www.amazon.in/dp/B08Q5N41BC,3351,95 per sheet (est.),1,Listed (stock not checked),Not stocked by Robu
+materials,CF tube 10x8x1000,3K roll-wrapped carbon fibre tube 10x8x1000 mm (Robu),https://robu.in/product/3k-roll-wrapped-carbon-fibre-tube-hollow-10mmod-8mmid-1000mml/,1209,44 (est.),1,In stock,Alt EasyMech glossy 10x8x1000 Rs 1185 in stock
+materials,CF strip 3x1,Pultruded carbon strip 3 x 1 x 1000 mm pack of 2 (Robu),https://robu.in/product/pultruded-3mm-x-1mm-x-1000mm-carbon-fiber-strip-pack-of-2/,489,4.7 per strip (est.),2,In stock,5x1x1000 out of stock (Rs 569)
+materials,covering film,MonoKote covering film 660 mm red 2 m (FlyingMachines),https://flyingmachines.in/product/monokote-covering-film-660mm/,1320,60-90 g/m2 (est.),1,In stock,1 m Rs 660; Robu has none
+materials,CA thin,Loctite 406 20 g low-viscosity cyanoacrylate (Amazon.in),https://www.amazon.in/s?k=thin+CA+glue+cyanoacrylate+hobby+20g,398,,1,Listed,
+materials,CA thin (alt),Polyfix Instant LV thin CA (Amazon.in),https://www.amazon.in/dp/B0FBXS228G,185,,1,Listed,
+materials,CA medium,20 g thin-medium CA 100 cps (Amazon.in),https://www.amazon.in/dp/B0DYPF6QFZ,250 (est.),,0,Listed (price not shown),
+materials,epoxy,Araldite Klear 5-min epoxy 90 g (Amazon.in),https://www.amazon.in/dp/B018QHD2SK,250,,1,Listed,Robu has no adhesives
+materials,dowel 3 mm (sub),3 mm carbon fibre rod 1000 mm (FlyingMachines),https://flyingmachines.in/product/carbon-fiber-rods-3mm-1000mm/,275,11 (est.),1,In stock,Wooden 3/4 mm dowel not found; bamboo skewers 5 mm Rs 2.5-6.5
+materials,rubber bands,Flat rubber band premium 150 mm (FlyingMachines),https://flyingmachines.in/product/flat-rubber-band-premium-quality/,115,,1,In stock,100 mm Rs 50
+materials,PETG filament,Pro-Range PETG Pro 1.75 mm 1 kg grey (Robu),https://robu.in/product/pro-range-petg-pro-filament-1-75mm-1-kg-spool-gray/,869,1000,1,In stock,
+materials,magnets 6x2,Neodymium disc magnets 6 x 2 mm pack of 50 (Amazon.in),https://www.amazon.in/dp/B0HP8D62VY,269,0.42 each (est.),1,Listed,Robu has none
+materials,control horns + pushrods,FlyingMachines control horns x10 + 5 x 1.5x350 mm push rods (Amazon.in),https://www.amazon.in/dp/B0CTXRCRBB,399,,1,Listed,Robu Z-rods 1.0/1.2 mm all out of stock
+materials,pushrod Z 1.2 mm (Robu; OOS),D1.2x260mm Z type push/pull steel rod 2 pcs (Robu),https://robu.in/product/d1-2x260mm-z-type-push-pull-steel-rod-for-rc-aircraft-aero-modelling-2pcs/,153,,0,Out of stock,
+materials,hinges,Nylon pinned hinge 20x36 mm (FlyingMachines),https://flyingmachines.in/product/nylon-pinned-hinge-20x36-mm/,290,,1,In stock,CA hinges not found; 3D-printed hinges Rs 140
+tools,covering iron,Covering iron (not researched),,1500 (est.),,1,n/a,estimate
+tools,knife/sanding/solder/tape,Hobby knife + blades / sanding / solder + flux / tape + pins,,1400 (est.),,1,n/a,estimate
+tools,battery strap,Pro-Range 30 cm LiPo battery strap (Robu),https://robu.in/product/pro-range-30cm-lipo-battery-strap-belt-reusable-cable-tie-wrap/,56,,2,In stock,
+tools,thrust-test scale,10 kg digital scale for static thrust check,,600 (est.),,1,n/a,estimate
+tools,LiPo bag,Fire and water resistant LiPo bag 26x18x13 cm (Robu),https://robu.in/product/large-space-fire-and-water-resistant-lipo-battery-bag/,909,,1,Out of stock,
