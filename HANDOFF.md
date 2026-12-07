@@ -11,6 +11,9 @@ newest first.
 - **Latest abstract edit:** rewrote the 13 numbered tables and three cover tables. The tables now have shorter
   captions, print-sized columns and clearer labels for estimates and test plans. The PDF rebuild was checked for all
   13 captions, the existing 16 table row counts and the 15-page A4 limit.
+- **Cover review:** the report body already gives the figures in the cover summary. Recommend dropping the cover
+  block if the prescribed template allows it. The analysis link returns HTTP 404 as of 2026-12-07. An analysis link
+  can go in References once judges can open it. The PDF is unchanged pending the cover decision.
 - **Flight evidence review:** checked the current PDF. The worked wing calculations are on page 4, aerodynamic
   calculations and simulations on pages 5–7, and the CG moment calculation and drain trace on page 13. The PDF
   reports the neutral point and static margin; a centre-of-pressure calculation and measured flight evidence are
