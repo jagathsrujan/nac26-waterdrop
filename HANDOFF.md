@@ -8,7 +8,11 @@ newest first.
   branch); `main` stays at M3 (`138d705`) until the user says otherwise. Rules and fresh-clone setup: `AGENTS.md`.
 - **Last done:** abstract v2.1, 15 pages (`dc38cb2`); repository put on GitHub with `AGENTS.md` (rules for every
   agent; `CLAUDE.md` imports it) and `requirements.txt`.
-- **Latest session:** redrew Figure 15 as an editable Inkscape schematic (`abstract/fig/states.svg`) and removed
+- **Latest review:** keep the two local FEA plots in §5. A future assembly FEA can add the wing-to-pod load path
+  and global deflection, and a whole-airframe CFD result belongs in §4.5. The current CFD result covers an
+  isolated half-span panel. The front-stop margin 1.13 is along the veneer grain; `analysis/structure/margins.md`
+  also records the conservative cross-grain first-ply check (minimum 0.28).
+- **Latest abstract edit:** redrew Figure 15 as an editable Inkscape schematic (`abstract/fig/states.svg`) and removed
   the construction-photo block from the abstract. Construction photos are a separate upload. Rebuilt the abstract
   with `python abstract/make_abstract.py` and verified 15 A4 pages.
 - **Next, in order** (details under "In progress / not done" below):
