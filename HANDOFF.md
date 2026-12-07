@@ -18,10 +18,12 @@ newest first.
   calculations and simulations on pages 5–7, and the CG moment calculation and drain trace on page 13. The PDF
   reports the neutral point and static margin; a centre-of-pressure calculation and measured flight evidence are
   absent. The staged flight tests are planned on page 15, and R6 remains open at the specified air density.
-- **Latest review:** keep the two local FEA plots in §5. A future assembly FEA can add the wing-to-pod load path
-  and global deflection, and a whole-airframe CFD result belongs in §4.5. The current CFD result covers an
-  isolated half-span panel. The front-stop margin 1.13 is along the veneer grain; `analysis/structure/margins.md`
-  also records the conservative cross-grain first-ply check (minimum 0.28).
+- **Latest figure review:** keep the local wing FEA in §5 and label the root, applied load and governing front
+  shear web. A labelled pod section showing how the bottle load passes through the front stop into the fuselage
+  would communicate Figure 9's design intent more directly. Report the stop's along-grain margin (1.13) and
+  conservative cross-grain first-ply check (0.28) together in the text or table. A future assembly FEA can add the
+  wing-to-pod load path and global deflection. A whole-airframe CFD result belongs in §4.5. The current CFD result
+  covers an isolated half-span panel.
 - **FEA figure identification:** Figure 8 shows the spar and leading-edge D-box of one half-wing with its root
   clamped. See Figure 11 for the surrounding wing structure. Figure 9 shows the birch-ply front stop (FS) inside
   the pod, ahead of the bottle base. See Figure 13(a) for its position in the reservoir assembly.
