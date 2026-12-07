@@ -1,0 +1,335 @@
+"""Generate Figure 3 in FreeCAD. Open this macro in FreeCAD and run it.
+
+The editable Draft outlines and TechDraw sheet are saved in three_view.FCStd.
+TechDraw exports three_view.svg for make_abstract.py. The outline data is the
+same simplified rev B geometry used by the previous figure. X is aft from the
+wing leading edge, Y is right and Z is up. Model coordinates are in mm.
+"""
+
+import json
+from pathlib import Path
+import sys
+from tempfile import TemporaryDirectory
+
+import Draft
+import FreeCAD as App
+import FreeCADGui as Gui
+from PySide import QtGui
+import TechDrawGui
+
+ROOT = Path(__file__).resolve().parents[2]
+sys.path.insert(0, str(ROOT / "aircraft" / "lib"))
+import paths
+
+paths.setup()
+from revb_params import FP, RP, WP
+
+
+def read_json(relative_path):
+    return json.loads((ROOT / relative_path).read_text(encoding="utf-8"))
+
+
+OUT = ROOT / "abstract" / "fig"
+KEY = read_json("aircraft/key_numbers.json")
+DIMS, MASS, AERO = KEY["dimensions"], KEY["mass"], KEY["aero"]
+CFD = read_json("analysis/aero/cfd/aircraft.json")
+BODIES = {body["name"]: body for body in CFD["bodies"]}
+CAD = read_json("aircraft/model/check/bodies.json")
+
+WIDTH, HEIGHT = 184, 126
+SCALE = 0.08
+FONT = "Arial"
+INK = (0.10, 0.10, 0.10)
+GREY = (0.33, 0.36, 0.39)
+
+
+def outline(name):
+    return [(x - CFD["x0"], z) for x, z in BODIES[name]["loops"][0]]
+
+
+def cad_bounds(bodies, axis):
+    return min(b["bb"][2 * axis] for b in bodies), max(b["bb"][2 * axis + 1] for b in bodies)
+
+
+def simplify(points, tolerance=0.2):
+    """Remove points less than tolerance from a straight chord of the profile."""
+    start, end = (App.Vector(*p, 0) for p in (points[0], points[-1]))
+    baseline = end - start
+    if baseline.Length < 1e-8:
+        distances = [(App.Vector(*p, 0) - start).Length for p in points]
+    else:
+        distances = [baseline.cross(App.Vector(*p, 0) - start).Length / baseline.Length for p in points]
+    index = max(range(len(distances)), key=distances.__getitem__)
+    if distances[index] <= tolerance:
+        return [points[0], points[-1]]
+    return simplify(points[:index + 1], tolerance)[:-1] + simplify(points[index:], tolerance)
+
+
+def wire(group, label, points, closed=False):
+    obj = Draft.make_wire([App.Vector(*p, 0) for p in points], closed=closed, face=False)
+    obj.Label = label
+    group.addObject(obj)
+    return obj
+
+
+def rectangle(group, label, x0, y0, x1, y1):
+    return wire(group, label, [(x0, y0), (x1, y0), (x1, y1), (x0, y1)], closed=True)
+
+
+def circle(group, label, x, y, radius):
+    obj = Draft.make_circle(radius, App.Placement(App.Vector(x, y, 0), App.Rotation()), face=False)
+    obj.Label = label
+    group.addObject(obj)
+    return obj
+
+
+def datum(group, x, y):
+    circle(group, "Loaded CG ring", x, y, 10)
+    wire(group, "Loaded CG horizontal", [(x - 10, y), (x + 10, y)])
+    wire(group, "Loaded CG vertical", [(x, y - 10), (x, y + 10)])
+
+
+def projection(group, label, origin, dashed=False):
+    view = doc.addObject("TechDraw::DrawViewPart", group.Name + "View")
+    view.Label = label
+    page.addView(view)
+    view.Source = group.Group
+    view.Direction = App.Vector(0, 0, 1)
+    view.XDirection = App.Vector(1, 0, 0)
+    view.ScaleType = "Page"
+    view.ViewObject.LineWidth = 0.28
+    view.ViewObject.ArcCenterMarks = False
+    doc.recompute()
+    Gui.updateGui()
+    center = view.getGeometricCenter()
+    view.X = origin[0] + SCALE * center.x
+    view.Y = origin[1] + SCALE * center.y
+    if dashed:
+        edge_count = sum(len(obj.Shape.Edges) for obj in group.Group)
+        for index in range(edge_count):
+            view.formatGeometricEdge(index, 2, 0.20, GREY + (1.0,), 1)
+    group.Visibility = False
+    return view
+
+
+def vertex(view, point):
+    """Find an outline vertex or add a TechDraw datum for a projected dimension."""
+    origin = view.getGeometricCenter()
+    local = App.Vector(point[0] - origin.x, point[1] - origin.y, 0)
+    # TechDraw reports visible vertices in page coordinates (positive Y down).
+    expected = App.Vector(local.x * SCALE, -local.y * SCALE, 0)
+    vertices = view.getVisibleVertexes()
+    for index, existing in enumerate(vertices):
+        if (existing - expected).Length < 0.025:
+            return f"Vertex{index}"
+    view.makeCosmeticVertex(local)
+    view.refreshCosmeticVertexes()
+    vertices = view.getVisibleVertexes()
+    assert (vertices[-1] - expected).Length < 0.025, (point, expected, vertices[-1])
+    return f"Vertex{len(vertices) - 1}"
+
+
+def dimension(view, label, p1, p2, x, y, *, vertical=False, fmt="%.0f", value=None):
+    endpoints = [vertex(view, p) for p in (p1, p2)]
+    dim = doc.addObject("TechDraw::DrawViewDimension", "Dimension")
+    dim.Label = label
+    page.addView(dim)
+    dim.Type = "DistanceY" if vertical else "DistanceX"
+    dim.References2D = [(view, endpoints)]
+    dim.FormatSpec = fmt
+    dim.ShowUnits = False
+    dim.X, dim.Y = x - view.X.Value, y - view.Y.Value
+    style = dim.ViewObject
+    style.Font, style.Fontsize = FONT, 2.0
+    style.Arrowsize, style.LineWidth, style.Color = 1.55, 0.17, GREY
+    style.StandardAndStyle = "ISO Oriented"
+    doc.recompute()
+    expected = abs(p2[vertical] - p1[vertical]) if value is None else value
+    # TechDraw rounds the position of cosmetic vertices on the projected page.
+    assert abs(dim.getRawValue() - expected) < 0.05, (label, dim.getRawValue(), expected)
+
+
+def note(label, text, x, y, *, size=2.07, align="left", bold=False, color=INK):
+    anno = doc.addObject("TechDraw::DrawViewAnnotation", "Annotation")
+    anno.Label = label
+    page.addView(anno)
+    anno.Font, anno.TextSize, anno.TextColor = FONT, size, color
+    anno.TextStyle = "Bold" if bold else "Normal"
+    anno.Text = [text]
+    font = QtGui.QFont(FONT)
+    font.setPixelSize(round(size * 13.4))
+    font.setBold(bold)
+    # TechDraw centres its text horizontally and anchors Y at the top.
+    half_width = QtGui.QFontMetricsF(font).horizontalAdvance(text) / 20
+    anno.X = x + {"left": half_width, "center": 0, "right": -half_width}[align]
+    anno.Y = y
+    return anno
+
+
+def top_geometry(group):
+    half = [(x, -y) for x, y in outline("POD-PLAN") if -y < 60]
+    wire(group, "Pod plan outline", half + [(x, -y) for x, y in reversed(half)], closed=True)
+
+    def width_at(x):
+        (x0, w0), (x1, w1) = next((p, q) for p, q in zip(half, half[1:]) if p[0] <= x <= q[0])
+        return w0 + (w1 - w0) * (x - x0) / (x1 - x0)
+
+    for sign in (-1, 1):
+        tip = sign * semispan
+        wing = [(0, sign * width_at(0)), (0, tip), (chord, tip), (chord, sign * width_at(chord))]
+        wire(group, "Wing perimeter", wing)
+        aileron = [(chord, sign * WP.AIL_Y[0]), (WP.HINGE_X, sign * WP.AIL_Y[0]),
+                   (WP.HINGE_X, sign * WP.AIL_Y[1]), (chord, sign * WP.AIL_Y[1])]
+        wire(group, "Aileron hinge and end gaps", aileron)
+        y = sign * boom["z"]
+        rectangle(group, "Tail boom", pod_rear, y - boom["r"], stab_le, y + boom["r"])
+    rectangle(group, "Spinner and motor envelope", spinner_x, -motor["r"], pod_nose, motor["r"])
+    wire(group, "Propeller disc edge", [(FP.PROP_X, -prop_r), (FP.PROP_X, prop_r)])
+    rectangle(group, "Stabiliser perimeter", stab_le, -stab_half, stab_te, stab_half)
+    for sign in (-1, 1):
+        wire(group, "Elevator hinge", [(FP.HINGE_X, sign * FP.ELEV_ROOT_Y[0]), (FP.HINGE_X, sign * stab_half)])
+    wire(group, "Fin and rudder", [(min(x for x, z in fin_outline), 0), (rudder_x, 0)])
+    datum(group, cg_x, 0)
+    for sign in (-1, 1):
+        wire(group, "Neutral point mark", [(np_x - 8, -sign * 8), (np_x + 8, sign * 8)])
+
+
+def side_geometry(group):
+    wire(group, "Pod side outline", simplify(pod_outline), closed=True)
+    wire(group, "SD7062 section", simplify(wing_outline), closed=True)
+    rectangle(group, "Spinner and motor envelope", spinner_x, motor_z - motor["r"], pod_nose, motor_z + motor["r"])
+    wire(group, "Propeller disc edge", [(FP.PROP_X, motor_z - prop_r), (FP.PROP_X, motor_z + prop_r)])
+    rectangle(group, "Tail boom", pod_rear, boom["y"] - boom["r"],
+              boom["x0"] - CFD["x0"] + boom["length"], boom["y"] + boom["r"])
+    wire(group, "Tail block", outline("TAILBLOCK"), closed=True)
+    wire(group, "Fin and rudder perimeter", fin_outline, closed=True)
+    wire(group, "Rudder hinge", [(FP.HINGE_X, fin_tip - DIMS["fin_height_mm"]), (FP.HINGE_X, fin_tip)])
+    wire(group, "Stabiliser edge", [(stab_le, FP.STAB_Z), (stab_te, FP.STAB_Z)])
+    datum(group, cg_x, RP.AXIS_Z)
+
+
+def front_geometry(group):
+    wing_lo, wing_hi = (fn(z for _, z in wing_outline) for fn in (min, max))
+    rectangle(group, "Wing front envelope", -semispan, wing_lo, semispan, wing_hi)
+    wire(group, "Pod front envelope", [(-pod_width, wing_lo), (-pod_width, pod_floor),
+                                      (pod_width, pod_floor), (pod_width, wing_lo)])
+    wire(group, "Stabiliser edge", [(-stab_half, FP.STAB_Z), (stab_half, FP.STAB_Z)])
+    wire(group, "Fin edge above wing", [(0, wing_hi), (0, fin_tip)])
+    for sign in (-1, 1):
+        circle(group, "Tail boom end", sign * boom["z"], boom["y"], boom["r"])
+
+
+def principal_data():
+    rows = [
+        ("Wing span / chord", f"{DIMS['span_mm']:.0f} / {chord:.0f} mm"),
+        ("Wing area / aspect ratio", f"{DIMS['wing_area_m2']:.4f} m² / {DIMS['aspect_ratio']:.2f}"),
+        ("Airfoil", f"{DIMS['airfoil']}, {DIMS['incidence_deg']:+.0f}° incidence"),
+        ("Overall length / height", f"{DIMS['overall_length_mm']:.0f} / {DIMS['overall_height_mm']:.1f} mm"),
+        ("Pod length", f"{DIMS['pod_length_mm']:.0f} mm"),
+        ("Stabiliser", f"{DIMS['stab_span_mm']:.0f} × {DIMS['stab_chord_mm']:.0f} mm, {DIMS['stab_area_m2']:.4f} m²"),
+        ("Fin", f"{DIMS['fin_height_mm']:.0f} mm high, {DIMS['fin_area_m2']:.4f} m²"),
+        ("Tail volume, horizontal / vertical", f"{DIMS['Vh']:.3f} / {DIMS['Vv']:.4f}"),
+        ("Propeller", f"{DIMS['prop_in']:.0f} in, plastic"),
+        ("Empty / loaded mass", f"{MASS['empty_g']:.1f} / {MASS['loaded_g']:.1f} g (est.)"),
+        ("CG empty / loaded", f"X {MASS['cg_empty_x_mm']:.1f} / {cg_x:.1f} mm"),
+        ("Neutral point / static margin", f"X {np_x:.1f} mm / {AERO['static_margin_pct']:.1f}% MAC"),
+        ("Wing loading, loaded", f"{MASS['loaded_g'] * 0.00981 / DIMS['wing_area_m2']:.1f} N/m²"),
+    ]
+    note("Principal data heading", "Principal data (rev B)", 98, 109, size=2.75, bold=True)
+    for index, (label, value) in enumerate(rows):
+        y = 102.5 - 4.05 * index
+        note(label, label, 98, y, color=GREY)
+        note(label + " value", value, 181, y, align="right")
+    note("Datum and units", "Dimensions in mm. X aft from wing leading edge.", 98, 47, size=1.93, color=GREY)
+
+
+def build_sheet():
+    top, side, front = [(23, 72), (23, 16.5), (137, 16.5)]
+    note("Top view heading", "Top view", 3, 124, size=2.65, bold=True)
+    note("Side view heading", "Side view", 3, 28, size=2.65, bold=True)
+    note("Front view heading", "Front view", 97, 28, size=2.65, bold=True)
+
+    top_group = doc.addObject("App::DocumentObjectGroup", "TopOutlines")
+    top_geometry(top_group)
+    tv = projection(top_group, "Top view", top)
+    dimension(tv, "Wing span", (0, -semispan), (0, semispan), 16.5, 85, vertical=True)
+    dimension(tv, "Wing chord", (0, semispan), (chord, semispan), 34.2, 115.8)
+    dimension(tv, "Overall length", (spinner_x, motor["r"]), (rudder_x, stab_half), 66, 120.3,
+              fmt="Overall length %.0f", value=DIMS["overall_length_mm"])
+    dimension(tv, "Stabiliser span", (stab_le, -stab_half), (stab_le, stab_half), 70, 81.5, vertical=True)
+    dimension(tv, "Stabiliser chord", (stab_le, stab_half), (stab_te, stab_half), 80.5, 97.5)
+    wing_q, stab_q = chord / 4, stab_le + DIMS["stab_chord_mm"] / 4
+    dimension(tv, "Horizontal tail arm", (wing_q, -semispan), (stab_q, -stab_half), 61, 31.3,
+              fmt="Tail arm %.0f (¼c to ¼c)", value=DIMS["tail_arm_h_mm"])
+    note("Loaded CG label", "CG", 28.5, 74.3, align="right", size=1.8)
+    note("Neutral point label", "NP", 34.7, 71.2, size=1.8)
+
+    side_group = doc.addObject("App::DocumentObjectGroup", "SideOutlines")
+    side_geometry(side_group)
+    sv = projection(side_group, "Side view", side)
+    bottle_group = doc.addObject("App::DocumentObjectGroup", "ReservoirOutline")
+    bottle_half = [(FP.BOTTLE_BASE_X + x, radius) for x, radius in RP.BOTTLE_PROFILE]
+    bottle = [(x, RP.AXIS_Z + r) for x, r in bottle_half] + [(x, RP.AXIS_Z - r) for x, r in reversed(bottle_half)]
+    wire(bottle_group, "Reservoir hidden outline", bottle, closed=True)
+    projection(bottle_group, "Reservoir hidden outline", side, dashed=True)
+    dimension(sv, "Propeller diameter", (FP.PROP_X, motor_z - prop_r), (FP.PROP_X, motor_z + prop_r),
+              3.6, 13, vertical=True, fmt="Ø%.0f")
+    dimension(sv, "Pod length", (pod_nose, motor_z - motor["r"]), (pod_rear, boom["y"] - boom["r"]),
+              28.7, 3.8, fmt="Pod %.0f", value=DIMS["pod_length_mm"])
+    dimension(sv, "Overall height", (pod_rear, pod_floor), (rudder_x, fin_tip),
+              91, 16.5, vertical=True, fmt="%.1f", value=DIMS["overall_height_mm"])
+    note("Wing incidence", f"{DIMS['incidence_deg']:+.0f}° incidence", 39.5, 23.5, size=1.85)
+    note("Water reservoir", f"{RP.WATER_ML / 1000:g} L water", 21.4, 10.6, size=1.42)
+    note("Side loaded CG label", "CG", 31.3, 12.8, size=1.7)
+
+    front_group = doc.addObject("App::DocumentObjectGroup", "FrontOutlines")
+    front_geometry(front_group)
+    fv = projection(front_group, "Front view", front)
+    prop_group = doc.addObject("App::DocumentObjectGroup", "PropellerSweep")
+    circle(prop_group, "Propeller sweep", 0, motor_z, prop_r)
+    projection(prop_group, "Propeller sweep", front, dashed=True)
+    wing_lo = min(z for _, z in wing_outline)
+    dimension(fv, "Front wingspan", (-semispan, wing_lo), (semispan, wing_lo), 155, 3.8)
+    dimension(fv, "Fin height", (stab_half, fin_tip - DIMS["fin_height_mm"]), (0, fin_tip),
+              159, 21.2, vertical=True, fmt="%.0f", value=DIMS["fin_height_mm"])
+    note("Wing dihedral", f"{DIMS['dihedral_deg']:.0f}° dihedral", 163.3, 24, size=1.85)
+    principal_data()
+
+
+span, chord = DIMS["span_mm"], DIMS["chord_mm"]
+semispan = span / 2
+prop_r = FP.PROP_D / 2
+motor, boom = BODIES["MOTOR"], BODIES["BOOM"]
+motor_z = motor["y"]
+stab_half = DIMS["stab_span_mm"] / 2
+stab_le, stab_te = (fn(x for x, _ in outline("STAB")) for fn in (min, max))
+pod_outline, wing_outline, fin_outline = outline("POD"), outline("WING"), outline("FIN")
+pod_width = max(-y for _, y in outline("POD-PLAN") if -y < 60)
+flying = [b for b in CAD if not b["path"].startswith("Jigs") and b["name"] != "PROP-DISC"]
+spinner_x, rudder_x = cad_bounds(flying, 0)
+pod_floor, fin_tip = cad_bounds(flying, 2)
+pod_nose, pod_rear = cad_bounds([b for b in flying if b["path"].split("/")[0] == "Pod"], 0)
+cg_x, np_x = MASS["cg_loaded_x_mm"], AERO["neutral_point_x_mm"]
+
+doc = App.newDocument("RevBThreeView")
+doc.Label = "Rev B aircraft three-view"
+page = doc.addObject("TechDraw::DrawPage", "ThreeView")
+page.Label = "Figure 3 — Rev B three-view"
+page.Scale = SCALE
+
+with TemporaryDirectory() as temp:
+    template_file = Path(temp) / "Figure3.svg"
+    template_file.write_text(
+        f'<svg xmlns="http://www.w3.org/2000/svg" width="{WIDTH}mm" '
+        f'height="{HEIGHT}mm" viewBox="0 0 {WIDTH} {HEIGHT}"/>',
+        encoding="utf-8",
+    )
+    template = doc.addObject("TechDraw::DrawSVGTemplate", "FigureTemplate")
+    template.Template = str(template_file)
+    page.Template = template
+    build_sheet()
+    doc.recompute()
+    Gui.activeDocument().getObject(page.Name).show()
+    Gui.updateGui()
+    TechDrawGui.exportPageAsSvg(page, str(OUT / "three_view.svg"))
+    doc.saveAs(str(OUT / "three_view.FCStd"))

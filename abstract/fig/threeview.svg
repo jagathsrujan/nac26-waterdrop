@@ -1,0 +1,949 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<svg baseProfile="tiny" height="126mm" version="1.2" viewBox="0 0 1840 1260" width="184mm" xmlns="http://www.w3.org/2000/svg" xmlns:cc="http://creativecommons.org/ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:freecad="https://www.freecad.org/wiki/index.php?title=Svg_Namespace" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd" xmlns:svg="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+ <title>FreeCAD SVG Export</title>
+ <desc>Drawing page: ThreeView exported from FreeCAD document: RevBThreeView</desc>
+ <defs/>
+ <g id="ThreeView" inkscape:groupmode="layer" inkscape:label="TechDraw">
+  <g fill="none" fill-rule="evenodd" id="DrawingContent" stroke="black" stroke-linecap="square" stroke-linejoin="bevel" stroke-width="1">
+   <g fill="#000000" fill-opacity="0" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="none" transform="matrix(1,0,0,1,454.946,540)">
+    <path d="M-36,-44 L-224.8,-44 L-224.8,-396 L-0.8,-396 L-0.8,-350 L-57.6,-350 L-57.6,-90 L-0.8,-90 L-0.8,-31.2464 L-36,-44 Z " fill-rule="evenodd" vector-effect="non-scaling-stroke"/>
+   </g>
+   <g fill="#000000" fill-opacity="0" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="none" transform="matrix(1,0,0,1,454.946,540)">
+    <path d="M-224.8,396 L-224.8,44 L-36,44 L-0.8,31.2464 L-0.8,90 L-57.6,90 L-57.6,350 L-0.8,350 L-0.8,396 L-224.8,396 Z " fill-rule="evenodd" vector-effect="non-scaling-stroke"/>
+   </g>
+   <g fill="#000000" fill-opacity="0" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="none" transform="matrix(1,0,0,1,454.946,540)">
+    <path d="M-0.8,-350 L-0.8,-90 L-57.6,-90 L-57.6,-350 L-0.8,-350 Z " fill-rule="evenodd" vector-effect="non-scaling-stroke"/>
+   </g>
+   <g fill="#000000" fill-opacity="0" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="none" transform="matrix(1,0,0,1,454.946,540)">
+    <path d="M-57.6,90 L-0.8,90 L-0.8,350 L-57.6,350 L-57.6,90 Z " fill-rule="evenodd" vector-effect="non-scaling-stroke"/>
+   </g>
+   <g fill="#000000" fill-opacity="0" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="none" transform="matrix(1,0,0,1,454.946,540)">
+    <path d="M19.2,-16.8 L20,-16.8 L20,-8.8 L19.2,-8.8 L19.2,-16.8 Z " fill-rule="evenodd" vector-effect="non-scaling-stroke"/>
+   </g>
+   <g fill="#000000" fill-opacity="0" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="none" transform="matrix(1,0,0,1,454.946,540)">
+    <path d="M20,-8.8 L20,-16.8 L292.8,-16.8 L292.8,-8.8 L20,-8.8 Z " fill-rule="evenodd" vector-effect="non-scaling-stroke"/>
+   </g>
+   <g fill="#000000" fill-opacity="0" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="none" transform="matrix(1,0,0,1,454.946,540)">
+    <path d="M20,8.8 L20,-8.8 L292.8,-8.8 L292.8,8.8 L20,8.8 Z " fill-rule="evenodd" vector-effect="non-scaling-stroke"/>
+   </g>
+   <g fill="#000000" fill-opacity="0" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="none" transform="matrix(1,0,0,1,454.946,540)">
+    <path d="M292.8,16.8 L20,16.8 L20,8.8 L292.8,8.8 L292.8,16.8 Z " fill-rule="evenodd" vector-effect="non-scaling-stroke"/>
+   </g>
+   <g fill="#000000" fill-opacity="0" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="none" transform="matrix(1,0,0,1,454.946,540)">
+    <path d="M20,8.8 L20,16.8 L19.2,16.8 L19.2,8.8 L20,8.8 Z " fill-rule="evenodd" vector-effect="non-scaling-stroke"/>
+   </g>
+   <g fill="#000000" fill-opacity="0" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="none" transform="matrix(1,0,0,1,454.946,540)">
+    <path d="M-392,14 L-398.4,14 L-398.4,-14 L-392,-14 L-392,14 Z " fill-rule="evenodd" vector-effect="non-scaling-stroke"/>
+   </g>
+   <g fill="#000000" fill-opacity="0" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="none" transform="matrix(1,0,0,1,454.946,540)">
+    <path d="M-367.2,14 L-392,14 L-392,-14 L-367.2,-14 L-367.2,14 Z " fill-rule="evenodd" vector-effect="non-scaling-stroke"/>
+   </g>
+   <g fill="#000000" fill-opacity="0" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="none" transform="matrix(1,0,0,1,454.946,540)">
+    <path d="M-160.08,0 L-152.08,0 C-152.08,4.41828 -155.662,8 -160.08,8 L-160.08,0 Z " fill-rule="evenodd" vector-effect="non-scaling-stroke"/>
+   </g>
+   <g fill="#000000" fill-opacity="0" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="none" transform="matrix(1,0,0,1,454.946,540)">
+    <path d="M-160.08,-8 C-155.662,-8 -152.08,-4.41828 -152.08,0 L-160.08,0 L-160.08,-8 Z " fill-rule="evenodd" vector-effect="non-scaling-stroke"/>
+   </g>
+   <g fill="#000000" fill-opacity="0" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="none" transform="matrix(1,0,0,1,454.946,540)">
+    <path d="M-168.08,-9.79717e-16 C-168.08,-4.41828 -164.498,-8 -160.08,-8 L-160.08,0 L-168.08,0 Z " fill-rule="evenodd" vector-effect="non-scaling-stroke"/>
+   </g>
+   <g fill="#000000" fill-opacity="0" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="none" transform="matrix(1,0,0,1,454.946,540)">
+    <path d="M-160.08,0 L-160.08,8 C-164.498,8 -168.08,4.41828 -168.08,1.42381e-15 L-160.08,0 Z " fill-rule="evenodd" vector-effect="non-scaling-stroke"/>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#000000" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="2.8" transform="matrix(1,0,0,1,454.946,540)">
+    <path d="M-361.6,-22.4 L-360.8,-22.4 " fill-rule="evenodd" vector-effect="none"/>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#000000" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="2.8" transform="matrix(1,0,0,1,454.946,540)">
+    <path d="M-360.8,-22.4 L-248.178,-44 " fill-rule="evenodd" vector-effect="none"/>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#000000" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="2.8" transform="matrix(1,0,0,1,454.946,540)">
+    <path d="M-248.178,-44 L-36,-44 " fill-rule="evenodd" vector-effect="none"/>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#000000" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="2.8" transform="matrix(1,0,0,1,454.946,540)">
+    <path d="M-36,-44 L19.2,-24 " fill-rule="evenodd" vector-effect="none"/>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#000000" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="2.8" transform="matrix(1,0,0,1,454.946,540)">
+    <path d="M19.2,-24 L20,-24 " fill-rule="evenodd" vector-effect="none"/>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#000000" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="2.8" transform="matrix(1,0,0,1,454.946,540)">
+    <path d="M20,-24 L20,24 " fill-rule="evenodd" vector-effect="none"/>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#000000" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="2.8" transform="matrix(1,0,0,1,454.946,540)">
+    <path d="M20,24 L19.2,24 " fill-rule="evenodd" vector-effect="none"/>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#000000" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="2.8" transform="matrix(1,0,0,1,454.946,540)">
+    <path d="M19.2,24 L-36,44 " fill-rule="evenodd" vector-effect="none"/>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#000000" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="2.8" transform="matrix(1,0,0,1,454.946,540)">
+    <path d="M-36,44 L-248.178,44 " fill-rule="evenodd" vector-effect="none"/>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#000000" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="2.8" transform="matrix(1,0,0,1,454.946,540)">
+    <path d="M-248.178,44 L-360.8,22.4 " fill-rule="evenodd" vector-effect="none"/>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#000000" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="2.8" transform="matrix(1,0,0,1,454.946,540)">
+    <path d="M-360.8,22.4 L-361.6,22.4 " fill-rule="evenodd" vector-effect="none"/>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#000000" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="2.8" transform="matrix(1,0,0,1,454.946,540)">
+    <path d="M-361.6,22.4 L-361.6,-22.4 " fill-rule="evenodd" vector-effect="none"/>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#000000" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="2.8" transform="matrix(1,0,0,1,454.946,540)">
+    <path d="M-224.8,44 L-224.8,396 " fill-rule="evenodd" vector-effect="none"/>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#000000" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="2.8" transform="matrix(1,0,0,1,454.946,540)">
+    <path d="M-224.8,396 L-0.8,396 " fill-rule="evenodd" vector-effect="none"/>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#000000" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="2.8" transform="matrix(1,0,0,1,454.946,540)">
+    <path d="M-0.8,396 L-0.8,31.2464 " fill-rule="evenodd" vector-effect="none"/>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#000000" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="2.8" transform="matrix(1,0,0,1,454.946,540)">
+    <path d="M-0.8,90 L-57.6,90 " fill-rule="evenodd" vector-effect="none"/>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#000000" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="2.8" transform="matrix(1,0,0,1,454.946,540)">
+    <path d="M-57.6,90 L-57.6,350 " fill-rule="evenodd" vector-effect="none"/>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#000000" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="2.8" transform="matrix(1,0,0,1,454.946,540)">
+    <path d="M-57.6,350 L-0.8,350 " fill-rule="evenodd" vector-effect="none"/>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#000000" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="2.8" transform="matrix(1,0,0,1,454.946,540)">
+    <path d="M19.2,16.8 L292.8,16.8 " fill-rule="evenodd" vector-effect="none"/>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#000000" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="2.8" transform="matrix(1,0,0,1,454.946,540)">
+    <path d="M292.8,16.8 L292.8,8.8 " fill-rule="evenodd" vector-effect="none"/>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#000000" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="2.8" transform="matrix(1,0,0,1,454.946,540)">
+    <path d="M292.8,8.8 L19.2,8.8 " fill-rule="evenodd" vector-effect="none"/>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#000000" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="2.8" transform="matrix(1,0,0,1,454.946,540)">
+    <path d="M19.2,8.8 L19.2,16.8 " fill-rule="evenodd" vector-effect="none"/>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#000000" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="2.8" transform="matrix(1,0,0,1,454.946,540)">
+    <path d="M-224.8,-44 L-224.8,-396 " fill-rule="evenodd" vector-effect="none"/>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#000000" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="2.8" transform="matrix(1,0,0,1,454.946,540)">
+    <path d="M-224.8,-396 L-0.8,-396 " fill-rule="evenodd" vector-effect="none"/>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#000000" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="2.8" transform="matrix(1,0,0,1,454.946,540)">
+    <path d="M-0.8,-396 L-0.8,-31.2464 " fill-rule="evenodd" vector-effect="none"/>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#000000" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="2.8" transform="matrix(1,0,0,1,454.946,540)">
+    <path d="M-0.8,-90 L-57.6,-90 " fill-rule="evenodd" vector-effect="none"/>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#000000" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="2.8" transform="matrix(1,0,0,1,454.946,540)">
+    <path d="M-57.6,-90 L-57.6,-350 " fill-rule="evenodd" vector-effect="none"/>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#000000" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="2.8" transform="matrix(1,0,0,1,454.946,540)">
+    <path d="M-57.6,-350 L-0.8,-350 " fill-rule="evenodd" vector-effect="none"/>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#000000" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="2.8" transform="matrix(1,0,0,1,454.946,540)">
+    <path d="M19.2,-8.8 L292.8,-8.8 " fill-rule="evenodd" vector-effect="none"/>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#000000" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="2.8" transform="matrix(1,0,0,1,454.946,540)">
+    <path d="M292.8,-8.8 L292.8,-16.8 " fill-rule="evenodd" vector-effect="none"/>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#000000" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="2.8" transform="matrix(1,0,0,1,454.946,540)">
+    <path d="M292.8,-16.8 L19.2,-16.8 " fill-rule="evenodd" vector-effect="none"/>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#000000" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="2.8" transform="matrix(1,0,0,1,454.946,540)">
+    <path d="M19.2,-16.8 L19.2,-8.8 " fill-rule="evenodd" vector-effect="none"/>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#000000" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="2.8" transform="matrix(1,0,0,1,454.946,540)">
+    <path d="M-398.4,14 L-367.2,14 " fill-rule="evenodd" vector-effect="none"/>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#000000" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="2.8" transform="matrix(1,0,0,1,454.946,540)">
+    <path d="M-367.2,14 L-367.2,-14 " fill-rule="evenodd" vector-effect="none"/>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#000000" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="2.8" transform="matrix(1,0,0,1,454.946,540)">
+    <path d="M-367.2,-14 L-398.4,-14 " fill-rule="evenodd" vector-effect="none"/>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#000000" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="2.8" transform="matrix(1,0,0,1,454.946,540)">
+    <path d="M-398.4,-14 L-398.4,14 " fill-rule="evenodd" vector-effect="none"/>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#000000" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="2.8" transform="matrix(1,0,0,1,454.946,540)">
+    <path d="M-392,91.44 L-392,-91.44 " fill-rule="evenodd" vector-effect="none"/>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#000000" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="2.8" transform="matrix(1,0,0,1,454.946,540)">
+    <path d="M292.8,196 L398.4,196 " fill-rule="evenodd" vector-effect="none"/>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#000000" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="2.8" transform="matrix(1,0,0,1,454.946,540)">
+    <path d="M398.4,196 L398.4,-196 " fill-rule="evenodd" vector-effect="none"/>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#000000" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="2.8" transform="matrix(1,0,0,1,454.946,540)">
+    <path d="M398.4,-196 L292.8,-196 " fill-rule="evenodd" vector-effect="none"/>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#000000" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="2.8" transform="matrix(1,0,0,1,454.946,540)">
+    <path d="M292.8,-196 L292.8,196 " fill-rule="evenodd" vector-effect="none"/>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#000000" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="2.8" transform="matrix(1,0,0,1,454.946,540)">
+    <path d="M366.92,4.4 L366.92,196 " fill-rule="evenodd" vector-effect="none"/>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#000000" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="2.8" transform="matrix(1,0,0,1,454.946,540)">
+    <path d="M366.92,-4.4 L366.92,-196 " fill-rule="evenodd" vector-effect="none"/>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#000000" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="2.8" transform="matrix(1,0,0,1,454.946,540)">
+    <path d="M309.72,0 L398.4,0 " fill-rule="evenodd" vector-effect="none"/>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#000000" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="2.8" transform="matrix(1,0,0,1,454.946,540)">
+    <path d="M-152.08,0 C-152.08,4.41828 -155.662,8 -160.08,8 C-164.498,8 -168.08,4.41828 -168.08,0 C-168.08,-4.41828 -164.498,-8 -160.08,-8 C-155.662,-8 -152.08,-4.41828 -152.08,0 Z " fill-rule="evenodd" vector-effect="none"/>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#000000" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="2.8" transform="matrix(1,0,0,1,454.946,540)">
+    <path d="M-168.08,0 L-152.08,0 " fill-rule="evenodd" vector-effect="none"/>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#000000" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="2.8" transform="matrix(1,0,0,1,454.946,540)">
+    <path d="M-160.08,8 L-160.08,-8 " fill-rule="evenodd" vector-effect="none"/>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#000000" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="2.8" transform="matrix(1,0,0,1,454.946,540)">
+    <path d="M-138.16,-6.4 L-125.36,6.4 " fill-rule="evenodd" vector-effect="none"/>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#000000" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="2.8" transform="matrix(1,0,0,1,454.946,540)">
+    <path d="M-138.16,6.4 L-125.36,-6.4 " fill-rule="evenodd" vector-effect="none"/>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#545c63" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(0,-1,1,0,146,436.523)">
+    <text fill="#545c63" fill-opacity="1" font-family="Arial" font-size="27" font-style="normal" font-weight="400" stroke="none" x="4" xml:space="preserve" y="28.4375">990</text>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#ffffff" stroke-linecap="square" stroke-linejoin="miter" stroke-miterlimit="2" stroke-opacity="0.847059" stroke-width="5" transform="matrix(1,0,0,1,454.946,540)">
+    <rect height="0" width="0" x="0" y="0"/>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#545c63" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1.7" transform="matrix(1,0,0,1,454.946,540)">
+    <path d="M-274.546,396 L-274.546,-396 M-224.8,-396 L-288.146,-396 M-224.8,396 L-288.146,396 " fill-rule="evenodd" vector-effect="none"/>
+   </g>
+   <g fill="#545c63" fill-opacity="1" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#545c63" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1.7" transform="matrix(1,0,0,1,180.4,144)">
+    <path d="M0,0 L-2.58333,15.5 L2.58333,15.5 L0,0 Z " fill-rule="evenodd" vector-effect="none"/>
+   </g>
+   <g fill="#545c63" fill-opacity="1" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#545c63" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1.7" transform="matrix(1,0,0,1,180.4,936)">
+    <path d="M0,0 L2.58333,-15.5 L-2.58333,-15.5 L0,0 Z " fill-rule="evenodd" vector-effect="none"/>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#545c63" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,315.623,83)">
+    <text fill="#545c63" fill-opacity="1" font-family="Arial" font-size="27" font-style="normal" font-weight="400" stroke="none" x="4" xml:space="preserve" y="28.4375">280</text>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#ffffff" stroke-linecap="square" stroke-linejoin="miter" stroke-miterlimit="2" stroke-opacity="0.847059" stroke-width="5" transform="matrix(1,0,0,1,454.946,540)">
+    <rect height="0" width="0" x="0" y="0"/>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#545c63" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1.7" transform="matrix(1,0,0,1,454.946,540)">
+    <path d="M-224.8,-422.6 L-0.8,-422.6 M-0.8,-396 L-0.8,-436.2 M-224.8,-396 L-224.8,-436.2 " fill-rule="evenodd" vector-effect="none"/>
+   </g>
+   <g fill="#545c63" fill-opacity="1" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#545c63" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1.7" transform="matrix(1,0,0,1,454.146,117.4)">
+    <path d="M0,0 L-15.5,-2.58333 L-15.5,2.58333 L0,0 Z " fill-rule="evenodd" vector-effect="none"/>
+   </g>
+   <g fill="#545c63" fill-opacity="1" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#545c63" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1.7" transform="matrix(1,0,0,1,230.146,117.4)">
+    <path d="M0,0 L15.5,2.58333 L15.5,-2.58333 L0,0 Z " fill-rule="evenodd" vector-effect="none"/>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#545c63" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,546.461,36)">
+    <text fill="#545c63" fill-opacity="1" font-family="Arial" font-size="27" font-style="normal" font-weight="400" stroke="none" x="4" xml:space="preserve" y="28.4375">Overall length 996</text>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#ffffff" stroke-linecap="square" stroke-linejoin="miter" stroke-miterlimit="2" stroke-opacity="0.847059" stroke-width="5" transform="matrix(1,0,0,1,454.946,540)">
+    <rect height="0" width="0" x="0" y="0"/>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#545c63" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1.7" transform="matrix(1,0,0,1,454.946,540)">
+    <path d="M-398.4,-464.6 L398.4,-464.6 M398.4,-196 L398.4,-478.2 M-398.4,-14 L-398.4,-478.2 " fill-rule="evenodd" vector-effect="none"/>
+   </g>
+   <g fill="#545c63" fill-opacity="1" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#545c63" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1.7" transform="matrix(1,0,0,1,853.346,75.4)">
+    <path d="M0,0 L-15.5,-2.58333 L-15.5,2.58333 L0,0 Z " fill-rule="evenodd" vector-effect="none"/>
+   </g>
+   <g fill="#545c63" fill-opacity="1" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#545c63" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1.7" transform="matrix(1,0,0,1,56.5461,75.4)">
+    <path d="M0,0 L15.5,2.58333 L15.5,-2.58333 L0,0 Z " fill-rule="evenodd" vector-effect="none"/>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#545c63" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(0,-1,1,0,681,471.523)">
+    <text fill="#545c63" fill-opacity="1" font-family="Arial" font-size="27" font-style="normal" font-weight="400" stroke="none" x="4" xml:space="preserve" y="28.4375">490</text>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#ffffff" stroke-linecap="square" stroke-linejoin="miter" stroke-miterlimit="2" stroke-opacity="0.847059" stroke-width="5" transform="matrix(1,0,0,1,454.946,540)">
+    <rect height="0" width="0" x="0" y="0"/>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#545c63" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1.7" transform="matrix(1,0,0,1,454.946,540)">
+    <path d="M260.454,196 L260.454,-196 M292.8,-196 L246.854,-196 M292.8,196 L246.854,196 " fill-rule="evenodd" vector-effect="none"/>
+   </g>
+   <g fill="#545c63" fill-opacity="1" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#545c63" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1.7" transform="matrix(1,0,0,1,715.4,344)">
+    <path d="M0,0 L-2.58333,15.5 L2.58333,15.5 L0,0 Z " fill-rule="evenodd" vector-effect="none"/>
+   </g>
+   <g fill="#545c63" fill-opacity="1" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#545c63" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1.7" transform="matrix(1,0,0,1,715.4,736)">
+    <path d="M0,0 L2.58333,-15.5 L-2.58333,-15.5 L0,0 Z " fill-rule="evenodd" vector-effect="none"/>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#545c63" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,774.023,266)">
+    <text fill="#545c63" fill-opacity="1" font-family="Arial" font-size="27" font-style="normal" font-weight="400" stroke="none" x="4" xml:space="preserve" y="28.4375">132</text>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#ffffff" stroke-linecap="square" stroke-linejoin="miter" stroke-miterlimit="2" stroke-opacity="0.847059" stroke-width="5" transform="matrix(1,0,0,1,454.946,540)">
+    <rect height="0" width="0" x="0" y="0"/>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#545c63" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1.7" transform="matrix(1,0,0,1,454.946,540)">
+    <path d="M292.8,-239.6 L398.4,-239.6 M398.4,-196 L398.4,-253.2 M292.8,-196 L292.8,-253.2 " fill-rule="evenodd" vector-effect="none"/>
+   </g>
+   <g fill="#545c63" fill-opacity="1" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#545c63" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1.7" transform="matrix(1,0,0,1,853.346,300.4)">
+    <path d="M0,0 L-15.5,-2.58333 L-15.5,2.58333 L0,0 Z " fill-rule="evenodd" vector-effect="none"/>
+   </g>
+   <g fill="#545c63" fill-opacity="1" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#545c63" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1.7" transform="matrix(1,0,0,1,747.746,300.4)">
+    <path d="M0,0 L15.5,2.58333 L15.5,-2.58333 L0,0 Z " fill-rule="evenodd" vector-effect="none"/>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#545c63" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,464.992,926)">
+    <text fill="#545c63" fill-opacity="1" font-family="Arial" font-size="27" font-style="normal" font-weight="400" stroke="none" x="4" xml:space="preserve" y="28.4375">Tail arm 610 (¼c to ¼c)</text>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#ffffff" stroke-linecap="square" stroke-linejoin="miter" stroke-miterlimit="2" stroke-opacity="0.847059" stroke-width="5" transform="matrix(1,0,0,1,454.946,540)">
+    <rect height="0" width="0" x="0" y="0"/>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#545c63" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1.7" transform="matrix(1,0,0,1,454.946,540)">
+    <path d="M-168.946,425.4 L319.054,425.4 M319.054,196 L319.054,439 M-168.946,396 L-168.946,439 " fill-rule="evenodd" vector-effect="none"/>
+   </g>
+   <g fill="#545c63" fill-opacity="1" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#545c63" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1.7" transform="matrix(1,0,0,1,774,965.4)">
+    <path d="M0,0 L-15.5,-2.58333 L-15.5,2.58333 L0,0 Z " fill-rule="evenodd" vector-effect="none"/>
+   </g>
+   <g fill="#545c63" fill-opacity="1" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#545c63" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1.7" transform="matrix(1,0,0,1,286,965.4)">
+    <path d="M0,0 L15.5,2.58333 L15.5,-2.58333 L0,0 Z " fill-rule="evenodd" vector-effect="none"/>
+   </g>
+   <g fill="#000000" fill-opacity="0" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="none" transform="matrix(1,0,0,1,454.815,1106.71)">
+    <path d="M-248.178,81.88 L-360.8,50.68 L-360.8,5.88 L-248.178,-7.72 L-223.867,-9.27433 L-222.796,-8.25906 L-218.868,-6.59395 L-213.701,-5.25476 L-206.278,-3.98757 L-197.198,-2.96006 L-187.739,-2.24214 L-164.334,-1.35979 L-137.397,-1.23413 L-74.8587,-2.16867 L-48.1453,-2.22834 L-20.0537,-1.50561 L-9.29539,-0.826113 L-1.58884,-0.0471954 L-0.8,0.84 L19.2,1.48 L19.2,16.28 L19.2,24.28 L19.2,37.88 L-36,81.88 L-248.178,81.88 Z M-160.08,44.28 C-155.662,44.28 -152.08,40.6983 -152.08,36.28 C-152.08,31.8617 -155.662,28.28 -160.08,28.28 C-164.498,28.28 -168.08,31.8617 -168.08,36.28 C-168.08,40.6983 -164.498,44.28 -160.08,44.28 Z " fill-rule="evenodd" vector-effect="non-scaling-stroke"/>
+   </g>
+   <g fill="#000000" fill-opacity="0" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="none" transform="matrix(1,0,0,1,454.815,1106.71)">
+    <path d="M-222.796,-8.25906 L-223.867,-9.27433 L-223.2,-9.31696 L-220.8,-8.09027 L-216.8,-6.7896 L-207.2,-4.91856 L-192.8,-3.39024 L-175.2,-2.44937 L-159.2,-2.07912 L-140,-2.01784 L-76,-2.95582 L-50.4,-3.04469 L-28,-2.62875 L-8.8,-1.58612 L-6.17395,-1.329 L-1.67732,-0.146704 L-1.58884,-0.0471954 L-9.29539,-0.826113 L-20.0537,-1.50561 L-48.1453,-2.22834 L-74.8587,-2.16867 L-137.397,-1.23413 L-164.334,-1.35979 L-187.739,-2.24214 L-197.198,-2.96006 L-206.278,-3.98757 L-213.701,-5.25476 L-218.868,-6.59395 L-222.796,-8.25906 Z " fill-rule="evenodd" vector-effect="non-scaling-stroke"/>
+   </g>
+   <g fill="#000000" fill-opacity="0" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="none" transform="matrix(1,0,0,1,454.815,1106.71)">
+    <path d="M-223.2,-9.31696 L-223.867,-9.27433 L-224.426,-9.80435 L-224.778,-10.9854 L-224.707,-12.3922 L-224.153,-14.2317 L-223.324,-15.8394 L-220.637,-19.0964 L-216.589,-22.2838 L-211.822,-24.9557 L-206.709,-27.0857 L-200.795,-28.9314 L-194.115,-30.4464 L-186.712,-31.5921 L-179.676,-32.2731 L-172.157,-32.6437 L-163.021,-32.6814 L-149.642,-32.0685 L-134.186,-30.558 L-118.105,-28.2492 L-100.35,-24.9874 L-85.3484,-21.7525 L-68.0399,-17.5954 L-6.17395,-1.329 L-8.8,-1.58612 L-28,-2.62875 L-50.4,-3.04469 L-76,-2.95582 L-140,-2.01784 L-159.2,-2.07912 L-175.2,-2.44937 L-192.8,-3.39024 L-207.2,-4.91856 L-216.8,-6.7896 L-220.8,-8.09027 L-223.2,-9.31696 Z " fill-rule="evenodd" vector-effect="non-scaling-stroke"/>
+   </g>
+   <g fill="#000000" fill-opacity="0" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="none" transform="matrix(1,0,0,1,454.815,1106.71)">
+    <path d="M355.2,24.28 L19.2,24.28 L19.2,16.28 L308.8,16.28 L308.8,20.28 L355.2,20.28 L355.2,24.28 Z " fill-rule="evenodd" vector-effect="non-scaling-stroke"/>
+   </g>
+   <g fill="#000000" fill-opacity="0" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="none" transform="matrix(1,0,0,1,454.815,1106.71)">
+    <path d="M308.8,20.28 L308.8,16.28 L355.2,16.28 L355.2,20.28 L308.8,20.28 Z " fill-rule="evenodd" vector-effect="non-scaling-stroke"/>
+   </g>
+   <g fill="#000000" fill-opacity="0" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="none" transform="matrix(1,0,0,1,454.815,1106.71)">
+    <path d="M355.2,16.28 L308.8,16.28 L308.8,5.88 L310.469,5.88 L309.72,13.56 L365.6,13.56 L365.6,20.28 L355.2,20.28 L355.2,16.28 Z " fill-rule="evenodd" vector-effect="non-scaling-stroke"/>
+   </g>
+   <g fill="#000000" fill-opacity="0" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="none" transform="matrix(1,0,0,1,454.815,1106.71)">
+    <path d="M-1.15512,-0.00335839 L-1.58884,-0.0471954 L-1.67732,-0.146704 L-1.10698,0.0032542 L-1.15512,-0.00335839 Z " fill-rule="evenodd" vector-effect="non-scaling-stroke"/>
+   </g>
+   <g fill="#000000" fill-opacity="0" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="none" transform="matrix(1,0,0,1,454.815,1106.71)">
+    <path d="M309.72,13.56 L310.469,5.88 L365.6,5.88 L365.6,13.56 L309.72,13.56 Z " fill-rule="evenodd" vector-effect="non-scaling-stroke"/>
+   </g>
+   <g fill="#000000" fill-opacity="0" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="none" transform="matrix(1,0,0,1,454.815,1106.71)">
+    <path d="M-2.4,-0.959485 L-1.67732,-0.146704 L-6.17395,-1.329 L-2.4,-0.959485 Z " fill-rule="evenodd" vector-effect="non-scaling-stroke"/>
+   </g>
+   <g fill="#000000" fill-opacity="0" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="none" transform="matrix(1,0,0,1,454.815,1106.71)">
+    <path d="M366.92,-47.72 L315.697,-47.72 L322.72,-119.72 L366.92,-119.72 L366.92,-47.72 Z " fill-rule="evenodd" vector-effect="non-scaling-stroke"/>
+   </g>
+   <g fill="#000000" fill-opacity="0" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="none" transform="matrix(1,0,0,1,454.815,1106.71)">
+    <path d="M397.6,-47.72 L366.92,-47.72 L366.92,-119.72 L397.6,-119.72 L397.6,-47.72 Z " fill-rule="evenodd" vector-effect="non-scaling-stroke"/>
+   </g>
+   <g fill="#000000" fill-opacity="0" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="none" transform="matrix(1,0,0,1,454.815,1106.71)">
+    <path d="M-392,42.28 L-398.4,42.28 L-398.4,14.28 L-392,14.28 L-392,42.28 Z " fill-rule="evenodd" vector-effect="non-scaling-stroke"/>
+   </g>
+   <g fill="#000000" fill-opacity="0" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="none" transform="matrix(1,0,0,1,454.815,1106.71)">
+    <path d="M-367.2,42.28 L-392,42.28 L-392,14.28 L-367.2,14.28 L-367.2,42.28 Z " fill-rule="evenodd" vector-effect="non-scaling-stroke"/>
+   </g>
+   <g fill="#000000" fill-opacity="0" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="none" transform="matrix(1,0,0,1,454.815,1106.71)">
+    <path d="M-160.08,36.28 L-152.08,36.28 C-152.08,40.6983 -155.662,44.28 -160.08,44.28 L-160.08,36.28 Z " fill-rule="evenodd" vector-effect="non-scaling-stroke"/>
+   </g>
+   <g fill="#000000" fill-opacity="0" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="none" transform="matrix(1,0,0,1,454.815,1106.71)">
+    <path d="M-160.08,28.28 C-155.662,28.28 -152.08,31.8617 -152.08,36.28 L-160.08,36.28 L-160.08,28.28 Z " fill-rule="evenodd" vector-effect="non-scaling-stroke"/>
+   </g>
+   <g fill="#000000" fill-opacity="0" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="none" transform="matrix(1,0,0,1,454.815,1106.71)">
+    <path d="M-168.08,36.28 C-168.08,31.8617 -164.498,28.28 -160.08,28.28 L-160.08,36.28 L-168.08,36.28 Z " fill-rule="evenodd" vector-effect="non-scaling-stroke"/>
+   </g>
+   <g fill="#000000" fill-opacity="0" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="none" transform="matrix(1,0,0,1,454.815,1106.71)">
+    <path d="M-160.08,36.28 L-160.08,44.28 C-164.498,44.28 -168.08,40.6983 -168.08,36.28 L-160.08,36.28 Z " fill-rule="evenodd" vector-effect="non-scaling-stroke"/>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#000000" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="2.8" transform="matrix(1,0,0,1,454.815,1106.71)">
+    <path d="M-360.8,50.68 L-248.178,81.88 " fill-rule="evenodd" vector-effect="none"/>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#000000" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="2.8" transform="matrix(1,0,0,1,454.815,1106.71)">
+    <path d="M-248.178,81.88 L-36,81.88 " fill-rule="evenodd" vector-effect="none"/>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#000000" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="2.8" transform="matrix(1,0,0,1,454.815,1106.71)">
+    <path d="M-36,81.88 L19.2,37.88 " fill-rule="evenodd" vector-effect="none"/>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#000000" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="2.8" transform="matrix(1,0,0,1,454.815,1106.71)">
+    <path d="M19.2,37.88 L19.2,1.48 " fill-rule="evenodd" vector-effect="none"/>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#000000" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="2.8" transform="matrix(1,0,0,1,454.815,1106.71)">
+    <path d="M19.2,1.48 L-0.8,0.84 " fill-rule="evenodd" vector-effect="none"/>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#000000" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="2.8" transform="matrix(1,0,0,1,454.815,1106.71)">
+    <path d="M-0.8,0.84 L-2.4,-0.959485 " fill-rule="evenodd" vector-effect="none"/>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#000000" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="2.8" transform="matrix(1,0,0,1,454.815,1106.71)">
+    <path d="M-2.4,-0.959485 L-8.8,-1.58612 " fill-rule="evenodd" vector-effect="none"/>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#000000" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="2.8" transform="matrix(1,0,0,1,454.815,1106.71)">
+    <path d="M-8.8,-1.58612 L-28,-2.62875 " fill-rule="evenodd" vector-effect="none"/>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#000000" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="2.8" transform="matrix(1,0,0,1,454.815,1106.71)">
+    <path d="M-28,-2.62875 L-50.4,-3.04469 " fill-rule="evenodd" vector-effect="none"/>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#000000" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="2.8" transform="matrix(1,0,0,1,454.815,1106.71)">
+    <path d="M-50.4,-3.04469 L-76,-2.95582 " fill-rule="evenodd" vector-effect="none"/>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#000000" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="2.8" transform="matrix(1,0,0,1,454.815,1106.71)">
+    <path d="M-76,-2.95582 L-140,-2.01784 " fill-rule="evenodd" vector-effect="none"/>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#000000" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="2.8" transform="matrix(1,0,0,1,454.815,1106.71)">
+    <path d="M-140,-2.01784 L-159.2,-2.07912 " fill-rule="evenodd" vector-effect="none"/>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#000000" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="2.8" transform="matrix(1,0,0,1,454.815,1106.71)">
+    <path d="M-159.2,-2.07912 L-175.2,-2.44937 " fill-rule="evenodd" vector-effect="none"/>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#000000" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="2.8" transform="matrix(1,0,0,1,454.815,1106.71)">
+    <path d="M-175.2,-2.44937 L-192.8,-3.39024 " fill-rule="evenodd" vector-effect="none"/>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#000000" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="2.8" transform="matrix(1,0,0,1,454.815,1106.71)">
+    <path d="M-192.8,-3.39024 L-207.2,-4.91856 " fill-rule="evenodd" vector-effect="none"/>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#000000" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="2.8" transform="matrix(1,0,0,1,454.815,1106.71)">
+    <path d="M-207.2,-4.91856 L-216.8,-6.7896 " fill-rule="evenodd" vector-effect="none"/>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#000000" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="2.8" transform="matrix(1,0,0,1,454.815,1106.71)">
+    <path d="M-216.8,-6.7896 L-220.8,-8.09027 " fill-rule="evenodd" vector-effect="none"/>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#000000" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="2.8" transform="matrix(1,0,0,1,454.815,1106.71)">
+    <path d="M-220.8,-8.09027 L-223.2,-9.31696 " fill-rule="evenodd" vector-effect="none"/>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#000000" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="2.8" transform="matrix(1,0,0,1,454.815,1106.71)">
+    <path d="M-223.2,-9.31696 L-248.178,-7.72 " fill-rule="evenodd" vector-effect="none"/>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#000000" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="2.8" transform="matrix(1,0,0,1,454.815,1106.71)">
+    <path d="M-248.178,-7.72 L-360.8,5.88 " fill-rule="evenodd" vector-effect="none"/>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#000000" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="2.8" transform="matrix(1,0,0,1,454.815,1106.71)">
+    <path d="M-360.8,5.88 L-360.8,50.68 " fill-rule="evenodd" vector-effect="none"/>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#000000" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="2.8" transform="matrix(1,0,0,1,454.815,1106.71)">
+    <path d="M-1.10698,0.0032542 L-68.0399,-17.5954 " fill-rule="evenodd" vector-effect="none"/>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#000000" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="2.8" transform="matrix(1,0,0,1,454.815,1106.71)">
+    <path d="M-68.0399,-17.5954 L-85.3484,-21.7525 " fill-rule="evenodd" vector-effect="none"/>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#000000" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="2.8" transform="matrix(1,0,0,1,454.815,1106.71)">
+    <path d="M-85.3484,-21.7525 L-100.35,-24.9874 " fill-rule="evenodd" vector-effect="none"/>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#000000" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="2.8" transform="matrix(1,0,0,1,454.815,1106.71)">
+    <path d="M-100.35,-24.9874 L-118.105,-28.2492 " fill-rule="evenodd" vector-effect="none"/>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#000000" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="2.8" transform="matrix(1,0,0,1,454.815,1106.71)">
+    <path d="M-118.105,-28.2492 L-134.186,-30.558 " fill-rule="evenodd" vector-effect="none"/>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#000000" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="2.8" transform="matrix(1,0,0,1,454.815,1106.71)">
+    <path d="M-134.186,-30.558 L-149.642,-32.0685 " fill-rule="evenodd" vector-effect="none"/>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#000000" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="2.8" transform="matrix(1,0,0,1,454.815,1106.71)">
+    <path d="M-149.642,-32.0685 L-163.021,-32.6814 " fill-rule="evenodd" vector-effect="none"/>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#000000" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="2.8" transform="matrix(1,0,0,1,454.815,1106.71)">
+    <path d="M-163.021,-32.6814 L-172.157,-32.6437 " fill-rule="evenodd" vector-effect="none"/>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#000000" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="2.8" transform="matrix(1,0,0,1,454.815,1106.71)">
+    <path d="M-172.157,-32.6437 L-179.676,-32.2731 " fill-rule="evenodd" vector-effect="none"/>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#000000" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="2.8" transform="matrix(1,0,0,1,454.815,1106.71)">
+    <path d="M-179.676,-32.2731 L-186.712,-31.5921 " fill-rule="evenodd" vector-effect="none"/>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#000000" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="2.8" transform="matrix(1,0,0,1,454.815,1106.71)">
+    <path d="M-186.712,-31.5921 L-194.115,-30.4464 " fill-rule="evenodd" vector-effect="none"/>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#000000" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="2.8" transform="matrix(1,0,0,1,454.815,1106.71)">
+    <path d="M-194.115,-30.4464 L-200.795,-28.9314 " fill-rule="evenodd" vector-effect="none"/>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#000000" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="2.8" transform="matrix(1,0,0,1,454.815,1106.71)">
+    <path d="M-200.795,-28.9314 L-206.709,-27.0857 " fill-rule="evenodd" vector-effect="none"/>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#000000" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="2.8" transform="matrix(1,0,0,1,454.815,1106.71)">
+    <path d="M-206.709,-27.0857 L-211.822,-24.9557 " fill-rule="evenodd" vector-effect="none"/>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#000000" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="2.8" transform="matrix(1,0,0,1,454.815,1106.71)">
+    <path d="M-211.822,-24.9557 L-216.589,-22.2838 " fill-rule="evenodd" vector-effect="none"/>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#000000" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="2.8" transform="matrix(1,0,0,1,454.815,1106.71)">
+    <path d="M-216.589,-22.2838 L-220.637,-19.0964 " fill-rule="evenodd" vector-effect="none"/>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#000000" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="2.8" transform="matrix(1,0,0,1,454.815,1106.71)">
+    <path d="M-220.637,-19.0964 L-223.324,-15.8394 " fill-rule="evenodd" vector-effect="none"/>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#000000" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="2.8" transform="matrix(1,0,0,1,454.815,1106.71)">
+    <path d="M-223.324,-15.8394 L-224.153,-14.2317 " fill-rule="evenodd" vector-effect="none"/>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#000000" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="2.8" transform="matrix(1,0,0,1,454.815,1106.71)">
+    <path d="M-224.153,-14.2317 L-224.707,-12.3922 " fill-rule="evenodd" vector-effect="none"/>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#000000" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="2.8" transform="matrix(1,0,0,1,454.815,1106.71)">
+    <path d="M-224.707,-12.3922 L-224.778,-10.9854 " fill-rule="evenodd" vector-effect="none"/>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#000000" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="2.8" transform="matrix(1,0,0,1,454.815,1106.71)">
+    <path d="M-224.778,-10.9854 L-224.426,-9.80435 " fill-rule="evenodd" vector-effect="none"/>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#000000" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="2.8" transform="matrix(1,0,0,1,454.815,1106.71)">
+    <path d="M-224.426,-9.80435 L-222.796,-8.25906 " fill-rule="evenodd" vector-effect="none"/>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#000000" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="2.8" transform="matrix(1,0,0,1,454.815,1106.71)">
+    <path d="M-222.796,-8.25906 L-218.868,-6.59395 " fill-rule="evenodd" vector-effect="none"/>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#000000" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="2.8" transform="matrix(1,0,0,1,454.815,1106.71)">
+    <path d="M-218.868,-6.59395 L-213.701,-5.25476 " fill-rule="evenodd" vector-effect="none"/>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#000000" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="2.8" transform="matrix(1,0,0,1,454.815,1106.71)">
+    <path d="M-213.701,-5.25476 L-206.278,-3.98757 " fill-rule="evenodd" vector-effect="none"/>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#000000" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="2.8" transform="matrix(1,0,0,1,454.815,1106.71)">
+    <path d="M-206.278,-3.98757 L-197.198,-2.96006 " fill-rule="evenodd" vector-effect="none"/>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#000000" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="2.8" transform="matrix(1,0,0,1,454.815,1106.71)">
+    <path d="M-197.198,-2.96006 L-187.739,-2.24214 " fill-rule="evenodd" vector-effect="none"/>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#000000" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="2.8" transform="matrix(1,0,0,1,454.815,1106.71)">
+    <path d="M-187.739,-2.24214 L-164.334,-1.35979 " fill-rule="evenodd" vector-effect="none"/>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#000000" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="2.8" transform="matrix(1,0,0,1,454.815,1106.71)">
+    <path d="M-164.334,-1.35979 L-137.397,-1.23413 " fill-rule="evenodd" vector-effect="none"/>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#000000" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="2.8" transform="matrix(1,0,0,1,454.815,1106.71)">
+    <path d="M-137.397,-1.23413 L-74.8587,-2.16867 " fill-rule="evenodd" vector-effect="none"/>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#000000" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="2.8" transform="matrix(1,0,0,1,454.815,1106.71)">
+    <path d="M-74.8587,-2.16867 L-48.1453,-2.22834 " fill-rule="evenodd" vector-effect="none"/>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#000000" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="2.8" transform="matrix(1,0,0,1,454.815,1106.71)">
+    <path d="M-48.1453,-2.22834 L-20.0537,-1.50561 " fill-rule="evenodd" vector-effect="none"/>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#000000" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="2.8" transform="matrix(1,0,0,1,454.815,1106.71)">
+    <path d="M-20.0537,-1.50561 L-9.29539,-0.826113 " fill-rule="evenodd" vector-effect="none"/>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#000000" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="2.8" transform="matrix(1,0,0,1,454.815,1106.71)">
+    <path d="M-9.29539,-0.826113 L-1.15512,-0.00335839 " fill-rule="evenodd" vector-effect="none"/>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#000000" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="2.8" transform="matrix(1,0,0,1,454.815,1106.71)">
+    <path d="M-1.15512,-0.00335839 L-1.10698,0.0032542 " fill-rule="evenodd" vector-effect="none"/>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#000000" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="2.8" transform="matrix(1,0,0,1,454.815,1106.71)">
+    <path d="M-398.4,42.28 L-367.2,42.28 " fill-rule="evenodd" vector-effect="none"/>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#000000" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="2.8" transform="matrix(1,0,0,1,454.815,1106.71)">
+    <path d="M-367.2,42.28 L-367.2,14.28 " fill-rule="evenodd" vector-effect="none"/>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#000000" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="2.8" transform="matrix(1,0,0,1,454.815,1106.71)">
+    <path d="M-367.2,14.28 L-398.4,14.28 " fill-rule="evenodd" vector-effect="none"/>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#000000" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="2.8" transform="matrix(1,0,0,1,454.815,1106.71)">
+    <path d="M-398.4,14.28 L-398.4,42.28 " fill-rule="evenodd" vector-effect="none"/>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#000000" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="2.8" transform="matrix(1,0,0,1,454.815,1106.71)">
+    <path d="M-392,119.72 L-392,-63.16 " fill-rule="evenodd" vector-effect="none"/>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#000000" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="2.8" transform="matrix(1,0,0,1,454.815,1106.71)">
+    <path d="M19.2,24.28 L355.2,24.28 " fill-rule="evenodd" vector-effect="none"/>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#000000" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="2.8" transform="matrix(1,0,0,1,454.815,1106.71)">
+    <path d="M355.2,24.28 L355.2,16.28 " fill-rule="evenodd" vector-effect="none"/>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#000000" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="2.8" transform="matrix(1,0,0,1,454.815,1106.71)">
+    <path d="M355.2,16.28 L19.2,16.28 " fill-rule="evenodd" vector-effect="none"/>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#000000" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="2.8" transform="matrix(1,0,0,1,454.815,1106.71)">
+    <path d="M19.2,16.28 L19.2,24.28 " fill-rule="evenodd" vector-effect="none"/>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#000000" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="2.8" transform="matrix(1,0,0,1,454.815,1106.71)">
+    <path d="M308.8,20.28 L365.6,20.28 " fill-rule="evenodd" vector-effect="none"/>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#000000" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="2.8" transform="matrix(1,0,0,1,454.815,1106.71)">
+    <path d="M365.6,20.28 L365.6,5.88 " fill-rule="evenodd" vector-effect="none"/>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#000000" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="2.8" transform="matrix(1,0,0,1,454.815,1106.71)">
+    <path d="M365.6,5.88 L308.8,5.88 " fill-rule="evenodd" vector-effect="none"/>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#000000" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="2.8" transform="matrix(1,0,0,1,454.815,1106.71)">
+    <path d="M308.8,5.88 L308.8,20.28 " fill-rule="evenodd" vector-effect="none"/>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#000000" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="2.8" transform="matrix(1,0,0,1,454.815,1106.71)">
+    <path d="M309.72,13.56 L397.6,13.56 " fill-rule="evenodd" vector-effect="none"/>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#000000" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="2.8" transform="matrix(1,0,0,1,454.815,1106.71)">
+    <path d="M397.6,13.56 L397.6,-119.72 " fill-rule="evenodd" vector-effect="none"/>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#000000" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="2.8" transform="matrix(1,0,0,1,454.815,1106.71)">
+    <path d="M397.6,-119.72 L322.72,-119.72 " fill-rule="evenodd" vector-effect="none"/>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#000000" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="2.8" transform="matrix(1,0,0,1,454.815,1106.71)">
+    <path d="M322.72,-119.72 L309.72,13.56 " fill-rule="evenodd" vector-effect="none"/>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#000000" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="2.8" transform="matrix(1,0,0,1,454.815,1106.71)">
+    <path d="M366.92,12.28 L366.92,-119.72 " fill-rule="evenodd" vector-effect="none"/>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#000000" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="2.8" transform="matrix(1,0,0,1,454.815,1106.71)">
+    <path d="M292.8,-47.72 L398.4,-47.72 " fill-rule="evenodd" vector-effect="none"/>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#000000" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="2.8" transform="matrix(1,0,0,1,454.815,1106.71)">
+    <path d="M-152.08,36.28 C-152.08,40.6983 -155.662,44.28 -160.08,44.28 C-164.498,44.28 -168.08,40.6983 -168.08,36.28 C-168.08,31.8617 -164.498,28.28 -160.08,28.28 C-155.662,28.28 -152.08,31.8617 -152.08,36.28 Z " fill-rule="evenodd" vector-effect="none"/>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#000000" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="2.8" transform="matrix(1,0,0,1,454.815,1106.71)">
+    <path d="M-168.08,36.28 L-152.08,36.28 " fill-rule="evenodd" vector-effect="none"/>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#000000" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="2.8" transform="matrix(1,0,0,1,454.815,1106.71)">
+    <path d="M-160.08,44.28 L-160.08,28.28 " fill-rule="evenodd" vector-effect="none"/>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#545c63" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(0,-1,1,0,17.5,1172.01)">
+    <text fill="#545c63" fill-opacity="1" font-family="Arial" font-size="27" font-style="normal" font-weight="400" stroke="none" x="4" xml:space="preserve" y="28.4375">Ø229</text>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#ffffff" stroke-linecap="square" stroke-linejoin="miter" stroke-miterlimit="2" stroke-opacity="0.847059" stroke-width="5" transform="matrix(1,0,0,1,454.815,1106.71)">
+    <rect height="0" width="0" x="0" y="0"/>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#545c63" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1.7" transform="matrix(1,0,0,1,454.815,1106.71)">
+    <path d="M-402.915,119.72 L-402.915,-63.16 M-389.315,-63.16 L-416.515,-63.16 M-389.315,119.72 L-416.515,119.72 " fill-rule="evenodd" vector-effect="none"/>
+   </g>
+   <g fill="#545c63" fill-opacity="1" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#545c63" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1.7" transform="matrix(1,0,0,1,51.9,1043.55)">
+    <path d="M0,0 L-2.58333,15.5 L2.58333,15.5 L0,0 Z " fill-rule="evenodd" vector-effect="none"/>
+   </g>
+   <g fill="#545c63" fill-opacity="1" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#545c63" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1.7" transform="matrix(1,0,0,1,51.9,1226.43)">
+    <path d="M0,0 L2.58333,-15.5 L-2.58333,-15.5 L0,0 Z " fill-rule="evenodd" vector-effect="none"/>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#545c63" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,226.526,1203)">
+    <text fill="#545c63" fill-opacity="1" font-family="Arial" font-size="27" font-style="normal" font-weight="400" stroke="none" x="4" xml:space="preserve" y="28.4375">Pod 483</text>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#ffffff" stroke-linecap="square" stroke-linejoin="miter" stroke-miterlimit="2" stroke-opacity="0.847059" stroke-width="5" transform="matrix(1,0,0,1,454.815,1106.71)">
+    <rect height="0" width="0" x="0" y="0"/>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#545c63" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1.7" transform="matrix(1,0,0,1,454.815,1106.71)">
+    <path d="M-367.2,130.693 L19.2,130.693 M19.2,24.28 L19.2,144.293 M-367.2,42.28 L-367.2,144.293 " fill-rule="evenodd" vector-effect="none"/>
+   </g>
+   <g fill="#545c63" fill-opacity="1" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#545c63" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1.7" transform="matrix(1,0,0,1,474.015,1237.4)">
+    <path d="M0,0 L-15.5,-2.58333 L-15.5,2.58333 L0,0 Z " fill-rule="evenodd" vector-effect="none"/>
+   </g>
+   <g fill="#545c63" fill-opacity="1" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#545c63" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1.7" transform="matrix(1,0,0,1,87.6155,1237.4)">
+    <path d="M0,0 L15.5,2.58333 L15.5,-2.58333 L0,0 Z " fill-rule="evenodd" vector-effect="none"/>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#545c63" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(0,-1,1,0,891,1126.18)">
+    <text fill="#545c63" fill-opacity="1" font-family="Arial" font-size="27" font-style="normal" font-weight="400" stroke="none" x="4" xml:space="preserve" y="28.4375">253.5</text>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#ffffff" stroke-linecap="square" stroke-linejoin="miter" stroke-miterlimit="2" stroke-opacity="0.847059" stroke-width="5" transform="matrix(1,0,0,1,454.815,1106.71)">
+    <rect height="0" width="0" x="0" y="0"/>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#545c63" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1.7" transform="matrix(1,0,0,1,454.815,1106.71)">
+    <path d="M470.585,83.0928 L470.585,-119.707 M398.385,-119.707 L484.185,-119.707 M19.1845,83.0928 L484.185,83.0928 " fill-rule="evenodd" vector-effect="none"/>
+   </g>
+   <g fill="#545c63" fill-opacity="1" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#545c63" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1.7" transform="matrix(1,0,0,1,925.4,987)">
+    <path d="M0,0 L-2.58333,15.5 L2.58333,15.5 L0,0 Z " fill-rule="evenodd" vector-effect="none"/>
+   </g>
+   <g fill="#545c63" fill-opacity="1" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#545c63" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1.7" transform="matrix(1,0,0,1,925.4,1189.8)">
+    <path d="M0,0 L2.58333,-15.5 L-2.58333,-15.5 L0,0 Z " fill-rule="evenodd" vector-effect="none"/>
+   </g>
+   <g fill="#000000" fill-opacity="0" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="none" transform="matrix(1,0,0,1,311.422,1143)">
+    <path d="M-102,28.8 L-102,-28.8 L-97.2,-32 L46,-32 L80.4,-10 L86,-8.64 L102,-8.64 L102,8.64 L86,8.64 L80.4,10 L46,32 L-97.2,32 L-102,28.8 Z " fill-rule="evenodd" vector-effect="non-scaling-stroke"/>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#545c63" stroke-dasharray="24,6" stroke-dashoffset="0" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="2" transform="matrix(1,0,0,1,311.422,1143)">
+    <path d="M-102,-28.8 L-97.2,-32 " fill-rule="evenodd" vector-effect="none"/>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#545c63" stroke-dasharray="24,6" stroke-dashoffset="0" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="2" transform="matrix(1,0,0,1,311.422,1143)">
+    <path d="M-97.2,-32 L46,-32 " fill-rule="evenodd" vector-effect="none"/>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#545c63" stroke-dasharray="24,6" stroke-dashoffset="0" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="2" transform="matrix(1,0,0,1,311.422,1143)">
+    <path d="M46,-32 L80.4,-10 " fill-rule="evenodd" vector-effect="none"/>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#545c63" stroke-dasharray="24,6" stroke-dashoffset="0" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="2" transform="matrix(1,0,0,1,311.422,1143)">
+    <path d="M80.4,-10 L86,-8.64 " fill-rule="evenodd" vector-effect="none"/>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#545c63" stroke-dasharray="24,6" stroke-dashoffset="0" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="2" transform="matrix(1,0,0,1,311.422,1143)">
+    <path d="M86,-8.64 L102,-8.64 " fill-rule="evenodd" vector-effect="none"/>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#545c63" stroke-dasharray="24,6" stroke-dashoffset="0" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="2" transform="matrix(1,0,0,1,311.422,1143)">
+    <path d="M102,-8.64 L102,8.64 " fill-rule="evenodd" vector-effect="none"/>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#545c63" stroke-dasharray="24,6" stroke-dashoffset="0" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="2" transform="matrix(1,0,0,1,311.422,1143)">
+    <path d="M102,8.64 L86,8.64 " fill-rule="evenodd" vector-effect="none"/>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#545c63" stroke-dasharray="24,6" stroke-dashoffset="0" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="2" transform="matrix(1,0,0,1,311.422,1143)">
+    <path d="M86,8.64 L80.4,10 " fill-rule="evenodd" vector-effect="none"/>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#545c63" stroke-dasharray="24,6" stroke-dashoffset="0" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="2" transform="matrix(1,0,0,1,311.422,1143)">
+    <path d="M80.4,10 L46,32 " fill-rule="evenodd" vector-effect="none"/>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#545c63" stroke-dasharray="24,6" stroke-dashoffset="0" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="2" transform="matrix(1,0,0,1,311.422,1143)">
+    <path d="M46,32 L-97.2,32 " fill-rule="evenodd" vector-effect="none"/>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#545c63" stroke-dasharray="24,6" stroke-dashoffset="0" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="2" transform="matrix(1,0,0,1,311.422,1143)">
+    <path d="M-97.2,32 L-102,28.8 " fill-rule="evenodd" vector-effect="none"/>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#545c63" stroke-dasharray="24,6" stroke-dashoffset="0" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="2" transform="matrix(1,0,0,1,311.422,1143)">
+    <path d="M-102,28.8 L-102,-28.8 " fill-rule="evenodd" vector-effect="none"/>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#000000" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="2.8" transform="matrix(1,0,0,1,1370,1088.43)">
+    <path d="M-396,18.3233 L396,18.3233 " fill-rule="evenodd" vector-effect="none"/>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#000000" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="2.8" transform="matrix(1,0,0,1,1370,1088.43)">
+    <path d="M396,18.3233 L396,-14.3954 " fill-rule="evenodd" vector-effect="none"/>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#000000" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="2.8" transform="matrix(1,0,0,1,1370,1088.43)">
+    <path d="M396,-14.3954 L-396,-14.3954 " fill-rule="evenodd" vector-effect="none"/>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#000000" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="2.8" transform="matrix(1,0,0,1,1370,1088.43)">
+    <path d="M-396,-14.3954 L-396,18.3233 " fill-rule="evenodd" vector-effect="none"/>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#000000" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="2.8" transform="matrix(1,0,0,1,1370,1088.43)">
+    <path d="M-44,18.3233 L-44,101.4 " fill-rule="evenodd" vector-effect="none"/>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#000000" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="2.8" transform="matrix(1,0,0,1,1370,1088.43)">
+    <path d="M-44,101.4 L44,101.4 " fill-rule="evenodd" vector-effect="none"/>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#000000" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="2.8" transform="matrix(1,0,0,1,1370,1088.43)">
+    <path d="M44,101.4 L44,18.3233 " fill-rule="evenodd" vector-effect="none"/>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#000000" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="2.8" transform="matrix(1,0,0,1,1370,1088.43)">
+    <path d="M-196,-29.4 L196,-29.4 " fill-rule="evenodd" vector-effect="none"/>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#000000" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="2.8" transform="matrix(1,0,0,1,1370,1088.43)">
+    <path d="M0,-14.3954 L0,-101.4 " fill-rule="evenodd" vector-effect="none"/>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#000000" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="2.8" transform="matrix(1,0,0,1,1370,1088.43)">
+    <path d="M-8.8,38.6 C-8.8,40.8091 -10.5909,42.6 -12.8,42.6 C-15.0091,42.6 -16.8,40.8091 -16.8,38.6 C-16.8,36.3909 -15.0091,34.6 -12.8,34.6 C-10.5909,34.6 -8.8,36.3909 -8.8,38.6 Z " fill-rule="evenodd" vector-effect="none"/>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#000000" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="2.8" transform="matrix(1,0,0,1,1370,1088.43)">
+    <path d="M16.8,38.6 C16.8,40.8091 15.0091,42.6 12.8,42.6 C10.5909,42.6 8.8,40.8091 8.8,38.6 C8.8,36.3909 10.5909,34.6 12.8,34.6 C15.0091,34.6 16.8,36.3909 16.8,38.6 Z " fill-rule="evenodd" vector-effect="none"/>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#545c63" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,1523.48,1203)">
+    <text fill="#545c63" fill-opacity="1" font-family="Arial" font-size="27" font-style="normal" font-weight="400" stroke="none" x="4" xml:space="preserve" y="28.4375">990</text>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#ffffff" stroke-linecap="square" stroke-linejoin="miter" stroke-miterlimit="2" stroke-opacity="0.847059" stroke-width="5" transform="matrix(1,0,0,1,1370,1088.43)">
+    <rect height="0" width="0" x="0" y="0"/>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#545c63" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1.7" transform="matrix(1,0,0,1,1370,1088.43)">
+    <path d="M-396,148.972 L396,148.972 M396,18.3233 L396,162.572 M-396,18.3233 L-396,162.572 " fill-rule="evenodd" vector-effect="none"/>
+   </g>
+   <g fill="#545c63" fill-opacity="1" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#545c63" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1.7" transform="matrix(1,0,0,1,1766,1237.4)">
+    <path d="M0,0 L-15.5,-2.58333 L-15.5,2.58333 L0,0 Z " fill-rule="evenodd" vector-effect="none"/>
+   </g>
+   <g fill="#545c63" fill-opacity="1" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#545c63" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1.7" transform="matrix(1,0,0,1,974,1237.4)">
+    <path d="M0,0 L15.5,2.58333 L15.5,-2.58333 L0,0 Z " fill-rule="evenodd" vector-effect="none"/>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#545c63" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(0,-1,1,0,1571,1079.54)">
+    <text fill="#545c63" fill-opacity="1" font-family="Arial" font-size="27" font-style="normal" font-weight="400" stroke="none" x="4" xml:space="preserve" y="28.4375">165</text>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#ffffff" stroke-linecap="square" stroke-linejoin="miter" stroke-miterlimit="2" stroke-opacity="0.847059" stroke-width="5" transform="matrix(1,0,0,1,1370,1088.43)">
+    <rect height="0" width="0" x="0" y="0"/>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#545c63" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1.7" transform="matrix(1,0,0,1,1370,1088.43)">
+    <path d="M235.4,30.572 L235.4,-101.4 M0,-101.4 L249,-101.4 M196,30.572 L249,30.572 " fill-rule="evenodd" vector-effect="none"/>
+   </g>
+   <g fill="#545c63" fill-opacity="1" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#545c63" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1.7" transform="matrix(1,0,0,1,1605.4,987.028)">
+    <path d="M0,0 L-2.58333,15.5 L2.58333,15.5 L0,0 Z " fill-rule="evenodd" vector-effect="none"/>
+   </g>
+   <g fill="#545c63" fill-opacity="1" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#545c63" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1.7" transform="matrix(1,0,0,1,1605.4,1119)">
+    <path d="M0,0 L2.58333,-15.5 L-2.58333,-15.5 L0,0 Z " fill-rule="evenodd" vector-effect="none"/>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#545c63" stroke-dasharray="24,6" stroke-dashoffset="0" stroke-linecap="round" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="2" transform="matrix(1,0,0,1,1370,1135)">
+    <path d="M91.44,0 C91.44,50.5009 50.5009,91.44 0,91.44 C-50.5009,91.44 -91.44,50.5009 -91.44,0 C-91.44,-50.5009 -50.5009,-91.44 0,-91.44 C50.5009,-91.44 91.44,-50.5009 91.44,0 Z " fill-rule="evenodd" vector-effect="none"/>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#1a1a1a" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,22.1797,-5.5)">
+    <text fill="#1a1a1a" fill-opacity="1" font-family="Arial" font-size="37" font-style="normal" font-weight="700" stroke="none" x="4" xml:space="preserve" y="37.4844">Top view</text>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#ffffff" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="0.847059" stroke-width="1" transform="matrix(1,0,0,1,22.1797,-5.5)">
+    <text fill="#ffffff" fill-opacity="0.847059" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="none" x="159.453" xml:space="preserve" y="37.4844"/>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#1a1a1a" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,22.0078,954.5)">
+    <text fill="#1a1a1a" fill-opacity="1" font-family="Arial" font-size="37" font-style="normal" font-weight="700" stroke="none" x="4" xml:space="preserve" y="37.4844">Side view</text>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#ffffff" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="0.847059" stroke-width="1" transform="matrix(1,0,0,1,22.0078,954.5)">
+    <text fill="#ffffff" fill-opacity="0.847059" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="none" x="172.516" xml:space="preserve" y="37.4844"/>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#1a1a1a" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,961.781,954.5)">
+    <text fill="#1a1a1a" fill-opacity="1" font-family="Arial" font-size="37" font-style="normal" font-weight="700" stroke="none" x="4" xml:space="preserve" y="37.4844">Front view</text>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#ffffff" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="0.847059" stroke-width="1" transform="matrix(1,0,0,1,961.781,954.5)">
+    <text fill="#ffffff" fill-opacity="0.847059" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="none" x="188.906" xml:space="preserve" y="37.4844"/>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#1a1a1a" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,242.516,498.5)">
+    <text fill="#1a1a1a" fill-opacity="1" font-family="Arial" font-size="25" font-style="normal" font-weight="400" stroke="none" x="4" xml:space="preserve" y="26.625">CG</text>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#ffffff" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="0.847059" stroke-width="1" transform="matrix(1,0,0,1,242.516,498.5)">
+    <text fill="#ffffff" fill-opacity="0.847059" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="none" x="41.4844" xml:space="preserve" y="26.625"/>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#1a1a1a" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,340.555,529.5)">
+    <text fill="#1a1a1a" fill-opacity="1" font-family="Arial" font-size="25" font-style="normal" font-weight="400" stroke="none" x="4" xml:space="preserve" y="26.625">NP</text>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#ffffff" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="0.847059" stroke-width="1" transform="matrix(1,0,0,1,340.555,529.5)">
+    <text fill="#ffffff" fill-opacity="0.847059" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="none" x="38.7188" xml:space="preserve" y="26.625"/>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#1a1a1a" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,389.25,1006.5)">
+    <text fill="#1a1a1a" fill-opacity="1" font-family="Arial" font-size="25" font-style="normal" font-weight="400" stroke="none" x="4" xml:space="preserve" y="26.625">+3° incidence</text>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#ffffff" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="0.847059" stroke-width="1" transform="matrix(1,0,0,1,389.25,1006.5)">
+    <text fill="#ffffff" fill-opacity="0.847059" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="none" x="154.953" xml:space="preserve" y="26.625"/>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#1a1a1a" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,208.25,1139)">
+    <text fill="#1a1a1a" fill-opacity="1" font-family="Arial" font-size="19" font-style="normal" font-weight="400" stroke="none" x="4" xml:space="preserve" y="21.1875">1 L water</text>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#ffffff" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="0.847059" stroke-width="1" transform="matrix(1,0,0,1,208.25,1139)">
+    <text fill="#ffffff" fill-opacity="0.847059" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="none" x="81.375" xml:space="preserve" y="21.1875"/>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#1a1a1a" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,307.25,1114.5)">
+    <text fill="#1a1a1a" fill-opacity="1" font-family="Arial" font-size="23" font-style="normal" font-weight="400" stroke="none" x="4" xml:space="preserve" y="24.8125">CG</text>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#ffffff" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="0.847059" stroke-width="1" transform="matrix(1,0,0,1,307.25,1114.5)">
+    <text fill="#ffffff" fill-opacity="0.847059" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="none" x="38.4844" xml:space="preserve" y="24.8125"/>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#1a1a1a" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,1627.25,1001.5)">
+    <text fill="#1a1a1a" fill-opacity="1" font-family="Arial" font-size="25" font-style="normal" font-weight="400" stroke="none" x="4" xml:space="preserve" y="26.625">0° dihedral</text>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#ffffff" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="0.847059" stroke-width="1" transform="matrix(1,0,0,1,1627.25,1001.5)">
+    <text fill="#ffffff" fill-opacity="0.847059" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="none" x="123.672" xml:space="preserve" y="26.625"/>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#1a1a1a" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,969.227,144)">
+    <text fill="#1a1a1a" fill-opacity="1" font-family="Arial" font-size="38" font-style="normal" font-weight="700" stroke="none" x="4" xml:space="preserve" y="38.3906">Principal data (rev B)</text>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#ffffff" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="0.847059" stroke-width="1" transform="matrix(1,0,0,1,969.227,144)">
+    <text fill="#ffffff" fill-opacity="0.847059" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="none" x="383.906" xml:space="preserve" y="38.3906"/>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#545c63" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,974.25,214.5)">
+    <text fill="#545c63" fill-opacity="1" font-family="Arial" font-size="28" font-style="normal" font-weight="400" stroke="none" x="4" xml:space="preserve" y="29.3438">Wing span / chord</text>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#ffffff" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="0.847059" stroke-width="1" transform="matrix(1,0,0,1,974.25,214.5)">
+    <text fill="#ffffff" fill-opacity="0.847059" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="none" x="229.516" xml:space="preserve" y="29.3438"/>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#1a1a1a" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,1633.19,214.5)">
+    <text fill="#1a1a1a" fill-opacity="1" font-family="Arial" font-size="28" font-style="normal" font-weight="400" stroke="none" x="4" xml:space="preserve" y="29.3438">990 / 280 mm</text>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#ffffff" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="0.847059" stroke-width="1" transform="matrix(1,0,0,1,1633.19,214.5)">
+    <text fill="#ffffff" fill-opacity="0.847059" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="none" x="175.063" xml:space="preserve" y="29.3438"/>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#545c63" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,974.25,255)">
+    <text fill="#545c63" fill-opacity="1" font-family="Arial" font-size="28" font-style="normal" font-weight="400" stroke="none" x="4" xml:space="preserve" y="29.3438">Wing area / aspect ratio</text>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#ffffff" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="0.847059" stroke-width="1" transform="matrix(1,0,0,1,974.25,255)">
+    <text fill="#ffffff" fill-opacity="0.847059" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="none" x="299.469" xml:space="preserve" y="29.3438"/>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#1a1a1a" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,1600.53,255)">
+    <text fill="#1a1a1a" fill-opacity="1" font-family="Arial" font-size="28" font-style="normal" font-weight="400" stroke="none" x="4" xml:space="preserve" y="29.3438">0.2772 m² / 3.54</text>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#ffffff" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="0.847059" stroke-width="1" transform="matrix(1,0,0,1,1600.53,255)">
+    <text fill="#ffffff" fill-opacity="0.847059" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="none" x="207.719" xml:space="preserve" y="29.3438"/>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#545c63" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,974.25,295.5)">
+    <text fill="#545c63" fill-opacity="1" font-family="Arial" font-size="28" font-style="normal" font-weight="400" stroke="none" x="4" xml:space="preserve" y="29.3438">Airfoil</text>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#ffffff" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="0.847059" stroke-width="1" transform="matrix(1,0,0,1,974.25,295.5)">
+    <text fill="#ffffff" fill-opacity="0.847059" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="none" x="73.9688" xml:space="preserve" y="29.3438"/>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#1a1a1a" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,1518.47,295.5)">
+    <text fill="#1a1a1a" fill-opacity="1" font-family="Arial" font-size="28" font-style="normal" font-weight="400" stroke="none" x="4" xml:space="preserve" y="29.3438">SD7062, +3° incidence</text>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#ffffff" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="0.847059" stroke-width="1" transform="matrix(1,0,0,1,1518.47,295.5)">
+    <text fill="#ffffff" fill-opacity="0.847059" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="none" x="289.781" xml:space="preserve" y="29.3438"/>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#545c63" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,974.25,336)">
+    <text fill="#545c63" fill-opacity="1" font-family="Arial" font-size="28" font-style="normal" font-weight="400" stroke="none" x="4" xml:space="preserve" y="29.3438">Overall length / height</text>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#ffffff" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="0.847059" stroke-width="1" transform="matrix(1,0,0,1,974.25,336)">
+    <text fill="#ffffff" fill-opacity="0.847059" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="none" x="276.172" xml:space="preserve" y="29.3438"/>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#1a1a1a" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,1609.86,336)">
+    <text fill="#1a1a1a" fill-opacity="1" font-family="Arial" font-size="28" font-style="normal" font-weight="400" stroke="none" x="4" xml:space="preserve" y="29.3438">996 / 253.5 mm</text>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#ffffff" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="0.847059" stroke-width="1" transform="matrix(1,0,0,1,1609.86,336)">
+    <text fill="#ffffff" fill-opacity="0.847059" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="none" x="198.391" xml:space="preserve" y="29.3438"/>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#545c63" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,974.25,376.5)">
+    <text fill="#545c63" fill-opacity="1" font-family="Arial" font-size="28" font-style="normal" font-weight="400" stroke="none" x="4" xml:space="preserve" y="29.3438">Pod length</text>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#ffffff" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="0.847059" stroke-width="1" transform="matrix(1,0,0,1,974.25,376.5)">
+    <text fill="#ffffff" fill-opacity="0.847059" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="none" x="137.797" xml:space="preserve" y="29.3438"/>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#1a1a1a" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,1703.17,376.5)">
+    <text fill="#1a1a1a" fill-opacity="1" font-family="Arial" font-size="28" font-style="normal" font-weight="400" stroke="none" x="4" xml:space="preserve" y="29.3438">483 mm</text>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#ffffff" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="0.847059" stroke-width="1" transform="matrix(1,0,0,1,1703.17,376.5)">
+    <text fill="#ffffff" fill-opacity="0.847059" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="none" x="105.078" xml:space="preserve" y="29.3438"/>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#545c63" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,974.25,417)">
+    <text fill="#545c63" fill-opacity="1" font-family="Arial" font-size="28" font-style="normal" font-weight="400" stroke="none" x="4" xml:space="preserve" y="29.3438">Stabiliser</text>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#ffffff" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="0.847059" stroke-width="1" transform="matrix(1,0,0,1,974.25,417)">
+    <text fill="#ffffff" fill-opacity="0.847059" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="none" x="119.094" xml:space="preserve" y="29.3438"/>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#1a1a1a" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,1483.11,417)">
+    <text fill="#1a1a1a" fill-opacity="1" font-family="Arial" font-size="28" font-style="normal" font-weight="400" stroke="none" x="4" xml:space="preserve" y="29.3438">490 × 132 mm, 0.0647 m²</text>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#ffffff" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="0.847059" stroke-width="1" transform="matrix(1,0,0,1,1483.11,417)">
+    <text fill="#ffffff" fill-opacity="0.847059" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="none" x="325.141" xml:space="preserve" y="29.3438"/>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#545c63" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,974.25,457.5)">
+    <text fill="#545c63" fill-opacity="1" font-family="Arial" font-size="28" font-style="normal" font-weight="400" stroke="none" x="4" xml:space="preserve" y="29.3438">Fin</text>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#ffffff" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="0.847059" stroke-width="1" transform="matrix(1,0,0,1,974.25,457.5)">
+    <text fill="#ffffff" fill-opacity="0.847059" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="none" x="42.875" xml:space="preserve" y="29.3438"/>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#1a1a1a" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,1501,457.5)">
+    <text fill="#1a1a1a" fill-opacity="1" font-family="Arial" font-size="28" font-style="normal" font-weight="400" stroke="none" x="4" xml:space="preserve" y="29.3438">165 mm high, 0.0161 m²</text>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#ffffff" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="0.847059" stroke-width="1" transform="matrix(1,0,0,1,1501,457.5)">
+    <text fill="#ffffff" fill-opacity="0.847059" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="none" x="307.25" xml:space="preserve" y="29.3438"/>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#545c63" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,974.25,498)">
+    <text fill="#545c63" fill-opacity="1" font-family="Arial" font-size="28" font-style="normal" font-weight="400" stroke="none" x="4" xml:space="preserve" y="29.3438">Tail volume, horizontal / vertical</text>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#ffffff" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="0.847059" stroke-width="1" transform="matrix(1,0,0,1,974.25,498)">
+    <text fill="#ffffff" fill-opacity="0.847059" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="none" x="392.766" xml:space="preserve" y="29.3438"/>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#1a1a1a" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,1625.36,498)">
+    <text fill="#1a1a1a" fill-opacity="1" font-family="Arial" font-size="28" font-style="normal" font-weight="400" stroke="none" x="4" xml:space="preserve" y="29.3438">0.508 / 0.0370</text>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#ffffff" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="0.847059" stroke-width="1" transform="matrix(1,0,0,1,1625.36,498)">
+    <text fill="#ffffff" fill-opacity="0.847059" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="none" x="182.891" xml:space="preserve" y="29.3438"/>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#545c63" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,974.25,538.5)">
+    <text fill="#545c63" fill-opacity="1" font-family="Arial" font-size="28" font-style="normal" font-weight="400" stroke="none" x="4" xml:space="preserve" y="29.3438">Propeller</text>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#ffffff" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="0.847059" stroke-width="1" transform="matrix(1,0,0,1,974.25,538.5)">
+    <text fill="#ffffff" fill-opacity="0.847059" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="none" x="115.984" xml:space="preserve" y="29.3438"/>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#1a1a1a" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,1664.28,538.5)">
+    <text fill="#1a1a1a" fill-opacity="1" font-family="Arial" font-size="28" font-style="normal" font-weight="400" stroke="none" x="4" xml:space="preserve" y="29.3438">9 in, plastic</text>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#ffffff" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="0.847059" stroke-width="1" transform="matrix(1,0,0,1,1664.28,538.5)">
+    <text fill="#ffffff" fill-opacity="0.847059" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="none" x="143.969" xml:space="preserve" y="29.3438"/>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#545c63" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,974.25,579)">
+    <text fill="#545c63" fill-opacity="1" font-family="Arial" font-size="28" font-style="normal" font-weight="400" stroke="none" x="4" xml:space="preserve" y="29.3438">Empty / loaded mass</text>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#ffffff" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="0.847059" stroke-width="1" transform="matrix(1,0,0,1,974.25,579)">
+    <text fill="#ffffff" fill-opacity="0.847059" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="none" x="265.281" xml:space="preserve" y="29.3438"/>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#1a1a1a" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,1530.55,579)">
+    <text fill="#1a1a1a" fill-opacity="1" font-family="Arial" font-size="28" font-style="normal" font-weight="400" stroke="none" x="4" xml:space="preserve" y="29.3438">708.0 / 1704.0 g (est.)</text>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#ffffff" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="0.847059" stroke-width="1" transform="matrix(1,0,0,1,1530.55,579)">
+    <text fill="#ffffff" fill-opacity="0.847059" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="none" x="277.703" xml:space="preserve" y="29.3438"/>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#545c63" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,974.25,619.5)">
+    <text fill="#545c63" fill-opacity="1" font-family="Arial" font-size="28" font-style="normal" font-weight="400" stroke="none" x="4" xml:space="preserve" y="29.3438">CG empty / loaded</text>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#ffffff" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="0.847059" stroke-width="1" transform="matrix(1,0,0,1,974.25,619.5)">
+    <text fill="#ffffff" fill-opacity="0.847059" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="none" x="237.281" xml:space="preserve" y="29.3438"/>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#1a1a1a" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,1591.22,619.5)">
+    <text fill="#1a1a1a" fill-opacity="1" font-family="Arial" font-size="28" font-style="normal" font-weight="400" stroke="none" x="4" xml:space="preserve" y="29.3438">X 82.1 / 80.9 mm</text>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#ffffff" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="0.847059" stroke-width="1" transform="matrix(1,0,0,1,1591.22,619.5)">
+    <text fill="#ffffff" fill-opacity="0.847059" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="none" x="217.031" xml:space="preserve" y="29.3438"/>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#545c63" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,974.25,660)">
+    <text fill="#545c63" fill-opacity="1" font-family="Arial" font-size="28" font-style="normal" font-weight="400" stroke="none" x="4" xml:space="preserve" y="29.3438">Neutral point / static margin</text>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#ffffff" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="0.847059" stroke-width="1" transform="matrix(1,0,0,1,974.25,660)">
+    <text fill="#ffffff" fill-opacity="0.847059" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="none" x="344.547" xml:space="preserve" y="29.3438"/>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#1a1a1a" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,1482.88,660)">
+    <text fill="#1a1a1a" fill-opacity="1" font-family="Arial" font-size="28" font-style="normal" font-weight="400" stroke="none" x="4" xml:space="preserve" y="29.3438">X 116.3 mm / 12.6% MAC</text>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#ffffff" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="0.847059" stroke-width="1" transform="matrix(1,0,0,1,1482.88,660)">
+    <text fill="#ffffff" fill-opacity="0.847059" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="none" x="325.375" xml:space="preserve" y="29.3438"/>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#545c63" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,974.25,700.5)">
+    <text fill="#545c63" fill-opacity="1" font-family="Arial" font-size="28" font-style="normal" font-weight="400" stroke="none" x="4" xml:space="preserve" y="29.3438">Wing loading, loaded</text>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#ffffff" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="0.847059" stroke-width="1" transform="matrix(1,0,0,1,974.25,700.5)">
+    <text fill="#ffffff" fill-opacity="0.847059" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="none" x="265.344" xml:space="preserve" y="29.3438"/>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#1a1a1a" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,1681.42,700.5)">
+    <text fill="#1a1a1a" fill-opacity="1" font-family="Arial" font-size="28" font-style="normal" font-weight="400" stroke="none" x="4" xml:space="preserve" y="29.3438">60.3 N/m²</text>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#ffffff" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="0.847059" stroke-width="1" transform="matrix(1,0,0,1,1681.42,700.5)">
+    <text fill="#ffffff" fill-opacity="0.847059" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="none" x="126.828" xml:space="preserve" y="29.3438"/>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#545c63" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="1" stroke-width="1" transform="matrix(1,0,0,1,974.25,771)">
+    <text fill="#545c63" fill-opacity="1" font-family="Arial" font-size="26" font-style="normal" font-weight="400" stroke="none" x="4" xml:space="preserve" y="27.5313">Dimensions in mm. X aft from wing leading edge.</text>
+   </g>
+   <g fill="none" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="#ffffff" stroke-linecap="square" stroke-linejoin="bevel" stroke-opacity="0.847059" stroke-width="1" transform="matrix(1,0,0,1,974.25,771)">
+    <text fill="#ffffff" fill-opacity="0.847059" font-family=".AppleSystemUIFont" font-size="45.8611" font-style="normal" font-weight="400" stroke="none" x="568.734" xml:space="preserve" y="27.5313"/>
+   </g>
+  </g>
+ </g>
+</svg>

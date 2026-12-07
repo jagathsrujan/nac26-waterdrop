@@ -16,6 +16,7 @@ import os
 import shutil
 import subprocess
 import sys
+from pathlib import Path
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 REPO = os.path.dirname(HERE)
@@ -441,9 +442,9 @@ lists the options we compared and why we chose each one; the D- and M- numbers r
 
     # ---------- 3 model details ----------
     A(H2("3. Model details: dimensions and wing area"))
-    A(F("threeview", "abstract/fig/three_view.png",
+    A(F("threeview", "abstract/fig/three_view.svg",
         "Three-view with the main dimensions in mm and the principal data. CG and neutral point (NP) are marked on the top view.",
-        width="66%"))
+        width="90%"))
     A('''<p>%s gives the three-view. The wing is a plain rectangle without taper or twist, so nearly all ribs are the
 same part, and it stalls at the root first, which keeps the ailerons working near the stall (Section 4.4). The wing
 area and aspect ratio follow from the span and chord:</p>''' % fig_("threeview"))
@@ -881,10 +882,18 @@ def read_pages(titles):
     return {t: next((str(i + 1) for i in range(1, len(txt)) if " ".join(t.split()) in txt[i]), "") for t in titles}
 
 
-browsers = [r"C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe", r"C:\Program Files\Google\Chrome\Application\chrome.exe"]
-exe = next((b for b in browsers if os.path.exists(b)), None)
+browsers = [
+    r"C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe",
+    r"C:\Program Files\Google\Chrome\Application\chrome.exe",
+    "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome",
+    "/Applications/Microsoft Edge.app/Contents/MacOS/Microsoft Edge",
+    "google-chrome", "chromium", "msedge",
+]
+exe = next((path for browser in browsers if (path := shutil.which(browser))), None)
+if exe is None:
+    sys.exit("Install Chrome, Chromium or Edge to build the abstract PDF.")
 pdf = os.path.join(OUT, "NAC26_Abstract.pdf")
-src = "file:///" + os.path.join(OUT, "abstract.html").replace("\\", "/")
+src = (Path(OUT) / "abstract.html").as_uri()
 
 html1, d1 = build(None)
 prev = dict(d1.num); prev["sections"] = d1.sections

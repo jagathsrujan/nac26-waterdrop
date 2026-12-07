@@ -4,7 +4,7 @@
 |---|---|---|---|
 | 1 | `fig/cover_iso.png` | `aircraft/model/img/aircraft_iso.png` | Our aircraft in CAD: laser-cut balsa high wing on a balsa pod, twin carbon booms and a cruciform tail. The 1 L bottle lies inside the pod, on the centre of gravity. |
 | 2 | `fig/mission.png` | `analysis/performance/fig/mission_timeline.png` | Planned mission for the 10 × 5 and 9 × 6 propellers: (a) height, climb to 20 m and release about 40 m out; (b) charge used, 132 mAh of the 800 mAh we allow ourselves. |
-| 3 | `fig/threeview.png` | `abstract/fig/three_view.png` | Three-view with the main dimensions in mm and the principal data. CG and neutral point (NP) are marked on the top view. |
+| 3 | `fig/threeview.svg` | `abstract/fig/three_view.svg` | Three-view with the main dimensions in mm and the principal data. CG and neutral point (NP) are marked on the top view. |
 | 4 | `fig/polars.png` | `analysis/aero/fig/airfoil_polars.png` | XFOIL polars of the six candidate airfoils at Re 2 × 10⁵, Ncrit 9: (a) lift curve, (b) drag polar with our loaded cruise cl, (c) pitching moment about the quarter chord. |
 | 5 | `fig/power.png` | `analysis/performance/fig/power_vs_speed.png` | Power required and power available with the 9 × 6 propeller, (a) loaded and (b) empty. Loaded, there is spare power for climbing from just above the stall up to 19.9 m/s. |
 | 6 | `fig/span.png` | `analysis/aero/fig/spanwise_loading.png` | Lift along the span from AVL at cruise and at the trimmed maximum: (a) section lift coefficient, (b) span loading. The rectangular wing reaches the section maximum at the root first. |

@@ -8,7 +8,10 @@ newest first.
   branch); `main` stays at M3 (`138d705`) until the user says otherwise. Rules and fresh-clone setup: `AGENTS.md`.
 - **Last done:** abstract v2.1, 15 pages (`dc38cb2`); repository put on GitHub with `AGENTS.md` (rules for every
   agent; `CLAUDE.md` imports it) and `requirements.txt`.
-- **Latest session:** verified the checked-in `abstract/out/NAC26_Abstract.pdf` is 15 A4 pages and shared it in chat.
+- **Latest session:** replaced the §3 three-view (Figure 3, page 4) with an editable FreeCAD Draft / TechDraw sheet.
+  `abstract/figs/three_view.FCMacro` exports `abstract/fig/three_view.FCStd` and `abstract/fig/three_view.svg`.
+  Run the macro in FreeCAD after geometry or key-number updates, then run `python abstract/make_abstract.py`.
+  The Mac rebuild used Chrome and Carlito (the metric-compatible Calibri fallback), and verified 15 A4 pages.
 - **Next, in order** (details under "In progress / not done" below):
   1. **Fusion rebuild** with the M4 changes — stops after wing part `AIL-TE-R`; then `mass_summary.py`,
      `tools/make_key_numbers.py`, `tools/build_kit/make_build_kit.py`, `abstract/make_abstract.py`. *User's PC.*
@@ -25,6 +28,11 @@ newest first.
      already updated).
 - **Runs anywhere:** 3 (AVL exe needed), 4, 5, 6. **Needs the user's Windows PC** (Fusion, SOLIDWORKS): 1, 2.
 - **Blocked / waiting on the user:** team details and photos (4); public or private Pages (5).
+
+## Figure 3 (2026-12-07): FreeCAD three-view
+- The Draft outlines use the rev B CFD outline data and CAD envelope. TechDraw supplies the native dimensions,
+  the CG and neutral-point labels and the principal data from `aircraft/key_numbers.json`. The abstract uses the
+  vector export. The saved `.FCStd` was reopened in FreeCAD to verify its projections and dimensions.
 
 ## Abstract v2.1 (2026-12-02): water-system pictures and release section
 Finished after the 90 % watcher snapshots (`516a189`, `82364f4`); final build **15 pages** (pypdf), page 15 about a
@@ -89,7 +97,7 @@ in any repository; `RULES.md` is the checklist made from it).
   images; mirrored / mid-plane full-span bodies fail the Flow Simulation rebuild. Result kept: isolated half-span
   panel at α 3°: CL 0.250 (AVL same panel 0.305), CD 0.043 (`results/summary.json`). Flow pictures need the
   Flow Simulation GUI (user approved GUI control on 2026-12-01; in progress).
-- 3-view: `abstract/figs/three_view.py` → `abstract/fig/three_view.png`.
+- 3-view: `abstract/figs/three_view.FCMacro` → `abstract/fig/three_view.FCStd` and `abstract/fig/three_view.svg`.
 - Decisions M5-1…M5-4 in `history/DECISIONS.md`; parameters in `aircraft/lib/res_params.py`, `fus_params.py`;
   `KEY_NUMBERS.md` regenerated (empty 703.8 g, score 141.5 — before the Fusion rebuild).
 
