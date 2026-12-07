@@ -1,6 +1,6 @@
 # Hand-off — NAC 2026-27 abstract (for the next agent: Claude Code, Codex, …)
 
-## Start here (updated 2026-12-02 by Claude Code)
+## Start here (updated 2026-12-07 by Codex)
 Keep this block current at the end of every session (protocol in [`AGENTS.md`](AGENTS.md)); older notes follow,
 newest first.
 
@@ -8,6 +8,7 @@ newest first.
   branch); `main` stays at M3 (`138d705`) until the user says otherwise. Rules and fresh-clone setup: `AGENTS.md`.
 - **Last done:** abstract v2.1, 15 pages (`dc38cb2`); repository put on GitHub with `AGENTS.md` (rules for every
   agent; `CLAUDE.md` imports it) and `requirements.txt`.
+- **Latest session:** verified the checked-in `abstract/out/NAC26_Abstract.pdf` is 15 A4 pages and shared it in chat.
 - **Next, in order** (details under "In progress / not done" below):
   1. **Fusion rebuild** with the M4 changes — stops after wing part `AIL-TE-R`; then `mass_summary.py`,
      `tools/make_key_numbers.py`, `tools/build_kit/make_build_kit.py`, `abstract/make_abstract.py`. *User's PC.*
