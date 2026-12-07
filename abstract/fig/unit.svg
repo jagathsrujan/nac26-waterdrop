@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+     viewBox="0 0 700 316" width="700" height="316">
+  <title>Exploded section of the water outlet</title>
+  <desc>Rev B reservoir outlet schematic, nose left. The rounded flange and stem pass through the bottle wall, rubber gasket, base plate and retaining nut. The EVA seal sits on the trap door. Latch and safety pins are forward and the hinge pin is aft.</desc>
+  <style>
+    text { font: 24px Arial, sans-serif; fill: #20262b }
+    .part { fill: #edf0f2; stroke: #303942; stroke-width: 2.4; stroke-linejoin: round }
+    .wall { fill: none; stroke: #303942; stroke-width: 3.2; stroke-linecap: round }
+    .gasket { fill: #59636d; stroke: #303942; stroke-width: 2.4 }
+    .leader { fill: none; stroke: #59636d; stroke-width: 1.9; stroke-linejoin: round }
+    .axis { fill: none; stroke: #8a9299; stroke-width: 1.6; stroke-dasharray: 10 5 2 5 }
+    .hole { fill: #fff; stroke: #303942; stroke-width: 1.8 }
+    .projection { fill: none; stroke: #8a9299; stroke-width: 1.6; stroke-dasharray: 4 4 }
+  </style>
+  <g inkscape:groupmode="layer" inkscape:label="Assembly centreline" id="centreline">
+    <path class="axis" d="M262 6 V207"/>
+    <text x="75" y="39">Nose</text>
+    <path class="leader" d="M66 32 H27 M36 26 L27 32 L36 38"/>
+  </g>
+  <g inkscape:groupmode="layer" inkscape:label="Outlet section" id="outlet-section">
+    <!-- The gap between the flange halves is the rounded bore. -->
+    <path class="part" d="M168 22 H217 Q228 22 228 34 V55 H212 V32 H168 Z
+                          M356 22 H307 Q296 22 296 34 V55 H312 V32 H356 Z"/>
+    <path class="wall" d="M151 64 Q187 69 210 69 M314 69 Q337 69 373 64"/>
+    <path class="gasket" d="M178 94 H210 V105 H178 Z M314 94 H346 V105 H314 Z"/>
+    <path class="part" d="M131 145 L167 133 Q189 128 209 129 V151 H196 V166 H122 V149 Z
+                          M393 145 L357 133 Q335 128 315 129 V151 H328 V162 H396 V148 Z"/>
+    <circle class="hole" cx="139" cy="154" r="4"/>
+    <circle class="hole" cx="157" cy="154" r="4"/>
+    <circle class="hole" cx="386" cy="154" r="5"/>
+    <path class="part" d="M187 174 H211 V185 H187 Z M313 174 H337 V185 H313 Z"/>
+    <rect class="gasket" x="172" y="205" width="180" height="10" rx="1.8"/>
+    <path class="part" d="M124 232 H366 L376 227 H393 L400 237 L394 244 H172 V254 H124 Z"/>
+    <circle class="hole" cx="139" cy="245" r="4"/>
+    <circle class="hole" cx="157" cy="245" r="4"/>
+    <circle class="hole" cx="386" cy="236" r="5"/>
+  </g>
+  <g inkscape:groupmode="layer" inkscape:label="Pins and part labels" id="part-labels">
+    <path class="projection" d="M139 249 V273 M157 249 V273 M386 241 V273"/>
+    <circle cx="139" cy="274" r="4.4" fill="#993b2a"/>
+    <circle cx="157" cy="274" r="4.4" fill="#303942"/>
+    <circle cx="386" cy="274" r="3.7" fill="#303942"/>
+    <path d="M135 274 H123 L112 269 V279 H123 Z" fill="#993b2a"/>
+    <path class="leader" d="M360 27 H423 M377 64 H401 L418 67 H423 M350 100 H423
+                            M398 147 H423 M341 179 H423 M356 210 H423 M401 237 H423
+                            M113 274 H97 L80 289 M162 274 H182 L200 289 M391 274 H408 L428 289"/>
+    <text x="434" y="35">Inner flange and stem</text>
+    <text x="434" y="75">PET bottle wall</text>
+    <text x="434" y="108">Rubber gasket</text>
+    <text x="434" y="155">Base plate</text>
+    <text x="434" y="187">Retaining nut</text>
+    <text x="434" y="218">EVA door seal</text>
+    <text x="434" y="245">Trap door</text>
+    <text x="19" y="307">Safety pin</text>
+    <text x="200" y="307">Latch pin</text>
+    <text x="428" y="307">Hinge pin</text>
+  </g>
+</svg>

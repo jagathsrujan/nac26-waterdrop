@@ -8,7 +8,11 @@ newest first.
   branch); `main` stays at M3 (`138d705`) until the user says otherwise. Rules and fresh-clone setup: `AGENTS.md`.
 - **Last done:** abstract v2.1, 15 pages (`dc38cb2`); repository put on GitHub with `AGENTS.md` (rules for every
   agent; `CLAUDE.md` imports it) and `requirements.txt`.
-- **Latest abstract edit:** labelled the existing FEA plot (Figure 8) and drew an editable fuselage side section with
+- **Latest abstract edit:** redrew Figure 14 as an editable exploded outlet section in `abstract/fig/unit.svg`. It
+  shows the bore, bottle wall, seals, base plate, nut, door and three pins. The caption identifies what lifts out
+  with the bottle. The detailed dimensioned drawing remains in `analysis/release/fig/`. Rebuilt the PDF and
+  verified the figure at print size on page 10, all contents entries and the 15-page A4 limit.
+- **Structural figures:** labelled the existing FEA plot (Figure 8) and drew an editable fuselage side section with
   the bottle load path (Figure 9). Table 7 now reports both the 1.13 along-grain margin and the conservative 0.28
   across-grain first-ply margin from generated key numbers. The abstract calls for a drop test of the assembled
   mount. Rebuilt with Carlito and checked 15 A4 pages, all figure and table numbers, and the contents.

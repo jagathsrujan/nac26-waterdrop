@@ -670,9 +670,9 @@ pack before the event. No throttle limit or programming is used to meet the rule
          "The water system in the CAD model (Fusion), bottle shown see-through: (a) from above, with the birch front "
          "stop, the saddles and the fill unit; (b) from below, with the outlet plate over the door and the release "
          "servo; (c) in the pod floor and formers, with the pod sides and top removed."))
-    A(F("unit", "analysis/release/fig/release_unit_annotated.png", width="48%", cls="right",
-        cap="Release unit, exploded: flange, gaskets, rear-hinged door, latch pin, servo, safety pin and vented cap. "
-            "Parts that stay in the pod are marked."))
+    A(F("unit", "abstract/fig/unit.svg", width="48%", cls="right",
+        cap="Exploded section of the bottle outlet (schematic). The outlet and door lift out with the bottle. "
+            "The servo and bottle supports stay in the pod."))
     A('''<p>The reservoir is a standard 1 L PET water bottle (inner volume %s mL, so %s mL of air above 1 L). It lies
 along the pod with the neck aft and its water centre at X = %s mm, which is the CG of the empty aircraft (%s). A
 moulded oval flange through the bottle wall holds a Ø%s mm outlet with a rounded entry and an outer gasket (%s). A
