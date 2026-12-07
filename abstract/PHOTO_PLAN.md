@@ -1,7 +1,7 @@
 # Construction photo plan (rules: 5 to 10 photos of the aircraft during construction)
 
-The photos must show **the real aircraft being built** (not renders). They go in the zip with the abstract, and 2–4
-of them in the abstract's manufacturing section. Steps refer to [`../build-kit/BUILD_GUIDE.md`](../build-kit/BUILD_GUIDE.md).
+The photos must show **the real aircraft being built**. Upload them in a separate zip. Steps refer to
+[`../build-kit/BUILD_GUIDE.md`](../build-kit/BUILD_GUIDE.md).
 
 The team plans to build only what the abstract needs before the selection (brief A5: exams, limited funds). Photos
 1–6 come from the pod and the wing centre structure, so they need only part of the kit; 7–10 need the whole aircraft.

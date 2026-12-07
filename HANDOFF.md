@@ -8,18 +8,17 @@ newest first.
   branch); `main` stays at M3 (`138d705`) until the user says otherwise. Rules and fresh-clone setup: `AGENTS.md`.
 - **Last done:** abstract v2.1, 15 pages (`dc38cb2`); repository put on GitHub with `AGENTS.md` (rules for every
   agent; `CLAUDE.md` imports it) and `requirements.txt`.
-- **Latest session:** redrew the 14 figures in the 11 PDF comments as vector artwork. Regenerate with
-  `python abstract/figs/plot_annotated.py`, then `python abstract/make_abstract.py` (verified 15 A4 pages with
-  Chrome and Carlito on Mac). The performance and release MATLAB runners now export `figure_data.json`
-  alongside the existing results. Run the relevant analysis first if its inputs change.
+- **Latest session:** redrew Figure 15 as an editable Inkscape schematic (`abstract/fig/states.svg`) and removed
+  the construction-photo block from the abstract. Construction photos are a separate upload. Rebuilt the abstract
+  with `python abstract/make_abstract.py` and verified 15 A4 pages.
 - **Next, in order** (details under "In progress / not done" below):
   1. **Fusion rebuild** with the M4 changes — stops after wing part `AIL-TE-R`; then `mass_summary.py`,
      `tools/make_key_numbers.py`, `tools/build_kit/make_build_kit.py`, `abstract/make_abstract.py`. *User's PC.*
   2. **CFD pictures** in the Flow Simulation GUI → `analysis/aero/cfd/fig/`. *User's PC.*
   3. After 1: resolve the number inconsistencies 1–4 (rerun `avl_stability.py` and `make_key_numbers.py` so the
      static margin, CLmax and mass basis agree), then rebuild the abstract and check ≤ 15 pages.
-  4. Abstract placeholders, from the user: team name, members, pilot, mentor, §11 team expertise, 2–4 construction
-     photos (`abstract/photos/`, real build photos only).
+  4. Abstract placeholders, from the user: team name, members, pilot, mentor and §11 team expertise. Collect the
+     separate zip of construction photos once built (`abstract/photos/`, real build photos only).
   5. Webpage: rerun `abstract/make_webpage.py` (old-palette figures; re-plot `analysis/aero/plots.py`,
      `cfd_post.py`). The PDF links to `https://jagathsrujan.github.io/nac26-waterdrop/analysis/`, which needs
      GitHub Pages: the repo is private, so the user must decide (make it public, or a separate public Pages repo)
@@ -29,11 +28,18 @@ newest first.
 - **Runs anywhere:** 3 (AVL exe needed), 4, 5, 6. **Needs the user's Windows PC** (Fusion, SOLIDWORKS): 1, 2.
 - **Blocked / waiting on the user:** team details and photos (4); public or private Pages (5).
 
+## Release drawing and photos (2026-12-07)
+- Figure 15 now has four editable side sections in named Inkscape layers, with the vent, safety pin, latch, water
+  flow and open door labelled at their point of use. The analysis version remains in `analysis/release/fig/`.
+- Section 9 is manufacturing only. The separate construction-photo upload remains tracked in `abstract/PHOTO_PLAN.md`.
+
 ## Abstract figures (2026-12-07): vector redraws from reviewer annotations
 - Redrew Figures 2, 4–7, 10, 12 and 16–22 using source analyses, with the CG layout and build flow laid out by hand.
   The archived XFOIL, AVL, manufacturing and CG results supply the direct plots. The MATLAB trace export blocks
   were exercised with GNU Octave using the existing model routines. Verified the launch minima and level-speed
   crossings, drain-time samples and CG travel against the checked-in results.
+- Regenerate these plots with `python abstract/figs/plot_annotated.py` once the relevant analyses have updated
+  their `figure_data.json` traces. Rebuild the abstract with `python abstract/make_abstract.py`.
 - The release-margin plot reports the full ratios, including the two sub-target cases. The drain comparison highlights
   the level rounded bore, the worst rounded-bore case, the level sharp bore and the unvented case.
 

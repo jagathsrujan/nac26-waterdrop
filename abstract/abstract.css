@@ -79,9 +79,6 @@ table.nom td:nth-child(4), table.nom th:nth-child(4) { border-left: 0.3pt solid 
 .eqno { font-size: 10pt; padding-left: 10pt; color: var(--ink); }
 
 .missing { color: #b0302a; font-size: 9pt; }
-.photo { width: 49%; height: 32mm; border: 0.8pt dashed var(--ink2); display: flex; align-items: center;
-  justify-content: center; text-align: center; font-size: 9pt; color: var(--ink2); background: #fafafa; padding: 0 4mm;
-  box-sizing: border-box; margin-bottom: 3mm; }
 h2.refs { break-before: auto; }
 ol.refs { font-size: 9pt; line-height: 1.35; padding-left: 16pt; margin: 0; }
 
@@ -124,5 +121,3 @@ table.opts td:nth-child(1) { width: 30%; }
 table.opts td:nth-child(2) { width: 9%; }
 caption, thead { break-after: avoid; }
 tbody tr:first-child, tbody tr:nth-child(2) { break-before: avoid; }
-.photos { display: flex; gap: 1.5%; break-inside: avoid; clear: both; }
-.photos .photo { width: 24%; height: 30mm; margin: 0 0 3mm 0; font-size: 8pt; padding: 0 2mm; }

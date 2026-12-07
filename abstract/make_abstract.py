@@ -378,7 +378,7 @@ the margin we have.</p>''' % tab_("rules"))
     twm = 100 * (1.5 / TW96["venue_fresh_TW"] - 1)
     A(T("rules", "Rules of the problem statement and how rev B meets them.",
         ["Rule (problem statement)", "Rev B", "Margin or evidence", "Section"], [
-        ("Fixed-wing RC aircraft designed and built by the team (no RTF, ARF or BNF kits)", "our own design, laser-cut kit and printed jigs", "CAD, build photos", "3, 9"),
+        ("Fixed-wing RC aircraft designed and built by the team (no RTF, ARF or BNF kits)", "our own design, laser-cut kit and printed jigs", "CAD, separate photo upload", "3, 9"),
         ("Wingspan ≤ 1 m", "%s mm" % f0(dim["span_mm"]), "%s mm" % f0(1000 - dim["span_mm"]), "3"),
         ("Propeller ≤ 13 in, not metal", "%s in, plastic" % f0(dim["prop_in"]), "%s in" % f0(13 - dim["prop_in"]), "6"),
         ("Thrust-to-weight ratio ≤ 1.5 without payload", "%s (fresh pack, venue air)" % f2(TW96["venue_fresh_TW"]), "%s %%" % f0(twm), "6"),
@@ -664,13 +664,12 @@ load (FEA margin %s, Section 5), so no load passes through the outlet, which sit
 off, the straps open and the bottle lifts straight up for weighing before and after the flight.</p>''' % (
         f2(stop22["min_margin"]), f1(recess_mm)))
     A('<h3>7.3 How the release works</h3>')
-    A(F("states", "analysis/release/fig/release_states.png", width="47%", cls="right",
-        cap="The four states of the release: (1) on the ground the safety pin with its red flag is in; (2) armed in "
-            "flight, the latch pin holds the door; (3) the pilot flips the switch, the servo pulls the pin, the door "
-            "swings to its %s° stop and the vent lets air in; (4) empty." % f0(door["stop_deg"])))
     A('''<p>We kept the release as simple as we could. One switch on the transmitter drives one receiver channel and one
-servo, with no timer, mixer or program in between. %s shows the states; step by step:</p>''' % (
+servo, with no timer, mixer or program in between. %s shows the four states of the release.</p>''' % (
         fig_("states")))
+    A(F("states", "abstract/fig/states.svg", width="94%",
+        cap="Release sequence in side section, nose left. The servo withdraws the latch pin sideways. The door "
+            "swings aft to its %s° stop and stays open after the drain." % f0(door["stop_deg"])))
     A('''<ol class="steps">
 <li>On the ground and in the qualifier round, a second pin with a red flag goes through the same lugs as the latch
 pin. The door cannot open then, even if the servo twitches when the receiver is powered up.</li>
@@ -802,7 +801,7 @@ every flight we balance the aircraft on two fingertips at the CG marks under the
 
     # ---------- 9 manufacturing ----------
     lt = MF["laser"]["total"]; pt = MF["prints"]["total"]; co = MF["cost"]
-    A(H2("9. Manufacturing and photographs of the model"))
+    A(H2("9. Manufacturing"))
     A(F("gantt", "abstract/fig/gantt.svg",
         "Estimated build schedules at %s hours per builder per day, with about %s labour hours in total." % (
             f0(MF["build"]["day_h_est"]), f0(MF["build"]["total_labour_h"])),
@@ -820,11 +819,6 @@ cost is ₹%s including %s %% contingency, with Robu.in placeholder prices.</p>'
            "Build order for the laser-cut balsa kit. Each stage lists the check used before moving on."),
           ("jig", "aircraft/model/img/jig_base_iso.png",
            "Printed jigs on the pinned jig base (CAD): pod formers and sides drop onto the pins.")))
-    A('<p>The photographs below will show the real aircraft being built; the renders above are from CAD.</p>')
-    A('<div class="photos">%s</div>' % "".join('<div class="photo">%s (to be inserted)</div>' % t for t in (
-        "Photo 1: laser-cut parts laid out, names engraved", "Photo 2: pod sides laminated on the jig base",
-        "Photo 3: bottle in its saddles with the release unit", "Photo 4: wing ribs on the spar in the cradles")))
-
     # ---------- 10 safe operation ----------
     A(H2("10. Safe operation, risks and tests"))
     A('''<p>One team member reads the checklist in %s aloud before every flight, and another does each step. %s lists

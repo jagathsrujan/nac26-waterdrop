@@ -17,6 +17,6 @@ Page budget totals 13.5 pages, leaving room for the template's own pages. One fi
 | 10 | Leakage prevention | 0.5 | flange and gasket, recessed valve, vent in the cap, safety pin; tests | test table |
 | 11 | CG management | 0.5 | water centroid at the empty CG; CG shift at release; battery trim | CG table |
 | 12 | Mass budget and predicted score | 0.5 | group masses, empty, loaded; qualifier / main / final score | mass table |
-| 13 | Manufacturing | 1.5 | laser kit (226 parts), jigs on a pinned base, build steps; construction photos | 2–4 build photos |
+| 13 | Manufacturing | 1.5 | laser kit (226 parts), jigs on a pinned base, build steps | build workflow and jig CAD view |
 | 14 | Safe operation | 0.5 | pre-flight checklist, safety pin, launch, failsafe, range check, emergency | checklist |
 | 15 | References | 0.5 | every source (`../analysis/optimisation/references.md`) | — |

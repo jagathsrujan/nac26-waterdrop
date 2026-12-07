@@ -7,7 +7,7 @@ come from [`../KEY_NUMBERS.md`](../KEY_NUMBERS.md), and its evidence is not mark
 | # | Rulebook demand | Section | Evidence in this repo | Evidence status |
 |---|---|---|---|---|
 | A1 | A4, 1.5 line spacing, standard format, ≤ 15 pages | whole document | `template/` (IIT Madras format); a page and format checker is written in M5 | open: template to download |
-| A2 | Zip of 5–10 photographs of the aircraft during construction | 13 Manufacturing + `photos/` | [`PHOTO_PLAN.md`](PHOTO_PLAN.md) | open: build not started |
+| A2 | Zip of 5–10 photographs of the aircraft during construction | Separate upload | [`PHOTO_PLAN.md`](PHOTO_PLAN.md), `photos/` | open: build not started |
 | A3a | Basic design: dimensions | 4 Configuration | `KEY_NUMBERS.md` (dimensions), `aircraft/model/img/aircraft_*.png` | ready |
 | A3b | Wing area | 4 Configuration | `KEY_NUMBERS.md` | ready |
 | A3c | Estimated flight speed | 5 Aerodynamics | `KEY_NUMBERS.md` (trim table), `analysis/aero/fig/ld_speed.png` | ready (AVL estimate) |
