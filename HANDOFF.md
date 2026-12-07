@@ -22,6 +22,9 @@ newest first.
   and global deflection, and a whole-airframe CFD result belongs in §4.5. The current CFD result covers an
   isolated half-span panel. The front-stop margin 1.13 is along the veneer grain; `analysis/structure/margins.md`
   also records the conservative cross-grain first-ply check (minimum 0.28).
+- **FEA figure identification:** Figure 8 shows the spar and leading-edge D-box of one half-wing with its root
+  clamped. See Figure 11 for the surrounding wing structure. Figure 9 shows the birch-ply front stop (FS) inside
+  the pod, ahead of the bottle base. See Figure 13(a) for its position in the reservoir assembly.
 - **Release figure edit:** redrew Figure 15 as an editable Inkscape schematic (`abstract/fig/states.svg`) and removed
   the construction-photo block from the abstract. Construction photos are a separate upload. Rebuilt the abstract
   with `python abstract/make_abstract.py` and verified 15 A4 pages.
