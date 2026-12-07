@@ -8,10 +8,10 @@ newest first.
   branch); `main` stays at M3 (`138d705`) until the user says otherwise. Rules and fresh-clone setup: `AGENTS.md`.
 - **Last done:** abstract v2.1, 15 pages (`dc38cb2`); repository put on GitHub with `AGENTS.md` (rules for every
   agent; `CLAUDE.md` imports it) and `requirements.txt`.
-- **Latest session:** replaced the §3 three-view (Figure 3, page 4) with an editable FreeCAD Draft / TechDraw sheet.
-  `abstract/figs/three_view.FCMacro` exports `abstract/fig/three_view.FCStd` and `abstract/fig/three_view.svg`.
-  Run the macro in FreeCAD after geometry or key-number updates, then run `python abstract/make_abstract.py`.
-  The Mac rebuild used Chrome and Carlito (the metric-compatible Calibri fallback), and verified 15 A4 pages.
+- **Latest session:** redrew the 14 figures in the 11 PDF comments as vector artwork. Regenerate with
+  `python abstract/figs/plot_annotated.py`, then `python abstract/make_abstract.py` (verified 15 A4 pages with
+  Chrome and Carlito on Mac). The performance and release MATLAB runners now export `figure_data.json`
+  alongside the existing results. Run the relevant analysis first if its inputs change.
 - **Next, in order** (details under "In progress / not done" below):
   1. **Fusion rebuild** with the M4 changes — stops after wing part `AIL-TE-R`; then `mass_summary.py`,
      `tools/make_key_numbers.py`, `tools/build_kit/make_build_kit.py`, `abstract/make_abstract.py`. *User's PC.*
@@ -29,10 +29,19 @@ newest first.
 - **Runs anywhere:** 3 (AVL exe needed), 4, 5, 6. **Needs the user's Windows PC** (Fusion, SOLIDWORKS): 1, 2.
 - **Blocked / waiting on the user:** team details and photos (4); public or private Pages (5).
 
+## Abstract figures (2026-12-07): vector redraws from reviewer annotations
+- Redrew Figures 2, 4–7, 10, 12 and 16–22 using source analyses, with the CG layout and build flow laid out by hand.
+  The archived XFOIL, AVL, manufacturing and CG results supply the direct plots. The MATLAB trace export blocks
+  were exercised with GNU Octave using the existing model routines. Verified the launch minima and level-speed
+  crossings, drain-time samples and CG travel against the checked-in results.
+- The release-margin plot reports the full ratios, including the two sub-target cases. The drain comparison highlights
+  the level rounded bore, the worst rounded-bore case, the level sharp bore and the unvented case.
+
 ## Figure 3 (2026-12-07): FreeCAD three-view
 - The Draft outlines use the rev B CFD outline data and CAD envelope. TechDraw supplies the native dimensions,
   the CG and neutral-point labels and the principal data from `aircraft/key_numbers.json`. The abstract uses the
-  vector export. The saved `.FCStd` was reopened in FreeCAD to verify its projections and dimensions.
+  vector export. The saved `.FCStd` was reopened in FreeCAD to verify its projections and dimensions. Run
+  `abstract/figs/three_view.FCMacro` in FreeCAD after geometry or key-number updates.
 
 ## Abstract v2.1 (2026-12-02): water-system pictures and release section
 Finished after the 90 % watcher snapshots (`516a189`, `82364f4`); final build **15 pages** (pypdf), page 15 about a

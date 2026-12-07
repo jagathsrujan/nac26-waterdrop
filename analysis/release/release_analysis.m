@@ -477,6 +477,17 @@ R.inputs = struct('rho_w', rho_w, 'rho_a', rho_a, 'V_cruise', V_cr, 'Cd_range', 
     'petg_tensile_shear_bearing_MPa_est', [petg_t petg_s petg_b]/1e6, 'steel_pin_shear_MPa_est', tau_steel/1e6, ...
     'deps_dalpha_est', 0.45, 'trim_pitch_deg', th_trim);
 fid = fopen(fullfile(here, 'results.json'), 'w'); fwrite(fid, jsonencode(R, 'PrettyPrint', true)); fclose(fid);
+
+% Sampled model outputs for the vector figures in the abstract.
+figure_data = struct();
+for i = 1:numel(D)
+    ks = unique([1:25:numel(D(i).t), numel(D(i).t)]);
+    figure_data.drain(i) = struct('name', D(i).name, 'trace', [D(i).t(ks)', D(i).V(ks)' * rho_w * 1e-6]);
+end
+ks = unique([1:25:numel(dc.t), numel(dc.t)]);
+figure_data.cg = [dc.t(ks)', xcg(ks)', xw(ks)'];  % time, aircraft CG, water centroid
+fid = fopen(fullfile(here, 'figure_data.json'), 'w'); fwrite(fid, jsonencode(figure_data)); fclose(fid);
+
 fprintf('drain nominal %.2f s, worst %.2f s (%s); residual 0/3/5 deg %.1f/%.1f/%.1f g + film %.1f g\n', ...
     R.drain.nominal_t_s, R.drain.worst_t_s, R.drain.worst_case, R.residual.at.p0, R.residual.at.p3, R.residual.at.p5, film_g);
 fprintf('inner volume %.0f mL, ullage %.0f mL; full centroid X %.1f\n', R.bottle.inner_volume_ml, R.bottle.ullage_ml, xw(1));

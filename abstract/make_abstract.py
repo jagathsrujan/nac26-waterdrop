@@ -173,7 +173,9 @@ def F(key, src, cap="", width="100%", cls=""):
     if not os.path.exists(s):
         return '<p class="missing">[figure %s not available: %s]</p>' % (E(key), E(src))
     ext = os.path.splitext(s)[1]
-    shutil.copyfile(s, os.path.join(FIG, key + ext))
+    target = os.path.join(FIG, key + ext)
+    if os.path.normpath(s) != target:
+        shutil.copyfile(s, target)
     n = D.new("fig", key)
     D.figs.append((n, key, src, cap))
     return ('<figure class="%s" style="width:%s"><img src="../fig/%s%s"><figcaption><span class="lab">Figure %d.</span> %s'
@@ -410,10 +412,9 @@ the margin we have.</p>''' % tab_("rules"))
 
     # ---------- 2 plane configuration ----------
     A(H2("2. Plane configuration and how it helps in the competition"))
-    A(F("mission", "analysis/performance/fig/mission_timeline.png",
-        "Planned mission for the 10 × 5 and 9 × 6 propellers: (a) height, climb to %s m and release about %s m "
-        "out; (b) charge used, %s mAh of the %s mAh we allow ourselves." % (
-            f0(mi_["circuit_height_m"]), f0(mi_["release_zone_m"]), f0(mi_["mAh_used"]), f0(mi_["mAh_available_80pct"])),
+    A(F("mission", "abstract/fig/mission.svg",
+        "Planned height and charge use. The 9 × 6 propeller uses %s mAh of the %s mAh budget." % (
+            f0(mi_["mAh_used"]), f0(mi_["mAh_available_80pct"])),
         width="50%", cls="right"))
     A('''<p>Since the score drops by about %s points for every gram (%s), we looked for the lightest structure that can
 still survive a hand launch and a belly landing with 1 kg of water on board. %s shows the flight we plan: a hand
@@ -473,7 +474,7 @@ AVL confirms the result: the aircraft is statically stable in pitch and yaw and 
 stall speed, cruise drag, pitching moment, stall behaviour and the spar depth it allows. SD7062 came first under every
 weighting we tried: it is 14 %% thick, stalls gently and has a pitching moment of only about −0.09. The high-lift S1223
 would have given a lower stall speed, but its drag and nose-down moment were too high for us.</p>''' % fig_("polars"))
-    A(F("polars", "analysis/aero/fig/airfoil_polars.png",
+    A(F("polars", "abstract/fig/polars.svg",
         "XFOIL polars of the six candidate airfoils at Re 2 × 10⁵, Ncrit 9: (a) lift curve, (b) drag polar with our "
         "loaded cruise cl, (c) pitching moment about the quarter chord.", width="82%"))
     A('<h3>4.2 Lift, drag and static stability</h3>')
@@ -529,9 +530,9 @@ supplies this at about %s %% throttle and %s A. %s lists the speeds and %s shows
         ("Maximum rate of climb", "m/s", f2(perfL["ROC_max"]), f2(perfE["ROC_max"]), "motor model"),
         ("Minimum hand-launch throw speed", "m/s", f1(la["min_throw_rho115"]), "–", "launch simulation"),
         ], "speeds", num=(2, 3)))
-    A(F("power", "analysis/performance/fig/power_vs_speed.png",
-        "Power required and power available with the 9 × 6 propeller, (a) loaded and (b) empty. Loaded, there is "
-        "spare power for climbing from just above the stall up to %s m/s." % f1(perfL["V_max_level"]), width="72%"))
+    A(F("power", "abstract/fig/power.svg",
+        "Power required at both sites and full-throttle power available at Chennai. Open circles mark cruise. "
+        "With the 9 × 6, the loaded aircraft has power to climb up to %s m/s." % f1(perfL["V_max_level"]), width="72%"))
     md = Ld["modes"]
     hw = Ld["high_wing"]["modes"]["spiral"]
     A('<h3>4.4 Dynamic stability and hand launch</h3>')
@@ -546,15 +547,15 @@ along the span.</p>''' % (
         f2(md["roll"]["tau_s"]), f1(md["spiral"]["t_double_s"]), f1(Ld["high_wing"]["equivalent_dihedral_deg"]),
         f0(hw["t_double_s"]), f2(Ld["roll"]["pb2V"]), pm(Ld["elevator_at_CLmax_deg"], "%.1f"), f0(S["throws_deg_estimate"]["elevator"]), fig_("span")))
     A('''<p>The hand launch worried us most, since the loaded aircraft weighs %s kg. We simulated the first seconds
-after the throw at full throttle (%s). With the 9 × 6 propeller a throw of %s m/s is enough to reach climb speed
-without losing more than the 0.3 m clearance we allow. We will practise throws with a dummy of the same mass before
-the first flight.</p>''' % (f1(mass["loaded_g"] / 1000), fig_("launch"), f1(la["min_throw_rho115"])))
-    A(F2(("span", "analysis/aero/fig/spanwise_loading.png",
-           "Lift along the span from AVL at cruise and at the trimmed maximum: (a) section lift coefficient, "
-           "(b) span loading. The rectangular wing reaches the section maximum at the root first."),
-          ("launch", "analysis/performance/fig/hand_launch.png",
-           "Height after a hand launch, loaded, at full throttle, for throws of 6 to 10 m/s with (a) the 10 × 5 and "
-           "(b) the 9 × 6 propeller.")))
+after the throw at full throttle (%s). With the 9 × 6 propeller a throw of %s m/s reaches climb speed while retaining
+at least %s m of ground clearance in the model. We will practise throws with a dummy of the same mass before the
+first flight.</p>''' % (f1(mass["loaded_g"] / 1000), fig_("launch"), f1(la["min_throw_rho115"]),
+                        f1(la["assumptions"]["clearance_m"])))
+    A(F2(("span", "abstract/fig/span.svg",
+           "AVL section lift and normalised span loading at cruise and at the trimmed maximum. The inboard wing "
+           "reaches the section lift limit first."),
+          ("launch", "abstract/fig/launch.svg",
+           "Simulated height after launch at full throttle, loaded. The dashed line marks the minimum ground clearance.")))
     A('<h3>4.5 Checking the tools</h3>')
     A('''<p>We did not want to rely on one program, so each tool was checked against something independent (%s). As a
 CFD check we drove SOLIDWORKS Flow Simulation 2026 through its API (finite volume, k-ε turbulence model with wall
@@ -604,8 +605,8 @@ lightening cells in the pod sides, but the margin under a thumb press dropped to
            "Wing box at n = 6 (ultimate). The highest stress is in the front shear web; margin %s." % f2(K["structure"]["cases"][0]["min_margin"])),
           ("fea_stop", "analysis/structure/cases/front_stop_nose_in_s22_Stress1.png",
            "Birch front stop with 22 mm spokes under the 10 g nose-in load of the full bottle; margin %s." % f2(stop22["min_margin"]))))
-    A(F2(("vn", "analysis/performance/fig/vn_diagram.png",
-           "V-n diagrams, (a) loaded and (b) empty, with the 5 m/s gust lines and the ultimate capacity of the wing box."),
+    A(F2(("vn", "abstract/fig/vn.svg",
+           "Chennai V–n envelopes with gust loads and the wing box’s ultimate capacity at the loaded mass."),
           ("wingstruct", "aircraft/model/img/wing_structure_iso.png",
            "Wing structure in CAD: ribs on a spar with carbon caps, sheeted leading-edge D-box and servo bays.")))
 
@@ -634,7 +635,7 @@ fresh pack in the venue air it gives %s g of static thrust, and with our %s g em
           fr(Q(f2(T0_kg * G0), "N"), Q(f2(W_E), "N")), EQ, mn(f2(TW96["venue_fresh_TW"])), mo("≤"), mn("1.5")))
     A('''<p>The loaded aircraft still climbs at %s m/s (%s). We will measure the static thrust on a scale with a fresh
 pack before the event. No throttle limit or programming is used to meet the rule.</p>''' % (f2(perfL["ROC_max"]), fig_("prop")))
-    A(F("prop", "analysis/performance/fig/propulsion.png",
+    A(F("prop", "abstract/fig/prop.svg",
         "Full-throttle (a) thrust and drag and (b) battery current against airspeed for the 10 × 5 and 9 × 6 "
         "propellers. The dots are the static thrust with a fresh pack; the dashed line is the T/W = 1.5 limit.", width="70%"))
 
@@ -689,9 +690,8 @@ fall over the zone. The servo can pull %s times the force the pin needs, and sti
 the worst friction we expect.</p>''' % (
         f2(door["command_to_open_s"]), f1(door["distance_at_14ms_m"]), f0(crL["V_rec"]), f1(sv["margin_start_nom"]),
         f1(sv["margin_derated50_worst"])))
-    A(F("drain", "analysis/release/fig/release_drain_mass_time.png", width="48%", cls="right",
-        cap="Water left in the bottle against time for the drain cases (rounded entry, M5-1 vent), with the 15 s and "
-            "10 g limits."))
+    A(F("drain", "abstract/fig/drain.svg", width="48%", cls="right",
+        cap="Predicted water remaining for the rounded bore, with the sharp bore and unvented cases for comparison."))
     A('''<p>Without a vent the flow glugs and the bottle takes %s s to empty. Our vent is %s holes of Ø%s mm under a
 low-pressure umbrella flap (%s mm² open). Even with this vent, a sharp-edged outlet bore gave %s s in our drain model,
 above the %s s we had set ourselves. Rounding the bore entry raises the discharge coefficient from about %s to %s, and
@@ -717,12 +717,11 @@ slow trickle of the last few grams. We design with the model value and will time
     w = OPT["criteria_weights"]
     bt, po = OPT["containers"]["bottle"], OPT["containers"]["pouch"]
     A('<h3>7.4 Why a pin-latched trap door and a bottle</h3>')
-    A(F("margins", "analysis/release/fig/release_margins.png", width="48%", cls="right",
-        cap="Release and seal margins (capability divided by demand). Every item is at least 1 with the M5-1 vent, the "
-            "rounded bore and 0.4 mm gasket squeeze; the red bars are the options we dropped."))
-    A(F("vent", "analysis/release/fig/release_vent_check.png", width="48%", cls="right",
-        cap="Drain time against vent area for four opening pressures of the vent flap. Above about %s mm² of open area "
-            "the vent no longer slows the drain." % f1(RL["vent"]["area_for_5pct_loss_mm2"])))
+    A(F("margins", "abstract/fig/margins.svg", width="48%", cls="right",
+        cap="Release and seal margins. The minimum-preload seal and worst-case rounded-bore drain miss their targets."))
+    A(F("vent", "abstract/fig/vent.svg", width="48%", cls="right",
+        cap="Sharp-bore sensitivity to vent area and flap opening pressure. The model puts the area for a 5%% flow "
+            "loss at %s mm²." % f1(RL["vent"]["area_for_5pct_loss_mm2"])))
     A('''<p>Before choosing, we compared seven ways to open the outlet with one servo, and two more ideas we ruled out
 early (%s). We scored each concept from 1 to 5 on what matters in this competition and weighted the scores: no leak
 until the command (%d), mass (%d), opening every time (%d), full bore (%d), simplicity and cost (%d), re-arming in
@@ -794,17 +793,19 @@ every flight we balance the aircraft on two fingertips at the CG marks under the
         f1(mass["cg_empty_x_mm"]), f1(mass["cg_loaded_x_mm"]), f1(cgr["x_cg_start"]), f1(cgr["x_cg_max"]), f1(cgr["x_cg_end"]),
         fig_("cgtime"), f1(cgrange["x_fwd_SM15"]), f1(cgrange["x_aft_SM5"]), f1(cgr["SM_min_pct"]), f1(cgr["SM_eff_min_pct"]),
         f1(RL["slosh"]["f_long_half_Hz"]), f2(CG["battery"]["dx_cg_per_10mm_empty"]), fig_("cgside")))
-    A(F2(("cgside", "analysis/cg/fig/cg_side_view.png",
-           "Side view with the main masses (circle area proportional to mass), the empty, loaded and mid-drain CG and "
-           "the allowed CG band; X is measured aft of the wing leading edge."),
-          ("cgtime", "analysis/release/fig/release_cg_time.png",
-           "Aircraft CG and water centre during the drain. The CG moves %s mm at most." % f1(cgr["cg_travel_mm"]))))
+    A(F2(("cgside", "abstract/fig/cgside.svg",
+           "Mass locations and CG positions. Circle area scales with mass. Shading marks the design CG band, with "
+           "the competition aft limit shown separately."),
+          ("cgtime", "abstract/fig/cgtime.svg",
+           "Water centroid and aircraft CG on separate scales during the same drain. The aircraft CG travels %s mm in "
+           "total between its extreme positions." % f1(cgr["cg_travel_mm"]))))
 
     # ---------- 9 manufacturing ----------
     lt = MF["laser"]["total"]; pt = MF["prints"]["total"]; co = MF["cost"]
     A(H2("9. Manufacturing and photographs of the model"))
-    A(F("gantt", "analysis/manufacturing/fig/build_gantt.png",
-        "Build schedule for (a) a team of two and (b) a team of four, about %s hours of work in total." % f0(MF["build"]["total_labour_h"]),
+    A(F("gantt", "abstract/fig/gantt.svg",
+        "Estimated build schedules at %s hours per builder per day, with about %s labour hours in total." % (
+            f0(MF["build"]["day_h_est"]), f0(MF["build"]["total_labour_h"])),
         width="50%", cls="right"))
     A('''<p>Every wooden part is its own flat component in the CAD model, so the laser files come straight from it: %d
 parts on %d sheets, %s m of cutting, about %s h on a workshop laser. Each part has its name engraved on it. Tabs and
@@ -815,8 +816,8 @@ cost is ₹%s including %s %% contingency, with Robu.in placeholder prices.</p>'
         lt["parts"], lt["sheets"], f0(lt["cut_m"]), f1(lt["time_h_fast_nom_slow"][1]), fig_("flow"), pt["pieces"],
         f2(pt["filament_PLA_g"] / 1000), f0(pt["filament_PETG_g"]), f0(pt["print_h"]), f0(MF["build"]["total_labour_h"]),
         MF["build"]["team2"]["calendar_days"], fig_("gantt"), "{:,}".format(co["total_inr"]), co["contingency_pct"]))
-    A(F2(("flow", "analysis/manufacturing/fig/build_process_flow.png",
-           "Build process for the laser-cut balsa kit on printed jigs (stages 1 to 9), with the quality check that closes each stage."),
+    A(F2(("flow", "abstract/fig/flow.svg",
+           "Build order for the laser-cut balsa kit. Each stage lists the check used before moving on."),
           ("jig", "aircraft/model/img/jig_base_iso.png",
            "Printed jigs on the pinned jig base (CAD): pod formers and sides drop onto the pins.")))
     A('<p>The photographs below will show the real aircraft being built; the renders above are from CAD.</p>')

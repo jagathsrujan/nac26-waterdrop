@@ -3,25 +3,25 @@
 | Fig. | File | Source | Caption |
 |---|---|---|---|
 | 1 | `fig/cover_iso.png` | `aircraft/model/img/aircraft_iso.png` | Our aircraft in CAD: laser-cut balsa high wing on a balsa pod, twin carbon booms and a cruciform tail. The 1 L bottle lies inside the pod, on the centre of gravity. |
-| 2 | `fig/mission.png` | `analysis/performance/fig/mission_timeline.png` | Planned mission for the 10 × 5 and 9 × 6 propellers: (a) height, climb to 20 m and release about 40 m out; (b) charge used, 132 mAh of the 800 mAh we allow ourselves. |
+| 2 | `fig/mission.svg` | `abstract/fig/mission.svg` | Planned height and charge use. The 9 × 6 propeller uses 132 mAh of the 800 mAh budget. |
 | 3 | `fig/threeview.svg` | `abstract/fig/three_view.svg` | Three-view with the main dimensions in mm and the principal data. CG and neutral point (NP) are marked on the top view. |
-| 4 | `fig/polars.png` | `analysis/aero/fig/airfoil_polars.png` | XFOIL polars of the six candidate airfoils at Re 2 × 10⁵, Ncrit 9: (a) lift curve, (b) drag polar with our loaded cruise cl, (c) pitching moment about the quarter chord. |
-| 5 | `fig/power.png` | `analysis/performance/fig/power_vs_speed.png` | Power required and power available with the 9 × 6 propeller, (a) loaded and (b) empty. Loaded, there is spare power for climbing from just above the stall up to 19.9 m/s. |
-| 6 | `fig/span.png` | `analysis/aero/fig/spanwise_loading.png` | Lift along the span from AVL at cruise and at the trimmed maximum: (a) section lift coefficient, (b) span loading. The rectangular wing reaches the section maximum at the root first. |
-| 7 | `fig/launch.png` | `analysis/performance/fig/hand_launch.png` | Height after a hand launch, loaded, at full throttle, for throws of 6 to 10 m/s with (a) the 10 × 5 and (b) the 9 × 6 propeller. |
+| 4 | `fig/polars.svg` | `abstract/fig/polars.svg` | XFOIL polars of the six candidate airfoils at Re 2 × 10⁵, Ncrit 9: (a) lift curve, (b) drag polar with our loaded cruise cl, (c) pitching moment about the quarter chord. |
+| 5 | `fig/power.svg` | `abstract/fig/power.svg` | Power required at both sites and full-throttle power available at Chennai. Open circles mark cruise. With the 9 × 6, the loaded aircraft has power to climb up to 19.9 m/s. |
+| 6 | `fig/span.svg` | `abstract/fig/span.svg` | AVL section lift and normalised span loading at cruise and at the trimmed maximum. The inboard wing reaches the section lift limit first. |
+| 7 | `fig/launch.svg` | `abstract/fig/launch.svg` | Simulated height after launch at full throttle, loaded. The dashed line marks the minimum ground clearance. |
 | 8 | `fig/fea_wing.png` | `analysis/structure/cases/wingbox_n6_Stress1.png` | Wing box at n = 6 (ultimate). The highest stress is in the front shear web; margin 1.37. |
 | 9 | `fig/fea_stop.png` | `analysis/structure/cases/front_stop_nose_in_s22_Stress1.png` | Birch front stop with 22 mm spokes under the 10 g nose-in load of the full bottle; margin 1.13. |
-| 10 | `fig/vn.png` | `analysis/performance/fig/vn_diagram.png` | V-n diagrams, (a) loaded and (b) empty, with the 5 m/s gust lines and the ultimate capacity of the wing box. |
+| 10 | `fig/vn.svg` | `abstract/fig/vn.svg` | Chennai V–n envelopes with gust loads and the wing box’s ultimate capacity at the loaded mass. |
 | 11 | `fig/wingstruct.png` | `aircraft/model/img/wing_structure_iso.png` | Wing structure in CAD: ribs on a spar with carbon caps, sheeted leading-edge D-box and servo bays. |
-| 12 | `fig/prop.png` | `analysis/performance/fig/propulsion.png` | Full-throttle (a) thrust and drag and (b) battery current against airspeed for the 10 × 5 and 9 × 6 propellers. The dots are the static thrust with a fresh pack; the dashed line is the T/W = 1.5 limit. |
+| 12 | `fig/prop.svg` | `abstract/fig/prop.svg` | Full-throttle (a) thrust and drag and (b) battery current against airspeed for the 10 × 5 and 9 × 6 propellers. The dots are the static thrust with a fresh pack; the dashed line is the T/W = 1.5 limit. |
 | 13 | `fig/reservoir.png` | `aircraft/model/img/reservoir_iso.png, aircraft/model/img/reservoir_below.png, aircraft/model/img/reservoir_in_pod.png` | The water system in the CAD model (Fusion), bottle shown see-through: (a) from above, with the birch front stop, the saddles and the fill unit; (b) from below, with the outlet plate over the door and the release servo; (c) in the pod floor and formers, with the pod sides and top removed. |
 | 14 | `fig/unit.png` | `analysis/release/fig/release_unit_annotated.png` | Release unit, exploded: flange, gaskets, rear-hinged door, latch pin, servo, safety pin and vented cap. Parts that stay in the pod are marked. |
 | 15 | `fig/states.png` | `analysis/release/fig/release_states.png` | The four states of the release: (1) on the ground the safety pin with its red flag is in; (2) armed in flight, the latch pin holds the door; (3) the pilot flips the switch, the servo pulls the pin, the door swings to its 157° stop and the vent lets air in; (4) empty. |
-| 16 | `fig/drain.png` | `analysis/release/fig/release_drain_mass_time.png` | Water left in the bottle against time for the drain cases (rounded entry, M5-1 vent), with the 15 s and 10 g limits. |
-| 17 | `fig/margins.png` | `analysis/release/fig/release_margins.png` | Release and seal margins (capability divided by demand). Every item is at least 1 with the M5-1 vent, the rounded bore and 0.4 mm gasket squeeze; the red bars are the options we dropped. |
-| 18 | `fig/vent.png` | `analysis/release/fig/release_vent_check.png` | Drain time against vent area for four opening pressures of the vent flap. Above about 16.5 mm² of open area the vent no longer slows the drain. |
-| 19 | `fig/cgside.png` | `analysis/cg/fig/cg_side_view.png` | Side view with the main masses (circle area proportional to mass), the empty, loaded and mid-drain CG and the allowed CG band; X is measured aft of the wing leading edge. |
-| 20 | `fig/cgtime.png` | `analysis/release/fig/release_cg_time.png` | Aircraft CG and water centre during the drain. The CG moves 2.5 mm at most. |
-| 21 | `fig/gantt.png` | `analysis/manufacturing/fig/build_gantt.png` | Build schedule for (a) a team of two and (b) a team of four, about 60 hours of work in total. |
-| 22 | `fig/flow.png` | `analysis/manufacturing/fig/build_process_flow.png` | Build process for the laser-cut balsa kit on printed jigs (stages 1 to 9), with the quality check that closes each stage. |
+| 16 | `fig/drain.svg` | `abstract/fig/drain.svg` | Predicted water remaining for the rounded bore, with the sharp bore and unvented cases for comparison. |
+| 17 | `fig/margins.svg` | `abstract/fig/margins.svg` | Release and seal margins. The minimum-preload seal and worst-case rounded-bore drain miss their targets. |
+| 18 | `fig/vent.svg` | `abstract/fig/vent.svg` | Sharp-bore sensitivity to vent area and flap opening pressure. The model puts the area for a 5% flow loss at 16.5 mm². |
+| 19 | `fig/cgside.svg` | `abstract/fig/cgside.svg` | Mass locations and CG positions. Circle area scales with mass. Shading marks the design CG band, with the competition aft limit shown separately. |
+| 20 | `fig/cgtime.svg` | `abstract/fig/cgtime.svg` | Water centroid and aircraft CG on separate scales during the same drain. The aircraft CG travels 2.5 mm in total between its extreme positions. |
+| 21 | `fig/gantt.svg` | `abstract/fig/gantt.svg` | Estimated build schedules at 4 hours per builder per day, with about 60 labour hours in total. |
+| 22 | `fig/flow.svg` | `abstract/fig/flow.svg` | Build order for the laser-cut balsa kit. Each stage lists the check used before moving on. |
 | 23 | `fig/jig.png` | `aircraft/model/img/jig_base_iso.png` | Printed jigs on the pinned jig base (CAD): pod formers and sides drop onto the pins. |

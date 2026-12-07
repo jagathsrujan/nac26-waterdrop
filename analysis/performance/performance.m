@@ -305,6 +305,18 @@ R.inputs = struct('mass_loaded_kg', m.loaded, 'mass_empty_kg', m.empty, 'S', Sw,
 R.generated_by = 'analysis/performance/performance.m';
 fid = fopen(fullfile(here, 'results.json'), 'w'); fprintf(fid, '%s', jsonencode(R, 'PrettyPrint', true)); fclose(fid);
 
+% Sampled model outputs for the vector figures in the abstract.
+figure_data = struct();
+for ip = 1:numel(PN)
+    prop = PN{ip};
+    figure_data.(prop).throttle = [V, FG.(prop).Tf(:, 2), FG.(prop).If(:, 2)];  % V, thrust, current (venue)
+    for V0 = 6:10
+        s = FG.(prop).sims.(sprintf('r2_v%d', V0));
+        figure_data.(prop).launch(V0 - 5) = struct('throw_mps', V0, 'trace', [s.t, s.h]);
+    end
+end
+fid = fopen(fullfile(here, 'figure_data.json'), 'w'); fwrite(fid, jsonencode(figure_data)); fclose(fid);
+
 %% 8. Figures (10x5 = solid categorical slots 1-2, 9x6 = slots 3-4)
 lim = @(ax, y, txt, ha, va) yline(ax, y, '--', txt, 'Color', S.INK2, 'FontSize', 7, 'LineWidth', 0.9, ...
     'HandleVisibility', 'off', 'LabelHorizontalAlignment', ha, 'LabelVerticalAlignment', va);
