@@ -126,6 +126,11 @@
     "status": "built"
    }
   ],
+  "front_stop_first_ply_margins": {
+   "Front stop FS, nose-in 10 g (152 N ultimate), 2 x 1.5 birch, crossed, 14 mm spokes, window corners r 2, edges glued": 0.2,
+   "Front stop FS, nose-in 10 g (152 N ultimate), 3 x 1.5 birch, crossed, 14 mm spokes, window corners r 2, edges glued": 0.55,
+   "Front stop FS, nose-in 10 g (152 N ultimate), 2 x 1.5 birch, crossed, 22 mm spokes, window corners r 2, edges glued": 0.28
+  },
   "below_1": []
  },
  "bought": [

@@ -129,6 +129,7 @@ cru_e = best_ld("Chennai", False)
 
 # ---------------------------------------------------------------- structure
 cases = []            # (case heading, smallest bold margin in its table, the row it is on)
+front_stop_first_ply = {}
 for ln in open(rel("analysis", "structure", "margins.md"), encoding="utf-8"):
     if ln.startswith("## "):
         cases.append([ln[3:].strip(), None, ""])
@@ -136,6 +137,9 @@ for ln in open(rel("analysis", "structure", "margins.md"), encoding="utf-8"):
         for v in re.findall(r"\*\*(\d+\.\d+)\*\*", ln):
             if cases[-1][1] is None or float(v) < cases[-1][1]:
                 cases[-1][1], cases[-1][2] = float(v), ln.split("|")[1].strip()
+    elif ln.startswith("Along the grain: margin") and cases[-1][0].startswith("Front stop FS,"):
+        first_ply = re.search(r"Across the grain \([^)]*\): (\d+\.\d+)\.", ln)
+        front_stop_first_ply[cases[-1][0]] = float(first_ply[1])
 cases = [c for c in cases if c[1] is not None]
 
 
@@ -189,6 +193,7 @@ K = dict(
               cruise_empty=dict(V=cru_e["V"], LD=round(cru_e["LD"], 1), power_W=round(cru_e["power_W"], 1), rho=cru_e["rho"]),
               mass_used_g=A["empty_g"], xcg_used_mm=A["xcg_mm"]),
     structure=dict(cases=[dict(case=c[0], min_margin=c[1], at=c[2], status=c[3]) for c in cases],
+                   front_stop_first_ply_margins=front_stop_first_ply,
                    below_1=[c[0] for c in below]),
     bought=bought,
 )
@@ -242,8 +247,10 @@ L += ["| **Estimated flight speed**, loaded (best L/D of the trim points, Chenna
       "| Case | Design | Smallest margin | Where |", "|---|---|---|---|"]
 L += ["| %s | %s | %s%.2f%s | %s |" % (c[0], c[3], "**" if c[1] < 1 and c[3] == "built" else "", c[1],
                                     " (below 1)**" if c[1] < 1 and c[3] == "built" else "", c[2]) for c in cases]
-L += ["", "Built design below 1.0: %s. Options that were analysed and not built, and a load applied outside its "
+L += ["", "Cases below 1.0 in the table for the built design: %s. Options that were analysed and not built, and a load applied outside its "
       "zone, are listed for the record." % (", ".join(c[0].split(",")[0] for c in below) if below else "**none**"), "",
+      *["The built front stop also has a conservative across-grain first-ply margin of %.2f." % front_stop_first_ply[c[0]]
+        for c in cases if c[3] == "built" and c[0] in front_stop_first_ply], "",
       "## Bought parts (`aircraft/FIXED_MASSES.md`)", "", "| Part | Qty | Model | g each | Weighed | Status |", "|---|---|---|---|---|---|"]
 L += ["| %s | %s | %s | %s | %s | %s |" % (b["part"], b["qty"], b["model"], b["mass_each"], b["weighed"], b["status"]) for b in bought]
 PERF = rel("analysis", "performance", "results.json")

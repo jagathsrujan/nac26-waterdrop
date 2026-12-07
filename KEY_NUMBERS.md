@@ -80,7 +80,9 @@ Margin = allowable / stress at the ultimate load (5th-percentile allowables, gen
 | Front stop FS, nose-in 10 g (152 N ultimate), 3 x 1.5 birch, crossed, 14 mm spokes, window corners r 2, edges glued | option (not built) | 1.99 | sheet 1 (face grain Y) |
 | Front stop FS, nose-in 10 g (152 N ultimate), 2 x 1.5 birch, crossed, 22 mm spokes, window corners r 2, edges glued | built | 1.13 | sheet 1 (face grain X) |
 
-Built design below 1.0: **none**. Options that were analysed and not built, and a load applied outside its zone, are listed for the record.
+Cases below 1.0 in the table for the built design: **none**. Options that were analysed and not built, and a load applied outside its zone, are listed for the record.
+
+The built front stop also has a conservative across-grain first-ply margin of 0.28.
 
 ## Bought parts (`aircraft/FIXED_MASSES.md`)
 

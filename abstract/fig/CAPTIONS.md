@@ -9,8 +9,8 @@
 | 5 | `fig/power.svg` | `abstract/fig/power.svg` | Power required at both sites and full-throttle power available at Chennai. Open circles mark cruise. With the 9 × 6, the loaded aircraft has power to climb up to 19.9 m/s. |
 | 6 | `fig/span.svg` | `abstract/fig/span.svg` | AVL section lift and normalised span loading at cruise and at the trimmed maximum. The inboard wing reaches the section lift limit first. |
 | 7 | `fig/launch.svg` | `abstract/fig/launch.svg` | Simulated height after launch at full throttle, loaded. The dashed line marks the minimum ground clearance. |
-| 8 | `fig/fea_wing.png` | `analysis/structure/cases/wingbox_n6_Stress1.png` | Wing box at n = 6 (ultimate). The highest stress is in the front shear web; margin 1.37. |
-| 9 | `fig/fea_stop.png` | `analysis/structure/cases/front_stop_nose_in_s22_Stress1.png` | Birch front stop with 22 mm spokes under the 10 g nose-in load of the full bottle; margin 1.13. |
+| 8 | `fig/fea_wing.png` | `analysis/structure/cases/wingbox_n6_Stress1.png` | Half-wing stress plot at n = 6 (ultimate). Front web shear governs, with a margin of 1.37. |
+| 9 | `fig/stop_mount.svg` | `abstract/fig/stop_mount.svg` | Fuselage side section. The bottle pushes on the front stop in a nose-first landing. The stop transfers the load into the pod frame. |
 | 10 | `fig/vn.svg` | `abstract/fig/vn.svg` | Chennai V–n envelopes with gust loads and the wing box’s ultimate capacity at the loaded mass. |
 | 11 | `fig/wingstruct.png` | `aircraft/model/img/wing_structure_iso.png` | Wing structure in CAD: ribs on a spar with carbon caps, sheeted leading-edge D-box and servo bays. |
 | 12 | `fig/prop.svg` | `abstract/fig/prop.svg` | Full-throttle (a) thrust and drag and (b) battery current against airspeed for the 10 × 5 and 9 × 6 propellers. The dots are the static thrust with a fresh pack; the dashed line is the T/W = 1.5 limit. |

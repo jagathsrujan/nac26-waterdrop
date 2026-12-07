@@ -8,7 +8,11 @@ newest first.
   branch); `main` stays at M3 (`138d705`) until the user says otherwise. Rules and fresh-clone setup: `AGENTS.md`.
 - **Last done:** abstract v2.1, 15 pages (`dc38cb2`); repository put on GitHub with `AGENTS.md` (rules for every
   agent; `CLAUDE.md` imports it) and `requirements.txt`.
-- **Latest abstract edit:** removed the design summary, QR code and unavailable analysis URL. The cover now has a
+- **Latest abstract edit:** labelled the existing FEA plot (Figure 8) and drew an editable fuselage side section with
+  the bottle load path (Figure 9). Table 7 now reports both the 1.13 along-grain margin and the conservative 0.28
+  across-grain first-ply margin from generated key numbers. The abstract calls for a drop test of the assembled
+  mount. Rebuilt with Carlito and checked 15 A4 pages, all figure and table numbers, and the contents.
+- **Cover edit:** removed the design summary, QR code and unavailable analysis URL. The cover now has a
   larger centred CAD image between the team tables and contents. Rebuilt with Carlito, the font used in the previous
   PDF. Verified all 15 A4 pages, the contents page numbers and the 13 numbered tables. Add an analysis link to
   References once judges can open it. A separate working-tree change to `abstract/fig/three_view.FCStd` was left intact.
@@ -18,15 +22,8 @@ newest first.
   calculations and simulations on pages 5–7, and the CG moment calculation and drain trace on page 13. The PDF
   reports the neutral point and static margin; a centre-of-pressure calculation and measured flight evidence are
   absent. The staged flight tests are planned on page 15, and R6 remains open at the specified air density.
-- **Latest figure review:** keep the local wing FEA in §5 and label the root, applied load and governing front
-  shear web. A labelled pod section showing how the bottle load passes through the front stop into the fuselage
-  would communicate Figure 9's design intent more directly. Report the stop's along-grain margin (1.13) and
-  conservative cross-grain first-ply check (0.28) together in the text or table. A future assembly FEA can add the
-  wing-to-pod load path and global deflection. A whole-airframe CFD result belongs in §4.5. The current CFD result
-  covers an isolated half-span panel.
-- **FEA figure identification:** Figure 8 shows the spar and leading-edge D-box of one half-wing with its root
-  clamped. See Figure 11 for the surrounding wing structure. Figure 9 shows the birch-ply front stop (FS) inside
-  the pod, ahead of the bottle base. See Figure 13(a) for its position in the reservoir assembly.
+- **Analysis follow-up:** a future assembly FEA can add the wing-to-pod load path and global deflection. A
+  whole-airframe CFD result belongs in §4.5. The current CFD result covers an isolated half-span panel.
 - **Release figure edit:** redrew Figure 15 as an editable Inkscape schematic (`abstract/fig/states.svg`) and removed
   the construction-photo block from the abstract. Construction photos are a separate upload. Rebuilt the abstract
   with `python abstract/make_abstract.py` and verified 15 A4 pages.

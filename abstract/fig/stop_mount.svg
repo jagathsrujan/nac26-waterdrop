@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1049 612" width="1049" height="612">
+  <title>Bottle front stop in the fuselage</title>
+  <desc>Schematic fuselage side section based on the Rev B pod and reservoir. Nose left, bottle neck aft. Arrows show the full bottle bearing on the plywood front stop and the load passing into the fuselage frame.</desc>
+  <defs>
+    <marker id="load-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4" markerHeight="4" orient="auto">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#993b2a"/>
+    </marker>
+    <marker id="direction-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto">
+      <path d="M1 1 L9 5 L1 9" fill="none" stroke="#53616c" stroke-width="1.5"/>
+    </marker>
+    <style>
+      text { font: 34px Arial, sans-serif; fill: #20262b }
+      .label { font-weight: 600 }
+      .fuselage { stroke: #5b554a; stroke-width: 4; fill: #f5f1e8; stroke-linejoin: round }
+      .support { stroke: #716142; stroke-width: 3; fill: #dfd1b5 }
+      .leader { fill: none; stroke: #53616c; stroke-width: 2.6; stroke-linecap: round; stroke-linejoin: round }
+      .load { stroke: #993b2a; stroke-width: 5; fill: none; stroke-linecap: round; stroke-linejoin: round; marker-end: url(#load-arrow) }
+    </style>
+  </defs>
+  <rect x="1" y="1" width="1047" height="610" fill="#fff" stroke="#d9d9d9" stroke-width="2"/>
+  <!-- Side wall and floor behind the bottle and its supports. -->
+  <path class="fuselage" d="M55 246 L308 206 H350 Q423 228 535 228 H895 L991 242 V347 L871 449 H308 L55 379 Z"/>
+  <path d="M56 369 L308 439 H870 L991 342" fill="none" stroke="#5b554a" stroke-width="5"/>
+  <path class="support" d="M370 438 V384 H416 V438 Z M685 438 V384 H731 V438 Z"/>
+  <!-- In this section the center opening splits the ring into two pieces. -->
+  <path d="M296 208 H310 V302 H296 Z M296 365 H310 V442 H296 Z" fill="#b78d47" stroke="#715324" stroke-width="3"/>
+  <path d="M310 257 L326 250 H716 Q733 250 753 265 L832 309 H871 V357 H832 L753 399 Q733 414 716 414 H326 L310 406 Z"
+        fill="#dfedf3" stroke="#344955" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M851 309 H880 V357 H851 Z" fill="#dedede" stroke="#344955" stroke-width="3"/>
+  <path d="M530 416 H589 V431 H530 Z" fill="#dfdfdf" stroke="#53616c" stroke-width="2.6"/>
+  <!-- Axial bearing forces at the upper and lower edges of the bottle base. -->
+  <path class="load" d="M511 277 H304"/>
+  <path class="load" d="M511 388 H304"/>
+  <path class="load" d="M300 272 V220 L213 226"/>
+  <path class="load" d="M300 391 V430 L213 407"/>
+  <path d="M174 180 H61" class="leader" marker-end="url(#direction-arrow)"/>
+  <text x="181" y="189">Nose</text>
+  <text class="label" x="246" y="116">Plywood front stop</text>
+  <path class="leader" d="M326 128 L302 162 V206"/>
+  <text class="label" x="495" y="344">Full water bottle</text>
+  <text x="82" y="529">Fuselage frame</text>
+  <path class="leader" d="M249 505 L280 472 L318 445"/>
+  <text x="647" y="529">Bottle saddle</text>
+  <path class="leader" d="M739 505 L709 473 V427"/>
+  <path class="load" d="M344 571 H270"/>
+  <text x="367" y="583" fill="#993b2a">Load in a nose-first landing</text>
+</svg>

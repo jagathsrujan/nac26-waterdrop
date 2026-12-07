@@ -81,6 +81,7 @@ def fea_case(*words):
 
 stop14 = fea_case("Front stop", "2 x 1.5", "14 mm")
 stop22 = fea_case("Front stop", "22 mm")
+stop_first_ply = K["structure"]["front_stop_first_ply_margins"][stop22["case"]]
 hexpod = fea_case("hex cells")
 nominal_drain = next(c for c in dr["cases"] if abs(c["t_drain_s"] - dr["nominal_t_s"]) < 1e-6)
 recess_mm = RI["latch"]["lug_bottom_z"] - RI["belly"]["z"]
@@ -88,7 +89,6 @@ import re  # noqa: E402
 cfd_panel = re.search(r"(\d+) x (\d+) mm", CFD["case"]).groups()
 motor_W = re.search(r"(\d+) W", next(b["model"] for b in K["bought"] if b["part"] == "Motor")).group(1)
 water_share = 100 * mass["water_g"] / mass["loaded_g"]
-fea_min_built = min(c["min_margin"] for c in K["structure"]["cases"] if c.get("status", "built") == "built")
 vent = RI["vent"]
 servo_g = RI["servo"]["mass_g"]
 
@@ -167,7 +167,7 @@ def eq_(key):
     return "Eq. (" + D.r("eq", key) + ")"
 
 
-def F(key, src, cap="", width="100%", cls=""):
+def F(key, src, cap="", width="100%", cls="", labels=None):
     s = os.path.join(REPO, src)
     if not os.path.exists(s):
         return '<p class="missing">[figure %s not available: %s]</p>' % (E(key), E(src))
@@ -177,8 +177,11 @@ def F(key, src, cap="", width="100%", cls=""):
         shutil.copyfile(s, target)
     n = D.new("fig", key)
     D.figs.append((n, key, src, cap))
-    return ('<figure class="%s" style="width:%s"><img src="../fig/%s%s"><figcaption><span class="lab">Figure %d.</span> %s'
-            '</figcaption></figure>' % (cls, width, key, ext, n, cap))
+    graphic = f'<img src="../fig/{key}{ext}">'
+    if labels:
+        graphic = f'<div class="labelled-plot">{graphic}<img src="../fig/{labels}" alt=""></div>'
+    return ('<figure class="%s" style="width:%s">%s<figcaption><span class="lab">Figure %d.</span> %s'
+            '</figcaption></figure>' % (cls, width, graphic, n, cap))
 
 
 def F3(key, srcs, cap):
@@ -270,7 +273,7 @@ fea_labels = {
     "front web, shear (web alone)": ("Wing box under manoeuvre load", r"n = .*?\)", "Front web shear"),
     "IN-V1 (birch, 90 deg) stress across grain": ("Pod grip under finger squeeze", r"\d+ N finger squeeze", "Across the grain of the inner birch veneer (IN-V1)"),
     "OUT (balsa, 0 deg) stress across grain": ("Solid pod side under thumb pressure", r"\d+ N thumb press", "Across the grain of the outer balsa (OUT)"),
-    "sheet 1 (face grain X)": ("Bottle front stop under nose-in landing load", r"\d+ g \(\d+ N ultimate\)", "Along the face grain of sheet 1"),
+    "sheet 1 (face grain X)": ("Bottle front stop under nose-in landing load", r"\d+ g \(\d+ N ultimate\)", "Along the face veneer grain"),
 }
 fea_rows = []
 for case in K["structure"]["cases"]:
@@ -279,7 +282,12 @@ for case in K["structure"]["cases"]:
     name, load_pattern, location = fea_labels.get(case["at"], (case["case"], "", case["at"]))
     load = re.search(load_pattern, case["case"]) if load_pattern else None
     label = E(name) + (f'<br><span class="table-detail">{E(load[0])}</span>' if load else "")
-    fea_rows.append((label, f2(case["min_margin"]), E(location)))
+    margin = f2(case["min_margin"])
+    location = E(location)
+    if case == stop22:
+        margin += f'<br>{f2(stop_first_ply)}'
+        location += '<br>Across the grain (conservative first ply)'
+    fea_rows.append((label, margin, location))
 
 css = open(os.path.join(HERE, "abstract.css"), encoding="utf-8").read()
 
@@ -609,14 +617,17 @@ SOLIDWORKS Simulation with orthotropic laminate properties. %s lists the stress 
 case.</p>''' % (fig_("vn"), f1(vn["empty"]["V_rough_air"]), tab_("fea")))
     A(T("fea", "Reported structural margins at ultimate load", ["Load case", "Margin", "Stress check"],
         fea_rows, "fea", widths=(47, 12, 41), num=(1,), note="Margin = allowable stress divided by calculated stress."))
-    A('''<p>Two parts changed because of these results. The birch front stop that holds the bottle in a nose-in landing
-first had 14 mm spokes and a margin of only %s; with 22 mm spokes it reaches %s (%s). We also tried hexagonal
-lightening cells in the pod sides, but the margin under a thumb press dropped to %s, so the sides stay solid.</p>''' % (
-        f2(stop14["min_margin"]), f2(stop22["min_margin"]), fig_("fea_stop"), f2(hexpod["min_margin"])))
-    A(F2(("fea_wing", "analysis/structure/cases/wingbox_n6_Stress1.png",
-           "Wing box at n = 6 (ultimate). The highest stress is in the front shear web; margin %s." % f2(K["structure"]["cases"][0]["min_margin"])),
-          ("fea_stop", "analysis/structure/cases/front_stop_nose_in_s22_Stress1.png",
-           "Birch front stop with 22 mm spokes under the 10 g nose-in load of the full bottle; margin %s." % f2(stop22["min_margin"]))))
+    A('''<p>We widened the front-stop spokes from 14 to 22 mm (%s). The margin along the grain rose from %s to %s.
+The conservative first-ply check across the grain is below 1, so we still need to drop-test the assembled mount.
+Hexagonal openings in the pod sides brought the thumb-press margin down to %s, so the sides stay solid.</p>''' % (
+        fig_("stop_mount"), f2(stop14["min_margin"]), f2(stop22["min_margin"]), f2(hexpod["min_margin"])))
+    A('<div class="two">' + F(
+        "fea_wing", "analysis/structure/cases/wingbox_n6_Stress1.png",
+        "Half-wing stress plot at n = 6 (ultimate). Front web shear governs, with a margin of %s." %
+        f2(K["structure"]["cases"][0]["min_margin"]), width="49%", labels="wing_stress_labels.svg") + F(
+        "stop_mount", "abstract/fig/stop_mount.svg",
+        "Fuselage side section. The bottle pushes on the front stop in a nose-first landing. The stop transfers "
+        "the load into the pod frame.", width="49%") + '</div>')
     A(F2(("vn", "abstract/fig/vn.svg",
            "Chennai V–n envelopes with gust loads and the wing box’s ultimate capacity at the loaded mass."),
           ("wingstruct", "aircraft/model/img/wing_structure_iso.png",
@@ -671,10 +682,9 @@ in place through the magnetic nose hatch.</p>''' % (
         f0(RL["bottle"]["inner_volume_ml"]), f0(RL["bottle"]["ullage_ml"]), f0(mass["water_centroid_x_mm"]),
         fig_("reservoir"), f0(RI["outlet"]["bore_d"]), fig_("unit"), f1(mass["groups_g"]["Reservoir"])))
     A('<h3>7.2 Mounting</h3>')
-    A('''<p>Two laser-cut saddles and two straps hold the bottle. A crossed birch-ply front stop takes the 10 g nose-in
-load (FEA margin %s, Section 5), so no load passes through the outlet, which sits %s mm inside the belly. With the wing
-off, the straps open and the bottle lifts straight up for weighing before and after the flight.</p>''' % (
-        f2(stop22["min_margin"]), f1(recess_mm)))
+    A('''<p>Two laser-cut saddles and two straps hold the bottle. A crossed birch-ply front stop carries the design load
+for a 10 g nose-first landing (%s). The outlet sits %s mm inside the belly. With the wing off, the straps open and the
+bottle lifts straight up for weighing before and after the flight.</p>''' % (fig_("stop_mount"), f1(recess_mm)))
     A('<h3>7.3 How the release works</h3>')
     A('''<p>We kept the release as simple as we could. One switch on the transmitter drives one receiver channel and one
 servo, with no timer, mixer or program in between. %s shows the four states of the release.</p>''' % (
@@ -857,7 +867,7 @@ the risks we see and what we do about them.</p>''' % (tab_("check"), tab_("risks
         ("Leak before release", "Zero score", "Keep the safety pin in and run tests T1–T5. Modelled gasket margin is %s." % f1(fo["seal_margin_10g"])),
         ("Door stays shut", "No main-round score", "Bench-test the release through 20 cycles. Modelled margins are %s for servo pull and %s for pin travel." % (f1(sv["margin_derated50_worst"]), f2(sv["travel_margin"]))),
         ("Radio signal drops", "Fly-away", "Check that failsafe cuts throttle. Stay clear of the organisers' area. The safety pilot may take over."),
-        ("Hard landing", "Airframe damage", "Reported FEA margins are at least %s. Bring spare parts and use the laser-cut kit and jigs for repairs." % f1(fea_min_built)),
+        ("Hard landing", "Airframe damage", "Inspect the wing and bottle mount after a hard landing. Replace damaged parts before the next flight."),
         ], "risks", widths=(22, 18, 60)))
     A('''<p>Before the zonal round we will do a throw test with a %s kg dummy, measure the static thrust with a fresh
 pack (T/W ≤ 1.5), run the leak tests T1 to T5, run the release 20 times on the bench with a full bottle (drain time
