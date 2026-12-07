@@ -34,7 +34,6 @@ CG = J("analysis", "cg", "results.json")
 MF = J("analysis", "manufacturing", "results.json")
 CFD = J("analysis", "aero", "cfd", "results", "summary.json")
 OPT = J("analysis", "release", "release_options.json")   # release / container concept study (D-034, D-035)
-ANALYSIS_URL = "https://jagathsrujan.github.io/nac26-waterdrop/analysis/"   # GitHub Pages (planned)
 INSTITUTION = "University of Visvesvaraya College of Engineering (UVCE), Bengaluru"
 G0 = 9.81            # standard gravity, m/s^2 (constant)
 
@@ -253,14 +252,6 @@ ax.set_xlabel("empty mass (g)"); ax.set_ylabel("score")
 FS.save(fsc, os.path.join(FIG, "_score_sens"), svg=False)
 dSdm = 100 * mass["water_g"] / mass["empty_g"] ** 2
 
-# QR code for the analysis page
-try:
-    import qrcode
-    qrcode.make(ANALYSIS_URL, box_size=6, border=1).save(os.path.join(FIG, "_qr.png"))
-    QR = '<img class="qr" src="../fig/_qr.png">'
-except Exception:
-    QR = ""
-
 # components (Robu.in placeholders)
 comp = list(csv.DictReader(open(os.path.join(HERE, "research", "components_robu.csv"), encoding="utf-8")))
 
@@ -342,16 +333,6 @@ def build(prev):
       '<style>%s</style></head><body>' % css)
 
     # ---------- cover ----------
-    keydata = T(None, "", (), [
-        ("Span × chord", "%s × %s mm" % (f0(dim["span_mm"]), f0(dim["chord_mm"]))),
-        ("Wing area / aspect ratio", "%s m² / %s" % (f4(S_w), f2(dim["aspect_ratio"]))),
-        ("Length / height", "%s / %s mm" % (f0(dim["overall_length_mm"]), f0(dim["overall_height_mm"]))),
-        ("Mass (loaded / empty)", "%s / %s g est." % (f1(mass["loaded_g"]), f1(mass["empty_g"]))),
-        ("Cruise (loaded / empty)", "%s / %s m/s" % (f0(crL["V_rec"]), f0(crE["V_rec"]))),
-        ("Stall (loaded / empty)", "%s / %s m/s" % (f2(perfL["Vs"]), f2(perfE["Vs"]))),
-        ("Static T/W, empty", "%s (limit 1.5)" % f2(TW96["venue_fresh_TW"])),
-        ("Loaded static margin", "%s %% MAC" % f1(aero["static_margin_pct"])),
-        ("Qualifier score, predicted", f1(K["score"]["qualifier"]))], "kv", widths=(57, 43))
     A('''<section class="cover">
 <div class="masthead"><img class="emblem" src="../brand/uvce_emblem.png">
 <div><div class="inst">University of Visvesvaraya College of Engineering</div>
@@ -373,16 +354,14 @@ def build(prev):
 <col style="width:11%%"><col style="width:16%%"><col style="width:8%%"></colgroup>
 <thead><tr><th scope="col">No.</th><th scope="col">Name</th><th scope="col">Phone</th><th scope="col">Email</th><th scope="col">College</th><th scope="col">Branch</th><th scope="col">Year</th></tr></thead>
 <tbody>%s</tbody></table>
-<div class="cover-grid"><div>%s</div>
-<div class="keybox"><h3>Rev B design figures</h3>%s<div class="qrrow"><p class="link">Detailed analysis, scripts and figures<br><a href="%s">%s</a></p>%s</div></div></div>
+%s
 ''' % (
         E(INSTITUTION),
         "".join('<tr><td>%d</td><th scope="row">[Name]</th><td>[+91 …]</td><td>[Email]</td><td>UVCE</td><td>[Branch]</td><td>[Year]</td></tr>'
                 % i for i in range(1, 5)),
         F("cover_iso", "aircraft/model/img/aircraft_iso.png",
           "Our aircraft in CAD: laser-cut balsa high wing on a balsa pod, twin carbon booms and a cruciform tail. "
-          "The 1 L bottle lies inside the pod, on the centre of gravity."),
-        keydata, ANALYSIS_URL, ANALYSIS_URL, QR))
+          "The 1 L bottle lies inside the pod, on the centre of gravity.", width="74%")))
     A(toc() + "</section>")
 
     # ---------- 1 summary ----------
@@ -405,8 +384,8 @@ Nothing has been weighed yet, so both numbers will change once the first aircraf
         f0(dim["span_mm"]), f0(dim["chord_mm"]), f1(cgr["cg_travel_mm"]), f1(dr["nominal_t_s"]), f1(mass["empty_g"]),
         f1(K["score"]["qualifier"])))
     A('''<p>We used AVL and XFOIL for the aerodynamics, MATLAB for performance, release and CG calculations, and
-SOLIDWORKS Simulation and Flow Simulation for the structure and a CFD check. The scripts and the full results are on
-our analysis page (link and QR code on the cover). %s records the main competition checks for rev B.</p>''' % tab_("rules"))
+SOLIDWORKS Simulation and Flow Simulation for the structure and a CFD check. %s records the main competition checks
+for rev B.</p>''' % tab_("rules"))
     twm = 100 * (1.5 / TW96["venue_fresh_TW"] - 1)
     A(T("rules", "Competition checks for rev B",
         ["Requirement", "Our design", "Evidence or allowance", "§"], [
@@ -899,8 +878,7 @@ full 1 L.</p>''' % f1(mass["loaded_g"] / 1000))
         "UIUC Propeller Data Site, APC Thin Electric 10 × 5 and 9 × 6; DYS D2830 test sheet.",
         "D. Legendre, “Fluid dynamics of airtanker firefighting,” <i>Annu. Rev. Fluid Mech.</i> 56, 2024; Air Tractor AT-802F FRDS brochure.",
         "H. N. Abramson (ed.), <i>The Dynamic Behavior of Liquids in Moving Containers</i>, NASA SP-106, 1966.",
-        "Dassault Systèmes, <i>SOLIDWORKS Simulation and Flow Simulation 2026</i> technical reference.",
-        "Our analysis page with all data and scripts: %s" % ANALYSIS_URL]))
+        "Dassault Systèmes, <i>SOLIDWORKS Simulation and Flow Simulation 2026</i> technical reference."]))
     A('</body></html>')
     return "\n".join(H), D
 

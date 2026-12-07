@@ -8,12 +8,12 @@ newest first.
   branch); `main` stays at M3 (`138d705`) until the user says otherwise. Rules and fresh-clone setup: `AGENTS.md`.
 - **Last done:** abstract v2.1, 15 pages (`dc38cb2`); repository put on GitHub with `AGENTS.md` (rules for every
   agent; `CLAUDE.md` imports it) and `requirements.txt`.
-- **Latest abstract edit:** rewrote the 13 numbered tables and three cover tables. The tables now have shorter
-  captions, print-sized columns and clearer labels for estimates and test plans. The PDF rebuild was checked for all
-  13 captions, the existing 16 table row counts and the 15-page A4 limit.
-- **Cover review:** the report body already gives the figures in the cover summary. Recommend dropping the cover
-  block if the prescribed template allows it. The analysis link returns HTTP 404 as of 2026-12-07. An analysis link
-  can go in References once judges can open it. The PDF is unchanged pending the cover decision.
+- **Latest abstract edit:** removed the design summary, QR code and unavailable analysis URL. The cover now has a
+  larger centred CAD image between the team tables and contents. Rebuilt with Carlito, the font used in the previous
+  PDF. Verified all 15 A4 pages, the contents page numbers and the 13 numbered tables. Add an analysis link to
+  References once judges can open it. A separate working-tree change to `abstract/fig/three_view.FCStd` was left intact.
+- **Table edit:** rewrote the numbered tables and cover tables with shorter captions, print-sized columns and clearer
+  labels for estimates and test plans (`b0570ad`).
 - **Flight evidence review:** checked the current PDF. The worked wing calculations are on page 4, aerodynamic
   calculations and simulations on pages 5–7, and the CG moment calculation and drain trace on page 13. The PDF
   reports the neutral point and static margin; a centre-of-pressure calculation and measured flight evidence are
@@ -34,9 +34,8 @@ newest first.
   4. Abstract placeholders, from the user: team name, members, pilot, mentor and §11 team expertise. Collect the
      separate zip of construction photos once built (`abstract/photos/`, real build photos only).
   5. Webpage: rerun `abstract/make_webpage.py` (old-palette figures; re-plot `analysis/aero/plots.py`,
-     `cfd_post.py`). The PDF links to `https://jagathsrujan.github.io/nac26-waterdrop/analysis/`, which needs
-     GitHub Pages: the repo is private, so the user must decide (make it public, or a separate public Pages repo)
-     before submission.
+     `cfd_post.py`). The planned GitHub Pages URL returned HTTP 404 on 2026-12-07. Confirm the user's preferred
+     publication setup if the team wants to link judges to the analysis.
   6. Check `abstract/REQUIREMENTS_MATRIX.md` against the v2.1 text (R3, R16, R26 and the `RULES.md` T/W row are
      already updated).
 - **Runs anywhere:** 3 (AVL exe needed), 4, 5, 6. **Needs the user's Windows PC** (Fusion, SOLIDWORKS): 1, 2.
@@ -156,8 +155,8 @@ in any repository; `RULES.md` is the checklist made from it).
    team details, model details, plane configuration, electronics & materials, dropping mechanism, team expertise,
    photographs) + `abstract/OUTLINE.md`. Figures: collect into `abstract/fig/` with `CAPTIONS.md`. Team names,
    college and zone are placeholders. Check page count ≤ 15 with `pypdf`.
-4. **Analysis webpage**: static HTML in `docs/analysis/index.html` with all tables/figures; GitHub Pages URL in the
-   PDF (+ QR via `qrcode`). Pushing to a public repo needs the user's OK.
+4. **Analysis webpage**: static HTML in `docs/analysis/index.html` with all tables/figures. Pushing to a public repo
+   needs the user's OK.
 5. Update `abstract/REQUIREMENTS_MATRIX.md`, `aircraft/REQUIREMENTS.md` (R3 met with 9 × 6, R16 met 14.3 s, R26
    receiver selected), `RULES.md` T/W row; commit.
 
@@ -213,7 +212,9 @@ has about a third of a page free for the team-expertise text). v1 is kept as `ab
 
 ## Tools and quirks
 - MATLAB via the `matlab` MCP (`run_matlab_file`); never `restoredefaultpath`. Python 3.13 (numpy, matplotlib,
-  pypdf, qrcode). AVL at `tools/avl/avl352.exe`; XFOIL at `tools/xfoil/` (not committed).
+  pypdf). AVL at `tools/avl/avl352.exe`; XFOIL at `tools/xfoil/` (not committed).
+- For the PDF rebuild, make Calibri or Carlito available to the browser. The current report prints in 15 pages
+  with Carlito on macOS. The Arial fallback used 16 pages.
 - SOLIDWORKS 2026 API from PowerShell `Add-Type` C# (FEA: `analysis/structure/run_fea.ps1`; CFD:
   `analysis/aero/cfd/run_cfd.ps1`, interop DLLs made by `cfd_interop.ps1` in `%LOCALAPPDATA%\nac26-cfd`).
 - Figure style: `abstract/style/figstyle.py` / `figstyle.m` (same palette, one y-axis per chart).
