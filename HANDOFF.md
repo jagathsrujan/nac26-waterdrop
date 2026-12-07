@@ -8,6 +8,9 @@ newest first.
   branch); `main` stays at M3 (`138d705`) until the user says otherwise. Rules and fresh-clone setup: `AGENTS.md`.
 - **Last done:** abstract v2.1, 15 pages (`dc38cb2`); repository put on GitHub with `AGENTS.md` (rules for every
   agent; `CLAUDE.md` imports it) and `requirements.txt`.
+- **Latest abstract edit:** rewrote the 13 numbered tables and three cover tables. The tables now have shorter
+  captions, print-sized columns and clearer labels for estimates and test plans. The PDF rebuild was checked for all
+  13 captions, the existing 16 table row counts and the 15-page A4 limit.
 - **Flight evidence review:** checked the current PDF. The worked wing calculations are on page 4, aerodynamic
   calculations and simulations on pages 5–7, and the CG moment calculation and drain trace on page 13. The PDF
   reports the neutral point and static margin; a centre-of-pressure calculation and measured flight evidence are
@@ -16,7 +19,7 @@ newest first.
   and global deflection, and a whole-airframe CFD result belongs in §4.5. The current CFD result covers an
   isolated half-span panel. The front-stop margin 1.13 is along the veneer grain; `analysis/structure/margins.md`
   also records the conservative cross-grain first-ply check (minimum 0.28).
-- **Latest abstract edit:** redrew Figure 15 as an editable Inkscape schematic (`abstract/fig/states.svg`) and removed
+- **Release figure edit:** redrew Figure 15 as an editable Inkscape schematic (`abstract/fig/states.svg`) and removed
   the construction-photo block from the abstract. Construction photos are a separate upload. Rebuilt the abstract
   with `python abstract/make_abstract.py` and verified 15 A4 pages.
 - **Next, in order** (details under "In progress / not done" below):

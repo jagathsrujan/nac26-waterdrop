@@ -202,18 +202,33 @@ def F2(a, b):
     return '<div class="two">%s%s</div>' % (F(*a, width="49%"), F(*b, width="49%"))
 
 
-def T(key, cap, head, rows, cls="", num=(), total=()):
-    """Engineering table: caption above, rules top / below the head / bottom, numeric columns right-aligned."""
+def T(key, cap, head, rows, cls="", *, widths=(), num=(), total=(), note=""):
+    """Set column widths for print and keep the table text selectable in the PDF."""
     n = D.new("tab", key) if key else None
-    cl = lambda i: ' class="n"' if i in num else ""
-    h = "".join("<th%s>%s</th>" % (cl(i), x) for i, x in enumerate(head))
-    b = "".join('<tr%s>%s</tr>' % (' class="total"' if j in total else "",
-                                   "".join("<td%s>%s</td>" % (cl(i), x) for i, x in enumerate(r)))
-                for j, r in enumerate(rows))
-    c = '<caption><span class="lab">Table %d.</span> %s</caption>' % (n, cap) if n else ""
+    caption = f'<caption><span class="table-no">Table {n}.</span> {cap}' if n else ""
+    if n and note:
+        caption += f' <span class="table-note">{note}</span>'
+    if n:
+        caption += "</caption>"
+    cols = "<colgroup>" + "".join(f'<col style="width:{width}%">' for width in widths) + "</colgroup>" if widths else ""
+
+    def cell(tag, i, value, scope=""):
+        align = ' class="n"' if i in num else ""
+        scope_attr = f' scope="{scope}"' if scope else ""
+        return f"<{tag}{scope_attr}{align}>{value}</{tag}>"
+
+    header = ""
+    if head:
+        header = "<thead><tr>" + "".join(cell("th", i, value, "col") for i, value in enumerate(head)) + "</tr></thead>"
+    body = []
+    for j, row in enumerate(rows):
+        cells = cell("th", 0, row[0], "row")
+        cells += "".join(cell("td", i, value) for i, value in enumerate(row[1:], 1))
+        row_class = ' class="total"' if j in total else ""
+        body.append(f"<tr{row_class}>{cells}</tr>")
     if len(rows) <= 5:
-        cls += " keep"                     # short tables never split across pages
-    return '<table class="%s">%s<thead><tr>%s</tr></thead><tbody>%s</tbody></table>' % (cls, c, h, b)
+        cls += " keep"
+    return f'<table class="{cls}">{caption}{cols}{header}<tbody>{"".join(body)}</tbody></table>'
 
 
 def EQN(key, *parts):
@@ -259,9 +274,21 @@ def cpick(item, prod_sub=""):
 
 mot = cpick("motor"); esc = cpick("ESC"); lipo = cpick("LiPo"); srv = cpick("servo"); rad = cpick("transmitter + receiver")
 
-# structure cases (built design only)
-fea_rows = [(E(c["case"].split(",")[0] + "," + ",".join(c["case"].split(",")[1:3])), f2(c["min_margin"]), E(c["at"]))
-            for c in K["structure"]["cases"] if c.get("status", "built") == "built"]
+# Report labels for the built structure cases. The analysis files keep the full case names.
+fea_labels = {
+    "front web, shear (web alone)": ("Wing box under manoeuvre load", r"n = .*?\)", "Front web shear"),
+    "IN-V1 (birch, 90 deg) stress across grain": ("Pod grip under finger squeeze", r"\d+ N finger squeeze", "Across the grain of the inner birch veneer (IN-V1)"),
+    "OUT (balsa, 0 deg) stress across grain": ("Solid pod side under thumb pressure", r"\d+ N thumb press", "Across the grain of the outer balsa (OUT)"),
+    "sheet 1 (face grain X)": ("Bottle front stop under nose-in landing load", r"\d+ g \(\d+ N ultimate\)", "Along the face grain of sheet 1"),
+}
+fea_rows = []
+for case in K["structure"]["cases"]:
+    if case.get("status", "built") != "built":
+        continue
+    name, load_pattern, location = fea_labels.get(case["at"], (case["case"], "", case["at"]))
+    load = re.search(load_pattern, case["case"]) if load_pattern else None
+    label = E(name) + (f'<br><span class="table-detail">{E(load[0])}</span>' if load else "")
+    fea_rows.append((label, f2(case["min_margin"]), E(location)))
 
 css = open(os.path.join(HERE, "abstract.css"), encoding="utf-8").read()
 
@@ -315,16 +342,16 @@ def build(prev):
       '<style>%s</style></head><body>' % css)
 
     # ---------- cover ----------
-    keydata = T(None, "", ["", ""], [
-        ("Span / chord", "%s / %s mm" % (f0(dim["span_mm"]), f0(dim["chord_mm"]))),
+    keydata = T(None, "", (), [
+        ("Span × chord", "%s × %s mm" % (f0(dim["span_mm"]), f0(dim["chord_mm"]))),
         ("Wing area / aspect ratio", "%s m² / %s" % (f4(S_w), f2(dim["aspect_ratio"]))),
         ("Length / height", "%s / %s mm" % (f0(dim["overall_length_mm"]), f0(dim["overall_height_mm"]))),
-        ("Empty / loaded mass", "%s / %s g (est.)" % (f1(mass["empty_g"]), f1(mass["loaded_g"]))),
-        ("Est. flight speed", "%s m/s loaded, %s m/s empty" % (f0(crL["V_rec"]), f0(crE["V_rec"]))),
-        ("Stall speed (venue)", "%s / %s m/s" % (f2(perfL["Vs"]), f2(perfE["Vs"]))),
-        ("T/W without payload", "%s (rule ≤ 1.5)" % f2(TW96["venue_fresh_TW"])),
-        ("Static margin, loaded", "%s %% MAC" % f1(aero["static_margin_pct"])),
-        ("Predicted score", "%s (qualifier)" % f1(K["score"]["qualifier"]))], "kv")
+        ("Mass (loaded / empty)", "%s / %s g est." % (f1(mass["loaded_g"]), f1(mass["empty_g"]))),
+        ("Cruise (loaded / empty)", "%s / %s m/s" % (f0(crL["V_rec"]), f0(crE["V_rec"]))),
+        ("Stall (loaded / empty)", "%s / %s m/s" % (f2(perfL["Vs"]), f2(perfE["Vs"]))),
+        ("Static T/W, empty", "%s (limit 1.5)" % f2(TW96["venue_fresh_TW"])),
+        ("Loaded static margin", "%s %% MAC" % f1(aero["static_margin_pct"])),
+        ("Qualifier score, predicted", f1(K["score"]["qualifier"]))], "kv", widths=(57, 43))
     A('''<section class="cover">
 <div class="masthead"><img class="emblem" src="../brand/uvce_emblem.png">
 <div><div class="inst">University of Visvesvaraya College of Engineering</div>
@@ -334,17 +361,23 @@ def build(prev):
 <div class="subtitle">Aerial Firefighting Challenge: design of our water-drop aircraft, revision B</div>
 <h2 class="plain">Team details</h2>
 <table class="team">
-<tr><th>Team name</th><td>[Team name]</td><th>Zone</th><td>IIT Madras</td></tr>
-<tr><th>Institution</th><td colspan="3">%s</td></tr>
-<tr><th>Pilot (flyer)</th><td>[Name]</td><th>Faculty mentor</th><td>[Name]</td></tr>
+<colgroup><col style="width:17%%"><col style="width:33%%"><col style="width:17%%"><col style="width:33%%"></colgroup>
+<tbody>
+<tr><th scope="row">Team name</th><td>[Team name]</td><th scope="row">Zonal venue</th><td>IIT Madras</td></tr>
+<tr><th scope="row">Institution</th><td colspan="3">%s</td></tr>
+<tr><th scope="row">Pilot</th><td>[Name]</td><th scope="row">Faculty mentor</th><td>[Name]</td></tr>
+</tbody>
 </table>
-<table class="members"><thead><tr><th>No.</th><th>Name</th><th>Phone</th><th>E-mail</th><th>College</th><th>Branch</th><th>Year</th></tr></thead>
+<table class="members" aria-label="Team roster">
+<colgroup><col style="width:6%%"><col style="width:20%%"><col style="width:15%%"><col style="width:24%%">
+<col style="width:11%%"><col style="width:16%%"><col style="width:8%%"></colgroup>
+<thead><tr><th scope="col">No.</th><th scope="col">Name</th><th scope="col">Phone</th><th scope="col">Email</th><th scope="col">College</th><th scope="col">Branch</th><th scope="col">Year</th></tr></thead>
 <tbody>%s</tbody></table>
 <div class="cover-grid"><div>%s</div>
-<div class="keybox"><h3>Key data</h3>%s<div class="qrrow"><p class="link">Detailed analysis (data, scripts, figures):<br><a href="%s">%s</a></p>%s</div></div></div>
+<div class="keybox"><h3>Rev B design figures</h3>%s<div class="qrrow"><p class="link">Detailed analysis, scripts and figures<br><a href="%s">%s</a></p>%s</div></div></div>
 ''' % (
         E(INSTITUTION),
-        "".join("<tr><td>%d</td><td>[Name]</td><td>[+91 …]</td><td>[e-mail]</td><td>UVCE</td><td>[Branch]</td><td>[Year]</td></tr>"
+        "".join('<tr><td>%d</td><th scope="row">[Name]</th><td>[+91 …]</td><td>[Email]</td><td>UVCE</td><td>[Branch]</td><td>[Year]</td></tr>'
                 % i for i in range(1, 5)),
         F("cover_iso", "aircraft/model/img/aircraft_iso.png",
           "Our aircraft in CAD: laser-cut balsa high wing on a balsa pod, twin carbon booms and a cruciform tail. "
@@ -373,42 +406,42 @@ Nothing has been weighed yet, so both numbers will change once the first aircraf
         f1(K["score"]["qualifier"])))
     A('''<p>We used AVL and XFOIL for the aerodynamics, MATLAB for performance, release and CG calculations, and
 SOLIDWORKS Simulation and Flow Simulation for the structure and a CFD check. The scripts and the full results are on
-our analysis page (link and QR code on the cover). %s lists each rule of the problem statement next to our value and
-the margin we have.</p>''' % tab_("rules"))
+our analysis page (link and QR code on the cover). %s records the main competition checks for rev B.</p>''' % tab_("rules"))
     twm = 100 * (1.5 / TW96["venue_fresh_TW"] - 1)
-    A(T("rules", "Rules of the problem statement and how rev B meets them.",
-        ["Rule (problem statement)", "Rev B", "Margin or evidence", "Section"], [
-        ("Fixed-wing RC aircraft designed and built by the team (no RTF, ARF or BNF kits)", "our own design, laser-cut kit and printed jigs", "CAD, separate photo upload", "3, 9"),
-        ("Wingspan ≤ 1 m", "%s mm" % f0(dim["span_mm"]), "%s mm" % f0(1000 - dim["span_mm"]), "3"),
-        ("Propeller ≤ 13 in, not metal", "%s in, plastic" % f0(dim["prop_in"]), "%s in" % f0(13 - dim["prop_in"]), "6"),
-        ("Thrust-to-weight ratio ≤ 1.5 without payload", "%s (fresh pack, venue air)" % f2(TW96["venue_fresh_TW"]), "%s %%" % f0(twm), "6"),
-        ("Electric motor only", "brushless outrunner, 1000 KV", "met", "6"),
-        ("No gyro, FPV or programming; 2.4 GHz, receiver mode only", "plain 6-channel PWM receiver", "no mixes, no timers", "6, 10"),
-        ("Release by the pilot on one channel, no automation", "one switch, one servo", "command chain in 7.3", "7"),
-        ("Sealed, securely mounted, removable reservoir inside the aircraft, counted in the empty mass", "1 L PET bottle in two saddles with straps and a front stop", "included: %s g" % f1(mass["groups_g"]["Reservoir"]), "7"),
-        ("At least 30 s of loaded flight; at most 3 min from take-off to landing", "%s s loaded, %s s in total" % (f0(mi_["loaded_before_release_s"]), f0(mi_["total_s"])), "%s s spare" % f0(mi_["limit_s"] - mi_["total_s"]), "4"),
-        ("No visible leakage before the commanded release", "gasketed outlet, latched door, vented cap, safety pin", "seal margin %s at 10 g" % f1(fo["seal_margin_10g"]), "7.4"),
-        ], "comp"))
+    A(T("rules", "Competition checks for rev B",
+        ["Requirement", "Our design", "Evidence or allowance", "§"], [
+        ("Team-designed and built fixed-wing RC aircraft. RTF, ARF and BNF kits excluded.", "Laser-cut airframe with team-designed jigs", "CAD and separate build photos", "3, 9"),
+        ("Wingspan ≤ 1 m", "%s mm" % f0(dim["span_mm"]), "%s mm to the limit" % f0(1000 - dim["span_mm"]), "3"),
+        ("Non-metal propeller, ≤ 13 in", "%s in plastic propeller" % f0(dim["prop_in"]), "%s in to the limit" % f0(13 - dim["prop_in"]), "6"),
+        ("Empty thrust-to-weight ratio ≤ 1.5", "Estimated %s with a fresh pack at Chennai" % f2(TW96["venue_fresh_TW"]), "%s %% thrust headroom. Scale test pending." % f0(twm), "6"),
+        ("Electric propulsion", "Brushless outrunner, 1000 KV", "Motor and battery listed in §6", "6"),
+        ("2.4 GHz receiver mode. Gyro, FPV and programming excluded.", "6-channel PWM receiver", "Direct channels, with mixes and timers disabled", "6, 10"),
+        ("Pilot commands release on one channel", "One switch drives one servo", "Release sequence in §7.3", "7"),
+        ("Sealed, removable internal reservoir fixed securely and counted in empty mass", "1 L PET bottle on saddles, held by straps and a front stop", "%s g counted in empty mass" % f1(mass["groups_g"]["Reservoir"]), "7"),
+        ("Loaded flight ≥ 30 s. Total flight ≤ 3 min.", "Planned %s s loaded, %s s overall" % (f0(mi_["loaded_before_release_s"]), f0(mi_["total_s"])), "%s s spare on the plan" % f0(mi_["limit_s"] - mi_["total_s"]), "2, 4"),
+        ("No visible leakage before release", "Gasketed door, latch, vented cap and safety pin", "Predicted seal margin %s at 10 g. Leak tests planned." % f1(fo["seal_margin_10g"]), "7.5"),
+        ], "comp", widths=(31, 32, 29, 8)))
     nom = [
-        (s_("AR"), "aspect ratio", "–"), (s_("b"), "wing span", "m"), (s_("c"), "wing chord (= MAC)", "m"),
-        (s_("C", "L") + ", " + s_("C", "L,max"), "lift coefficient, trimmed maximum", "–"),
-        (s_("C", "D0") + ", " + s_("K"), "drag polar: zero-lift drag, induced factor", "–"),
-        (s_("C", "d"), "discharge coefficient of the outlet", "–"), (s_("D"), "drag", "N"),
-        (s_("g"), "gravitational acceleration (9.81)", "m/s²"), (s_("h", "0"), "water head above the outlet", "m"),
-        (s_("L") + "/" + s_("D"), "lift-to-drag ratio", "–"),
-        (s_("m", "e") + ", " + s_("m", "w"), "empty mass, water mass", "g"), (s_("n"), "load factor", "–"),
-        (s_("P") + ", " + s_("p"), "power, pressure", "W, Pa"), (s_("S"), "wing area", "m²"),
-        (s_("S", "h") + ", " + s_("S", "v"), "horizontal, vertical tail area", "m²"),
-        (s_("l", "h") + ", " + s_("l", "v"), "tail arms", "m"),
-        ("SM", "static margin", "% MAC"), (s_("T", "0"), "static thrust", "N"),
-        (s_("V") + ", " + s_("V", "s"), "airspeed, stall speed", "m/s"),
-        (s_("V", "H") + ", " + s_("V", "V"), "tail volume coefficients", "–"), (s_("W"), "weight", "N"),
-        (s_("x", "cg") + ", " + s_("x", "np"), "CG, neutral point (aft of wing LE)", "mm"),
-        ("ρ, ρ<sub>w</sub>", "density of air, of water", "kg/m³"),
+        (s_("AR"), "Wing aspect ratio", "–"), (s_("b"), "Wingspan", "m"), (s_("c"), "Wing chord (equal to MAC)", "m"),
+        (s_("C", "L") + ", " + s_("C", "L,max"), "Lift coefficient and trimmed maximum", "–"),
+        (s_("C", "D0") + ", " + s_("K"), "Zero-lift drag coefficient and induced-drag factor", "–"),
+        (s_("C", "d"), "Outlet discharge coefficient", "–"), (s_("D"), "Drag force", "N"),
+        (s_("g"), "Acceleration due to gravity (%s)" % f2(G0), "m/s²"), (s_("h", "0"), "Water head above the outlet", "m"),
+        (s_("L") + "/" + s_("D"), "Lift-to-drag ratio", "–"),
+        (s_("m", "e") + ", " + s_("m", "w"), "Empty-aircraft mass and water mass", "g"), (s_("n"), "Load factor", "–"),
+        (s_("P") + ", " + s_("p"), "Power and pressure", "W, Pa"), (s_("S"), "Wing area", "m²"),
+        (s_("S", "h") + ", " + s_("S", "v"), "Horizontal and vertical tail areas", "m²"),
+        (s_("l", "h") + ", " + s_("l", "v"), "Horizontal and vertical tail arms", "m"),
+        ("SM", "Static margin", "% MAC"), (s_("T", "0"), "Static thrust", "N"),
+        (s_("V") + ", " + s_("V", "s"), "Airspeed and stall speed", "m/s"),
+        (s_("V", "H") + ", " + s_("V", "V"), "Horizontal and vertical tail-volume coefficients", "–"), (s_("W"), "Weight", "N"),
+        (s_("x", "cg") + ", " + s_("x", "np"), "CG and neutral point, aft of wing LE", "mm"),
+        ("ρ, ρ<sub>w</sub>", "Density of air and water", "kg/m³"),
     ]
     half = (len(nom) + 1) // 2
     rows = [a + (b if b else ("", "", "")) for a, b in zip(nom[:half], nom[half:] + [None])]
-    A(T("nom", "Nomenclature.", ["Symbol", "Meaning", "Unit", "Symbol", "Meaning", "Unit"], rows, "nom"))
+    A(T("nom", "Symbols used in the calculations", ["Symbol", "Quantity", "Unit", "Symbol", "Quantity", "Unit"],
+        rows, "nom", widths=(9, 31, 10, 10, 30, 10), note="MAC is mean aerodynamic chord."))
 
     # ---------- 2 plane configuration ----------
     A(H2("2. Plane configuration and how it helps in the competition"))
@@ -432,14 +465,14 @@ no undercarriage to carry.</p>''' % f0(dim["tail_arm_h_mm"]))
 balsa stock and one 1.5 mm birch-ply stock, glued in layers where a part has to be thicker. Only two items have to be
 bought, and the laser-cut parts locate themselves with tabs and slots, so the build needs almost no measuring. %s
 lists the options we compared and why we chose each one; the D- and M- numbers refer to our decision log.</p>''' % tab_("choices"))
-    A(T("choices", "Main design choices.", ["Item", "Options we studied", "Chosen, and why", "Decision"], [
-        ("Wing structure", "foam-block (XPS) wing; built-up balsa", "built-up balsa: the lightest wing we found that carries the n = 6 ultimate load and can be repaired", "D-003, D-024 to D-032"),
-        ("Fuselage", "3-D printed PLA or ASA pod; balsa box", "balsa box: a printed pod for the same loads weighed 150 g or more", "D-052 to D-068"),
-        ("Reservoir", "custom tank; bottle upright; bottle along the pod", "1 L PET bottle along the pod, neck aft: sealed, light, water centre on the CG", "D-035, D-037"),
-        ("Release", "valve or butterfly; side door; rear-hinged trap door with pin latch", "trap door with a pin: one servo pulls one pin and the door trails open, out of the stream", "D-034, D-040"),
-        ("Wood stock", "21 sheet types; one balsa and one ply stock", "one 1.5 mm balsa and one 1.5 mm birch ply, laminated: same mass, two items to buy", "P1"),
-        ("Propeller", "10 × 5; 9 × 6; 9 × 5", "9 × 6: T/W %s keeps clear of the 1.5 limit and the motor stays inside its rating" % f2(TW96["venue_fresh_TW"]), "M5-2"),
-        ], "kv3"))
+    A(T("choices", "Design decisions and why we made them", ["Part", "Options considered", "What we chose", "Log ref."], [
+        ("Wing", "XPS foam or built-up balsa", "Built-up balsa was the lightest repairable wing that carried the n = 6 ultimate load in our analysis.", "D-003<br>D-024 to D-032"),
+        ("Fuselage", "Printed PLA or ASA pod, or a balsa box", "We went with a balsa box. The printed pod sized for the same loads came out at 150 g or more.", "D-052 to D-068"),
+        ("Reservoir", "Custom tank, upright bottle or bottle laid flat", "A sealed 1 L PET bottle sits lengthwise, neck aft, with the water centred on the CG.", "D-035, D-037"),
+        ("Release", "Valve, butterfly valve, side door or rear-hinged door", "One servo pulls the latch pin. The rear hinge lets the door swing clear of the water stream.", "D-034, D-040"),
+        ("Wood stock", "21 sheet types or two standard sheets", "We buy 1.5 mm balsa and 1.5 mm birch ply and laminate them for thicker parts. The mass stays the same.", "P1"),
+        ("Propeller", "10 × 5, 9 × 6 or 9 × 5", "The 9 × 6 gives an estimated T/W of %s against the 1.5 limit and keeps the motor within its rating." % f2(TW96["venue_fresh_TW"]), "M5-2"),
+        ], "choices", widths=(14, 24, 47, 15)))
 
     # ---------- 3 model details ----------
     A(H2("3. Model details: dimensions and wing area"))
@@ -518,18 +551,18 @@ supplies this at about %s %% throttle and %s A. %s lists the speeds and %s shows
     A(EQN("dp", mi("D"), EQ, fr(Wt, mr(mi("L"), mo("/"), mi("D"))), EQ, fr(Q(f2(W_L), "N"), mn(f2(crL["LD"]))), EQ,
           Q(f2(crL["drag_N"]), "N"), ",", SEP, mi("P"), EQ, mi("D"), mo("&#8290;"), mi("V"), EQ,
           Q(f2(crL["drag_N"]), "N"), X, Q(f0(crL["V_rec"]), "m/s"), EQ, Q(f1(crL["P_air_W"]), "W")))
-    A(T("speeds", "Speeds and performance at the venue (ρ = %s kg/m³)." % f2(rho_v),
-        ["Quantity", "Unit", "Loaded, %s g" % f0(mass["loaded_g"]), "Empty, %s g" % f0(mass["empty_g"]), "Source"], [
-        ("Stall speed, trimmed C<sub>L,max</sub> %s" % f2(CLmax_v), "m/s", f2(perfL["Vs"]), f2(perfE["Vs"]), eq_("vs")),
-        ("Best L/D speed", "m/s", f1(perfL["V_best_LD"]), f1(perfE["V_best_LD"]), eq_("vmd")),
-        ("Estimated flight (cruise) speed", "m/s", f1(crL["V_rec"]), f1(crE["V_rec"]), "chosen"),
-        ("Cruise speed / stall speed", "–", f2(crL["V_over_Vs"]), f2(crE["V_over_Vs"]), ""),
+    A(T("speeds", "Estimated flight performance at Chennai",
+        ["Quantity", "Unit", "Loaded<br>%s g" % f0(mass["loaded_g"]), "Empty<br>%s g" % f0(mass["empty_g"]), "Basis"], [
+        ("Stall speed (trimmed C<sub>L,max</sub> = %s)" % f2(CLmax_v), "m/s", f2(perfL["Vs"]), f2(perfE["Vs"]), eq_("vs")),
+        ("Speed for best lift-to-drag ratio", "m/s", f1(perfL["V_best_LD"]), f1(perfE["V_best_LD"]), eq_("vmd")),
+        ("Planned cruise speed", "m/s", f1(crL["V_rec"]), f1(crE["V_rec"]), "Flight plan"),
+        ("Cruise speed ÷ stall speed", "–", f2(crL["V_over_Vs"]), f2(crE["V_over_Vs"]), "From the speeds above"),
         ("Lift-to-drag ratio at cruise", "–", f1(crL["LD"]), f1(crE["LD"]), eq_("clc")),
-        ("Battery current at cruise", "A", f1(crL["I_batt_A"]), f1(crE["I_batt_A"]), "motor model"),
-        ("Maximum level speed", "m/s", f1(perfL["V_max_level"]), f1(perfE["V_max_level"]), "motor model"),
-        ("Maximum rate of climb", "m/s", f2(perfL["ROC_max"]), f2(perfE["ROC_max"]), "motor model"),
-        ("Minimum hand-launch throw speed", "m/s", f1(la["min_throw_rho115"]), "–", "launch simulation"),
-        ], "speeds", num=(2, 3)))
+        ("Battery current at cruise", "A", f1(crL["I_batt_A"]), f1(crE["I_batt_A"]), "Motor model"),
+        ("Maximum level speed", "m/s", f1(perfL["V_max_level"]), f1(perfE["V_max_level"]), "Motor model"),
+        ("Maximum climb rate", "m/s", f2(perfL["ROC_max"]), f2(perfE["ROC_max"]), "Motor model"),
+        ("Minimum hand-launch speed", "m/s", f1(la["min_throw_rho115"]), "–", "Launch simulation"),
+        ], "speeds", widths=(40, 9, 14, 14, 23), num=(2, 3), note="Air density %s kg/m³." % f2(rho_v)))
     A(F("power", "abstract/fig/power.svg",
         "Power required at both sites and full-throttle power available at Chennai. Open circles mark cruise. "
         "With the 9 × 6, the loaded aircraft has power to climb up to %s m/s." % f1(perfL["V_max_level"]), width="72%"))
@@ -566,37 +599,37 @@ number and mesh level. For the design we keep the AVL and XFOIL values and will 
 and flight tests. Pressure and velocity plots are on the analysis page.</p>''' % (
         tab_("tools"), CFD["iterations"], cfd_panel[0], cfd_panel[1], f0(crL["V_rec"]), f3(CFD["CL_cfd"]), f3(CFD["CL_avl"]), pm(CFD["CL_diff_pct"], "%+.0f"), f3(CFD["CD_cfd"]),
         f3(CFD["CD_avl_plus_profile"] or CFD["CDi_avl"])))
-    A(T("tools", "How we checked each analysis tool.", ["Tool, used for", "Checked against", "Agreement"], [
-        ("AVL 3.52 vortex lattice: lift, stability, trim", "finite-wing lift slope (Helmbold) and Oswald factor (Raymer)",
-         "lift slope %s %%; e %.2f against %.2f" % (pm(P["sanity"]["CLa_diff_pct"]), P["sanity"]["e_avl_trefftz_loaded"], P["sanity"]["e_raymer"])),
-        ("XFOIL 6.99: section polars", "UIUC wind-tunnel data for SD7062 (Selig et al.)",
-         "c<sub>l,max</sub> %s at Re 1.5 × 10⁵ against 1.63 measured at 2 × 10⁵" % f2(P["sanity"]["clmax_xfoil_150k"])),
+    A(T("tools", "Checks on the calculations and simulations", ["Method", "Benchmark", "Result"], [
+        ("AVL 3.52 for lift, stability and trim", "Helmbold lift slope and Raymer's Oswald factor",
+         "Lift slope %s %%. Oswald factor %.2f from AVL and %.2f from Raymer." % (pm(P["sanity"]["CLa_diff_pct"]), P["sanity"]["e_avl_trefftz_loaded"], P["sanity"]["e_raymer"])),
+        ("XFOIL 6.99 for airfoil polars", "UIUC wind-tunnel data for SD7062",
+         "Peak section lift coefficient %s at Re 1.5 × 10⁵. The tunnel measured 1.63 at Re 2 × 10⁵." % f2(P["sanity"]["clmax_xfoil_150k"])),
         ("MATLAB propulsion model", "DYS static thrust tests, 10 × 5 and 9 × 6",
-         "matches both points (%s g, %s g)" % (f0(CAL["10x5"]["T_g"]), f0(CAL["9x6"]["T_g"]))),
-        ("SOLIDWORKS Simulation (FEA)", "cantilever beam, hand solution", "tip deflection −0.9 %"),
+         "Model fitted to both measured points (%s g and %s g)." % (f0(CAL["10x5"]["T_g"]), f0(CAL["9x6"]["T_g"]))),
+        ("SOLIDWORKS Simulation (FEA)", "Hand calculation for a cantilever beam", "FEA tip deflection was 0.9% lower."),
         ("SOLIDWORKS Flow Simulation (CFD)", "AVL and XFOIL on the same wing panel", "C<sub>L</sub> %s %%" % pm(CFD["CL_diff_pct"], "%+.0f")),
-        ], "kv3"))
+        ], "tools", widths=(25, 29, 46)))
 
     # ---------- 5 structure and materials ----------
     A(H2("5. Construction materials and structure"))
     A('''<p>We limited ourselves to one stock of each wood and to generic local balsa, since we cannot rely on buying
 light, sorted sheets. For strength we use the values of balsa at 0.12 g/cm³ and for mass the values at 0.14 g/cm³, so
 the estimate errs on the heavy and weak side. %s lists the values and their sources.</p>''' % tab_("materials"))
-    A(T("materials", "Materials and the design values we used.", ["Material (one stock each)", "Design values", "Source"], [
-        ("Balsa 1.5 mm, generic local grade", "strength at 0.12 g/cm³ (E ≈ 2.4 GPa, MOR ≈ 15 MPa, shear ≈ 1.5 MPa); mass at 0.14 g/cm³", "USDA Wood Handbook FPL-GTR-190, scaled by density"),
-        ("Birch plywood 1.5 mm (3-ply)", "bending strength 65.9 MPa, E 16.5 GPa, 0.65 to 0.68 g/cm³", "Handbook of Finnish Plywood"),
-        ("Carbon tube 10 × 8 mm, carbon strip spar caps", "E ≥ 100 GPa (estimate, to be checked with a bend test)", "supplier datasheets"),
-        ("PETG (servo frames, hatches)", "survives 45 to 60 °C in the sun; PLA only for jigs", "BCN3D and Prusament data sheets"),
-        ], "kv3"))
+    A(T("materials", "Materials and design assumptions", ["Stock or part", "Values used", "Source"], [
+        ("1.5 mm local balsa", "Strength basis 0.12 g/cm³ (E ≈ 2.4 GPa, MOR ≈ 15 MPa, shear ≈ 1.5 MPa). Mass basis 0.14 g/cm³.", "USDA Wood Handbook FPL-GTR-190, scaled by density"),
+        ("1.5 mm birch plywood (3-ply)", "Bending strength 65.9 MPa, E 16.5 GPa and density 0.65–0.68 g/cm³.", "Handbook of Finnish Plywood"),
+        ("Carbon tube, 10 × 8 mm, and carbon spar caps", "Estimated E ≥ 100 GPa. Check with a bend test.", "Supplier datasheets"),
+        ("PETG for servo frames and hatches", "Selected for use at 45–60 °C in the sun. PLA is reserved for the jigs.", "BCN3D and Prusament datasheets"),
+        ], "materials", widths=(26, 46, 28)))
     A('''<p>The load set uses limit loads, with ultimate = 1.5 × limit: manoeuvres at n = +4 / −2; a belly landing at
 10 g with full water; a nose-in landing at 10 g plus 5 g downwards; a hand launch at 5 g with a 20 N finger squeeze;
 motor thrust 12 N with 0.3 N·m torque; and a 50 N preload from the wing bands. The V-n diagram with 5 m/s gusts
 (%s) stays inside these limits for the loaded aircraft. Empty, the gust lines cross the limit above the rough-air
 speed of %s m/s, so we stay below that speed when flying empty in gusty air. We analysed every built part in
-SOLIDWORKS Simulation with orthotropic laminate properties; %s gives the smallest margin (allowable stress divided by
-the stress at ultimate load) for each case.</p>''' % (fig_("vn"), f1(vn["empty"]["V_rough_air"]), tab_("fea")))
-    A(T("fea", "Smallest FEA margins of the built parts at ultimate load.", ["FEA case (ultimate load)", "Min. margin", "Where"],
-        fea_rows, "kv3", num=(1,)))
+SOLIDWORKS Simulation with orthotropic laminate properties. %s lists the stress check and reported margin for each
+case.</p>''' % (fig_("vn"), f1(vn["empty"]["V_rough_air"]), tab_("fea")))
+    A(T("fea", "Reported structural margins at ultimate load", ["Load case", "Margin", "Stress check"],
+        fea_rows, "fea", widths=(47, 12, 41), num=(1,), note="Margin = allowable stress divided by calculated stress."))
     A('''<p>Two parts changed because of these results. The birch front stop that holds the bottle in a nose-in landing
 first had 14 mm spokes and a margin of only %s; with 22 mm spokes it reaches %s (%s). We also tried hexagonal
 lightening cells in the pod sides, but the margin under a thumb press dropped to %s, so the sides stay solid.</p>''' % (
@@ -615,15 +648,15 @@ lightening cells in the pod sides, but the margin under a thumb press dropped to
     A('''<p>%s lists the electronics. The parts are placeholders from Robu.in that we may still change; the masses are
 catalogue values. The radio is a FlySky FS-i6 with the FS-iA6B receiver, set so that on signal loss the motor stops
 and the control surfaces go to neutral.</p>''' % tab_("elec"))
-    A(T("elec", "Electronics and propulsion parts (Robu.in placeholders, catalogue masses).",
-        ["Item", "Selected part", "Mass (g)", "Price (₹)"], [
+    A(T("elec", "Electronics and propulsion parts",
+        ["Item", "Part for this design", "Mass (g)", "Budget (₹)"], [
         ("Motor", E(mot["product"]), mot["mass_g"], mot["price_inr"]),
-        ("Propeller", "APC 9 × 6E type, plastic (decision M5-2)", "14 (est.)", "n/a"),
+        ("Propeller", "APC 9 × 6E type, plastic (decision M5-2)", "14 est.", "–"),
         ("ESC", E(esc["product"]), esc["mass_g"], esc["price_inr"]),
         ("Battery", E(lipo["product"]), lipo["mass_g"], lipo["price_inr"]),
-        ("Servos: 2 aileron, elevator, rudder, release", E(srv["product"]) + " × 5", "%s each" % f1(servo_g), srv["price_inr"]),
-        ("Radio and receiver", E(rad["product"]), E(rad["mass_g"]), rad["price_inr"]),
-        ], "kv3", num=(2, 3)))
+        ("Servos for ailerons, elevator, rudder and release", E(srv["product"]) + " × 5", "%s each" % f1(servo_g), srv["price_inr"] + " each"),
+        ("Transmitter and receiver", E(rad["product"]), E(rad["mass_g"]), rad["price_inr"]),
+        ], "elec", widths=(24, 50, 13, 13), num=(2, 3), note="Provisional parts and catalogue prices (Robu.in)."))
     A('''<p>The rules limit the static thrust to 1.5 times the empty weight. We calibrated our motor and propeller model
 with the maker's static thrust tests (10 × 5: %s g at %s A; 9 × 6: %s g at %s A, both at about %s V). We first planned
 a 10 × 5 propeller, but it gave T/W = %s and ran the motor above its %s W rating, so we changed to the 9 × 6. With a
@@ -741,14 +774,22 @@ are sold in lots of 100 or more, and we could not be sure of delivery before 10 
 shop, is rigid, and has a shape we can measure and model exactly.</p>''' % (
         po["mass_g_est"], bt["mass_g_est"], po["spout_mm"][0], po["spout_mm"][1], f0(po["drain_s_concept"][0]),
         f1(po["drain_s_concept"][1]), bt["cost_inr"].replace("-", " to ")))
-    A(T("options", "Release mechanisms and containers we compared (concept study; scores are our judgement, not tests).",
-        ["Option", "Score /100", "Result"],
-        [(E(v["name"]), str(v["score"]) if v["score"] is not None else "ruled out",
-          E(v["verdict"]).replace("-", "–") if v["score"] is None or v is not best else E(v["verdict"]))
+    verdicts = {
+        "V2": "The pin and hinge carry the water load. One straight servo pull clears the full bore.",
+        "V7": "Water pressure helps seal it. This option adds weight and is the hardest to build.",
+        "V4": "Needs fresh film for each flight. The cut can leave part of the bore covered.",
+        "V3": "Pull-out friction varies, so release reliability was uncertain.",
+        "V6": "The printed edge seal may weep before the release.",
+        "V5": "The servo has to hold the tube shut throughout the flight. The narrow bore leaves water behind.",
+    }
+    A(T("options", "Release and reservoir trade study",
+        ["Option", "Score / 100", "What decided it"],
+        [(E(v["name"]), str(v["score"]) if v["score"] is not None else "Unscored",
+          E(verdicts.get(v["id"], v["verdict"][0].upper() + v["verdict"][1:] + ".")))
          for v in OPT["valves"]] +
-        [(E(po["name"]), "–",
-          "lighter, needs no vent; but needs a cradle, slow stock spouts, folds can trap water, supply risk")],
-        "opts", num=(1,)))
+        [(E(po["name"]), "Unscored",
+          "Lighter and vent-free. A cradle takes back some of the saving, stock spouts drain slowly, folds can trap water and delivery was uncertain.")],
+        "opts", widths=(27, 13, 60), num=(1,), note="Scores reflect the team's concept review."))
     A('<h3>7.5 Leakage prevention</h3>')
     A('''<p>Any visible leak before the commanded release scores zero, so we gave every leak path a closure and a test
 (%s). The worst load on the door seal is a 10 g belly landing with a full bottle. The water pressure at the outlet
@@ -758,24 +799,25 @@ is then given by %s. The gasket at 0.4 mm squeeze holds %s kPa, which gives the 
           mn("%d" % hyd10["n"]), X, Q(f0(rho_w), "kg/m³"), X, Q(f2(G0), "m/s²"), X, Q(f4(h0), "m"), EQ, Q(f2(p10 / 1000), "kPa")))
     A(EQN("seal", mt("seal margin"), EQ, fr(sb("p", "seal"), mi("p")), EQ,
           fr(Q(f0(fo["seal_holds_to_kPa_recommended"]), "kPa"), Q(f2(hyd10["pressure_kPa"]), "kPa")), EQ, mn(f1(fo["seal_margin_10g"]))))
-    A(T("leaks", "Leak paths, how each is closed, and the test.", ["Leak path", "How it is closed", "Test"], [
-        ("Outlet and door", "door gasket at 0.4 mm squeeze, preload %s N, holds %s kPa; margin %s at a 10 g belly landing (%s at ultimate load)" % (
+    A(T("leaks", "Leak prevention and planned checks", ["Where it can leak", "How we seal it", "Check before flying"], [
+        ("Outlet and door", "At 0.4 mm compression the gasket has %s N preload. Predicted seal capacity is %s kPa. Margin %s at a 10 g belly landing (%s at ultimate load)." % (
             f1(fo["preload_recommended_N"]), f0(fo["seal_holds_to_kPa_recommended"]), f1(fo["seal_margin_10g"]), f1(fo["seal_margin_10g_ult"])),
-         "T1: tilt 90° four ways; T3: 10 g drop"),
-        ("Flange through the bottle wall", "moulded flange, outer gasket, clamp nut", "T2: 30 min standing, dry tissue"),
-        ("Cap and vent", "seal ring in the cap; the umbrella flap closes under inside pressure", "T4: squeeze bottle to 5 kPa"),
-        ("Door opened by mistake", "latch pin plus a second safety pin with a red flag, pulled only just before the main-round launch", "pre-flight checklist"),
-        ("Sun soak (warm water expands)", "fill late and keep in the shade; the thin PET wall flexes", "T5: 30 min in the sun"),
-        ], "kv3"))
+         "T1 · Tilt 90° in four directions.<br>T3 · 10 g drop test."),
+        ("Flange at the bottle wall", "The clamp nut compresses the outer gasket against the bottle.", "T2 · Stand for 30 min and check with dry tissue."),
+        ("Cap and vent", "A seal ring closes the cap. Internal pressure seats the umbrella flap.", "T4 · Squeeze the bottle to 5 kPa."),
+        ("Door opens by mistake", "A red-flagged safety pin backs up the latch until just before the main-round launch.", "Pre-flight checklist."),
+        ("Bottle warms in the sun", "Fill late and keep the bottle shaded. The PET wall can flex as the water expands.", "T5 · Leave in the sun for 30 min."),
+        ], "leaks", widths=(22, 50, 28)))
 
     # ---------- 8 CG ----------
     cgrange = CG["range"]
     A(H2("8. Weight build-up and centre-of-gravity management"))
-    A(T("mass", "Mass build-up (estimate, nothing weighed yet).", ["Group", "Mass (g)"],
-        [(E(k), f1(v)) for k, v in mass["groups_g"].items()] +
-        [("Empty aircraft, reservoir and release included", f1(mass["empty_g"])),
-         ("Water, 1000 mL", f1(mass["water_g"])), ("Loaded aircraft", f1(mass["loaded_g"]))],
-        "mass", num=(1,), total=(len(mass["groups_g"]), len(mass["groups_g"]) + 2)))
+    mass_labels = {"Aileron-R": "Right aileron", "Aileron-L": "Left aileron", "Reservoir": "Reservoir and release"}
+    A(T("mass", "Aircraft mass budget", ["Group", "Est. mass (g)"],
+        [(E(mass_labels.get(k, k)), f1(v)) for k, v in mass["groups_g"].items()] +
+        [("Empty aircraft, including the reservoir", f1(mass["empty_g"])),
+         ("Water, %s mL" % f0(RI["bottle"]["water_ml"]), f1(mass["water_g"])), ("Loaded aircraft", f1(mass["loaded_g"]))],
+        "mass", widths=(72, 28), num=(1,), total=(len(mass["groups_g"]), len(mass["groups_g"]) + 2)))
     A('''<p>The masses in %s come from the CAD bodies at our design densities plus catalogue masses for the
 electronics. Since the water is about %s %% of the loaded mass, we placed its centre on the empty CG. The loaded CG
 then follows from the moment sum in %s.</p>''' % (tab_("mass"), f0(water_share), eq_("cg")))
@@ -823,21 +865,21 @@ cost is ₹%s including %s %% contingency, with Robu.in placeholder prices.</p>'
     A(H2("10. Safe operation, risks and tests"))
     A('''<p>One team member reads the checklist in %s aloud before every flight, and another does each step. %s lists
 the risks we see and what we do about them.</p>''' % (tab_("check"), tab_("risks")))
-    A(T("check", "Pre-flight checklist.", ["Step", "Done"], [
-        ("Battery at 12.4 V or more; LiPo kept in a fire-safe bag until fitted; CG on the marks", "☐"),
-        ("Range check (receiver mode, no mixes); failsafe test: switch the transmitter off, the motor stops and the surfaces go to neutral", "☐"),
-        ("All five servos move the right way; release servo latches; door closed; safety pin with red flag in", "☐"),
-        ("Reservoir filled by the organisers, cap tight, outside dry; judges inspect the reservoir, mounting and release", "☐"),
-        ("Wing bands (8 per side) and booms checked; propeller and spinner tight; take-off zone clear", "☐"),
-        ("Main round only: remove the safety pin, show it to the judge, then launch", "☐"),
-        ], "check"))
-    A(T("risks", "Risks and how we reduce them.", ["Risk", "Effect", "What we do"], [
-        ("Weak hand launch at %s kg" % f1(mass["loaded_g"] / 1000), "stall, crash", "practise throws of %s m/s or more with a dummy of the same mass; full throttle; launch into the wind" % f1(la["min_throw_rho115"])),
-        ("Leak before the release", "zero score", "gasket margin %s, safety pin, tests T1 to T5" % f1(fo["seal_margin_10g"])),
-        ("Release does not open", "no main-round score", "servo margin %s, pin travel margin %s, 20-cycle bench test" % (f1(sv["margin_derated50_worst"]), f2(sv["travel_margin"]))),
-        ("Signal loss", "fly-away", "failsafe cuts the throttle; we stay clear of the organisers' area; the safety pilot may take over"),
-        ("Hard landing", "damage", "FEA margins of at least %s; laser kit and jigs for repairs; spare parts carried" % f1(fea_min_built)),
-        ], "kv3"))
+    A(T("check", "Checks to call out before launch", ["Area", "Confirm aloud", "Done"], [
+        ("Battery and balance", "Pack at 12.4 V or higher. Keep it in a fire-safe bag until fitted. CG on the marks.", "☐"),
+        ("Radio", "Range check in receiver mode with mixes off. Switch off the transmitter to confirm the motor stops and surfaces centre.", "☐"),
+        ("Controls and release", "All five servos move in the right direction. Verify the latch, closed door and red-flagged safety pin.", "☐"),
+        ("Reservoir", "Organisers fill it. Confirm the cap is tight and the outside is dry. Show the reservoir, mount and release to the judges.", "☐"),
+        ("Airframe and launch area", "Check eight wing bands per side and both booms. Confirm the propeller and spinner are tight and the take-off area is clear.", "☐"),
+        ("Main round only", "Remove the safety pin, show it to the judge and launch.", "☐"),
+        ], "check", widths=(22, 70, 8)))
+    A(T("risks", "Flight risks and what we do about them", ["What can go wrong", "Consequence", "How we handle it"], [
+        ("Weak launch at %s kg" % f1(mass["loaded_g"] / 1000), "Stall or crash", "Practise throws of at least %s m/s with a dummy of the same mass. Use full throttle and launch into wind." % f1(la["min_throw_rho115"])),
+        ("Leak before release", "Zero score", "Keep the safety pin in and run tests T1–T5. Modelled gasket margin is %s." % f1(fo["seal_margin_10g"])),
+        ("Door stays shut", "No main-round score", "Bench-test the release through 20 cycles. Modelled margins are %s for servo pull and %s for pin travel." % (f1(sv["margin_derated50_worst"]), f2(sv["travel_margin"]))),
+        ("Radio signal drops", "Fly-away", "Check that failsafe cuts throttle. Stay clear of the organisers' area. The safety pilot may take over."),
+        ("Hard landing", "Airframe damage", "Reported FEA margins are at least %s. Bring spare parts and use the laser-cut kit and jigs for repairs." % f1(fea_min_built)),
+        ], "risks", widths=(22, 18, 60)))
     A('''<p>Before the zonal round we will do a throw test with a %s kg dummy, measure the static thrust with a fresh
 pack (T/W ≤ 1.5), run the leak tests T1 to T5, run the release 20 times on the bench with a full bottle (drain time
 and water left), and check the CG empty and loaded. The first flights will be empty, then with 500 mL, then with the

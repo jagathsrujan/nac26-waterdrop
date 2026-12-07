@@ -1,10 +1,8 @@
 /* NAC 2026-27 design abstract, UVCE. A4, 1.5 line spacing, Calibri 11 pt (organisers' template font).
-   Palette from the UVCE emblem, the same as the figures (style/figstyle.py): dark gold headings, gold rules, slate,
-   greys. Tables: rules only (top, below the head, bottom), no shading, numbers right-aligned. */
+   Emblem colours for section headings and captions. Neutral rules for the technical tables. */
 :root {
   --head: #5e3c00;    /* emblem dark gold, deepened for text: headings, table rules */
   --gold: #b78414;    /* emblem gold: heading rules, key-data frame */
-  --tint: #faf5e8;    /* pale gold: key-data box */
   --slate: #2f4a66;
   --ink: #1a1a1a;
   --ink2: #555555;
@@ -48,29 +46,34 @@ figure.row3 .imgs > div { position: relative; width: 32.6%; }
 figure.row3 img { width: 100%; display: block; }
 figure.row3 .sub { position: absolute; left: 3pt; top: 2pt; font-size: 8.5pt; color: #ffffff; }
 
-/* tables: engineering-report style, three rules, no shading */
-table { border-collapse: collapse; width: 100%; font-size: 9pt; line-height: 1.3; margin: 3pt 0 9pt 0;
-  break-inside: auto; border-top: 1.1pt solid var(--head); border-bottom: 1.1pt solid var(--head); }
-caption { caption-side: top; text-align: left; font-size: 9pt; line-height: 1.3; padding: 0 0 3pt 0; color: var(--ink); }
-th { text-align: left; font-weight: 700; vertical-align: bottom; padding: 2.2pt 5pt; border-bottom: 0.6pt solid var(--head); }
-td { padding: 1.8pt 5pt; vertical-align: top; border-bottom: 0.3pt solid var(--line); }
-tbody tr:last-child td { border-bottom: none; }
+/* Tables */
+table { border-collapse: collapse; table-layout: fixed; width: 100%; font-size: 9pt; line-height: 1.26;
+  margin: 4pt 0 8pt; border-top: 0.8pt solid var(--ink2); border-bottom: 0.75pt solid var(--ink2); }
+caption { text-align: left; font-size: 9.5pt; font-weight: 700; line-height: 1.24; padding: 2pt 0 4pt; }
+.table-no { color: var(--head); margin-right: 2pt; }
+.table-note { font-size: 8.7pt; font-weight: 400; color: var(--ink2); }
+.table-detail { font-size: 8.4pt; color: var(--ink2); }
+th, td { text-align: left; padding: 2pt 5pt; vertical-align: top; }
+thead th { vertical-align: bottom; border-bottom: 0.55pt solid #858585; }
+tbody tr + tr > * { border-top: 0.3pt solid var(--line); }
+th[scope="row"] { font-weight: 400; }
 tr { break-inside: avoid; }
 thead { display: table-header-group; }
 table.keep, table.nom, table.mass, table.team, table.members, .keybox table { break-inside: avoid; }
 th.n, td.n { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
-tr.total td { border-top: 0.6pt solid var(--head); font-weight: 700; }
-table.comp td:nth-child(2), table.comp td:nth-child(3) { white-space: nowrap; }
-table.comp td:last-child, table.comp th:last-child { text-align: center; }
-table.kv3 td:first-child { width: 30%; }
-table.check td:last-child, table.check th:last-child { width: 8%; text-align: center; }
-table.speeds td:nth-child(2), table.speeds th:nth-child(2) { text-align: center; }
-table.mass { width: 56%; margin-left: auto; margin-right: auto; }
+tr.total > * { border-top: 0.55pt solid #858585; font-weight: 700; }
+.comp tr > :last-child, .check tr > :last-child { text-align: center; }
+.comp tbody tr > :last-child { white-space: nowrap; }
+.choices tbody td:last-child { font-size: 8.4pt; color: var(--ink2); }
+.speeds tr > :nth-child(2) { text-align: center; white-space: nowrap; }
+.mass { width: 62%; margin-left: auto; margin-right: auto; }
 table.nom { font-size: 8.5pt; }
-table.nom td { border-bottom: none; padding: 1pt 4pt; }
-table.nom td:nth-child(1), table.nom td:nth-child(4) { white-space: nowrap; width: 11%; }
-table.nom td:nth-child(3), table.nom td:nth-child(6) { white-space: nowrap; color: var(--ink2); }
-table.nom td:nth-child(4), table.nom th:nth-child(4) { border-left: 0.3pt solid var(--line); padding-left: 8pt; }
+.nom tbody tr > * { border-top: none; padding: 1.25pt 4pt; }
+.nom tr > :nth-child(4) { padding-left: 8pt; border-left: 0.35pt solid var(--line); }
+.nom tbody tr > :is(:first-child, :nth-child(3), :nth-child(4), :last-child) { white-space: nowrap; }
+.nom tbody tr > :is(:nth-child(3), :last-child) { color: var(--ink2); }
+.opts tbody tr:first-child th { font-weight: 700; }
+.check tbody th { font-weight: 700; }
 
 /* worked equations */
 .eq { display: flex; align-items: center; justify-content: space-between; margin: 1pt 0 5pt 7mm; line-height: 1.15;
@@ -92,22 +95,20 @@ ol.refs { font-size: 9pt; line-height: 1.35; padding-left: 16pt; margin: 0; }
 .cover h1.title { font-size: 22pt; font-weight: 700; margin: 3pt 0 3pt 0; }
 .cover .subtitle { font-size: 12.5pt; color: var(--slate); margin-bottom: 4mm; }
 .cover h2.plain { font-size: 11.5pt; border-bottom: none; margin: 0 0 3pt 0; text-transform: uppercase; letter-spacing: 0.4pt; }
-table.team th { width: 17%; border-bottom: 0.3pt solid var(--line); vertical-align: top; }
-table.team td { width: 33%; }
-table.members td, table.members th { font-size: 8.6pt; }
+.team tbody th { font-weight: 700; }
+.members { font-size: 8.6pt; }
+.members tr > :first-child, .members tr > :last-child { text-align: center; }
 .cover-grid { display: flex; gap: 4%; align-items: flex-start; margin-top: 2mm; }
 .cover-grid > div:first-child { width: 58%; }
-.keybox { width: 38%; border: 0.8pt solid var(--gold); background: var(--tint); padding: 5pt 7pt; }
-.keybox h3 { margin: 0 0 3pt 0; text-transform: uppercase; letter-spacing: 0.4pt; font-size: 10pt; }
-.keybox table { font-size: 8.6pt; border-top: none; border-bottom: none; margin: 0; }
-.keybox table thead { display: none; }
-.keybox td { border-bottom: 0.3pt solid #e6dcc0; padding: 1.6pt 2pt; }
-.keybox td:first-child { color: var(--ink2); }
+.keybox { width: 38%; }
+.keybox h3 { margin: 0 0 3pt; font-size: 10pt; }
+.keybox table { font-size: 8.6pt; margin: 0; }
+.keybox th, .keybox td { padding: 1.45pt 2.5pt; }
+.keybox td { text-align: right; font-variant-numeric: tabular-nums; }
 .keybox .link { font-size: 8pt; line-height: 1.3; margin: 5pt 0 0 0; text-align: left; word-break: break-all; }
 img.qr { width: 19mm; display: block; margin: 0; flex: none; }
 .qrrow { display: flex; align-items: center; gap: 3mm; margin-top: 4pt; }
 .qrrow .link { margin: 0; flex: 1; }
-table.team tr:last-child th { border-bottom: none; }
 .cover h2.plain + ul.toc { margin-top: 0; }
 ul.toc { columns: 2; column-gap: 8mm; list-style: none; margin: 0; padding: 0; font-size: 9pt; line-height: 1.3; }
 ul.toc li { display: flex; align-items: baseline; break-inside: avoid; }
@@ -117,7 +118,5 @@ ul.toc .pg { min-width: 12pt; text-align: right; }
 ol.steps { margin: 0 0 6pt 0; padding-left: 15pt; }
 ol.steps li { margin: 0 0 2pt 0; text-align: justify; }
 table.opts { clear: both; }
-table.opts td:nth-child(1) { width: 30%; }
-table.opts td:nth-child(2) { width: 9%; }
 caption, thead { break-after: avoid; }
 tbody tr:first-child, tbody tr:nth-child(2) { break-before: avoid; }
