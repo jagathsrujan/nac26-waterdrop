@@ -1,6 +1,6 @@
 # Rev B pre-redesign review · 20 December 2026
 
-**Hold final manufacture and flight.** Steady flight is plausible in the six re-trimmed AVL cases. The evidence does not establish safe launch, recovery, gust tolerance, mount strength or a reliable release. The next design should resolve the load path and seal before the team commits to the final pod and wing. The [redesign prompt](../../ASTRA_REDESIGN.md) is the working brief.
+**Hold final manufacture and flight.** Steady flight is plausible in the six re-trimmed AVL cases. The evidence does not establish safe launch, recovery, gust tolerance, mount strength or a reliable release. The next design should resolve the load path and seal before the team commits to the final pod and wing. The [redesign prompt](../../NEON_REDESIGN.md) is the working brief.
 
 ## What the balance and force checks show
 

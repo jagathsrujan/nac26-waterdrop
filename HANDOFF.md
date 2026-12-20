@@ -6,8 +6,9 @@ newest first.
 
 - **Repository:** https://github.com/jagathsrujan/nac26-waterdrop (private). Work on **`abstract-v1`** (the default
   branch); `main` stays at M3 (`138d705`) until the user says otherwise. Rules and fresh-clone setup: `AGENTS.md`.
+- **Neon handoff · Codex, 20 December 2026.** Renamed the brief for Neon with High reasoning and updated the review link. Engineering scope and holds are unchanged.
 - **Redesign brief and reruns · Codex, 20 December 2026.** The requested next-chat instructions are in
-  [ASTRA_REDESIGN.md](ASTRA_REDESIGN.md). Read the [baseline review](analysis/freecad_flight/REDESIGN_REVIEW.md)
+  [NEON_REDESIGN.md](NEON_REDESIGN.md). Read the [baseline review](analysis/freecad_flight/REDESIGN_REVIEW.md)
   before changing geometry. Commit `01f098d` adds CP checks at two references, a ledger and stored-stress recheck,
   revised pitch-sign handling and the installed stop screen. Six AVL cases rerun. The first sampled door overlap is
   FL-M3 at 157°. Estimated residual including film at −3° is 9.82 g. No structural solver or physical test was run

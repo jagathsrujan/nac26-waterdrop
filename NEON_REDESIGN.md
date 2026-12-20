@@ -1,5 +1,7 @@
 # Rev B to a buildable competition aircraft
 
+**Model: Neon · Reasoning: High**
+
 You are my lead aircraft design and manufacturing engineer in this workspace. I was selected for the Boeing National Aeromodelling Competition 2026–27, IIT Madras zone, on 3–4 January 2027. I authorize you to inspect, research, edit, rebuild and test the aircraft design, its source files, analysis scripts and manufacturing package. **Implement the redesign in FreeCAD and leave it reproducible.** A critique or a plan alone will not complete the task. Explain your intended changes before executing them, then proceed without waiting for routine approval. Report material discoveries and tradeoffs as you work.
 
 Use multiple agents for the airframe and structures, reservoir and release, flight dynamics and verification if available. Give each separate files and a common interface. You own integration and independent checks. First verify the airframe and payload separately, then test them together. Preserve the previous revision and my local edits. Work on the private abstract-v1 branch per AGENTS.md, pull safely and read HANDOFF.md first, then KEY_NUMBERS.md. The active CAD is FreeCAD. No Fusion rebuild is required. No public sharing, purchases, external fabrication orders or physical actuation.
