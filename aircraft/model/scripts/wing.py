@@ -15,7 +15,10 @@ import math
 import os
 import geo as G
 import lam
-from revb_params import WP as P            # wing_params + the optimisation overrides (revb_params.py)
+import revb_params as RV
+from revb_params import WP as P            # wing_params + Rev C overrides (revb_params.py)
+
+HATCH_CLEAR = float(RV.CFG["wing"]["hatch_clearance_mm"])
 
 A = G.Airfoil(P.AIRFOIL, P.CHORD)
 SK = P.SKIN_T
@@ -106,6 +109,11 @@ def outer_clip(x0, x1):
 
 def skin_band(x0, x1, upper, n=40):
     xs = [x0 + (x1 - x0) * (1 - math.cos(math.pi * i / n)) / 2 for i in range(n + 1)]
+    # Explicitly include spar-cap edges X0S and X1S so polyline chords never sag into CAP-C-TOP/BOT.
+    for xk in (X0S, X1S):
+        if x0 + 1e-6 < xk < x1 - 1e-6:
+            xs.append(xk)
+    xs = sorted(set(round(x, 6) for x in xs))
     if upper:
         a = [(x, A.zu(x)) for x in xs]
         b = [(x, zu_in(x)) for x in reversed(xs)]
@@ -115,8 +123,12 @@ def skin_band(x0, x1, upper, n=40):
     return G.ccw(G.clean(a + b))
 
 
-def lower_band(x0, x1, t0, t1, n=30):
-    xs = [x0 + (x1 - x0) * i / n for i in range(n + 1)]
+def lower_band(x0, x1, t0, t1, step=1.0):
+    """Shared global X grid so adjacent curved PETG hatch and frame bands match vertices identically."""
+    k0 = int(math.ceil(x0 / step))
+    k1 = int(math.floor(x1 / step))
+    xs = sorted(set([round(x0, 6), round(x1, 6)] + [round(k * step, 6) for k in range(k0, k1 + 1)
+                                                     if x0 < k * step < x1]))
     return G.ccw([(x, A.zl(x) + t0) for x in xs] + [(x, A.zl(x) + t1) for x in reversed(xs)])
 
 
@@ -327,12 +339,14 @@ def build_servo_bay():
         hi_ = yr(by0, by1)[1]
         wa, wb = sorted((hi_ - s * sy0, hi_ - s * sy1))
         d["plane_cuts"] = [("xz", [[(sx0, 0.0, wa), (sx1, 0.0, wa), (sx1, 0.0, wb), (sx0, 0.0, wb)]])]   # arm slot
-        # frame: front and rear rails over the full bay width, side rails between them
+        # frame: front and rear rails over the full bay width, side rails between them (shared X grid + 0.05 mm clearance)
         a, b = yr(by0, by1)
-        d = yprism("SERVO-FRAME-" + Sd, "Wing_Servo", lower_band(fx0, ox0, P.HATCH_T, P.HATCH_T + P.RING_T), a, b, "petg")
-        rails = [(lower_band(ox1, fx1, P.HATCH_T, P.HATCH_T + P.RING_T), a, b),
-                 (lower_band(ox0, ox1, P.HATCH_T, P.HATCH_T + P.RING_T), *yr(by0, oy0)),
-                 (lower_band(ox0, ox1, P.HATCH_T, P.HATCH_T + P.RING_T), *yr(oy1, by1))]
+        ft0 = P.HATCH_T + HATCH_CLEAR
+        ft1 = ft0 + P.RING_T
+        d = yprism("SERVO-FRAME-" + Sd, "Wing_Servo", lower_band(fx0, ox0, ft0, ft1), a, b, "petg")
+        rails = [(lower_band(ox1, fx1, ft0, ft1), a, b),
+                 (lower_band(ox0, ox1, ft0, ft1), *yr(by0, oy0)),
+                 (lower_band(ox0, ox1, ft0, ft1), *yr(oy1, by1))]
         d["joins"] = [([poly], b - y1_, b - y0_) for poly, y0_, y1_ in rails]     # frame w = b - y
     # servo placeholder box (case lies flat, shaft +Y outboard)
     xs_ = P.SERVO_SHAFT_X

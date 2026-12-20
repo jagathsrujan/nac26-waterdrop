@@ -1,5 +1,7 @@
 {
+ "parts": 24,
  "count": 24,
+ "multi_solid_parts": [],
  "native_errors": [],
  "step_errors": [
   [
@@ -31,22 +33,9 @@
    "BOP check found the following errors:\nError in Edge: BOPAlgo_InvalidCurveOnSurface\nError in Face: BOPAlgo_InvalidCurveOnSurface\nError in Edge: BOPAlgo_InvalidCu"
   ],
   [
-   "P9-LATCH",
-   "BOP check found the following errors:\nError in Edge: BOPAlgo_InvalidCurveOnSurface\nError in Face: BOPAlgo_InvalidCurveOnSurface\nError in Edge: BOPAlgo_InvalidCu"
-  ],
-  [
-   "P10-SAFETY",
-   "BOP check found the following errors:\nError in Edge: BOPAlgo_InvalidCurveOnSurface\nError in Face: BOPAlgo_InvalidCurveOnSurface\nError in Edge: BOPAlgo_InvalidCu"
-  ],
-  [
    "WATER",
    "BOP check found the following errors:\nError in Edge: BOPAlgo_InvalidCurveOnSurface\nError in Face: BOPAlgo_InvalidCurveOnSurface\nError in Edge: BOPAlgo_InvalidCu"
   ]
  ],
- "changes": [
-  [
-   "WATER",
-   0.31886
-  ]
- ]
+ "changes": []
 }

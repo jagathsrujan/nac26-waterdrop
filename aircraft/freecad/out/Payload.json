@@ -1,7 +1,47 @@
 {
- "dry_g": 42.0788,
- "x_mm": 88.66094421731846,
- "allowances_g": {},
+ "revision": "Rev C",
+ "dry_g": 43.28588,
+ "x_mm": 87.33957,
+ "cg_mm": [
+  87.33957,
+  -2.06862,
+  -71.61661
+ ],
+ "inertia_convention": "I_ij = integral((r^2 delta_ij - r_i r_j) dm) about CG in wing frame (X aft, Y right, Z up)",
+ "inertia_g_mm2": {
+  "Ixx": 72990.5,
+  "Iyy": 278342.08,
+  "Izz": 252037.66,
+  "Ixy": -3091.21,
+  "Ixz": 2920.39,
+  "Iyz": -3541.89
+ },
+ "inertia_kg_m2": {
+  "Ixx": 7.299e-05,
+  "Iyy": 0.00027834,
+  "Izz": 0.00025204,
+  "Ixy": -3.09e-06,
+  "Ixz": 2.92e-06,
+  "Iyz": -3.54e-06
+ },
+ "allowances_g": {
+  "Reservoir": 0.2
+ },
+ "allowance_items": [
+  {
+   "id": "KICK-SPRING",
+   "group": "Reservoir",
+   "mass_g": 0.2,
+   "xyz_mm": [
+    100.0,
+    0.0,
+    -111.3
+   ],
+   "status": "estimate",
+   "note": "Torsion kick spring on hinge pin P8"
+  }
+ ],
+ "multi_solid_parts": [],
  "parts": [
   {
    "body": "BOTTLE",
@@ -9,12 +49,12 @@
    "path": "Reservoir",
    "group": "Reservoir",
    "material": "PET",
-   "vol_mm3": 21484.2694,
+   "vol_mm3": 21467.7555,
    "mass_g": 20.0,
    "xyz_mm": [
-    101.30466,
+    101.35608,
     0.0,
-    -59.94651
+    -59.94547
    ],
    "solids": 1
   },
@@ -39,12 +79,12 @@
    "path": "Reservoir",
    "group": "Reservoir",
    "material": "PETG",
-   "vol_mm3": 1015.5218,
-   "mass_g": 1.28971,
+   "vol_mm3": 750.5723,
+   "mass_g": 0.95323,
    "xyz_mm": [
-    80.0,
+    79.99999,
     0.0,
-    -101.16931
+    -102.1418
    ],
    "solids": 1
   },
@@ -54,12 +94,12 @@
    "path": "Reservoir",
    "group": "Reservoir",
    "material": "silicone",
-   "vol_mm3": 483.2174,
-   "mass_g": 0.5557,
+   "vol_mm3": 454.9093,
+   "mass_g": 0.52315,
    "xyz_mm": [
-    79.99998,
-    -0.00032,
-    -99.54191
+    79.99999,
+    -0.00034,
+    -99.51322
    ],
    "solids": 1
   },
@@ -69,12 +109,12 @@
    "path": "Reservoir",
    "group": "Reservoir",
    "material": "PETG",
-   "vol_mm3": 5185.3637,
-   "mass_g": 6.58541,
+   "vol_mm3": 4672.5327,
+   "mass_g": 5.93412,
    "xyz_mm": [
-    77.08049,
-    -4e-05,
-    -104.84401
+    74.54953,
+    0.98158,
+    -105.8353
    ],
    "solids": 1
   },
@@ -84,12 +124,12 @@
    "path": "Reservoir",
    "group": "Reservoir",
    "material": "PETG",
-   "vol_mm3": 490.0885,
-   "mass_g": 0.62241,
+   "vol_mm3": 515.2212,
+   "mass_g": 0.65433,
    "xyz_mm": [
     80.0,
     0.0,
-    -105.1
+    -103.6
    ],
    "solids": 1
   },
@@ -99,12 +139,12 @@
    "path": "Reservoir",
    "group": "Reservoir",
    "material": "PETG",
-   "vol_mm3": 2046.9019,
-   "mass_g": 2.59957,
+   "vol_mm3": 2166.7526,
+   "mass_g": 2.75178,
    "xyz_mm": [
-    78.29512,
+    77.10118,
     0.0,
-    -110.23762
+    -110.70859
    ],
    "solids": 1
   },
@@ -114,12 +154,12 @@
    "path": "Reservoir",
    "group": "Reservoir",
    "material": "EVA",
-   "vol_mm3": 1608.4954,
-   "mass_g": 0.16085,
+   "vol_mm3": 1688.9202,
+   "mass_g": 0.24127,
    "xyz_mm": [
     80.0,
     0.0,
-    -108.0
+    -108.55
    ],
    "solids": 1
   },
@@ -133,8 +173,8 @@
    "mass_g": 0.27744,
    "xyz_mm": [
     100.0,
-    0.0,
-    -111.0
+    -0.0,
+    -111.3
    ],
    "solids": 1
   },
@@ -144,12 +184,12 @@
    "path": "Reservoir",
    "group": "Reservoir",
    "material": "PETG",
-   "vol_mm3": 829.806,
-   "mass_g": 1.05385,
+   "vol_mm3": 726.6853,
+   "mass_g": 0.92289,
    "xyz_mm": [
-    -11.0,
+    -11.49843,
     -0.0,
-    -16.84257
+    -17.09218
    ],
    "solids": 1
   },
@@ -159,12 +199,12 @@
    "path": "Reservoir",
    "group": "Reservoir",
    "material": "silicone",
-   "vol_mm3": 116.668,
-   "mass_g": 0.13417,
+   "vol_mm3": 119.7211,
+   "mass_g": 0.13768,
    "xyz_mm": [
-    -11.0,
+    -11.5,
     -0.0,
-    -19.89151
+    -19.94726
    ],
    "solids": 1
   },
@@ -174,12 +214,12 @@
    "path": "Reservoir",
    "group": "Reservoir",
    "material": "PETG",
-   "vol_mm3": 350.4159,
-   "mass_g": 0.44503,
+   "vol_mm3": 367.0171,
+   "mass_g": 0.46611,
    "xyz_mm": [
-    -11.0,
+    -11.5,
     -0.0,
-    -17.95299
+    -17.98351
    ],
    "solids": 1
   },
@@ -189,12 +229,12 @@
    "path": "Reservoir",
    "group": "Reservoir",
    "material": "PETG",
-   "vol_mm3": 1161.361,
-   "mass_g": 1.47493,
+   "vol_mm3": 1164.4608,
+   "mass_g": 1.47887,
    "xyz_mm": [
-    -11.0,
+    -11.5,
     -0.0,
-    -10.95697
+    -11.15635
    ],
    "solids": 1
   },
@@ -204,12 +244,12 @@
    "path": "Reservoir",
    "group": "Reservoir",
    "material": "silicone",
-   "vol_mm3": 54.1925,
-   "mass_g": 0.06232,
+   "vol_mm3": 49.0088,
+   "mass_g": 0.05636,
    "xyz_mm": [
-    -11.0,
+    -11.5,
     0.0,
-    -9.0
+    -9.5
    ],
    "solids": 1
   },
@@ -219,12 +259,12 @@
    "path": "Reservoir",
    "group": "Reservoir",
    "material": "silicone",
-   "vol_mm3": 54.7737,
-   "mass_g": 0.06299,
+   "vol_mm3": 33.4815,
+   "mass_g": 0.0385,
    "xyz_mm": [
-    -11.0,
+    -11.5,
     0.0,
-    -8.5418
+    -8.72264
    ],
    "solids": 1
   },
@@ -234,12 +274,12 @@
    "path": "Reservoir",
    "group": "Reservoir",
    "material": "steel",
-   "vol_mm3": 80.1048,
-   "mass_g": 0.62882,
+   "vol_mm3": 108.6819,
+   "mass_g": 0.85315,
    "xyz_mm": [
     58.0,
-    6.90838,
-    -110.5
+    8.27191,
+    -111.0
    ],
    "solids": 1
   },
@@ -249,12 +289,27 @@
    "path": "Reservoir",
    "group": "Reservoir",
    "material": "steel",
-   "vol_mm3": 91.3028,
-   "mass_g": 0.71673,
+   "vol_mm3": 258.3849,
+   "mass_g": 2.02832,
    "xyz_mm": [
     54.0,
-    -5.76523,
-    -110.5
+    -31.34456,
+    -111.0
+   ],
+   "solids": 1
+  },
+  {
+   "body": "P10-FLAG",
+   "name": "P10-FLAG",
+   "path": "Reservoir",
+   "group": "Reservoir",
+   "material": "nylon",
+   "vol_mm3": 360.0,
+   "mass_g": 0.5004,
+   "xyz_mm": [
+    54.0,
+    -96.1,
+    -111.0
    ],
    "solids": 1
   },
@@ -264,12 +319,12 @@
    "path": "Reservoir",
    "group": "Reservoir",
    "material": "PETG",
-   "vol_mm3": 87.6441,
-   "mass_g": 0.11131,
+   "vol_mm3": 90.622,
+   "mass_g": 0.11509,
    "xyz_mm": [
-    61.53244,
-    42.06844,
-    -110.5
+    63.11916,
+    41.90916,
+    -111.0
    ],
    "solids": 1
   },
@@ -279,42 +334,27 @@
    "path": "Reservoir",
    "group": "Reservoir",
    "material": "servo",
-   "vol_mm3": 114.0021,
+   "vol_mm3": 123.0499,
    "mass_g": 0.0,
    "xyz_mm": [
-    64.364,
+    66.11,
     44.9,
-    -108.25
+    -108.5
    ],
    "solids": 1
   },
   {
-   "body": "LINK-SNAP",
-   "name": "LINK-SNAP",
+   "body": "LINK-ROD",
+   "name": "LINK-ROD",
    "path": "Reservoir",
    "group": "Reservoir",
    "material": "steel",
-   "vol_mm3": 36.1283,
-   "mass_g": 0.28361,
+   "vol_mm3": 19.5152,
+   "mass_g": 0.15319,
    "xyz_mm": [
-    58.0,
-    27.25,
-    -110.5
-   ],
-   "solids": 1
-  },
-  {
-   "body": "LINK-WIRE",
-   "name": "LINK-WIRE",
-   "path": "Reservoir",
-   "group": "Reservoir",
-   "material": "steel",
-   "vol_mm3": 1.7774,
-   "mass_g": 0.01395,
-   "xyz_mm": [
-    58.0,
-    34.76802,
-    -110.5
+    58.69624,
+    28.84124,
+    -109.46385
    ],
    "solids": 1
   },
@@ -327,7 +367,7 @@
    "vol_mm3": 2544.69,
    "mass_g": 1.5,
    "xyz_mm": [
-    11.97741,
+    11.9774,
     -0.0,
     -34.21559
    ],
@@ -342,7 +382,7 @@
    "vol_mm3": 2544.69,
    "mass_g": 1.5,
    "xyz_mm": [
-    149.27741,
+    151.2774,
     -0.0,
     -34.21559
    ],
@@ -354,12 +394,12 @@
    "path": "Water",
    "group": "Water",
    "material": "Water",
-   "vol_mm3": 999999.9843,
-   "mass_g": 995.99998,
+   "vol_mm3": 999999.992,
+   "mass_g": 995.99999,
    "xyz_mm": [
-    79.98245,
+    79.98416,
     0.0,
-    -60.42961
+    -60.44227
    ],
    "solids": 1
   }

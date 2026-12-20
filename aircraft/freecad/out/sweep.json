@@ -24,23 +24,33 @@
  "Elevator": {
   "moving_parts": 8,
   "airframe_overlaps_mm3": {
+   "-20": [],
    "-15": [],
    "-10": [],
-   "-5": [],
-   "5": [],
    "10": [],
-   "15": []
+   "15": [],
+   "20": []
   }
  },
  "Rudder": {
   "moving_parts": 3,
   "airframe_overlaps_mm3": {
-   "-15": [],
+   "-25": [],
+   "-20": [],
    "-10": [],
-   "-5": [],
-   "5": [],
    "10": [],
-   "15": []
+   "20": [],
+   "25": []
   }
+ },
+ "SimultaneousExtremes": {
+  "ailR=+15,ailL=-15,elev=-20,rud=-25": [],
+  "ailR=+15,ailL=-15,elev=-20,rud=+25": [],
+  "ailR=+15,ailL=-15,elev=+20,rud=-25": [],
+  "ailR=+15,ailL=-15,elev=+20,rud=+25": [],
+  "ailR=-15,ailL=+15,elev=-20,rud=-25": [],
+  "ailR=-15,ailL=+15,elev=-20,rud=+25": [],
+  "ailR=-15,ailL=+15,elev=+20,rud=-25": [],
+  "ailR=-15,ailL=+15,elev=+20,rud=+25": []
  }
 }

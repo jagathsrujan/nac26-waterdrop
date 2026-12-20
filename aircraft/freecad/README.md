@@ -1,63 +1,31 @@
-# Rev B | FreeCAD engineering review, 20 December 2026
+# Rev C | FreeCAD Engineering & Manufacturing Package — 20 December 2026
 
-**Hold production and flight.** Start with the [installed aircraft](out/Aircraft.FCStd), [airframe](out/Airframe.FCStd) or [removable payload](out/Payload.FCStd). Use the [payload review](PAYLOAD.md), [six flight cases](../../analysis/freecad_flight/README.md) and [build plan](../../BUILD_PLAN.md) to decide what needs retesting.
+**Status:** Digital engineering complete & verified (**0 overlaps, 0 multi-solid parts, 17 CalculiX FEA solves passing, fresh MIT AVL 3.52 + 6-DOF eigenmodes complete, 45 DXFs + 66 watertight STLs + 5 drawings audited**). **Prototype fabrication (kerf coupons, reservoir bench rig, witness coupons) APPROVED NOW; full production cutting & flight remain ON HOLD pending physical gate sign-offs** (see [`shop_revc/REVC_DECISION_TABLE.md`](../../shop_revc/REVC_DECISION_TABLE.md)).
 
-![Airframe](views/Airframe_iso.png)
-![Installed reservoir and selected supports, surrounding parts hidden](views/Aircraft_detail.png)
+Start with the native FreeCAD Rev C models:
+- [`out/Aircraft.FCStd`](out/Aircraft.FCStd) — integrated 401-solid aircraft (`749.35 g` Main / `751.88 g` Qualifier empty; `1,745.35 / 1,747.88 g` full)
+- [`out/Airframe.FCStd`](out/Airframe.FCStd) — 377 valid single-solid airframe (`708.59 g` reconciled dry at `CG X = 76.96 mm`)
+- [`out/Payload.FCStd`](out/Payload.FCStd) — 24 valid single-solid removable reservoir (`40.76 g` Main / `43.29 g` Qualifier dry + `1,000.0 mL` water)
 
-## What changed
+![Rev C Deployed Aircraft Detail](views/Aircraft_deployed_detail.png)
+![Rev C Deployed Payload](views/Payload_deployed.png)
 
-The build uses FreeCAD and the existing Python definitions in [aircraft/lib](../lib) and [model/scripts](../model/scripts). The geometry is script-parametric. Select individual Part features to read their part ID, material and estimated grams. For dimensions, edit the source parameters and rebuild. Changes in the standalone documents do not propagate to the combined snapshot automatically. No Fusion application, bridge or exported solid is needed. The prior F3D and STEP archive in this checkout were Git LFS pointers. The archived Fusion body ledger supplies material assignments and a comparison baseline. The archived jig and manufacturing kit remain separate.
+## Single Source of Truth & Verification Reports
+- **Configuration:** [`aircraft/config_revc.json`](../config_revc.json) (`aircraft/lib/revc_config.py`) — feeds CAD, mass/inertia ledger, FEA, AVL, release physics, shop DXF/STL export, and technical drawings. Archival Rev B baseline snapshots preserved untouched in [`analysis/revB_baseline/`](../../analysis/revB_baseline/).
+- **Payload & Release:** [`PAYLOAD.md`](PAYLOAD.md) & [`analysis/release/revc_release_results.json`](../../analysis/release/revc_release_results.json)
+- **Structures & 3D CalculiX FEA:** [`analysis/structure/REVC_STRUCTURES.md`](../../analysis/structure/REVC_STRUCTURES.md) & [`analysis/structure/revc_cases/revc_fea_results.json`](../../analysis/structure/revc_cases/revc_fea_results.json)
+- **Flight Dynamics & MIT AVL 3.52:** [`analysis/freecad_flight/REVC_FLIGHT_REPORT.md`](../../analysis/freecad_flight/REVC_FLIGHT_REPORT.md) & [`analysis/freecad_flight/revc_flight_results.json`](../../analysis/freecad_flight/revc_flight_results.json)
+- **Shop-Approved Package (`shop_revc/`):**
+  - Laser DXFs + Kerf Coupons: [`shop_revc/laser/`](../../shop_revc/laser/) (`227` parts on `45` sheets, `858` closed loops, inner-before-outer, grain arrows, `FS-1/2/3` `22 mm` + `R3`, zero side hexes, symmetric `BH`/`EF`, birch `S1B/S2B` `22×4 mm`)
+  - Watertight STLs: [`shop_revc/print/`](../../shop_revc/print/) (`12` airframe PETG + `11` reservoir PETG/shims/funnel + `43` PLA jigs)
+  - Technical Drawings: [`shop_revc/drawings/`](../../shop_revc/drawings/) (`DWG-01`–`DWG-05` in SVG + PNG)
+  - BOM, Wiring, Checklist & Decision Table: [`BOM_REVC.md`](../../shop_revc/BOM_REVC.md), [`WIRING_AND_CHANNELS.md`](../../shop_revc/WIRING_AND_CHANNELS.md), [`BUILD_CHECKLIST_REVC.md`](../../shop_revc/BUILD_CHECKLIST_REVC.md), [`REVC_DECISION_TABLE.md`](../../shop_revc/REVC_DECISION_TABLE.md), [`SHOP_AUDIT.json`](../../shop_revc/SHOP_AUDIT.json)
 
-In the tree, select **Review angles (deg)** and change one value at a time. Zero restores neutral. These rigid rotations leave rods, pins, water and flexible hinges stationary. For door inspection hide the safety pin, latch and water. The independent door test removes the safety pin and retracts the latch. Do not save a deflected document over the neutral baseline. The controls model motion for inspection and cannot establish available servo torque, travel under load or safe throws.
-
-| Assembly | Scope | Estimated mass | X aft of wing leading edge |
-|---|---|---:|---:|
-| [Airframe](out/Airframe.json) | 379 features, 382 solids, includes release servo, saddles and electronics | 665.39 g | 79.88 mm |
-| [Reservoir hardware](out/Payload.json) | 23 solids, includes safety pin | 42.08 g | 88.66 mm |
-| [Aircraft empty](out/balance.json) | Dry, all hardware fitted | 707.47 g | 80.40 mm |
-| Water at level attitude | 1,000 mL | 996 g | 79.98 mm |
-| [Aircraft full](out/balance.json) | 403 features, 406 solids | 1,703.47 g | 80.16 mm |
-
-The new estimate uses volume centroids, material densities from the project model, catalogue equipment masses from p2_cg, estimated assembly-centred film, glue and hardware from mass_summary, and [payload assumptions](PAYLOAD.md). The 22 mm front stop and solid side layers are in the solids. No extra M4 mass correction was added. Wiring, adhesives, print infill, purchased components and real bottle shape need weighing or measurement. The prior abstract and KEY_NUMBERS.md describe the earlier estimate. The new ledger is provisional until verified. See [material references](../../analysis/optimisation/references.md).
-
-## Verification and unresolved findings
-
-- **Migration.** The [comparison](out/fusion_comparison.json) matched all 379 installed airframe labels, grouping secondary bodies with their parent. Every measured extent fits inside the corresponding archived box to 0.05 mm. 111 tighter boxes differ on one or more faces, primarily wing parts and the 9-inch prop envelope. Bounding boxes alone cannot prove geometry equivalence. Both tip-cap offset windows had a reversed loop at the nose. The FreeCAD builder trims the crossing. Inspect the tip pieces before nesting approval.
-- **Airframe.** Span 990 mm, length 996 mm. The [pair check](out/Airframe_check.json) found 12 internal overlaps above 0.001 mm³ among 1,446 candidate pairs. Inspect all listed interfaces, especially the battery against FL-N1 (0.537 mm³), rod ends, skin exits and front-stop ledges. A small overlap volume does not imply an acceptable fit. NOSE-RING and SERVO-MOUNT have separate solids with minimum gaps of 0.4 and 0.9 mm respectively. Resolve attachment before printing. The existing joint sampler found zero mismatches across 14 dovetails.
-- **Motion.** The [surface screen](out/sweep.json) found no intersections above 0.001 mm³ at ±5°, ±10° and ±15° one surface at a time. It excludes hinge strips, pushrods, rod ends and Z bends. Verify physical bevels, slits, linkage travel, backlash, simultaneous movement and clearance under load.
-- **Installation.** [41 internal payload pairs](out/Payload_check.json) and [139 airframe-to-payload pairs](out/Aircraft_check.json) with overlapping boxes had no volume intersections above 0.001 mm³. The sampled door sweep cleared the airframe. No tolerance stack, vibration, extraction path or dynamic hose and linkage validation is implied. The modeled seal has zero nominal squeeze. Correct that first, then repeat the pull, leak and drain tests. See [PAYLOAD.md](PAYLOAD.md).
-- **Structure.** Existing [FEA](../../analysis/structure/margins.md) covers selected cases. The 22 mm stop has 1.13 along-grain margin and 0.28 conservative across-grain first-ply margin. Review the actual bonded mount and test a representative article. No fresh structural or CFD solution was run.
-- **Flight.** [AVL and drain review](../../analysis/freecad_flight/README.md) uses the existing Rev B aerodynamic deck with the new masses, varying water centroid and re-trimmed conditions. Check the missed X ≤80 mm target, limited forward battery travel, loaded stall, launch sensitivity, spiral response and low-fill negative pitch before flight. Test the actual airframe and water system progressively.
-- **Exchange.** All [382 airframe](out/Airframe_solids.json) and [24 payload](out/Payload_solids.json) native solids passed individual OCCT Boolean checks. ShapeForge local ECO read 406 STEP solids. PRECISION rejected the airframe compound with a face self-intersection. Individual STEP checks also flagged curve-on-surface errors on 10 payload solids. The temporary STEP files are excluded from version control. Keep them out of fabrication.
-
-## Review cut files
-
-[review_dxf](review_dxf/) contains 226 parts on 45 sheets, measured in mm. Readback found 856 closed CUT loops, both front stops at 22 mm in both directions and no six-sided lightening cuts in the side panels. The DXFs use through cuts only. Partial-depth hinge pockets need separate work. Engraving is on a separate layer and adds no material removal to the mass estimate. Do not mix these files with older sheet numbers in build-kit. Require independent drawing review, material measurements, kerf and first-article checks before production.
-
-## Rebuild
-
-Use a separate Python process with FreeCAD, FreeCADGui and NumPy. The GUI exporter uses its own window and exits after closing its documents. Tested on macOS with FreeCAD 26.3. From this folder, run with assertions enabled. Regenerate the neutral snapshots before checking them.
+## Reproduce Everything
+Run the single master verification script from the repository root:
 
 ```sh
-D=/Applications/FreeCAD.app/Contents/Resources
-export PYTHONPATH="$D/lib"
-FC="$D/bin/python"
-"$FC" build.py Airframe --step
-"$FC" build.py Payload --step
-"$FC" check.py Airframe
-"$FC" check.py Payload
-"$FC" build.py Aircraft
-"$FC" check.py Aircraft
-"$FC" compare.py
-"$FC" solid_check.py
-"$FC" sweep.py Airframe Payload Aircraft
-"$FC" verify_payload.py
-"$FC" profiles.py
-uv run --with shapely python audit_dxf.py
-"$FC" views.py Airframe Payload Aircraft
-PYTHONPATH="$D/lib:../lib" "$FC" ../model/scripts/check_joints.py
-"$FC" ../../analysis/freecad_flight/verify.py
+bash tools/verify_revc_all.sh              # full CAD + checks + payload + shop + AVL + drawings
+bash tools/verify_revc_all.sh --with-fea   # also re-solves all 17 3D CalculiX 2.23 FEA cases
+bash tools/verify_revc_all.sh --with-views # also re-renders neutral + deployed CAD views
 ```
-
-For fresh flight solves add `--avl /path/to/avl` to the last command. For optional STEP checks use `node "$HOME/Documents/shapeforge/src/cli.mjs" local components.json` and repeat with `--profile PRECISION`. Review all findings even when a script exits successfully. The interference and solid reports record failures for inspection.

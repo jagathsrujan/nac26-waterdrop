@@ -1,6 +1,6 @@
 {
- "objects": 403,
- "solids": 406,
- "tested_pairs": 139,
+ "objects": 401,
+ "solids": 401,
+ "tested_pairs": 119,
  "overlaps_mm3_or_errors": []
 }

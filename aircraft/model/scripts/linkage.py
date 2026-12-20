@@ -106,20 +106,22 @@ def tail_parts():
         parts.append(dict(name="SERVO-ARM-%s" % nm, grp="Tail_Hardware", outline=arm, t=za1 - za0, fr=fr, mat="elec",
                           cutters=[("circle", sx, hy, 0.7), ("circle", sx, sy, 2.4)], labels=[], z0=0.0))
         a, b = POD.ROD_START[s], POD.ROD_END[s]
+        bh = FP.RUD_HORN_PT if horn_axis == "z" else FP.ELEV_HORN_PT
         L = math.sqrt(sum((q - p) ** 2 for p, q in zip(a, b)))
         u = tuple((q - p) / L for p, q in zip(a, b))
         a6 = tuple(p + c * END for p, c in zip(a, u))
         b6 = tuple(q - c * END for q, c in zip(b, u))
         rounds.append(("PUSHROD-%s" % nm, a6, b6, FP.PUSHROD_D / 2, 0.0, "carbon", "Tail_Hardware"))
         rounds.append(("ROD-END-%s-SERVO" % nm, a, a6, WIRE_R, 0.0, "steel", "Tail_Hardware"))
-        b15 = tuple(q - c * 1.5 for q, c in zip(b, u))          # the bend into the horn hole starts 1.5 short of the plate
-        rounds.append(("ROD-END-%s-HORN" % nm, b6, b15, WIRE_R, 0.0, "steel", "Tail_Hardware"))
+        # Stop 0.8 mm short of the Z-bend leg centreline (radius 0.6) so ROD-END never overlaps ZBEND or HORN
+        b_end = tuple(q - c * 0.8 for q, c in zip(b, u))
+        rounds.append(("ROD-END-%s-HORN" % nm, b6, b_end, WIRE_R, 0.0, "steel", "Tail_Hardware"))
         # Z-bends: through the arm hole (vertical) and through the horn hole (normal to the horn plate)
         rounds.append(("ZBEND-%s-SERVO" % nm, (a[0], a[1], za0 - 0.8), (a[0], a[1], a[2] - WIRE_R), WIRE_R, 0.0, "steel", "Tail_Hardware"))
         if horn_axis == "y":
-            p0, p1 = (b[0], b[1] + 1.6, b[2]), (b[0], b[1] - 1.6, b[2])
+            p0, p1 = (bh[0], bh[1] + 1.6, bh[2]), (b[0], b[1], b[2])
         else:
-            p0, p1 = (b[0], b[1], b[2] - 1.6), (b[0], b[1], b[2] + 1.6)
+            p0, p1 = (b[0], b[1], b[2]), (bh[0], bh[1], bh[2] + 1.6)
         rounds.append(("ZBEND-%s-HORN" % nm, p0, p1, WIRE_R, 0.0, "steel", "Tail_Hardware"))
     return parts, rounds
 

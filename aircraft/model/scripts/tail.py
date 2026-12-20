@@ -8,12 +8,15 @@ The elevator joiner wire lies in laser-cut slots in the elevator halves."""
 import math
 import geo as G
 import lam
-from revb_params import FP, RP             # FreeCAD parameters + the optimisation overrides (revb_params.py)
+import revb_params as RV
+from revb_params import FP, RP             # FreeCAD parameters + Rev C overrides (revb_params.py)
 import pod as POD
 
 T = FP.T_SURF
 ZS0, ZS1 = FP.STAB_Z - T / 2, FP.STAB_Z + T / 2
-XH0, XH1 = FP.HINGE_X - 0.25, FP.HINGE_X + 0.25
+HINGE_GAP = float(RV.CFG["tail"]["hinge_gap_mm"])            # Rev C: 0.90 mm (was 0.50 mm)
+BEVEL_DEG = float(RV.CFG["tail"]["bevel_deg"])               # Rev C: 35 deg V-bevel on ELEV / RUDDER LE
+XH0, XH1 = FP.HINGE_X - HINGE_GAP / 2.0, FP.HINGE_X + HINGE_GAP / 2.0
 XLE, XTE, HS = FP.STAB_LE_X, FP.STAB_LE_X + FP.STAB_C, FP.STAB_HS
 RIBS_Y = [45.0, 90.0, 135.0, 180.0]
 STAB_TABS = {+1: [685.0, 715.0], -1: [700.0, 730.0]}
@@ -88,6 +91,16 @@ def lbl(poly, cutters, text, h=3.5, prefer=None, min_h=2.0):
     return []
 
 
+def _bevel_cuts(x_apex, t, deg):
+    """Symmetric V-bevel plane_cuts in local (u=X, w in [0, t]) leaving the hinge apex at (x_apex, t/2)."""
+    tb = math.tan(math.radians(deg))
+    hm = t / 2.0
+    dx = (hm + 0.5) * tb
+    lo = [(x_apex - 1.0, 0.0, -0.5), (x_apex + dx, 0.0, -0.5), (x_apex, 0.0, hm), (x_apex - 1.0, 0.0, hm)]
+    hi = [(x_apex - 1.0, 0.0, hm), (x_apex, 0.0, hm), (x_apex + dx, 0.0, t + 0.5), (x_apex - 1.0, 0.0, t + 0.5)]
+    return [("xz", [lo, hi])]
+
+
 def build_tail():
     # ---- stabiliser halves (XY plates at Z 43.5 .. 46.5) ----
     fr = G.frame((0.0, 0.0, ZS0), (1, 0, 0), (0, 1, 0))
@@ -122,7 +135,8 @@ def build_tail():
         a, b = sorted((s * (FP.JOINER_HY - 0.8), s * (FP.JOINER_HY + 0.8)))
         cl.append(G.rect(jx - 0.8, jx + FP.JOINER_LEG + 0.5, a, b))
         nm = "ELEV-" + S
-        add(nm, "Tail_Surfaces", poly, T, fr, "balsa_light", cl, lbl(poly, cl, nm, h=3.0, prefer=(XTE - 12, s * 30)))
+        d = add(nm, "Tail_Surfaces", poly, T, fr, "balsa_light", cl, lbl(poly, cl, nm, h=3.0, prefer=(XTE - 12, s * 30)))
+        d["plane_cuts"] = _bevel_cuts(XH1, T, BEVEL_DEG)
     # ---- fin (XZ plate, Y -1.5 .. 1.5) ----
     frf = G.frame((0.0, T / 2, 0.0), (1, 0, 0), (0, 0, 1))         # w = -Y
     z0, z1 = FP.FIN_ROOT_Z, FP.FIN_TIP_Z
@@ -148,23 +162,34 @@ def build_tail():
     cl = [w for w in wins if G.bbox(w)[2] > 5.0]          # bottom bay solid (label, horn side)
     cl.append(("circle", jx, FP.STAB_Z, FP.RUD_NOTCH_D / 2))
     cl.append(G.rect(XH1 - 1.0, jx, FP.STAB_Z - FP.RUD_NOTCH_D / 2, FP.STAB_Z + FP.RUD_NOTCH_D / 2))
-    add("RUDDER", "Tail_Surfaces", rud, T, frf, "balsa_light", cl, lbl(rud, cl, "RUDDER", h=3.0, prefer=(XH1 + 18, -10)))
-    # ---- PETG tail block: plate with the fin root slots + fin socket walls; tube collars and webs ----
+    d = add("RUDDER", "Tail_Surfaces", rud, T, frf, "balsa_light", cl, lbl(rud, cl, "RUDDER", h=3.0, prefer=(XH1 + 18, -10)))
+    d["plane_cuts"] = _bevel_cuts(XH1, T, BEVEL_DEG)
+    # ---- Monolithic 1-solid PETG tail block: widened plate + fin socket walls + webs down to Z=-40 + collars,
+    #      with Ø10.3 boom bores cut AFTER fusing ----
     tz = FP.TB_TOP_Z
-    frp = G.frame((0.0, 0.0, tz - FP.TB_PLATE_T), (1, 0, 0), (0, 1, 0))
-    plate = G.rect(FP.TB_X[0], FP.TB_X[1], -FP.SOCK_Y, FP.SOCK_Y)
+    z_plate0 = tz - FP.TB_PLATE_T
+    tb_hw = float(RV.CFG["tail"]["tailblock_plate_half_y_mm"])       # 22.5 mm
+    frp = G.frame((0.0, 0.0, z_plate0), (1, 0, 0), (0, 1, 0))
+    plate = G.rect(FP.TB_X[0], FP.TB_X[1], -tb_hw, tb_hw)
     cl = [G.rect(x - 5.0, x + 5.0, -T / 2, T / 2) for x in FIN_ROOT_TABS]
     d = add("TAILBLOCK", "Tail_Block", plate, FP.TB_PLATE_T, frp, "petg", cl, [])
     walls = []
     for sy in (1, -1):
         a, b = sorted((sy * (T / 2 + 0.1), sy * (T / 2 + 0.1 + FP.TB_SOCKET_WALL)))
         walls.append(G.rect(FP.TB_X[0], FP.TB_X[1], a, b))
-    d["joins"] = [(walls, FP.TB_PLATE_T, FP.TB_PLATE_T + FP.TB_SOCKET_H)]
     cx0, cx1 = FP.TB_COLLAR_X
-    for s, S in ((1, "R"), (-1, "L")):
+    webs = []
+    for s in (1, -1):
         y = s * FP.SOCK_Y
-        frw = G.frame((0.0, y + 0.6, 0.0), (1, 0, 0), (0, 0, 1))
-        add("TB-WEB-" + S, "Tail_Block", G.rect(cx0, cx1, FP.SOCK_Z + FP.TUBE_OD / 2 + 0.15 + FP.TB_COLLAR_WALL, tz - FP.TB_PLATE_T), 1.2, frw, "petg")
+        webs.append(G.rect(cx0, cx1 + 1.0, y - 0.6, y + 0.6))
+    w_web0 = FP.SOCK_Z - z_plate0                                    # extends solidly down to Z = -40.0
+    d["joins"] = [(walls, FP.TB_PLATE_T, FP.TB_PLATE_T + FP.TB_SOCKET_H),
+                  (webs, w_web0, 0.5)]                               # penetrates 0.5 mm into plate for clean fuse
+    rc = FP.TUBE_OD / 2 + 0.15                                       # 5.15 mm (Ø10.3 boom bore)
+    d["fuse_tubes"] = [((cx0, s * FP.SOCK_Y, FP.SOCK_Z), (cx1 + 1.0, s * FP.SOCK_Y, FP.SOCK_Z),
+                        rc + FP.TB_COLLAR_WALL) for s in (1, -1)]
+    d["cut_tubes"] = [((cx0 - 1.0, s * FP.SOCK_Y, FP.SOCK_Z), (cx1 + 2.0, s * FP.SOCK_Y, FP.SOCK_Z),
+                       rc) for s in (1, -1)]
     # ---- horns (1.5 mm G10 / ply) ----
     hx, hy, hz = FP.ELEV_HORN_PT
     frh = G.frame((0.0, hy + FP.HORN_T / 2, 0.0), (1, 0, 0), (0, 0, 1))
@@ -174,13 +199,11 @@ def build_tail():
     frr = G.frame((0.0, 0.0, rz - FP.HORN_T / 2), (1, 0, 0), (0, 1, 0))
     rh = G.ccw([(XH1 + 2.0, T / 2), (XH1 + 14, T / 2), (rx + 3.0, ry + 2.5), (rx - 2.0, ry + 2.5)])
     add("HORN-R", "Tail_Hardware", rh, FP.HORN_T, frr, "ply", [("circle", rx, ry, FP.HORN_HOLE / 2)], [])
-    # ---- tubes, collars, pushrods, joiner (round parts) ----
+    # ---- tubes, pushrods, joiner (round parts) ----
     rounds = []
     for s, S in ((1, "R"), (-1, "L")):
         y = s * FP.SOCK_Y
         rounds.append(("BOOM-" + S, (FP.TUBE_X[0], y, FP.SOCK_Z), (FP.TUBE_X[1], y, FP.SOCK_Z), FP.TUBE_OD / 2, FP.TUBE_ID / 2, "carbon", "Tail_Booms"))
-        rc = FP.TUBE_OD / 2 + 0.15
-        rounds.append(("TB-COLLAR-" + S, (cx0, y, FP.SOCK_Z), (cx1 + 1.0, y, FP.SOCK_Z), rc + FP.TB_COLLAR_WALL, rc, "petg", "Tail_Block"))
     # pushrods, servo arms and Z-bends: linkage.py
     jr = FP.JOINER_D / 2
     jy, zj = FP.JOINER_HY, FP.STAB_Z
@@ -222,8 +245,8 @@ def electronics(servo_rel):
     l, w, h = FP.ESC
     tz = FP.TRAY_Z - POD.BP.TRAY_T
     items.append(("box", "ESC", (FP.ESC_X0, FP.ESC_X0 + l, -w / 2, w / 2, tz - h, tz)))
-    rx = FP.RX                    # P2 item 12: on the battery tray behind the battery, turned 90 deg (45 along X)
-    items.append(("box", "RECEIVER", (POD.BP.RX_X0, POD.BP.RX_X0 + rx[1], -rx[0] / 2, rx[0] / 2, FP.TRAY_Z, FP.TRAY_Z + rx[2])))
+    rx = FP.RX                    # Rev C: FlySky FS-iA6B (47.0 x 26.2 x 15.0 mm) on battery tray behind battery
+    items.append(("box", "RECEIVER", (POD.BP.RX_X0, POD.BP.RX_X0 + rx[0], -rx[1] / 2, rx[1] / 2, FP.TRAY_Z, FP.TRAY_Z + rx[2])))
     L, W, H, TL = FP.TSERVO
     for s, S in ((1, "R"), (-1, "L")):
         yc_ = s * FP.TSERVO_YC
