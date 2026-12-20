@@ -6,6 +6,13 @@ newest first.
 
 - **Repository:** https://github.com/jagathsrujan/nac26-waterdrop (private). Work on **`abstract-v1`** (the default
   branch); `main` stays at M3 (`138d705`) until the user says otherwise. Rules and fresh-clone setup: `AGENTS.md`.
+- **Redesign brief and reruns · Codex, 20 December 2026.** The requested next-chat instructions are in
+  [ASTRA_REDESIGN.md](ASTRA_REDESIGN.md). Read the [baseline review](analysis/freecad_flight/REDESIGN_REVIEW.md)
+  before changing geometry. Commit `01f098d` adds CP checks at two references, a ledger and stored-stress recheck,
+  revised pitch-sign handling and the installed stop screen. Six AVL cases rerun. The first sampled door overlap is
+  FL-M3 at 157°. Estimated residual including film at −3° is 9.82 g. No structural solver or physical test was run
+  in this review. Production and flight remain on hold. Next address the seal, load path and assembly fits, then
+  regenerate the coupled flight and manufacturing evidence. Keep the pre-existing local FreeCAD drawing edit intact.
 - **Active CAD and build priority — Codex, 20 December 2026.** Selected for January 3–4 (assumed 2027).
   The user switched to FreeCAD. Start at [the FreeCAD review](aircraft/freecad/README.md) and [flight report](analysis/freecad_flight/README.md).
   Commits `d59f376` and `cdc9506` added 3 native documents, motion and geometry checks, 45 review DXFs and six AVL cases.
