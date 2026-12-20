@@ -1,0 +1,13 @@
+SetFactory("OpenCASCADE");
+Merge "geom.brep";
+Physical Volume("FS1") = {1};
+Physical Volume("FS2") = {2};
+Physical Volume("FS3") = {3};
+Physical Volume("FSPAD") = {4};
+Mesh.CharacteristicLengthMin = 2.0;
+Mesh.CharacteristicLengthMax = 4.2;
+Mesh.ElementOrder = 2;
+Mesh.SecondOrderLinear = 1;
+Mesh.Optimize = 1;
+Mesh.OptimizeNetgen = 1;
+Mesh.SaveGroupsOfNodes = 0;
