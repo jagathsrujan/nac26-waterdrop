@@ -23,7 +23,8 @@ def drain(pitch, load, cd):
     rp = np.sqrt(np.maximum(0,R**2-(R-p.PUNT_H+x)**2))
     x += u.base
     c,s = math.cos(math.radians(pitch)),math.sin(math.radians(pitch))
-    lip = (u.axis-p.FL_TOP_R)*c-(u.xo+p.BORE_D/2)*s
+    # Lowest edge changes with pitch, as in release_analysis.m / lipExit.
+    lip = (u.axis-p.FL_TOP_R)*c-u.xo*s-p.BORE_D/2*abs(s)
     exit_z = p.SEAT_Z*c-u.xo*s
     def area(a,h):
         d = np.clip(h,-a,a)

@@ -171,6 +171,8 @@ def main():
                 break
         else:
             raise ValueError("CG and pitch failed to converge")
+        # Use final solved attitude for mass moments in both replay and fresh runs.
+        xc = cg(g,pitch)
         sm = (a["np_mm"]-xc)*100/C
         penalty = cl/a["CLa"]*(cg(g,pitch+.5)-cg(g,pitch-.5))/math.radians(1)*100/C
         stall = lambda density: math.sqrt(2*mass*G/(density*S*a["clmax"]))

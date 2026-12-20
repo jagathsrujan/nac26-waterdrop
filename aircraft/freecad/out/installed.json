@@ -1,0 +1,72 @@
+{
+  "stop_bottle_gap_mm": {
+    "FS-1": 1.9999999999999822,
+    "FS-2": 0.49999999999998224
+  },
+  "first_sampled_door_overlap": [
+    [
+      157,
+      "P6-FLAP",
+      "FL-M3",
+      0.22145
+    ]
+  ],
+  "rounded_bore": [
+    {
+      "pitch": -3,
+      "load": 1,
+      "t_s": 13.829,
+      "puddle_g": 8.633,
+      "with_film_g": 9.823
+    },
+    {
+      "pitch": -3,
+      "load": 0.8,
+      "t_s": 15.699,
+      "puddle_g": 8.633,
+      "with_film_g": 9.823
+    },
+    {
+      "pitch": -2.65,
+      "load": 1,
+      "t_s": 13.82,
+      "puddle_g": 7.609,
+      "with_film_g": 8.799
+    },
+    {
+      "pitch": -2.65,
+      "load": 0.8,
+      "t_s": 15.688,
+      "puddle_g": 7.609,
+      "with_film_g": 8.799
+    },
+    {
+      "pitch": 0,
+      "load": 1,
+      "t_s": 14.261,
+      "puddle_g": 2.794,
+      "with_film_g": 3.984
+    },
+    {
+      "pitch": 0,
+      "load": 0.8,
+      "t_s": 16.178,
+      "puddle_g": 2.794,
+      "with_film_g": 3.984
+    },
+    {
+      "pitch": 3,
+      "load": 1,
+      "t_s": 12.942,
+      "puddle_g": 5.383,
+      "with_film_g": 6.573
+    },
+    {
+      "pitch": 3,
+      "load": 0.8,
+      "t_s": 14.713,
+      "puddle_g": 5.383,
+      "with_film_g": 6.573
+    }
+  ]
+}
