@@ -31,6 +31,17 @@ analysis/**/*-BenchMark-Solver.txt
 analysis/tool_benchmark/*.SLDPRT
 analysis/aero/cfd/*.SLDPRT
 
+# CalculiX / Gmsh FEA scratch solver files (rebuilt by analysis/structure/revc_fea.py)
+analysis/structure/revc_cases/*/*.frd
+analysis/structure/revc_cases/*/*.inp
+analysis/structure/revc_cases/*/*.msh
+analysis/structure/revc_cases/*/*.brep
+analysis/structure/revc_cases/*/*.dat
+analysis/structure/revc_cases/*/*.sta
+analysis/structure/revc_cases/*/*.cvg
+analysis/structure/revc_cases/*/*.12d
+analysis/structure/revc_cases/*/*.rout
+
 # Ansys Fluent journals and logs
 fluent-*.trn
 fluent-*.log

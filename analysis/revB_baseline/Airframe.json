@@ -1,0 +1,5696 @@
+{
+ "dry_g": 665.3874880693334,
+ "x_mm": 79.8764392769211,
+ "allowances_g": {
+  "Pod": 22.332317328,
+  "Wing": 40.37448526666667,
+  "Tail": 8.090435474666666
+ },
+ "parts": [
+  {
+   "body": "RO-NL",
+   "name": "RO-NL",
+   "path": "Pod",
+   "group": "Pod_Sides",
+   "material": "Balsa medium",
+   "vol_mm3": 11798.1109,
+   "mass_g": 1.65174,
+   "xyz_mm": [
+    -91.55031,
+    42.28237,
+    -69.22529
+   ],
+   "solids": 1
+  },
+  {
+   "body": "RO-NU",
+   "name": "RO-NU",
+   "path": "Pod",
+   "group": "Pod_Sides",
+   "material": "Balsa medium",
+   "vol_mm3": 5528.2265,
+   "mass_g": 0.77395,
+   "xyz_mm": [
+    -91.99343,
+    42.19738,
+    -26.30711
+   ],
+   "solids": 1
+  },
+  {
+   "body": "RI-N1",
+   "name": "RI-N1",
+   "path": "Pod",
+   "group": "Pod_Sides",
+   "material": "Balsa medium",
+   "vol_mm3": 8042.7472,
+   "mass_g": 1.12598,
+   "xyz_mm": [
+    -128.44969,
+    33.67801,
+    -52.64751
+   ],
+   "solids": 1
+  },
+  {
+   "body": "RI-N2",
+   "name": "RI-N2",
+   "path": "Pod",
+   "group": "Pod_Sides",
+   "material": "Balsa medium",
+   "vol_mm3": 9283.5901,
+   "mass_g": 1.2997,
+   "xyz_mm": [
+    -59.31945,
+    46.93665,
+    -58.03021
+   ],
+   "solids": 1
+  },
+  {
+   "body": "RO-M1L",
+   "name": "RO-M1L",
+   "path": "Pod",
+   "group": "Pod_Sides",
+   "material": "Balsa medium",
+   "vol_mm3": 8103.6835,
+   "mass_g": 1.13452,
+   "xyz_mm": [
+    7.34012,
+    54.25,
+    -77.85684
+   ],
+   "solids": 1
+  },
+  {
+   "body": "RO-M1U",
+   "name": "RO-M1U",
+   "path": "Pod",
+   "group": "Pod_Sides",
+   "material": "Balsa medium",
+   "vol_mm3": 3404.3194,
+   "mass_g": 0.4766,
+   "xyz_mm": [
+    5.55916,
+    54.25,
+    -23.81557
+   ],
+   "solids": 1
+  },
+  {
+   "body": "RO-MP",
+   "name": "RO-MP",
+   "path": "Pod",
+   "group": "Pod_Sides",
+   "material": "Birch ply",
+   "vol_mm3": 7545.24,
+   "mass_g": 4.90441,
+   "xyz_mm": [
+    70.22871,
+    54.25,
+    -62.12732
+   ],
+   "solids": 1
+  },
+  {
+   "body": "RO-M3L",
+   "name": "RO-M3L",
+   "path": "Pod",
+   "group": "Pod_Sides",
+   "material": "Balsa medium",
+   "vol_mm3": 15587.025,
+   "mass_g": 2.18218,
+   "xyz_mm": [
+    166.04272,
+    54.25,
+    -77.8753
+   ],
+   "solids": 1
+  },
+  {
+   "body": "RO-M3U",
+   "name": "RO-M3U",
+   "path": "Pod",
+   "group": "Pod_Sides",
+   "material": "Balsa medium",
+   "vol_mm3": 5458.246,
+   "mass_g": 0.76415,
+   "xyz_mm": [
+    166.96273,
+    54.25,
+    -26.72293
+   ],
+   "solids": 1
+  },
+  {
+   "body": "RI-M1",
+   "name": "RI-M1",
+   "path": "Pod",
+   "group": "Pod_Sides",
+   "material": "Balsa medium",
+   "vol_mm3": 9497.3129,
+   "mass_g": 1.32962,
+   "xyz_mm": [
+    0.48141,
+    52.75,
+    -61.39993
+   ],
+   "solids": 1
+  },
+  {
+   "body": "RI-M2U",
+   "name": "RI-M2U",
+   "path": "Pod",
+   "group": "Pod_Sides",
+   "material": "Balsa medium",
+   "vol_mm3": 1112.565,
+   "mass_g": 0.15576,
+   "xyz_mm": [
+    36.66382,
+    52.75,
+    -40.60989
+   ],
+   "solids": 1
+  },
+  {
+   "body": "RI-M2G",
+   "name": "RI-M2G",
+   "path": "Pod",
+   "group": "Pod_Sides",
+   "material": "Birch ply",
+   "vol_mm3": 898.125,
+   "mass_g": 0.58378,
+   "xyz_mm": [
+    36.79238,
+    52.75,
+    -93.18027
+   ],
+   "solids": 1
+  },
+  {
+   "body": "RI-M3U",
+   "name": "RI-M3U",
+   "path": "Pod",
+   "group": "Pod_Sides",
+   "material": "Balsa medium",
+   "vol_mm3": 2750.835,
+   "mass_g": 0.38512,
+   "xyz_mm": [
+    113.2298,
+    52.75,
+    -41.86279
+   ],
+   "solids": 1
+  },
+  {
+   "body": "RI-M3G",
+   "name": "RI-M3G",
+   "path": "Pod",
+   "group": "Pod_Sides",
+   "material": "Birch ply",
+   "vol_mm3": 2263.125,
+   "mass_g": 1.47103,
+   "xyz_mm": [
+    113.14577,
+    52.75,
+    -92.92075
+   ],
+   "solids": 1
+  },
+  {
+   "body": "RI-M4",
+   "name": "RI-M4",
+   "path": "Pod",
+   "group": "Pod_Sides",
+   "material": "Balsa medium",
+   "vol_mm3": 9828.9844,
+   "mass_g": 1.37606,
+   "xyz_mm": [
+    162.40909,
+    52.75,
+    -64.71348
+   ],
+   "solids": 1
+  },
+  {
+   "body": "RI-M5",
+   "name": "RI-M5",
+   "path": "Pod",
+   "group": "Pod_Sides",
+   "material": "Balsa medium",
+   "vol_mm3": 6202.3266,
+   "mass_g": 0.86833,
+   "xyz_mm": [
+    215.33528,
+    52.75,
+    -64.19975
+   ],
+   "solids": 1
+  },
+  {
+   "body": "RO-TL",
+   "name": "RO-TL",
+   "path": "Pod",
+   "group": "Pod_Sides",
+   "material": "Balsa medium",
+   "vol_mm3": 4840.5016,
+   "mass_g": 0.67767,
+   "xyz_mm": [
+    264.42188,
+    43.90451,
+    -66.32298
+   ],
+   "solids": 1
+  },
+  {
+   "body": "RO-TU",
+   "name": "RO-TU",
+   "path": "Pod",
+   "group": "Pod_Sides",
+   "material": "Balsa medium",
+   "vol_mm3": 2515.4644,
+   "mass_g": 0.35217,
+   "xyz_mm": [
+    269.50336,
+    42.06339,
+    -27.61601
+   ],
+   "solids": 1
+  },
+  {
+   "body": "RI-T1",
+   "name": "RI-T1",
+   "path": "Pod",
+   "group": "Pod_Sides",
+   "material": "Balsa medium",
+   "vol_mm3": 7355.9659,
+   "mass_g": 1.02984,
+   "xyz_mm": [
+    265.64859,
+    41.86463,
+    -53.08665
+   ],
+   "solids": 1
+  },
+  {
+   "body": "LO-NL",
+   "name": "LO-NL",
+   "path": "Pod",
+   "group": "Pod_Sides",
+   "material": "Balsa medium",
+   "vol_mm3": 11798.1109,
+   "mass_g": 1.65174,
+   "xyz_mm": [
+    -91.55031,
+    -42.28237,
+    -69.22529
+   ],
+   "solids": 1
+  },
+  {
+   "body": "LO-NU",
+   "name": "LO-NU",
+   "path": "Pod",
+   "group": "Pod_Sides",
+   "material": "Balsa medium",
+   "vol_mm3": 5528.2265,
+   "mass_g": 0.77395,
+   "xyz_mm": [
+    -91.99343,
+    -42.19738,
+    -26.30711
+   ],
+   "solids": 1
+  },
+  {
+   "body": "LI-N1",
+   "name": "LI-N1",
+   "path": "Pod",
+   "group": "Pod_Sides",
+   "material": "Balsa medium",
+   "vol_mm3": 8042.7472,
+   "mass_g": 1.12598,
+   "xyz_mm": [
+    -128.44969,
+    -33.67801,
+    -52.64751
+   ],
+   "solids": 1
+  },
+  {
+   "body": "LI-N2",
+   "name": "LI-N2",
+   "path": "Pod",
+   "group": "Pod_Sides",
+   "material": "Balsa medium",
+   "vol_mm3": 9283.5901,
+   "mass_g": 1.2997,
+   "xyz_mm": [
+    -59.31945,
+    -46.93665,
+    -58.03021
+   ],
+   "solids": 1
+  },
+  {
+   "body": "LO-ML",
+   "name": "LO-ML",
+   "path": "Pod",
+   "group": "Pod_Sides",
+   "material": "Balsa medium",
+   "vol_mm3": 29479.8988,
+   "mass_g": 4.12719,
+   "xyz_mm": [
+    103.62967,
+    -54.25,
+    -77.73825
+   ],
+   "solids": 1
+  },
+  {
+   "body": "LO-MU",
+   "name": "LO-MU",
+   "path": "Pod",
+   "group": "Pod_Sides",
+   "material": "Balsa medium",
+   "vol_mm3": 10919.6654,
+   "mass_g": 1.52875,
+   "xyz_mm": [
+    98.3333,
+    -54.25,
+    -25.83293
+   ],
+   "solids": 1
+  },
+  {
+   "body": "LI-M1",
+   "name": "LI-M1",
+   "path": "Pod",
+   "group": "Pod_Sides",
+   "material": "Balsa medium",
+   "vol_mm3": 9497.3129,
+   "mass_g": 1.32962,
+   "xyz_mm": [
+    0.48141,
+    -52.75,
+    -61.39993
+   ],
+   "solids": 1
+  },
+  {
+   "body": "LI-M2U",
+   "name": "LI-M2U",
+   "path": "Pod",
+   "group": "Pod_Sides",
+   "material": "Balsa medium",
+   "vol_mm3": 4166.625,
+   "mass_g": 0.58333,
+   "xyz_mm": [
+    55.18227,
+    -52.75,
+    -41.42378
+   ],
+   "solids": 1
+  },
+  {
+   "body": "LI-M2G",
+   "name": "LI-M2G",
+   "path": "Pod",
+   "group": "Pod_Sides",
+   "material": "Birch ply",
+   "vol_mm3": 6610.4403,
+   "mass_g": 4.29679,
+   "xyz_mm": [
+    80.58547,
+    -52.75,
+    -92.61457
+   ],
+   "solids": 1
+  },
+  {
+   "body": "LI-M3U",
+   "name": "LI-M3U",
+   "path": "Pod",
+   "group": "Pod_Sides",
+   "material": "Balsa medium",
+   "vol_mm3": 4093.875,
+   "mass_g": 0.57314,
+   "xyz_mm": [
+    104.95227,
+    -52.75,
+    -41.91436
+   ],
+   "solids": 1
+  },
+  {
+   "body": "LI-M4",
+   "name": "LI-M4",
+   "path": "Pod",
+   "group": "Pod_Sides",
+   "material": "Balsa medium",
+   "vol_mm3": 9828.9844,
+   "mass_g": 1.37606,
+   "xyz_mm": [
+    162.40909,
+    -52.75,
+    -64.71348
+   ],
+   "solids": 1
+  },
+  {
+   "body": "LI-M5",
+   "name": "LI-M5",
+   "path": "Pod",
+   "group": "Pod_Sides",
+   "material": "Balsa medium",
+   "vol_mm3": 6202.3266,
+   "mass_g": 0.86833,
+   "xyz_mm": [
+    215.33528,
+    -52.75,
+    -64.19975
+   ],
+   "solids": 1
+  },
+  {
+   "body": "LO-TL",
+   "name": "LO-TL",
+   "path": "Pod",
+   "group": "Pod_Sides",
+   "material": "Balsa medium",
+   "vol_mm3": 4840.5016,
+   "mass_g": 0.67767,
+   "xyz_mm": [
+    264.55774,
+    -43.85528,
+    -66.33612
+   ],
+   "solids": 1
+  },
+  {
+   "body": "LO-TU",
+   "name": "LO-TU",
+   "path": "Pod",
+   "group": "Pod_Sides",
+   "material": "Balsa medium",
+   "vol_mm3": 2515.4644,
+   "mass_g": 0.35217,
+   "xyz_mm": [
+    269.50336,
+    -42.06339,
+    -27.61601
+   ],
+   "solids": 1
+  },
+  {
+   "body": "LI-T1",
+   "name": "LI-T1",
+   "path": "Pod",
+   "group": "Pod_Sides",
+   "material": "Balsa medium",
+   "vol_mm3": 7355.9659,
+   "mass_g": 1.02984,
+   "xyz_mm": [
+    265.73798,
+    -41.83224,
+    -53.09529
+   ],
+   "solids": 1
+  },
+  {
+   "body": "FL-N1",
+   "name": "FL-N1",
+   "path": "Pod",
+   "group": "Pod_Floor",
+   "material": "Balsa medium",
+   "vol_mm3": 5684.2917,
+   "mass_g": 0.7958,
+   "xyz_mm": [
+    -139.64569,
+    -0.0,
+    -85.6309
+   ],
+   "solids": 1
+  },
+  {
+   "body": "FL-N2",
+   "name": "FL-N2",
+   "path": "Pod",
+   "group": "Pod_Floor",
+   "material": "Balsa medium",
+   "vol_mm3": 10810.1855,
+   "mass_g": 1.51343,
+   "xyz_mm": [
+    -69.27097,
+    -0.15129,
+    -105.12703
+   ],
+   "solids": 1
+  },
+  {
+   "body": "FL-M1",
+   "name": "FL-M1",
+   "path": "Pod",
+   "group": "Pod_Floor",
+   "material": "Balsa medium",
+   "vol_mm3": 9021.1238,
+   "mass_g": 1.26296,
+   "xyz_mm": [
+    0.59238,
+    -0.29189,
+    -116.25
+   ],
+   "solids": 1
+  },
+  {
+   "body": "FL-M2",
+   "name": "FL-M2",
+   "path": "Pod",
+   "group": "Pod_Floor",
+   "material": "Balsa medium",
+   "vol_mm3": 9619.1924,
+   "mass_g": 1.34669,
+   "xyz_mm": [
+    69.40718,
+    0.17943,
+    -116.25
+   ],
+   "solids": 1
+  },
+  {
+   "body": "FL-M3",
+   "name": "FL-M3",
+   "path": "Pod",
+   "group": "Pod_Floor",
+   "material": "Balsa medium",
+   "vol_mm3": 12947.3848,
+   "mass_g": 1.81263,
+   "xyz_mm": [
+    158.8726,
+    0.03431,
+    -116.25
+   ],
+   "solids": 1
+  },
+  {
+   "body": "FL-M4",
+   "name": "FL-M4",
+   "path": "Pod",
+   "group": "Pod_Floor",
+   "material": "Balsa medium",
+   "vol_mm3": 5418.5962,
+   "mass_g": 0.7586,
+   "xyz_mm": [
+    218.61957,
+    -0.48595,
+    -116.25
+   ],
+   "solids": 1
+  },
+  {
+   "body": "FL-T1",
+   "name": "FL-T1",
+   "path": "Pod",
+   "group": "Pod_Floor",
+   "material": "Balsa medium",
+   "vol_mm3": 9934.8378,
+   "mass_g": 1.39088,
+   "xyz_mm": [
+    267.88891,
+    -0.30087,
+    -90.62219
+   ],
+   "solids": 1
+  },
+  {
+   "body": "N1-1",
+   "name": "N1",
+   "path": "Pod",
+   "group": "Pod_Formers",
+   "material": "Balsa medium",
+   "vol_mm3": 2680.6265,
+   "mass_g": 0.37529,
+   "xyz_mm": [
+    -129.25,
+    0.0,
+    -56.43083
+   ],
+   "solids": 1
+  },
+  {
+   "body": "N1-2",
+   "name": "N1",
+   "path": "Pod",
+   "group": "Pod_Formers",
+   "material": "Balsa medium",
+   "vol_mm3": 2680.6265,
+   "mass_g": 0.37529,
+   "xyz_mm": [
+    -127.75,
+    0.0,
+    -56.43083
+   ],
+   "solids": 1
+  },
+  {
+   "body": "N1-3",
+   "name": "N1",
+   "path": "Pod",
+   "group": "Pod_Formers",
+   "material": "Balsa medium",
+   "vol_mm3": 2680.6265,
+   "mass_g": 0.37529,
+   "xyz_mm": [
+    -126.25,
+    0.0,
+    -56.43083
+   ],
+   "solids": 1
+  },
+  {
+   "body": "N2-1",
+   "name": "N2",
+   "path": "Pod",
+   "group": "Pod_Formers",
+   "material": "Balsa medium",
+   "vol_mm3": 5102.9783,
+   "mass_g": 0.71442,
+   "xyz_mm": [
+    -99.25,
+    0.0,
+    -60.92958
+   ],
+   "solids": 1
+  },
+  {
+   "body": "N2-2",
+   "name": "N2",
+   "path": "Pod",
+   "group": "Pod_Formers",
+   "material": "Balsa medium",
+   "vol_mm3": 5102.9783,
+   "mass_g": 0.71442,
+   "xyz_mm": [
+    -97.75,
+    0.0,
+    -60.92958
+   ],
+   "solids": 1
+  },
+  {
+   "body": "N2-3",
+   "name": "N2",
+   "path": "Pod",
+   "group": "Pod_Formers",
+   "material": "Balsa medium",
+   "vol_mm3": 5102.9783,
+   "mass_g": 0.71442,
+   "xyz_mm": [
+    -96.25,
+    0.0,
+    -60.92958
+   ],
+   "solids": 1
+  },
+  {
+   "body": "FS-1",
+   "name": "FS",
+   "path": "Pod",
+   "group": "Pod_Formers",
+   "material": "Birch ply",
+   "vol_mm3": 10030.0192,
+   "mass_g": 6.51951,
+   "xyz_mm": [
+    -28.47259,
+    -0.0,
+    -60.1218
+   ],
+   "solids": 1
+  },
+  {
+   "body": "FS-2",
+   "name": "FS",
+   "path": "Pod",
+   "group": "Pod_Formers",
+   "material": "Birch ply",
+   "vol_mm3": 10030.0192,
+   "mass_g": 6.51951,
+   "xyz_mm": [
+    -26.97259,
+    0.0,
+    -60.1218
+   ],
+   "solids": 1
+  },
+  {
+   "body": "B1-1a",
+   "name": "B1",
+   "path": "Pod",
+   "group": "Pod_Formers",
+   "material": "Balsa medium",
+   "vol_mm3": 2950.9139,
+   "mass_g": 0.41313,
+   "xyz_mm": [
+    38.75,
+    -34.47956,
+    -84.16533
+   ],
+   "solids": 1
+  },
+  {
+   "body": "B1-1b",
+   "name": "B1",
+   "path": "Pod",
+   "group": "Pod_Formers",
+   "material": "Balsa medium",
+   "vol_mm3": 2517.0298,
+   "mass_g": 0.35238,
+   "xyz_mm": [
+    38.75,
+    39.84634,
+    -79.77517
+   ],
+   "solids": 1
+  },
+  {
+   "body": "B1-2a",
+   "name": "B1",
+   "path": "Pod",
+   "group": "Pod_Formers",
+   "material": "Balsa medium",
+   "vol_mm3": 3656.9826,
+   "mass_g": 0.51198,
+   "xyz_mm": [
+    40.25,
+    -0.39699,
+    -100.27209
+   ],
+   "solids": 1
+  },
+  {
+   "body": "B1-2b",
+   "name": "B1",
+   "path": "Pod",
+   "group": "Pod_Formers",
+   "material": "Balsa medium",
+   "vol_mm3": 905.4806,
+   "mass_g": 0.12677,
+   "xyz_mm": [
+    40.25,
+    -47.81391,
+    -45.53816
+   ],
+   "solids": 1
+  },
+  {
+   "body": "B1-2c",
+   "name": "B1",
+   "path": "Pod",
+   "group": "Pod_Formers",
+   "material": "Balsa medium",
+   "vol_mm3": 905.4806,
+   "mass_g": 0.12677,
+   "xyz_mm": [
+    40.25,
+    47.81391,
+    -45.53816
+   ],
+   "solids": 1
+  },
+  {
+   "body": "B1-3a",
+   "name": "B1",
+   "path": "Pod",
+   "group": "Pod_Formers",
+   "material": "Balsa medium",
+   "vol_mm3": 2546.1898,
+   "mass_g": 0.35647,
+   "xyz_mm": [
+    41.75,
+    -39.96019,
+    -80.15897
+   ],
+   "solids": 1
+  },
+  {
+   "body": "B1-3b",
+   "name": "B1",
+   "path": "Pod",
+   "group": "Pod_Formers",
+   "material": "Balsa medium",
+   "vol_mm3": 2921.7539,
+   "mass_g": 0.40905,
+   "xyz_mm": [
+    41.75,
+    34.32679,
+    -83.87468
+   ],
+   "solids": 1
+  },
+  {
+   "body": "B2-R-1",
+   "name": "B2-R",
+   "path": "Pod",
+   "group": "Pod_Formers",
+   "material": "Balsa medium",
+   "vol_mm3": 2240.0426,
+   "mass_g": 0.31361,
+   "xyz_mm": [
+    105.75,
+    42.51696,
+    -77.18613
+   ],
+   "solids": 1
+  },
+  {
+   "body": "B2-R-2a",
+   "name": "B2-R",
+   "path": "Pod",
+   "group": "Pod_Formers",
+   "material": "Balsa medium",
+   "vol_mm3": 1538.2151,
+   "mass_g": 0.21535,
+   "xyz_mm": [
+    107.25,
+    40.09188,
+    -94.08535
+   ],
+   "solids": 1
+  },
+  {
+   "body": "B2-R-2b",
+   "name": "B2-R",
+   "path": "Pod",
+   "group": "Pod_Formers",
+   "material": "Balsa medium",
+   "vol_mm3": 701.8275,
+   "mass_g": 0.09826,
+   "xyz_mm": [
+    107.25,
+    47.83208,
+    -40.14765
+   ],
+   "solids": 1
+  },
+  {
+   "body": "B2-R-3",
+   "name": "B2-R",
+   "path": "Pod",
+   "group": "Pod_Formers",
+   "material": "Balsa medium",
+   "vol_mm3": 2240.0426,
+   "mass_g": 0.31361,
+   "xyz_mm": [
+    108.75,
+    42.51696,
+    -77.18613
+   ],
+   "solids": 1
+  },
+  {
+   "body": "B2-L-1",
+   "name": "B2-L",
+   "path": "Pod",
+   "group": "Pod_Formers",
+   "material": "Balsa medium",
+   "vol_mm3": 2240.0426,
+   "mass_g": 0.31361,
+   "xyz_mm": [
+    105.75,
+    -42.51696,
+    -77.18613
+   ],
+   "solids": 1
+  },
+  {
+   "body": "B2-L-2a",
+   "name": "B2-L",
+   "path": "Pod",
+   "group": "Pod_Formers",
+   "material": "Balsa medium",
+   "vol_mm3": 1538.2151,
+   "mass_g": 0.21535,
+   "xyz_mm": [
+    107.25,
+    -40.09188,
+    -94.08535
+   ],
+   "solids": 1
+  },
+  {
+   "body": "B2-L-2b",
+   "name": "B2-L",
+   "path": "Pod",
+   "group": "Pod_Formers",
+   "material": "Balsa medium",
+   "vol_mm3": 701.8275,
+   "mass_g": 0.09826,
+   "xyz_mm": [
+    107.25,
+    -47.83208,
+    -40.14765
+   ],
+   "solids": 1
+  },
+  {
+   "body": "B2-L-3",
+   "name": "B2-L",
+   "path": "Pod",
+   "group": "Pod_Formers",
+   "material": "Balsa medium",
+   "vol_mm3": 2240.0426,
+   "mass_g": 0.31361,
+   "xyz_mm": [
+    108.75,
+    -42.51696,
+    -77.18613
+   ],
+   "solids": 1
+  },
+  {
+   "body": "B4-1a",
+   "name": "B4",
+   "path": "Pod",
+   "group": "Pod_Formers",
+   "material": "Balsa medium",
+   "vol_mm3": 2911.8023,
+   "mass_g": 0.40765,
+   "xyz_mm": [
+    170.77741,
+    -34.28176,
+    -84.11425
+   ],
+   "solids": 1
+  },
+  {
+   "body": "B4-1b",
+   "name": "B4",
+   "path": "Pod",
+   "group": "Pod_Formers",
+   "material": "Balsa medium",
+   "vol_mm3": 2507.0782,
+   "mass_g": 0.35099,
+   "xyz_mm": [
+    170.77741,
+    39.81596,
+    -80.03715
+   ],
+   "solids": 1
+  },
+  {
+   "body": "B4-2a",
+   "name": "B4",
+   "path": "Pod",
+   "group": "Pod_Formers",
+   "material": "Balsa medium",
+   "vol_mm3": 3627.8226,
+   "mass_g": 0.5079,
+   "xyz_mm": [
+    172.27741,
+    -0.0,
+    -100.16748
+   ],
+   "solids": 1
+  },
+  {
+   "body": "B4-2b",
+   "name": "B4",
+   "path": "Pod",
+   "group": "Pod_Formers",
+   "material": "Balsa medium",
+   "vol_mm3": 895.5289,
+   "mass_g": 0.12537,
+   "xyz_mm": [
+    172.27741,
+    -47.8174,
+    -45.89111
+   ],
+   "solids": 1
+  },
+  {
+   "body": "B4-2c",
+   "name": "B4",
+   "path": "Pod",
+   "group": "Pod_Formers",
+   "material": "Balsa medium",
+   "vol_mm3": 895.5289,
+   "mass_g": 0.12537,
+   "xyz_mm": [
+    172.27741,
+    47.8174,
+    -45.89111
+   ],
+   "solids": 1
+  },
+  {
+   "body": "B4-3a",
+   "name": "B4",
+   "path": "Pod",
+   "group": "Pod_Formers",
+   "material": "Balsa medium",
+   "vol_mm3": 2507.0782,
+   "mass_g": 0.35099,
+   "xyz_mm": [
+    173.77741,
+    -39.81596,
+    -80.03715
+   ],
+   "solids": 1
+  },
+  {
+   "body": "B4-3b",
+   "name": "B4",
+   "path": "Pod",
+   "group": "Pod_Formers",
+   "material": "Balsa medium",
+   "vol_mm3": 2911.8023,
+   "mass_g": 0.40765,
+   "xyz_mm": [
+    173.77741,
+    34.28176,
+    -84.11425
+   ],
+   "solids": 1
+  },
+  {
+   "body": "BH-1a",
+   "name": "BH",
+   "path": "Pod",
+   "group": "Pod_Formers",
+   "material": "Balsa medium",
+   "vol_mm3": 3096.9245,
+   "mass_g": 0.43357,
+   "xyz_mm": [
+    236.75,
+    -25.85341,
+    -51.46128
+   ],
+   "solids": 1
+  },
+  {
+   "body": "BH-1b",
+   "name": "BH",
+   "path": "Pod",
+   "group": "Pod_Formers",
+   "material": "Balsa medium",
+   "vol_mm3": 2612.3948,
+   "mass_g": 0.36574,
+   "xyz_mm": [
+    236.75,
+    32.90121,
+    -52.32502
+   ],
+   "solids": 1
+  },
+  {
+   "body": "BH-2a",
+   "name": "BH",
+   "path": "Pod",
+   "group": "Pod_Formers",
+   "material": "Balsa medium",
+   "vol_mm3": 4311.2584,
+   "mass_g": 0.60358,
+   "xyz_mm": [
+    238.25,
+    0.91,
+    -61.4064
+   ],
+   "solids": 1
+  },
+  {
+   "body": "BH-2b",
+   "name": "BH",
+   "path": "Pod",
+   "group": "Pod_Formers",
+   "material": "Balsa medium",
+   "vol_mm3": 1398.061,
+   "mass_g": 0.19573,
+   "xyz_mm": [
+    238.25,
+    1.40311,
+    -22.40705
+   ],
+   "solids": 1
+  },
+  {
+   "body": "BH-3a",
+   "name": "BH",
+   "path": "Pod",
+   "group": "Pod_Formers",
+   "material": "Balsa medium",
+   "vol_mm3": 2134.0636,
+   "mass_g": 0.29877,
+   "xyz_mm": [
+    239.75,
+    1.8384,
+    -83.24544
+   ],
+   "solids": 1
+  },
+  {
+   "body": "BH-3b",
+   "name": "BH",
+   "path": "Pod",
+   "group": "Pod_Formers",
+   "material": "Balsa medium",
+   "vol_mm3": 3575.2558,
+   "mass_g": 0.50054,
+   "xyz_mm": [
+    239.75,
+    0.54867,
+    -33.12049
+   ],
+   "solids": 1
+  },
+  {
+   "body": "BH-4a",
+   "name": "BH",
+   "path": "Pod",
+   "group": "Pod_Formers",
+   "material": "Balsa medium",
+   "vol_mm3": 2497.5245,
+   "mass_g": 0.34965,
+   "xyz_mm": [
+    241.25,
+    -32.05817,
+    -52.06697
+   ],
+   "solids": 1
+  },
+  {
+   "body": "BH-4b",
+   "name": "BH",
+   "path": "Pod",
+   "group": "Pod_Formers",
+   "material": "Balsa medium",
+   "vol_mm3": 3211.7948,
+   "mass_g": 0.44965,
+   "xyz_mm": [
+    241.25,
+    26.76103,
+    -51.69283
+   ],
+   "solids": 1
+  },
+  {
+   "body": "EF-1",
+   "name": "EF",
+   "path": "Pod",
+   "group": "Pod_Formers",
+   "material": "Balsa medium",
+   "vol_mm3": 3193.5798,
+   "mass_g": 0.4471,
+   "xyz_mm": [
+    301.25,
+    0.34056,
+    -39.16515
+   ],
+   "solids": 1
+  },
+  {
+   "body": "EF-2",
+   "name": "EF",
+   "path": "Pod",
+   "group": "Pod_Formers",
+   "material": "Balsa medium",
+   "vol_mm3": 3193.5798,
+   "mass_g": 0.4471,
+   "xyz_mm": [
+    302.75,
+    0.34056,
+    -39.16515
+   ],
+   "solids": 1
+  },
+  {
+   "body": "EF-3",
+   "name": "EF",
+   "path": "Pod",
+   "group": "Pod_Formers",
+   "material": "Balsa medium",
+   "vol_mm3": 3193.5798,
+   "mass_g": 0.4471,
+   "xyz_mm": [
+    304.25,
+    0.34056,
+    -39.16515
+   ],
+   "solids": 1
+  },
+  {
+   "body": "S1a-1",
+   "name": "S1a",
+   "path": "Pod",
+   "group": "Pod_Saddles",
+   "material": "Balsa medium",
+   "vol_mm3": 1931.841,
+   "mass_g": 0.27046,
+   "xyz_mm": [
+    6.72741,
+    -0.0,
+    -102.51528
+   ],
+   "solids": 1
+  },
+  {
+   "body": "S1a-2",
+   "name": "S1a",
+   "path": "Pod",
+   "group": "Pod_Saddles",
+   "material": "Balsa medium",
+   "vol_mm3": 1931.841,
+   "mass_g": 0.27046,
+   "xyz_mm": [
+    8.22741,
+    -0.0,
+    -102.51528
+   ],
+   "solids": 1
+  },
+  {
+   "body": "S1b-1",
+   "name": "S1b",
+   "path": "Pod",
+   "group": "Pod_Saddles",
+   "material": "Balsa medium",
+   "vol_mm3": 1931.841,
+   "mass_g": 0.27046,
+   "xyz_mm": [
+    9.72741,
+    -0.0,
+    -102.51528
+   ],
+   "solids": 1
+  },
+  {
+   "body": "S1b-2",
+   "name": "S1b",
+   "path": "Pod",
+   "group": "Pod_Saddles",
+   "material": "Balsa medium",
+   "vol_mm3": 1931.841,
+   "mass_g": 0.27046,
+   "xyz_mm": [
+    11.22741,
+    -0.0,
+    -102.51528
+   ],
+   "solids": 1
+  },
+  {
+   "body": "S1c-1",
+   "name": "S1c",
+   "path": "Pod",
+   "group": "Pod_Saddles",
+   "material": "Balsa medium",
+   "vol_mm3": 1931.841,
+   "mass_g": 0.27046,
+   "xyz_mm": [
+    12.72741,
+    -0.0,
+    -102.51528
+   ],
+   "solids": 1
+  },
+  {
+   "body": "S1c-2",
+   "name": "S1c",
+   "path": "Pod",
+   "group": "Pod_Saddles",
+   "material": "Balsa medium",
+   "vol_mm3": 1931.841,
+   "mass_g": 0.27046,
+   "xyz_mm": [
+    14.22741,
+    -0.0,
+    -102.51528
+   ],
+   "solids": 1
+  },
+  {
+   "body": "S1d-1",
+   "name": "S1d",
+   "path": "Pod",
+   "group": "Pod_Saddles",
+   "material": "Balsa medium",
+   "vol_mm3": 1931.841,
+   "mass_g": 0.27046,
+   "xyz_mm": [
+    15.72741,
+    -0.0,
+    -102.51528
+   ],
+   "solids": 1
+  },
+  {
+   "body": "S1d-2",
+   "name": "S1d",
+   "path": "Pod",
+   "group": "Pod_Saddles",
+   "material": "Balsa medium",
+   "vol_mm3": 1931.841,
+   "mass_g": 0.27046,
+   "xyz_mm": [
+    17.22741,
+    -0.0,
+    -102.51528
+   ],
+   "solids": 1
+  },
+  {
+   "body": "S1BR-1",
+   "name": "S1BR",
+   "path": "Pod",
+   "group": "Pod_Saddles",
+   "material": "Balsa medium",
+   "vol_mm3": 148.5,
+   "mass_g": 0.02079,
+   "xyz_mm": [
+    11.97741,
+    45.25,
+    -112.02273
+   ],
+   "solids": 1
+  },
+  {
+   "body": "S1BR-2",
+   "name": "S1BR",
+   "path": "Pod",
+   "group": "Pod_Saddles",
+   "material": "Balsa medium",
+   "vol_mm3": 148.5,
+   "mass_g": 0.02079,
+   "xyz_mm": [
+    11.97741,
+    43.75,
+    -112.02273
+   ],
+   "solids": 1
+  },
+  {
+   "body": "S1BL-1",
+   "name": "S1BL",
+   "path": "Pod",
+   "group": "Pod_Saddles",
+   "material": "Balsa medium",
+   "vol_mm3": 148.5,
+   "mass_g": 0.02079,
+   "xyz_mm": [
+    11.97741,
+    -43.75,
+    -112.02273
+   ],
+   "solids": 1
+  },
+  {
+   "body": "S1BL-2",
+   "name": "S1BL",
+   "path": "Pod",
+   "group": "Pod_Saddles",
+   "material": "Balsa medium",
+   "vol_mm3": 148.5,
+   "mass_g": 0.02079,
+   "xyz_mm": [
+    11.97741,
+    -45.25,
+    -112.02273
+   ],
+   "solids": 1
+  },
+  {
+   "body": "S2a-1",
+   "name": "S2a",
+   "path": "Pod",
+   "group": "Pod_Saddles",
+   "material": "Balsa medium",
+   "vol_mm3": 1931.841,
+   "mass_g": 0.27046,
+   "xyz_mm": [
+    158.72741,
+    -0.0,
+    -102.51528
+   ],
+   "solids": 1
+  },
+  {
+   "body": "S2a-2",
+   "name": "S2a",
+   "path": "Pod",
+   "group": "Pod_Saddles",
+   "material": "Balsa medium",
+   "vol_mm3": 1931.841,
+   "mass_g": 0.27046,
+   "xyz_mm": [
+    160.22741,
+    -0.0,
+    -102.51528
+   ],
+   "solids": 1
+  },
+  {
+   "body": "S2b-1",
+   "name": "S2b",
+   "path": "Pod",
+   "group": "Pod_Saddles",
+   "material": "Balsa medium",
+   "vol_mm3": 1931.841,
+   "mass_g": 0.27046,
+   "xyz_mm": [
+    161.72741,
+    -0.0,
+    -102.51528
+   ],
+   "solids": 1
+  },
+  {
+   "body": "S2b-2",
+   "name": "S2b",
+   "path": "Pod",
+   "group": "Pod_Saddles",
+   "material": "Balsa medium",
+   "vol_mm3": 1931.841,
+   "mass_g": 0.27046,
+   "xyz_mm": [
+    163.22741,
+    -0.0,
+    -102.51528
+   ],
+   "solids": 1
+  },
+  {
+   "body": "S2c-1",
+   "name": "S2c",
+   "path": "Pod",
+   "group": "Pod_Saddles",
+   "material": "Balsa medium",
+   "vol_mm3": 1931.841,
+   "mass_g": 0.27046,
+   "xyz_mm": [
+    164.72741,
+    -0.0,
+    -102.51528
+   ],
+   "solids": 1
+  },
+  {
+   "body": "S2c-2",
+   "name": "S2c",
+   "path": "Pod",
+   "group": "Pod_Saddles",
+   "material": "Balsa medium",
+   "vol_mm3": 1931.841,
+   "mass_g": 0.27046,
+   "xyz_mm": [
+    166.22741,
+    -0.0,
+    -102.51528
+   ],
+   "solids": 1
+  },
+  {
+   "body": "S2d-1",
+   "name": "S2d",
+   "path": "Pod",
+   "group": "Pod_Saddles",
+   "material": "Balsa medium",
+   "vol_mm3": 1931.841,
+   "mass_g": 0.27046,
+   "xyz_mm": [
+    167.72741,
+    -0.0,
+    -102.51528
+   ],
+   "solids": 1
+  },
+  {
+   "body": "S2d-2",
+   "name": "S2d",
+   "path": "Pod",
+   "group": "Pod_Saddles",
+   "material": "Balsa medium",
+   "vol_mm3": 1931.841,
+   "mass_g": 0.27046,
+   "xyz_mm": [
+    169.22741,
+    -0.0,
+    -102.51528
+   ],
+   "solids": 1
+  },
+  {
+   "body": "S2BR-1",
+   "name": "S2BR",
+   "path": "Pod",
+   "group": "Pod_Saddles",
+   "material": "Balsa medium",
+   "vol_mm3": 148.5,
+   "mass_g": 0.02079,
+   "xyz_mm": [
+    155.97741,
+    45.25,
+    -112.02273
+   ],
+   "solids": 1
+  },
+  {
+   "body": "S2BR-2",
+   "name": "S2BR",
+   "path": "Pod",
+   "group": "Pod_Saddles",
+   "material": "Balsa medium",
+   "vol_mm3": 148.5,
+   "mass_g": 0.02079,
+   "xyz_mm": [
+    155.97741,
+    43.75,
+    -112.02273
+   ],
+   "solids": 1
+  },
+  {
+   "body": "S2BL-1",
+   "name": "S2BL",
+   "path": "Pod",
+   "group": "Pod_Saddles",
+   "material": "Balsa medium",
+   "vol_mm3": 148.5,
+   "mass_g": 0.02079,
+   "xyz_mm": [
+    155.97741,
+    -43.75,
+    -112.02273
+   ],
+   "solids": 1
+  },
+  {
+   "body": "S2BL-2",
+   "name": "S2BL",
+   "path": "Pod",
+   "group": "Pod_Saddles",
+   "material": "Balsa medium",
+   "vol_mm3": 148.5,
+   "mass_g": 0.02079,
+   "xyz_mm": [
+    155.97741,
+    -45.25,
+    -112.02273
+   ],
+   "solids": 1
+  },
+  {
+   "body": "Keel-R",
+   "name": "Keel-R",
+   "path": "Pod",
+   "group": "Pod_Strips",
+   "material": "Balsa medium",
+   "vol_mm3": 3925.8389,
+   "mass_g": 0.54962,
+   "xyz_mm": [
+    104.6387,
+    26.5,
+    -114.0
+   ],
+   "solids": 1
+  },
+  {
+   "body": "Longeron-R1",
+   "name": "Longeron-R1",
+   "path": "Pod",
+   "group": "Pod_Strips",
+   "material": "Balsa medium",
+   "vol_mm3": 1137.5058,
+   "mass_g": 0.15925,
+   "xyz_mm": [
+    7.8887,
+    49.96429,
+    -113.46429
+   ],
+   "solids": 1
+  },
+  {
+   "body": "Longeron-R2",
+   "name": "Longeron-R2",
+   "path": "Pod",
+   "group": "Pod_Strips",
+   "material": "Balsa medium",
+   "vol_mm3": 2189.25,
+   "mass_g": 0.3065,
+   "xyz_mm": [
+    165.5,
+    49.96429,
+    -113.46429
+   ],
+   "solids": 1
+  },
+  {
+   "body": "Capstrip-R",
+   "name": "Capstrip-R",
+   "path": "Pod",
+   "group": "Pod_Strips",
+   "material": "Balsa medium",
+   "vol_mm3": 4248.0,
+   "mass_g": 0.59472,
+   "xyz_mm": [
+    118.0,
+    49.0,
+    -14.30089
+   ],
+   "solids": 1
+  },
+  {
+   "body": "Ledge-R1",
+   "name": "Ledge-R1",
+   "path": "Pod",
+   "group": "Pod_Strips",
+   "material": "Balsa medium",
+   "vol_mm3": 1235.1048,
+   "mass_g": 0.17291,
+   "xyz_mm": [
+    -96.76368,
+    37.46413,
+    -14.75848
+   ],
+   "solids": 1
+  },
+  {
+   "body": "Ledge-R2",
+   "name": "Ledge-R2",
+   "path": "Pod",
+   "group": "Pod_Strips",
+   "material": "Balsa medium",
+   "vol_mm3": 213.5033,
+   "mass_g": 0.02989,
+   "xyz_mm": [
+    -14.3613,
+    50.5,
+    -6.5
+   ],
+   "solids": 1
+  },
+  {
+   "body": "Keel-L",
+   "name": "Keel-L",
+   "path": "Pod",
+   "group": "Pod_Strips",
+   "material": "Balsa medium",
+   "vol_mm3": 3925.8389,
+   "mass_g": 0.54962,
+   "xyz_mm": [
+    104.6387,
+    -26.5,
+    -114.0
+   ],
+   "solids": 1
+  },
+  {
+   "body": "Longeron-L1",
+   "name": "Longeron-L1",
+   "path": "Pod",
+   "group": "Pod_Strips",
+   "material": "Balsa medium",
+   "vol_mm3": 1035.1308,
+   "mass_g": 0.14492,
+   "xyz_mm": [
+    4.6387,
+    -49.96429,
+    -113.46429
+   ],
+   "solids": 1
+  },
+  {
+   "body": "Longeron-L2",
+   "name": "Longeron-L2",
+   "path": "Pod",
+   "group": "Pod_Strips",
+   "material": "Balsa medium",
+   "vol_mm3": 2598.75,
+   "mass_g": 0.36383,
+   "xyz_mm": [
+    152.5,
+    -49.96429,
+    -113.46429
+   ],
+   "solids": 1
+  },
+  {
+   "body": "Capstrip-L",
+   "name": "Capstrip-L",
+   "path": "Pod",
+   "group": "Pod_Strips",
+   "material": "Balsa medium",
+   "vol_mm3": 4248.0,
+   "mass_g": 0.59472,
+   "xyz_mm": [
+    118.0,
+    -49.0,
+    -14.30089
+   ],
+   "solids": 1
+  },
+  {
+   "body": "Ledge-L1",
+   "name": "Ledge-L1",
+   "path": "Pod",
+   "group": "Pod_Strips",
+   "material": "Balsa medium",
+   "vol_mm3": 1235.1048,
+   "mass_g": 0.17291,
+   "xyz_mm": [
+    -96.76368,
+    -37.46413,
+    -14.75848
+   ],
+   "solids": 1
+  },
+  {
+   "body": "Ledge-L2",
+   "name": "Ledge-L2",
+   "path": "Pod",
+   "group": "Pod_Strips",
+   "material": "Balsa medium",
+   "vol_mm3": 213.5033,
+   "mass_g": 0.02989,
+   "xyz_mm": [
+    -14.3613,
+    -50.5,
+    -6.5
+   ],
+   "solids": 1
+  },
+  {
+   "body": "HN-R",
+   "name": "HN-R",
+   "path": "Pod",
+   "group": "Pod_Top",
+   "material": "Balsa medium",
+   "vol_mm3": 6558.8212,
+   "mass_g": 0.91823,
+   "xyz_mm": [
+    -93.51243,
+    20.73736,
+    -12.00806
+   ],
+   "solids": 1
+  },
+  {
+   "body": "HN-L",
+   "name": "HN-L",
+   "path": "Pod",
+   "group": "Pod_Top",
+   "material": "Balsa medium",
+   "vol_mm3": 6115.6828,
+   "mass_g": 0.8562,
+   "xyz_mm": [
+    -94.50016,
+    -21.71089,
+    -12.12734
+   ],
+   "solids": 1
+  },
+  {
+   "body": "HF",
+   "name": "HF",
+   "path": "Pod",
+   "group": "Pod_Top",
+   "material": "Balsa medium",
+   "vol_mm3": 3694.6201,
+   "mass_g": 0.51725,
+   "xyz_mm": [
+    -15.4451,
+    -0.0216,
+    -4.25
+   ],
+   "solids": 1
+  },
+  {
+   "body": "DECK",
+   "name": "DECK",
+   "path": "Pod",
+   "group": "Pod_Top",
+   "material": "Balsa medium",
+   "vol_mm3": 6183.0191,
+   "mass_g": 0.86562,
+   "xyz_mm": [
+    266.25343,
+    -0.53806,
+    -15.66081
+   ],
+   "solids": 1
+  },
+  {
+   "body": "TRAY-1",
+   "name": "TRAY",
+   "path": "Pod",
+   "group": "Pod_Parts",
+   "material": "Balsa medium",
+   "vol_mm3": 5440.895,
+   "mass_g": 0.76173,
+   "xyz_mm": [
+    -87.64248,
+    0.53696,
+    -82.25
+   ],
+   "solids": 1
+  },
+  {
+   "body": "TRAY-2a",
+   "name": "TRAY",
+   "path": "Pod",
+   "group": "Pod_Parts",
+   "material": "Balsa medium",
+   "vol_mm3": 3095.3695,
+   "mass_g": 0.43335,
+   "xyz_mm": [
+    -114.06613,
+    0.55869,
+    -80.75
+   ],
+   "solids": 1
+  },
+  {
+   "body": "TRAY-2b",
+   "name": "TRAY",
+   "path": "Pod",
+   "group": "Pod_Parts",
+   "material": "Balsa medium",
+   "vol_mm3": 2345.5255,
+   "mass_g": 0.32837,
+   "xyz_mm": [
+    -52.77142,
+    0.50828,
+    -80.75
+   ],
+   "solids": 1
+  },
+  {
+   "body": "TST-1",
+   "name": "TST",
+   "path": "Pod",
+   "group": "Pod_Parts",
+   "material": "Balsa medium",
+   "vol_mm3": 3669.0695,
+   "mass_g": 0.51367,
+   "xyz_mm": [
+    217.11986,
+    -0.05452,
+    -83.25
+   ],
+   "solids": 1
+  },
+  {
+   "body": "TST-2a",
+   "name": "TST",
+   "path": "Pod",
+   "group": "Pod_Parts",
+   "material": "Balsa medium",
+   "vol_mm3": 1834.5348,
+   "mass_g": 0.25683,
+   "xyz_mm": [
+    217.11986,
+    -28.02669,
+    -81.75
+   ],
+   "solids": 1
+  },
+  {
+   "body": "TST-2b",
+   "name": "TST",
+   "path": "Pod",
+   "group": "Pod_Parts",
+   "material": "Balsa medium",
+   "vol_mm3": 1834.5348,
+   "mass_g": 0.25683,
+   "xyz_mm": [
+    217.11986,
+    27.91764,
+    -81.75
+   ],
+   "solids": 1
+  },
+  {
+   "body": "FW-1",
+   "name": "FW",
+   "path": "Pod",
+   "group": "Pod_Parts",
+   "material": "Birch ply",
+   "vol_mm3": 3924.6834,
+   "mass_g": 2.55104,
+   "xyz_mm": [
+    -172.25,
+    0.0,
+    -48.11602
+   ],
+   "solids": 1
+  },
+  {
+   "body": "FW-2",
+   "name": "FW",
+   "path": "Pod",
+   "group": "Pod_Parts",
+   "material": "Birch ply",
+   "vol_mm3": 3924.6834,
+   "mass_g": 2.55104,
+   "xyz_mm": [
+    -170.75,
+    0.0,
+    -48.11602
+   ],
+   "solids": 1
+  },
+  {
+   "body": "NOSE-RING",
+   "name": "NOSE-RING",
+   "path": "Pod",
+   "group": "Pod_Parts",
+   "material": "PETG",
+   "vol_mm3": 4583.9298,
+   "mass_g": 5.82159,
+   "xyz_mm": [
+    -173.07886,
+    -0.0,
+    -49.24249
+   ],
+   "solids": 2
+  },
+  {
+   "body": "FLAPSTOP",
+   "name": "FLAPSTOP",
+   "path": "Pod",
+   "group": "Pod_Parts",
+   "material": "Birch ply",
+   "vol_mm3": 720.0,
+   "mass_g": 0.468,
+   "xyz_mm": [
+    120.0,
+    0.0,
+    -114.75
+   ],
+   "solids": 1
+  },
+  {
+   "body": "SD-R-1",
+   "name": "SD-R",
+   "path": "Pod",
+   "group": "Pod_Parts",
+   "material": "Birch ply",
+   "vol_mm3": 579.2184,
+   "mass_g": 0.37649,
+   "xyz_mm": [
+    -6.0,
+    51.25,
+    -24.0
+   ],
+   "solids": 1
+  },
+  {
+   "body": "SD-R-2",
+   "name": "SD-R",
+   "path": "Pod",
+   "group": "Pod_Parts",
+   "material": "Birch ply",
+   "vol_mm3": 579.2184,
+   "mass_g": 0.37649,
+   "xyz_mm": [
+    -6.0,
+    49.75,
+    -24.0
+   ],
+   "solids": 1
+  },
+  {
+   "body": "SD-L-1",
+   "name": "SD-L",
+   "path": "Pod",
+   "group": "Pod_Parts",
+   "material": "Birch ply",
+   "vol_mm3": 579.2184,
+   "mass_g": 0.37649,
+   "xyz_mm": [
+    -6.0,
+    -49.75,
+    -24.0
+   ],
+   "solids": 1
+  },
+  {
+   "body": "SD-L-2",
+   "name": "SD-L",
+   "path": "Pod",
+   "group": "Pod_Parts",
+   "material": "Birch ply",
+   "vol_mm3": 579.2184,
+   "mass_g": 0.37649,
+   "xyz_mm": [
+    -6.0,
+    -51.25,
+    -24.0
+   ],
+   "solids": 1
+  },
+  {
+   "body": "TR1R-1",
+   "name": "TR1R",
+   "path": "Pod",
+   "group": "Pod_Parts",
+   "material": "Birch ply",
+   "vol_mm3": 444.2992,
+   "mass_g": 0.28879,
+   "xyz_mm": [
+    242.75,
+    16.0,
+    -40.0
+   ],
+   "solids": 1
+  },
+  {
+   "body": "TR1R-2",
+   "name": "TR1R",
+   "path": "Pod",
+   "group": "Pod_Parts",
+   "material": "Birch ply",
+   "vol_mm3": 444.2992,
+   "mass_g": 0.28879,
+   "xyz_mm": [
+    244.25,
+    16.0,
+    -40.0
+   ],
+   "solids": 1
+  },
+  {
+   "body": "TR1L-1",
+   "name": "TR1L",
+   "path": "Pod",
+   "group": "Pod_Parts",
+   "material": "Birch ply",
+   "vol_mm3": 444.2992,
+   "mass_g": 0.28879,
+   "xyz_mm": [
+    242.75,
+    -16.0,
+    -40.0
+   ],
+   "solids": 1
+  },
+  {
+   "body": "TR1L-2",
+   "name": "TR1L",
+   "path": "Pod",
+   "group": "Pod_Parts",
+   "material": "Birch ply",
+   "vol_mm3": 444.2992,
+   "mass_g": 0.28879,
+   "xyz_mm": [
+    244.25,
+    -16.0,
+    -40.0
+   ],
+   "solids": 1
+  },
+  {
+   "body": "TR2R-1",
+   "name": "TR2R",
+   "path": "Pod",
+   "group": "Pod_Parts",
+   "material": "Birch ply",
+   "vol_mm3": 444.2992,
+   "mass_g": 0.28879,
+   "xyz_mm": [
+    298.25,
+    16.0,
+    -40.0
+   ],
+   "solids": 1
+  },
+  {
+   "body": "TR2R-2",
+   "name": "TR2R",
+   "path": "Pod",
+   "group": "Pod_Parts",
+   "material": "Birch ply",
+   "vol_mm3": 444.2992,
+   "mass_g": 0.28879,
+   "xyz_mm": [
+    299.75,
+    16.0,
+    -40.0
+   ],
+   "solids": 1
+  },
+  {
+   "body": "TR2L-1",
+   "name": "TR2L",
+   "path": "Pod",
+   "group": "Pod_Parts",
+   "material": "Birch ply",
+   "vol_mm3": 444.2992,
+   "mass_g": 0.28879,
+   "xyz_mm": [
+    298.25,
+    -16.0,
+    -40.0
+   ],
+   "solids": 1
+  },
+  {
+   "body": "TR2L-2",
+   "name": "TR2L",
+   "path": "Pod",
+   "group": "Pod_Parts",
+   "material": "Birch ply",
+   "vol_mm3": 444.2992,
+   "mass_g": 0.28879,
+   "xyz_mm": [
+    299.75,
+    -16.0,
+    -40.0
+   ],
+   "solids": 1
+  },
+  {
+   "body": "SK1",
+   "name": "SK1",
+   "path": "Pod",
+   "group": "Pod_Parts",
+   "material": "Birch ply",
+   "vol_mm3": 1645.4676,
+   "mass_g": 1.06955,
+   "xyz_mm": [
+    -64.96153,
+    -0.0,
+    -107.87738
+   ],
+   "solids": 1
+  },
+  {
+   "body": "SK2",
+   "name": "SK2",
+   "path": "Pod",
+   "group": "Pod_Parts",
+   "material": "Birch ply",
+   "vol_mm3": 1550.7583,
+   "mass_g": 1.00799,
+   "xyz_mm": [
+    5.5387,
+    -0.0,
+    -117.75
+   ],
+   "solids": 1
+  },
+  {
+   "body": "SK3",
+   "name": "SK3",
+   "path": "Pod",
+   "group": "Pod_Parts",
+   "material": "Birch ply",
+   "vol_mm3": 2475.0,
+   "mass_g": 1.60875,
+   "xyz_mm": [
+    175.0,
+    -0.0,
+    -117.75
+   ],
+   "solids": 1
+  },
+  {
+   "body": "PAD-S1",
+   "name": "PAD-S1",
+   "path": "Pod",
+   "group": "Pod_Parts",
+   "material": "Birch ply",
+   "vol_mm3": 900.0,
+   "mass_g": 0.585,
+   "xyz_mm": [
+    12.0,
+    -0.0,
+    -114.75
+   ],
+   "solids": 1
+  },
+  {
+   "body": "PAD-S2",
+   "name": "PAD-S2",
+   "path": "Pod",
+   "group": "Pod_Parts",
+   "material": "Birch ply",
+   "vol_mm3": 852.75,
+   "mass_g": 0.55429,
+   "xyz_mm": [
+    150.95,
+    0.0,
+    -114.75
+   ],
+   "solids": 1
+  },
+  {
+   "body": "SERVO-MOUNT",
+   "name": "SERVO-MOUNT",
+   "path": "Pod",
+   "group": "Pod_Parts",
+   "material": "PETG",
+   "vol_mm3": 1142.016,
+   "mass_g": 1.45036,
+   "xyz_mm": [
+    66.8419,
+    51.76386,
+    -106.67723
+   ],
+   "solids": 3
+  },
+  {
+   "body": "STUB-R",
+   "name": "STUB-R",
+   "path": "Pod",
+   "group": "Pod_Hard",
+   "material": "Carbon",
+   "vol_mm3": 276.4602,
+   "mass_g": 0.42851,
+   "xyz_mm": [
+    -6.0,
+    58.0,
+    -24.0
+   ],
+   "solids": 1
+  },
+  {
+   "body": "STUB-L",
+   "name": "STUB-L",
+   "path": "Pod",
+   "group": "Pod_Hard",
+   "material": "Carbon",
+   "vol_mm3": 276.4602,
+   "mass_g": 0.42851,
+   "xyz_mm": [
+    -6.0,
+    -58.0,
+    -24.0
+   ],
+   "solids": 1
+  },
+  {
+   "body": "DOWEL",
+   "name": "DOWEL",
+   "path": "Pod",
+   "group": "Pod_Hard",
+   "material": "Birch dowel",
+   "vol_mm3": 1559.0154,
+   "mass_g": 1.09131,
+   "xyz_mm": [
+    295.0,
+    0.0,
+    -22.0
+   ],
+   "solids": 1
+  },
+  {
+   "body": "MOTOR",
+   "name": "MOTOR",
+   "path": "Electronics",
+   "group": "Electronics",
+   "material": "Electronics (lumped)",
+   "vol_mm3": 28863.3825,
+   "mass_g": 52.0,
+   "xyz_mm": [
+    -188.0,
+    0.0,
+    -50.0
+   ],
+   "solids": 1
+  },
+  {
+   "body": "COLLET",
+   "name": "COLLET",
+   "path": "Electronics",
+   "group": "Electronics",
+   "material": "Electronics (lumped)",
+   "vol_mm3": 1583.3627,
+   "mass_g": 5.0,
+   "xyz_mm": [
+    -210.0,
+    -0.0,
+    -50.0
+   ],
+   "solids": 1
+  },
+  {
+   "body": "PROP-DISC",
+   "name": "PROP-DISC",
+   "path": "Electronics",
+   "group": "Electronics",
+   "material": "Electronics (lumped)",
+   "vol_mm3": 40930.2085,
+   "mass_g": 14.0,
+   "xyz_mm": [
+    -209.0,
+    -0.0,
+    -50.0
+   ],
+   "solids": 1
+  },
+  {
+   "body": "BATTERY",
+   "name": "BATTERY",
+   "path": "Electronics",
+   "group": "Electronics",
+   "material": "Electronics (lumped)",
+   "vol_mm3": 43350.0,
+   "mass_g": 85.0,
+   "xyz_mm": [
+    -120.0,
+    0.0,
+    -71.5
+   ],
+   "solids": 1
+  },
+  {
+   "body": "ESC",
+   "name": "ESC",
+   "path": "Electronics",
+   "group": "Electronics",
+   "material": "Electronics (lumped)",
+   "vol_mm3": 12000.0,
+   "mass_g": 36.0,
+   "xyz_mm": [
+    -62.0,
+    -0.0,
+    -87.0
+   ],
+   "solids": 1
+  },
+  {
+   "body": "RECEIVER",
+   "name": "RECEIVER",
+   "path": "Electronics",
+   "group": "Electronics",
+   "material": "Electronics (lumped)",
+   "vol_mm3": 13500.0,
+   "mass_g": 14.9,
+   "xyz_mm": [
+    -53.5,
+    0.0,
+    -74.0
+   ],
+   "solids": 1
+  },
+  {
+   "body": "TSERVO-R",
+   "name": "TSERVO-R",
+   "path": "Electronics",
+   "group": "Electronics",
+   "material": "Electronics (lumped)",
+   "vol_mm3": 8137.4,
+   "mass_g": 13.4,
+   "xyz_mm": [
+    216.5,
+    28.0,
+    -86.5
+   ],
+   "solids": 1
+  },
+  {
+   "body": "TSERVO-TAB1-R",
+   "name": "TSERVO-TAB1-R",
+   "path": "Electronics",
+   "group": "Electronics",
+   "material": "Electronics (lumped)",
+   "vol_mm3": 137.25,
+   "mass_g": 0,
+   "xyz_mm": [
+    202.75,
+    28.0,
+    -79.75
+   ],
+   "solids": 1
+  },
+  {
+   "body": "TSERVO-TAB2-R",
+   "name": "TSERVO-TAB2-R",
+   "path": "Electronics",
+   "group": "Electronics",
+   "material": "Electronics (lumped)",
+   "vol_mm3": 137.25,
+   "mass_g": 0,
+   "xyz_mm": [
+    230.25,
+    28.0,
+    -79.75
+   ],
+   "solids": 1
+  },
+  {
+   "body": "TSERVO-L",
+   "name": "TSERVO-L",
+   "path": "Electronics",
+   "group": "Electronics",
+   "material": "Electronics (lumped)",
+   "vol_mm3": 8137.4,
+   "mass_g": 13.4,
+   "xyz_mm": [
+    216.5,
+    -28.0,
+    -86.5
+   ],
+   "solids": 1
+  },
+  {
+   "body": "TSERVO-TAB1-L",
+   "name": "TSERVO-TAB1-L",
+   "path": "Electronics",
+   "group": "Electronics",
+   "material": "Electronics (lumped)",
+   "vol_mm3": 137.25,
+   "mass_g": 0,
+   "xyz_mm": [
+    202.75,
+    -28.0,
+    -79.75
+   ],
+   "solids": 1
+  },
+  {
+   "body": "TSERVO-TAB2-L",
+   "name": "TSERVO-TAB2-L",
+   "path": "Electronics",
+   "group": "Electronics",
+   "material": "Electronics (lumped)",
+   "vol_mm3": 137.25,
+   "mass_g": 0,
+   "xyz_mm": [
+    230.25,
+    -28.0,
+    -79.75
+   ],
+   "solids": 1
+  },
+  {
+   "body": "RELEASE-SERVO",
+   "name": "RELEASE-SERVO",
+   "path": "Electronics",
+   "group": "Electronics",
+   "material": "Electronics (lumped)",
+   "vol_mm3": 6314.232,
+   "mass_g": 13.4,
+   "xyz_mm": [
+    69.864,
+    44.9,
+    -93.75
+   ],
+   "solids": 1
+  },
+  {
+   "body": "RELEASE-SERVO-TAB1",
+   "name": "RELEASE-SERVO-TAB1",
+   "path": "Electronics",
+   "group": "Electronics",
+   "material": "Electronics (lumped)",
+   "vol_mm3": 147.925,
+   "mass_g": 0,
+   "xyz_mm": [
+    56.039,
+    44.9,
+    -100.15
+   ],
+   "solids": 1
+  },
+  {
+   "body": "RELEASE-SERVO-TAB2",
+   "name": "RELEASE-SERVO-TAB2",
+   "path": "Electronics",
+   "group": "Electronics",
+   "material": "Electronics (lumped)",
+   "vol_mm3": 147.925,
+   "mass_g": 0,
+   "xyz_mm": [
+    83.689,
+    44.9,
+    -100.15
+   ],
+   "solids": 1
+  },
+  {
+   "body": "W-C-1",
+   "name": "W-C",
+   "path": "Wing",
+   "group": "Wing_Ribs",
+   "material": "Balsa medium",
+   "vol_mm3": 5878.5593,
+   "mass_g": 0.823,
+   "xyz_mm": [
+    114.01162,
+    0.75,
+    3.21556
+   ],
+   "solids": 1
+  },
+  {
+   "body": "W-C-2",
+   "name": "W-C",
+   "path": "Wing",
+   "group": "Wing_Ribs",
+   "material": "Balsa medium",
+   "vol_mm3": 5878.5593,
+   "mass_g": 0.823,
+   "xyz_mm": [
+    114.01162,
+    -0.75,
+    3.21556
+   ],
+   "solids": 1
+  },
+  {
+   "body": "W-R055-R",
+   "name": "W-R055-R",
+   "path": "Wing",
+   "group": "Wing_Ribs",
+   "material": "Balsa medium",
+   "vol_mm3": 5878.5593,
+   "mass_g": 0.823,
+   "xyz_mm": [
+    114.01162,
+    55.0,
+    3.21556
+   ],
+   "solids": 1
+  },
+  {
+   "body": "W-R055-L",
+   "name": "W-R055-L",
+   "path": "Wing",
+   "group": "Wing_Ribs",
+   "material": "Balsa medium",
+   "vol_mm3": 5878.5593,
+   "mass_g": 0.823,
+   "xyz_mm": [
+    114.01162,
+    -55.0,
+    3.21556
+   ],
+   "solids": 1
+  },
+  {
+   "body": "W-R110-R-1",
+   "name": "W-R110-R",
+   "path": "Wing",
+   "group": "Wing_Ribs",
+   "material": "Balsa medium",
+   "vol_mm3": 7551.1774,
+   "mass_g": 1.05716,
+   "xyz_mm": [
+    115.59163,
+    110.75,
+    3.48838
+   ],
+   "solids": 1
+  },
+  {
+   "body": "W-R110-R-2",
+   "name": "W-R110-R",
+   "path": "Wing",
+   "group": "Wing_Ribs",
+   "material": "Balsa medium",
+   "vol_mm3": 7551.1774,
+   "mass_g": 1.05716,
+   "xyz_mm": [
+    115.59163,
+    109.25,
+    3.48838
+   ],
+   "solids": 1
+  },
+  {
+   "body": "W-R110-L-1",
+   "name": "W-R110-L",
+   "path": "Wing",
+   "group": "Wing_Ribs",
+   "material": "Balsa medium",
+   "vol_mm3": 7551.1774,
+   "mass_g": 1.05716,
+   "xyz_mm": [
+    115.59163,
+    -109.25,
+    3.48838
+   ],
+   "solids": 1
+  },
+  {
+   "body": "W-R110-L-2",
+   "name": "W-R110-L",
+   "path": "Wing",
+   "group": "Wing_Ribs",
+   "material": "Balsa medium",
+   "vol_mm3": 7551.1774,
+   "mass_g": 1.05716,
+   "xyz_mm": [
+    115.59163,
+    -110.75,
+    3.48838
+   ],
+   "solids": 1
+  },
+  {
+   "body": "W-R165-R",
+   "name": "W-R165-R",
+   "path": "Wing",
+   "group": "Wing_Ribs",
+   "material": "Balsa medium",
+   "vol_mm3": 6356.6593,
+   "mass_g": 0.88993,
+   "xyz_mm": [
+    105.51963,
+    165.0,
+    4.13719
+   ],
+   "solids": 1
+  },
+  {
+   "body": "W-R165-L",
+   "name": "W-R165-L",
+   "path": "Wing",
+   "group": "Wing_Ribs",
+   "material": "Balsa medium",
+   "vol_mm3": 6356.6593,
+   "mass_g": 0.88993,
+   "xyz_mm": [
+    105.51963,
+    -165.0,
+    4.13719
+   ],
+   "solids": 1
+  },
+  {
+   "body": "W-R220-R",
+   "name": "W-R220-R",
+   "path": "Wing",
+   "group": "Wing_Ribs",
+   "material": "Balsa medium",
+   "vol_mm3": 5408.3157,
+   "mass_g": 0.75716,
+   "xyz_mm": [
+    103.81092,
+    220.0,
+    4.07847
+   ],
+   "solids": 1
+  },
+  {
+   "body": "W-R220-L",
+   "name": "W-R220-L",
+   "path": "Wing",
+   "group": "Wing_Ribs",
+   "material": "Balsa medium",
+   "vol_mm3": 5408.3157,
+   "mass_g": 0.75716,
+   "xyz_mm": [
+    103.81092,
+    -220.0,
+    4.07847
+   ],
+   "solids": 1
+  },
+  {
+   "body": "W-R275-R",
+   "name": "W-R275-R",
+   "path": "Wing",
+   "group": "Wing_Ribs",
+   "material": "Balsa medium",
+   "vol_mm3": 5408.3157,
+   "mass_g": 0.75716,
+   "xyz_mm": [
+    103.81092,
+    275.0,
+    4.07847
+   ],
+   "solids": 1
+  },
+  {
+   "body": "W-R275-L",
+   "name": "W-R275-L",
+   "path": "Wing",
+   "group": "Wing_Ribs",
+   "material": "Balsa medium",
+   "vol_mm3": 5408.3157,
+   "mass_g": 0.75716,
+   "xyz_mm": [
+    103.81092,
+    -275.0,
+    4.07847
+   ],
+   "solids": 1
+  },
+  {
+   "body": "W-R330-R",
+   "name": "W-R330-R",
+   "path": "Wing",
+   "group": "Wing_Ribs",
+   "material": "Balsa medium",
+   "vol_mm3": 5408.3157,
+   "mass_g": 0.75716,
+   "xyz_mm": [
+    103.81092,
+    330.0,
+    4.07847
+   ],
+   "solids": 1
+  },
+  {
+   "body": "W-R330-L",
+   "name": "W-R330-L",
+   "path": "Wing",
+   "group": "Wing_Ribs",
+   "material": "Balsa medium",
+   "vol_mm3": 5408.3157,
+   "mass_g": 0.75716,
+   "xyz_mm": [
+    103.81092,
+    -330.0,
+    4.07847
+   ],
+   "solids": 1
+  },
+  {
+   "body": "W-R385-R",
+   "name": "W-R385-R",
+   "path": "Wing",
+   "group": "Wing_Ribs",
+   "material": "Balsa medium",
+   "vol_mm3": 5408.3157,
+   "mass_g": 0.75716,
+   "xyz_mm": [
+    103.81092,
+    385.0,
+    4.07847
+   ],
+   "solids": 1
+  },
+  {
+   "body": "W-R385-L",
+   "name": "W-R385-L",
+   "path": "Wing",
+   "group": "Wing_Ribs",
+   "material": "Balsa medium",
+   "vol_mm3": 5408.3157,
+   "mass_g": 0.75716,
+   "xyz_mm": [
+    103.81092,
+    -385.0,
+    4.07847
+   ],
+   "solids": 1
+  },
+  {
+   "body": "W-R440-R",
+   "name": "W-R440-R",
+   "path": "Wing",
+   "group": "Wing_Ribs",
+   "material": "Balsa medium",
+   "vol_mm3": 5898.8093,
+   "mass_g": 0.82583,
+   "xyz_mm": [
+    113.89418,
+    439.5,
+    3.22704
+   ],
+   "solids": 1
+  },
+  {
+   "body": "W-R440-L",
+   "name": "W-R440-L",
+   "path": "Wing",
+   "group": "Wing_Ribs",
+   "material": "Balsa medium",
+   "vol_mm3": 5898.8093,
+   "mass_g": 0.82583,
+   "xyz_mm": [
+    113.89418,
+    -439.5,
+    3.22704
+   ],
+   "solids": 1
+  },
+  {
+   "body": "W-TIP-R",
+   "name": "W-TIP-R",
+   "path": "Wing",
+   "group": "Wing_Ribs",
+   "material": "Balsa medium",
+   "vol_mm3": 8921.5956,
+   "mass_g": 1.24902,
+   "xyz_mm": [
+    107.01361,
+    492.75,
+    3.75553
+   ],
+   "solids": 1
+  },
+  {
+   "body": "W-TIP-L",
+   "name": "W-TIP-L",
+   "path": "Wing",
+   "group": "Wing_Ribs",
+   "material": "Balsa medium",
+   "vol_mm3": 8921.5956,
+   "mass_g": 1.24902,
+   "xyz_mm": [
+    107.01361,
+    -492.75,
+    3.75553
+   ],
+   "solids": 1
+  },
+  {
+   "body": "W-TIPCAP-R",
+   "name": "W-TIPCAP-R",
+   "path": "Wing",
+   "group": "Wing_Ribs",
+   "material": "Balsa medium",
+   "vol_mm3": 6965.6327,
+   "mass_g": 0.97519,
+   "xyz_mm": [
+    118.88415,
+    494.25,
+    2.5145
+   ],
+   "solids": 1
+  },
+  {
+   "body": "W-TIPCAP-L",
+   "name": "W-TIPCAP-L",
+   "path": "Wing",
+   "group": "Wing_Ribs",
+   "material": "Balsa medium",
+   "vol_mm3": 6965.6327,
+   "mass_g": 0.97519,
+   "xyz_mm": [
+    118.88415,
+    -494.25,
+    2.5145
+   ],
+   "solids": 1
+  },
+  {
+   "body": "FSP-C-1",
+   "name": "FSP-C",
+   "path": "Wing",
+   "group": "Wing_Spars",
+   "material": "Balsa medium",
+   "vol_mm3": 6691.2546,
+   "mass_g": 0.93678,
+   "xyz_mm": [
+    205.84183,
+    -0.0,
+    -3.63557
+   ],
+   "solids": 1
+  },
+  {
+   "body": "FSP-C-2",
+   "name": "FSP-C",
+   "path": "Wing",
+   "group": "Wing_Spars",
+   "material": "Balsa medium",
+   "vol_mm3": 6691.2546,
+   "mass_g": 0.93678,
+   "xyz_mm": [
+    207.33977,
+    0.0,
+    -3.71407
+   ],
+   "solids": 1
+  },
+  {
+   "body": "FSP-R1-1",
+   "name": "FSP-R1",
+   "path": "Wing",
+   "group": "Wing_Spars",
+   "material": "Balsa medium",
+   "vol_mm3": 5043.7134,
+   "mass_g": 0.70612,
+   "xyz_mm": [
+    205.84033,
+    251.20804,
+    -3.66424
+   ],
+   "solids": 1
+  },
+  {
+   "body": "FSP-R1-2",
+   "name": "FSP-R1",
+   "path": "Wing",
+   "group": "Wing_Spars",
+   "material": "Balsa medium",
+   "vol_mm3": 5043.7134,
+   "mass_g": 0.70612,
+   "xyz_mm": [
+    207.33827,
+    251.20804,
+    -3.74274
+   ],
+   "solids": 1
+  },
+  {
+   "body": "FSP-L1-1",
+   "name": "FSP-L1",
+   "path": "Wing",
+   "group": "Wing_Spars",
+   "material": "Balsa medium",
+   "vol_mm3": 5043.7134,
+   "mass_g": 0.70612,
+   "xyz_mm": [
+    205.84033,
+    -251.20804,
+    -3.66424
+   ],
+   "solids": 1
+  },
+  {
+   "body": "FSP-L1-2",
+   "name": "FSP-L1",
+   "path": "Wing",
+   "group": "Wing_Spars",
+   "material": "Balsa medium",
+   "vol_mm3": 5043.7134,
+   "mass_g": 0.70612,
+   "xyz_mm": [
+    207.33827,
+    -251.20804,
+    -3.74274
+   ],
+   "solids": 1
+  },
+  {
+   "body": "FSP-R2-1",
+   "name": "FSP-R2",
+   "path": "Wing",
+   "group": "Wing_Spars",
+   "material": "Balsa medium",
+   "vol_mm3": 3141.801,
+   "mass_g": 0.43985,
+   "xyz_mm": [
+    205.84093,
+    426.12675,
+    -3.65278
+   ],
+   "solids": 1
+  },
+  {
+   "body": "FSP-R2-2",
+   "name": "FSP-R2",
+   "path": "Wing",
+   "group": "Wing_Spars",
+   "material": "Balsa medium",
+   "vol_mm3": 3141.801,
+   "mass_g": 0.43985,
+   "xyz_mm": [
+    207.33887,
+    426.12675,
+    -3.73129
+   ],
+   "solids": 1
+  },
+  {
+   "body": "FSP-L2-1",
+   "name": "FSP-L2",
+   "path": "Wing",
+   "group": "Wing_Spars",
+   "material": "Balsa medium",
+   "vol_mm3": 3141.801,
+   "mass_g": 0.43985,
+   "xyz_mm": [
+    205.84093,
+    -426.12675,
+    -3.65278
+   ],
+   "solids": 1
+  },
+  {
+   "body": "FSP-L2-2",
+   "name": "FSP-L2",
+   "path": "Wing",
+   "group": "Wing_Spars",
+   "material": "Balsa medium",
+   "vol_mm3": 3141.801,
+   "mass_g": 0.43985,
+   "xyz_mm": [
+    207.33887,
+    -426.12675,
+    -3.73129
+   ],
+   "solids": 1
+  },
+  {
+   "body": "WF-R1",
+   "name": "WF-R1",
+   "path": "Wing",
+   "group": "Wing_Spars",
+   "material": "Balsa medium",
+   "vol_mm3": 2873.9458,
+   "mass_g": 0.40235,
+   "xyz_mm": [
+    72.29889,
+    27.875,
+    6.6838
+   ],
+   "solids": 1
+  },
+  {
+   "body": "WF-R1D",
+   "name": "WF-R1D",
+   "path": "Wing",
+   "group": "Wing_Spars",
+   "material": "Balsa medium",
+   "vol_mm3": 2841.9503,
+   "mass_g": 0.39787,
+   "xyz_mm": [
+    70.79762,
+    27.875,
+    6.69896
+   ],
+   "solids": 1
+  },
+  {
+   "body": "WF-L1",
+   "name": "WF-L1",
+   "path": "Wing",
+   "group": "Wing_Spars",
+   "material": "Balsa medium",
+   "vol_mm3": 2873.9458,
+   "mass_g": 0.40235,
+   "xyz_mm": [
+    72.29889,
+    -27.875,
+    6.6838
+   ],
+   "solids": 1
+  },
+  {
+   "body": "WF-L1D",
+   "name": "WF-L1D",
+   "path": "Wing",
+   "group": "Wing_Spars",
+   "material": "Balsa medium",
+   "vol_mm3": 2841.9503,
+   "mass_g": 0.39787,
+   "xyz_mm": [
+    70.79762,
+    -27.875,
+    6.69896
+   ],
+   "solids": 1
+  },
+  {
+   "body": "WF-R2",
+   "name": "WF-R2",
+   "path": "Wing",
+   "group": "Wing_Spars",
+   "material": "Balsa medium",
+   "vol_mm3": 2882.9458,
+   "mass_g": 0.40361,
+   "xyz_mm": [
+    72.29848,
+    82.21436,
+    6.67601
+   ],
+   "solids": 1
+  },
+  {
+   "body": "WF-L2",
+   "name": "WF-L2",
+   "path": "Wing",
+   "group": "Wing_Spars",
+   "material": "Balsa medium",
+   "vol_mm3": 2882.9458,
+   "mass_g": 0.40361,
+   "xyz_mm": [
+    72.29848,
+    -82.21436,
+    6.67601
+   ],
+   "solids": 1
+  },
+  {
+   "body": "WF-R3",
+   "name": "WF-R3",
+   "path": "Wing",
+   "group": "Wing_Spars",
+   "material": "Balsa medium",
+   "vol_mm3": 2882.9458,
+   "mass_g": 0.40361,
+   "xyz_mm": [
+    72.29929,
+    137.78564,
+    6.6916
+   ],
+   "solids": 1
+  },
+  {
+   "body": "WF-L3",
+   "name": "WF-L3",
+   "path": "Wing",
+   "group": "Wing_Spars",
+   "material": "Balsa medium",
+   "vol_mm3": 2882.9458,
+   "mass_g": 0.40361,
+   "xyz_mm": [
+    72.29929,
+    -137.78564,
+    6.6916
+   ],
+   "solids": 1
+  },
+  {
+   "body": "WF-R4",
+   "name": "WF-R4",
+   "path": "Wing",
+   "group": "Wing_Spars",
+   "material": "Balsa medium",
+   "vol_mm3": 2914.5517,
+   "mass_g": 0.40804,
+   "xyz_mm": [
+    72.29889,
+    192.5,
+    6.6838
+   ],
+   "solids": 1
+  },
+  {
+   "body": "WF-L4",
+   "name": "WF-L4",
+   "path": "Wing",
+   "group": "Wing_Spars",
+   "material": "Balsa medium",
+   "vol_mm3": 2914.5517,
+   "mass_g": 0.40804,
+   "xyz_mm": [
+    72.29889,
+    -192.5,
+    6.6838
+   ],
+   "solids": 1
+  },
+  {
+   "body": "WF-R5",
+   "name": "WF-R5",
+   "path": "Wing",
+   "group": "Wing_Spars",
+   "material": "Balsa medium",
+   "vol_mm3": 2914.5517,
+   "mass_g": 0.40804,
+   "xyz_mm": [
+    72.29889,
+    247.5,
+    6.6838
+   ],
+   "solids": 1
+  },
+  {
+   "body": "WF-L5",
+   "name": "WF-L5",
+   "path": "Wing",
+   "group": "Wing_Spars",
+   "material": "Balsa medium",
+   "vol_mm3": 2914.5517,
+   "mass_g": 0.40804,
+   "xyz_mm": [
+    72.29889,
+    -247.5,
+    6.6838
+   ],
+   "solids": 1
+  },
+  {
+   "body": "WF-R6",
+   "name": "WF-R6",
+   "path": "Wing",
+   "group": "Wing_Spars",
+   "material": "Balsa medium",
+   "vol_mm3": 2914.5517,
+   "mass_g": 0.40804,
+   "xyz_mm": [
+    72.29889,
+    302.5,
+    6.6838
+   ],
+   "solids": 1
+  },
+  {
+   "body": "WF-L6",
+   "name": "WF-L6",
+   "path": "Wing",
+   "group": "Wing_Spars",
+   "material": "Balsa medium",
+   "vol_mm3": 2914.5517,
+   "mass_g": 0.40804,
+   "xyz_mm": [
+    72.29889,
+    -302.5,
+    6.6838
+   ],
+   "solids": 1
+  },
+  {
+   "body": "WF-R7",
+   "name": "WF-R7",
+   "path": "Wing",
+   "group": "Wing_Spars",
+   "material": "Balsa medium",
+   "vol_mm3": 2914.5517,
+   "mass_g": 0.40804,
+   "xyz_mm": [
+    72.29889,
+    357.5,
+    6.6838
+   ],
+   "solids": 1
+  },
+  {
+   "body": "WF-L7",
+   "name": "WF-L7",
+   "path": "Wing",
+   "group": "Wing_Spars",
+   "material": "Balsa medium",
+   "vol_mm3": 2914.5517,
+   "mass_g": 0.40804,
+   "xyz_mm": [
+    72.29889,
+    -357.5,
+    6.6838
+   ],
+   "solids": 1
+  },
+  {
+   "body": "WF-R8",
+   "name": "WF-R8",
+   "path": "Wing",
+   "group": "Wing_Spars",
+   "material": "Balsa medium",
+   "vol_mm3": 2887.4811,
+   "mass_g": 0.40425,
+   "xyz_mm": [
+    72.29889,
+    412.25,
+    6.6838
+   ],
+   "solids": 1
+  },
+  {
+   "body": "WF-L8",
+   "name": "WF-L8",
+   "path": "Wing",
+   "group": "Wing_Spars",
+   "material": "Balsa medium",
+   "vol_mm3": 2887.4811,
+   "mass_g": 0.40425,
+   "xyz_mm": [
+    72.29889,
+    -412.25,
+    6.6838
+   ],
+   "solids": 1
+  },
+  {
+   "body": "WF-R9",
+   "name": "WF-R9",
+   "path": "Wing",
+   "group": "Wing_Spars",
+   "material": "Balsa medium",
+   "vol_mm3": 2819.8047,
+   "mass_g": 0.39477,
+   "xyz_mm": [
+    72.29889,
+    466.125,
+    6.6838
+   ],
+   "solids": 1
+  },
+  {
+   "body": "WF-L9",
+   "name": "WF-L9",
+   "path": "Wing",
+   "group": "Wing_Spars",
+   "material": "Balsa medium",
+   "vol_mm3": 2819.8047,
+   "mass_g": 0.39477,
+   "xyz_mm": [
+    72.29889,
+    -466.125,
+    6.6838
+   ],
+   "solids": 1
+  },
+  {
+   "body": "WR-R1",
+   "name": "WR-R1",
+   "path": "Wing",
+   "group": "Wing_Spars",
+   "material": "Balsa medium",
+   "vol_mm3": 2876.6534,
+   "mass_g": 0.40273,
+   "xyz_mm": [
+    79.80267,
+    27.875,
+    6.55962
+   ],
+   "solids": 1
+  },
+  {
+   "body": "WR-L1",
+   "name": "WR-L1",
+   "path": "Wing",
+   "group": "Wing_Spars",
+   "material": "Balsa medium",
+   "vol_mm3": 2876.6534,
+   "mass_g": 0.40273,
+   "xyz_mm": [
+    79.80267,
+    -27.875,
+    6.55962
+   ],
+   "solids": 1
+  },
+  {
+   "body": "WR-R2",
+   "name": "WR-R2",
+   "path": "Wing",
+   "group": "Wing_Spars",
+   "material": "Balsa medium",
+   "vol_mm3": 2885.6534,
+   "mass_g": 0.40399,
+   "xyz_mm": [
+    79.80226,
+    82.21428,
+    6.55184
+   ],
+   "solids": 1
+  },
+  {
+   "body": "WR-L2",
+   "name": "WR-L2",
+   "path": "Wing",
+   "group": "Wing_Spars",
+   "material": "Balsa medium",
+   "vol_mm3": 2885.6534,
+   "mass_g": 0.40399,
+   "xyz_mm": [
+    79.80226,
+    -82.21428,
+    6.55184
+   ],
+   "solids": 1
+  },
+  {
+   "body": "WR-R3",
+   "name": "WR-R3",
+   "path": "Wing",
+   "group": "Wing_Spars",
+   "material": "Balsa medium",
+   "vol_mm3": 2885.6534,
+   "mass_g": 0.40399,
+   "xyz_mm": [
+    79.80308,
+    137.78572,
+    6.56741
+   ],
+   "solids": 1
+  },
+  {
+   "body": "WR-L3",
+   "name": "WR-L3",
+   "path": "Wing",
+   "group": "Wing_Spars",
+   "material": "Balsa medium",
+   "vol_mm3": 2885.6534,
+   "mass_g": 0.40399,
+   "xyz_mm": [
+    79.80308,
+    -137.78572,
+    6.56741
+   ],
+   "solids": 1
+  },
+  {
+   "body": "LE",
+   "name": "LE",
+   "path": "Wing",
+   "group": "Wing_Sheeting",
+   "material": "Balsa medium",
+   "vol_mm3": 65482.3489,
+   "mass_g": 9.16753,
+   "xyz_mm": [
+    3.6634,
+    0.0,
+    1.53813
+   ],
+   "solids": 1
+  },
+  {
+   "body": "DBOX-TOP",
+   "name": "DBOX-TOP",
+   "path": "Wing",
+   "group": "Wing_Sheeting",
+   "material": "Balsa medium",
+   "vol_mm3": 115649.6134,
+   "mass_g": 16.19095,
+   "xyz_mm": [
+    42.8676,
+    0.0,
+    21.45795
+   ],
+   "solids": 1
+  },
+  {
+   "body": "DBOX-BOT",
+   "name": "DBOX-BOT",
+   "path": "Wing",
+   "group": "Wing_Sheeting",
+   "material": "Balsa medium",
+   "vol_mm3": 109986.0875,
+   "mass_g": 15.39805,
+   "xyz_mm": [
+    42.40348,
+    0.0,
+    -10.19428
+   ],
+   "solids": 1
+  },
+  {
+   "body": "CAP-C-TOP",
+   "name": "CAP-C-TOP",
+   "path": "Wing",
+   "group": "Wing_Spars",
+   "material": "Carbon",
+   "vol_mm3": 2961.0,
+   "mass_g": 4.58955,
+   "xyz_mm": [
+    76.97907,
+    0.0,
+    24.33452
+   ],
+   "solids": 1
+  },
+  {
+   "body": "CAP-B-TOP",
+   "name": "CAP-B-TOP",
+   "path": "Wing",
+   "group": "Wing_Spars",
+   "material": "Balsa medium",
+   "vol_mm3": 17766.0,
+   "mass_g": 2.48724,
+   "xyz_mm": [
+    76.88748,
+    0.0,
+    22.58692
+   ],
+   "solids": 1
+  },
+  {
+   "body": "CAP-C-BOT",
+   "name": "CAP-C-BOT",
+   "path": "Wing",
+   "group": "Wing_Spars",
+   "material": "Carbon",
+   "vol_mm3": 2961.0,
+   "mass_g": 4.58955,
+   "xyz_mm": [
+    75.12261,
+    0.0,
+    -11.08874
+   ],
+   "solids": 1
+  },
+  {
+   "body": "CAP-B-BOT",
+   "name": "CAP-B-BOT",
+   "path": "Wing",
+   "group": "Wing_Spars",
+   "material": "Balsa medium",
+   "vol_mm3": 17766.0,
+   "mass_g": 2.48724,
+   "xyz_mm": [
+    75.2142,
+    0.0,
+    -9.34114
+   ],
+   "solids": 1
+  },
+  {
+   "body": "TE-C",
+   "name": "TE-C",
+   "path": "Wing",
+   "group": "Wing_Sheeting",
+   "material": "Balsa medium",
+   "vol_mm3": 11250.254,
+   "mass_g": 1.57504,
+   "xyz_mm": [
+    262.44091,
+    0.0,
+    -11.70303
+   ],
+   "solids": 1
+  },
+  {
+   "body": "TE-O-R",
+   "name": "TE-O-R",
+   "path": "Wing",
+   "group": "Wing_Sheeting",
+   "material": "Balsa medium",
+   "vol_mm3": 2774.7263,
+   "mass_g": 0.38846,
+   "xyz_mm": [
+    262.44091,
+    466.0,
+    -11.70303
+   ],
+   "solids": 1
+  },
+  {
+   "body": "TE-O-L",
+   "name": "TE-O-L",
+   "path": "Wing",
+   "group": "Wing_Sheeting",
+   "material": "Balsa medium",
+   "vol_mm3": 2774.7263,
+   "mass_g": 0.38846,
+   "xyz_mm": [
+    262.44091,
+    -466.0,
+    -11.70303
+   ],
+   "solids": 1
+  },
+  {
+   "body": "CS-TF-R",
+   "name": "CS-TF-R",
+   "path": "Wing",
+   "group": "Wing_Sheeting",
+   "material": "Balsa medium",
+   "vol_mm3": 10588.9962,
+   "mass_g": 1.48246,
+   "xyz_mm": [
+    143.82439,
+    28.0,
+    16.95884
+   ],
+   "solids": 1
+  },
+  {
+   "body": "CS-TF-L",
+   "name": "CS-TF-L",
+   "path": "Wing",
+   "group": "Wing_Sheeting",
+   "material": "Balsa medium",
+   "vol_mm3": 10588.9962,
+   "mass_g": 1.48246,
+   "xyz_mm": [
+    143.82439,
+    -28.0,
+    16.95884
+   ],
+   "solids": 1
+  },
+  {
+   "body": "CS-BF-R",
+   "name": "CS-BF-R",
+   "path": "Wing",
+   "group": "Wing_Sheeting",
+   "material": "Balsa medium",
+   "vol_mm3": 10513.2241,
+   "mass_g": 1.47185,
+   "xyz_mm": [
+    142.08782,
+    28.0,
+    -11.83651
+   ],
+   "solids": 1
+  },
+  {
+   "body": "CS-BF-L",
+   "name": "CS-BF-L",
+   "path": "Wing",
+   "group": "Wing_Sheeting",
+   "material": "Balsa medium",
+   "vol_mm3": 10513.2241,
+   "mass_g": 1.47185,
+   "xyz_mm": [
+    142.08782,
+    -28.0,
+    -11.83651
+   ],
+   "solids": 1
+  },
+  {
+   "body": "CS-TA-R",
+   "name": "CS-TA-R",
+   "path": "Wing",
+   "group": "Wing_Sheeting",
+   "material": "Balsa medium",
+   "vol_mm3": 4034.4198,
+   "mass_g": 0.56482,
+   "xyz_mm": [
+    231.678,
+    28.0,
+    -2.7697
+   ],
+   "solids": 1
+  },
+  {
+   "body": "CS-TA-L",
+   "name": "CS-TA-L",
+   "path": "Wing",
+   "group": "Wing_Sheeting",
+   "material": "Balsa medium",
+   "vol_mm3": 4034.4198,
+   "mass_g": 0.56482,
+   "xyz_mm": [
+    231.678,
+    -28.0,
+    -2.7697
+   ],
+   "solids": 1
+  },
+  {
+   "body": "CS-BA-R",
+   "name": "CS-BA-R",
+   "path": "Wing",
+   "group": "Wing_Sheeting",
+   "material": "Balsa medium",
+   "vol_mm3": 3948.0564,
+   "mass_g": 0.55273,
+   "xyz_mm": [
+    231.22337,
+    28.0,
+    -11.33455
+   ],
+   "solids": 1
+  },
+  {
+   "body": "CS-BA-L",
+   "name": "CS-BA-L",
+   "path": "Wing",
+   "group": "Wing_Sheeting",
+   "material": "Balsa medium",
+   "vol_mm3": 3948.0564,
+   "mass_g": 0.55273,
+   "xyz_mm": [
+    231.22337,
+    -28.0,
+    -11.33455
+   ],
+   "solids": 1
+  },
+  {
+   "body": "CAPS-R110-TF-R",
+   "name": "CAPS-R110-TF-R",
+   "path": "Wing",
+   "group": "Wing_Caps",
+   "material": "Balsa medium",
+   "vol_mm3": 1134.5595,
+   "mass_g": 0.15884,
+   "xyz_mm": [
+    143.82482,
+    110.0,
+    16.9546
+   ],
+   "solids": 1
+  },
+  {
+   "body": "CAPS-R110-TF-L",
+   "name": "CAPS-R110-TF-L",
+   "path": "Wing",
+   "group": "Wing_Caps",
+   "material": "Balsa medium",
+   "vol_mm3": 1134.5595,
+   "mass_g": 0.15884,
+   "xyz_mm": [
+    143.82482,
+    -110.0,
+    16.9546
+   ],
+   "solids": 1
+  },
+  {
+   "body": "CAPS-R110-TA-R",
+   "name": "CAPS-R110-TA-R",
+   "path": "Wing",
+   "group": "Wing_Caps",
+   "material": "Balsa medium",
+   "vol_mm3": 432.256,
+   "mass_g": 0.06052,
+   "xyz_mm": [
+    231.67803,
+    108.5,
+    -2.76987
+   ],
+   "solids": 1
+  },
+  {
+   "body": "CAPS-R110-TA-L",
+   "name": "CAPS-R110-TA-L",
+   "path": "Wing",
+   "group": "Wing_Caps",
+   "material": "Balsa medium",
+   "vol_mm3": 432.256,
+   "mass_g": 0.06052,
+   "xyz_mm": [
+    231.67803,
+    -108.5,
+    -2.76987
+   ],
+   "solids": 1
+  },
+  {
+   "body": "CAPS-R110-BF-R",
+   "name": "CAPS-R110-BF-R",
+   "path": "Wing",
+   "group": "Wing_Caps",
+   "material": "Balsa medium",
+   "vol_mm3": 1126.412,
+   "mass_g": 0.1577,
+   "xyz_mm": [
+    142.08773,
+    110.0,
+    -11.83622
+   ],
+   "solids": 1
+  },
+  {
+   "body": "CAPS-R110-BF-L",
+   "name": "CAPS-R110-BF-L",
+   "path": "Wing",
+   "group": "Wing_Caps",
+   "material": "Balsa medium",
+   "vol_mm3": 1126.412,
+   "mass_g": 0.1577,
+   "xyz_mm": [
+    142.08773,
+    -110.0,
+    -11.83622
+   ],
+   "solids": 1
+  },
+  {
+   "body": "CAPS-R110-BA-R",
+   "name": "CAPS-R110-BA-R",
+   "path": "Wing",
+   "group": "Wing_Caps",
+   "material": "Balsa medium",
+   "vol_mm3": 423.0056,
+   "mass_g": 0.05922,
+   "xyz_mm": [
+    231.22333,
+    108.5,
+    -11.33558
+   ],
+   "solids": 1
+  },
+  {
+   "body": "CAPS-R110-BA-L",
+   "name": "CAPS-R110-BA-L",
+   "path": "Wing",
+   "group": "Wing_Caps",
+   "material": "Balsa medium",
+   "vol_mm3": 423.0056,
+   "mass_g": 0.05922,
+   "xyz_mm": [
+    231.22333,
+    -108.5,
+    -11.33558
+   ],
+   "solids": 1
+  },
+  {
+   "body": "CAPS-R165-TF-R",
+   "name": "CAPS-R165-TF-R",
+   "path": "Wing",
+   "group": "Wing_Caps",
+   "material": "Balsa medium",
+   "vol_mm3": 1134.5595,
+   "mass_g": 0.15884,
+   "xyz_mm": [
+    143.82482,
+    165.0,
+    16.9546
+   ],
+   "solids": 1
+  },
+  {
+   "body": "CAPS-R165-TF-L",
+   "name": "CAPS-R165-TF-L",
+   "path": "Wing",
+   "group": "Wing_Caps",
+   "material": "Balsa medium",
+   "vol_mm3": 1134.5595,
+   "mass_g": 0.15884,
+   "xyz_mm": [
+    143.82482,
+    -165.0,
+    16.9546
+   ],
+   "solids": 1
+  },
+  {
+   "body": "CAPS-R165-BF-R",
+   "name": "CAPS-R165-BF-R",
+   "path": "Wing",
+   "group": "Wing_Caps",
+   "material": "Balsa medium",
+   "vol_mm3": 1126.412,
+   "mass_g": 0.1577,
+   "xyz_mm": [
+    142.08773,
+    165.0,
+    -11.83622
+   ],
+   "solids": 1
+  },
+  {
+   "body": "CAPS-R165-BF-L",
+   "name": "CAPS-R165-BF-L",
+   "path": "Wing",
+   "group": "Wing_Caps",
+   "material": "Balsa medium",
+   "vol_mm3": 1126.412,
+   "mass_g": 0.1577,
+   "xyz_mm": [
+    142.08773,
+    -165.0,
+    -11.83622
+   ],
+   "solids": 1
+  },
+  {
+   "body": "CAPS-R220-TF-R",
+   "name": "CAPS-R220-TF-R",
+   "path": "Wing",
+   "group": "Wing_Caps",
+   "material": "Balsa medium",
+   "vol_mm3": 1134.5595,
+   "mass_g": 0.15884,
+   "xyz_mm": [
+    143.82482,
+    220.0,
+    16.9546
+   ],
+   "solids": 1
+  },
+  {
+   "body": "CAPS-R220-TF-L",
+   "name": "CAPS-R220-TF-L",
+   "path": "Wing",
+   "group": "Wing_Caps",
+   "material": "Balsa medium",
+   "vol_mm3": 1134.5595,
+   "mass_g": 0.15884,
+   "xyz_mm": [
+    143.82482,
+    -220.0,
+    16.9546
+   ],
+   "solids": 1
+  },
+  {
+   "body": "CAPS-R220-BF-R",
+   "name": "CAPS-R220-BF-R",
+   "path": "Wing",
+   "group": "Wing_Caps",
+   "material": "Balsa medium",
+   "vol_mm3": 1126.412,
+   "mass_g": 0.1577,
+   "xyz_mm": [
+    142.08773,
+    220.0,
+    -11.83622
+   ],
+   "solids": 1
+  },
+  {
+   "body": "CAPS-R220-BF-L",
+   "name": "CAPS-R220-BF-L",
+   "path": "Wing",
+   "group": "Wing_Caps",
+   "material": "Balsa medium",
+   "vol_mm3": 1126.412,
+   "mass_g": 0.1577,
+   "xyz_mm": [
+    142.08773,
+    -220.0,
+    -11.83622
+   ],
+   "solids": 1
+  },
+  {
+   "body": "CAPS-R275-TF-R",
+   "name": "CAPS-R275-TF-R",
+   "path": "Wing",
+   "group": "Wing_Caps",
+   "material": "Balsa medium",
+   "vol_mm3": 1134.5595,
+   "mass_g": 0.15884,
+   "xyz_mm": [
+    143.82482,
+    275.0,
+    16.9546
+   ],
+   "solids": 1
+  },
+  {
+   "body": "CAPS-R275-TF-L",
+   "name": "CAPS-R275-TF-L",
+   "path": "Wing",
+   "group": "Wing_Caps",
+   "material": "Balsa medium",
+   "vol_mm3": 1134.5595,
+   "mass_g": 0.15884,
+   "xyz_mm": [
+    143.82482,
+    -275.0,
+    16.9546
+   ],
+   "solids": 1
+  },
+  {
+   "body": "CAPS-R275-BF-R",
+   "name": "CAPS-R275-BF-R",
+   "path": "Wing",
+   "group": "Wing_Caps",
+   "material": "Balsa medium",
+   "vol_mm3": 1126.412,
+   "mass_g": 0.1577,
+   "xyz_mm": [
+    142.08773,
+    275.0,
+    -11.83622
+   ],
+   "solids": 1
+  },
+  {
+   "body": "CAPS-R275-BF-L",
+   "name": "CAPS-R275-BF-L",
+   "path": "Wing",
+   "group": "Wing_Caps",
+   "material": "Balsa medium",
+   "vol_mm3": 1126.412,
+   "mass_g": 0.1577,
+   "xyz_mm": [
+    142.08773,
+    -275.0,
+    -11.83622
+   ],
+   "solids": 1
+  },
+  {
+   "body": "CAPS-R330-TF-R",
+   "name": "CAPS-R330-TF-R",
+   "path": "Wing",
+   "group": "Wing_Caps",
+   "material": "Balsa medium",
+   "vol_mm3": 1134.5595,
+   "mass_g": 0.15884,
+   "xyz_mm": [
+    143.82482,
+    330.0,
+    16.9546
+   ],
+   "solids": 1
+  },
+  {
+   "body": "CAPS-R330-TF-L",
+   "name": "CAPS-R330-TF-L",
+   "path": "Wing",
+   "group": "Wing_Caps",
+   "material": "Balsa medium",
+   "vol_mm3": 1134.5595,
+   "mass_g": 0.15884,
+   "xyz_mm": [
+    143.82482,
+    -330.0,
+    16.9546
+   ],
+   "solids": 1
+  },
+  {
+   "body": "CAPS-R330-BF-R",
+   "name": "CAPS-R330-BF-R",
+   "path": "Wing",
+   "group": "Wing_Caps",
+   "material": "Balsa medium",
+   "vol_mm3": 1126.412,
+   "mass_g": 0.1577,
+   "xyz_mm": [
+    142.08773,
+    330.0,
+    -11.83622
+   ],
+   "solids": 1
+  },
+  {
+   "body": "CAPS-R330-BF-L",
+   "name": "CAPS-R330-BF-L",
+   "path": "Wing",
+   "group": "Wing_Caps",
+   "material": "Balsa medium",
+   "vol_mm3": 1126.412,
+   "mass_g": 0.1577,
+   "xyz_mm": [
+    142.08773,
+    -330.0,
+    -11.83622
+   ],
+   "solids": 1
+  },
+  {
+   "body": "CAPS-R385-TF-R",
+   "name": "CAPS-R385-TF-R",
+   "path": "Wing",
+   "group": "Wing_Caps",
+   "material": "Balsa medium",
+   "vol_mm3": 1134.5595,
+   "mass_g": 0.15884,
+   "xyz_mm": [
+    143.82482,
+    385.0,
+    16.9546
+   ],
+   "solids": 1
+  },
+  {
+   "body": "CAPS-R385-TF-L",
+   "name": "CAPS-R385-TF-L",
+   "path": "Wing",
+   "group": "Wing_Caps",
+   "material": "Balsa medium",
+   "vol_mm3": 1134.5595,
+   "mass_g": 0.15884,
+   "xyz_mm": [
+    143.82482,
+    -385.0,
+    16.9546
+   ],
+   "solids": 1
+  },
+  {
+   "body": "CAPS-R385-BF-R",
+   "name": "CAPS-R385-BF-R",
+   "path": "Wing",
+   "group": "Wing_Caps",
+   "material": "Balsa medium",
+   "vol_mm3": 1126.412,
+   "mass_g": 0.1577,
+   "xyz_mm": [
+    142.08773,
+    385.0,
+    -11.83622
+   ],
+   "solids": 1
+  },
+  {
+   "body": "CAPS-R385-BF-L",
+   "name": "CAPS-R385-BF-L",
+   "path": "Wing",
+   "group": "Wing_Caps",
+   "material": "Balsa medium",
+   "vol_mm3": 1126.412,
+   "mass_g": 0.1577,
+   "xyz_mm": [
+    142.08773,
+    -385.0,
+    -11.83622
+   ],
+   "solids": 1
+  },
+  {
+   "body": "CAPS-R440-TF-R",
+   "name": "CAPS-R440-TF-R",
+   "path": "Wing",
+   "group": "Wing_Caps",
+   "material": "Balsa medium",
+   "vol_mm3": 1134.5595,
+   "mass_g": 0.15884,
+   "xyz_mm": [
+    143.82482,
+    439.5,
+    16.9546
+   ],
+   "solids": 1
+  },
+  {
+   "body": "CAPS-R440-TF-L",
+   "name": "CAPS-R440-TF-L",
+   "path": "Wing",
+   "group": "Wing_Caps",
+   "material": "Balsa medium",
+   "vol_mm3": 1134.5595,
+   "mass_g": 0.15884,
+   "xyz_mm": [
+    143.82482,
+    -439.5,
+    16.9546
+   ],
+   "solids": 1
+  },
+  {
+   "body": "CAPS-R440-TA-R",
+   "name": "CAPS-R440-TA-R",
+   "path": "Wing",
+   "group": "Wing_Caps",
+   "material": "Balsa medium",
+   "vol_mm3": 432.256,
+   "mass_g": 0.06052,
+   "xyz_mm": [
+    231.67803,
+    441.75,
+    -2.76987
+   ],
+   "solids": 1
+  },
+  {
+   "body": "CAPS-R440-TA-L",
+   "name": "CAPS-R440-TA-L",
+   "path": "Wing",
+   "group": "Wing_Caps",
+   "material": "Balsa medium",
+   "vol_mm3": 432.256,
+   "mass_g": 0.06052,
+   "xyz_mm": [
+    231.67803,
+    -441.75,
+    -2.76987
+   ],
+   "solids": 1
+  },
+  {
+   "body": "CAPS-R440-BF-R",
+   "name": "CAPS-R440-BF-R",
+   "path": "Wing",
+   "group": "Wing_Caps",
+   "material": "Balsa medium",
+   "vol_mm3": 1126.412,
+   "mass_g": 0.1577,
+   "xyz_mm": [
+    142.08773,
+    439.5,
+    -11.83622
+   ],
+   "solids": 1
+  },
+  {
+   "body": "CAPS-R440-BF-L",
+   "name": "CAPS-R440-BF-L",
+   "path": "Wing",
+   "group": "Wing_Caps",
+   "material": "Balsa medium",
+   "vol_mm3": 1126.412,
+   "mass_g": 0.1577,
+   "xyz_mm": [
+    142.08773,
+    -439.5,
+    -11.83622
+   ],
+   "solids": 1
+  },
+  {
+   "body": "CAPS-R440-BA-R",
+   "name": "CAPS-R440-BA-R",
+   "path": "Wing",
+   "group": "Wing_Caps",
+   "material": "Balsa medium",
+   "vol_mm3": 423.0056,
+   "mass_g": 0.05922,
+   "xyz_mm": [
+    231.22333,
+    441.75,
+    -11.33558
+   ],
+   "solids": 1
+  },
+  {
+   "body": "CAPS-R440-BA-L",
+   "name": "CAPS-R440-BA-L",
+   "path": "Wing",
+   "group": "Wing_Caps",
+   "material": "Balsa medium",
+   "vol_mm3": 423.0056,
+   "mass_g": 0.05922,
+   "xyz_mm": [
+    231.22333,
+    -441.75,
+    -11.33558
+   ],
+   "solids": 1
+  },
+  {
+   "body": "CAPS-TIP-TF-R",
+   "name": "CAPS-TIP-TF-R",
+   "path": "Wing",
+   "group": "Wing_Caps",
+   "material": "Balsa medium",
+   "vol_mm3": 1134.5595,
+   "mass_g": 0.15884,
+   "xyz_mm": [
+    143.82482,
+    490.5,
+    16.9546
+   ],
+   "solids": 1
+  },
+  {
+   "body": "CAPS-TIP-TF-L",
+   "name": "CAPS-TIP-TF-L",
+   "path": "Wing",
+   "group": "Wing_Caps",
+   "material": "Balsa medium",
+   "vol_mm3": 1134.5595,
+   "mass_g": 0.15884,
+   "xyz_mm": [
+    143.82482,
+    -490.5,
+    16.9546
+   ],
+   "solids": 1
+  },
+  {
+   "body": "CAPS-TIP-TA-R",
+   "name": "CAPS-TIP-TA-R",
+   "path": "Wing",
+   "group": "Wing_Caps",
+   "material": "Balsa medium",
+   "vol_mm3": 432.256,
+   "mass_g": 0.06052,
+   "xyz_mm": [
+    231.67803,
+    490.5,
+    -2.76987
+   ],
+   "solids": 1
+  },
+  {
+   "body": "CAPS-TIP-TA-L",
+   "name": "CAPS-TIP-TA-L",
+   "path": "Wing",
+   "group": "Wing_Caps",
+   "material": "Balsa medium",
+   "vol_mm3": 432.256,
+   "mass_g": 0.06052,
+   "xyz_mm": [
+    231.67803,
+    -490.5,
+    -2.76987
+   ],
+   "solids": 1
+  },
+  {
+   "body": "CAPS-TIP-BF-R",
+   "name": "CAPS-TIP-BF-R",
+   "path": "Wing",
+   "group": "Wing_Caps",
+   "material": "Balsa medium",
+   "vol_mm3": 1126.412,
+   "mass_g": 0.1577,
+   "xyz_mm": [
+    142.08773,
+    490.5,
+    -11.83622
+   ],
+   "solids": 1
+  },
+  {
+   "body": "CAPS-TIP-BF-L",
+   "name": "CAPS-TIP-BF-L",
+   "path": "Wing",
+   "group": "Wing_Caps",
+   "material": "Balsa medium",
+   "vol_mm3": 1126.412,
+   "mass_g": 0.1577,
+   "xyz_mm": [
+    142.08773,
+    -490.5,
+    -11.83622
+   ],
+   "solids": 1
+  },
+  {
+   "body": "CAPS-TIP-BA-R",
+   "name": "CAPS-TIP-BA-R",
+   "path": "Wing",
+   "group": "Wing_Caps",
+   "material": "Balsa medium",
+   "vol_mm3": 423.0056,
+   "mass_g": 0.05922,
+   "xyz_mm": [
+    231.22333,
+    490.5,
+    -11.33558
+   ],
+   "solids": 1
+  },
+  {
+   "body": "CAPS-TIP-BA-L",
+   "name": "CAPS-TIP-BA-L",
+   "path": "Wing",
+   "group": "Wing_Caps",
+   "material": "Balsa medium",
+   "vol_mm3": 423.0056,
+   "mass_g": 0.05922,
+   "xyz_mm": [
+    231.22333,
+    -490.5,
+    -11.33558
+   ],
+   "solids": 1
+  },
+  {
+   "body": "AIL-LE-R",
+   "name": "AIL-LE-R",
+   "path": "Aileron-R",
+   "group": "Wing_Aileron",
+   "material": "Balsa medium",
+   "vol_mm3": 10814.1988,
+   "mass_g": 1.51399,
+   "xyz_mm": [
+    211.89306,
+    275.0,
+    -4.28677
+   ],
+   "solids": 1
+  },
+  {
+   "body": "AIL-LE-L",
+   "name": "AIL-LE-L",
+   "path": "Aileron-L",
+   "group": "Wing_Aileron",
+   "material": "Balsa medium",
+   "vol_mm3": 10814.1988,
+   "mass_g": 1.51399,
+   "xyz_mm": [
+    211.89306,
+    -275.0,
+    -4.28677
+   ],
+   "solids": 1
+  },
+  {
+   "body": "AIL-TE-R",
+   "name": "AIL-TE-R",
+   "path": "Aileron-R",
+   "group": "Wing_Aileron",
+   "material": "Balsa medium",
+   "vol_mm3": 16396.1101,
+   "mass_g": 2.29546,
+   "xyz_mm": [
+    262.44091,
+    275.0,
+    -11.70303
+   ],
+   "solids": 1
+  },
+  {
+   "body": "AIL-TE-L",
+   "name": "AIL-TE-L",
+   "path": "Aileron-L",
+   "group": "Wing_Aileron",
+   "material": "Balsa medium",
+   "vol_mm3": 16396.1101,
+   "mass_g": 2.29546,
+   "xyz_mm": [
+    262.44091,
+    -275.0,
+    -11.70303
+   ],
+   "solids": 1
+  },
+  {
+   "body": "A112-R",
+   "name": "A112-R",
+   "path": "Aileron-R",
+   "group": "Wing_Aileron",
+   "material": "Balsa medium",
+   "vol_mm3": 596.6749,
+   "mass_g": 0.08353,
+   "xyz_mm": [
+    230.18517,
+    113.25,
+    -6.85134
+   ],
+   "solids": 1
+  },
+  {
+   "body": "A112-L",
+   "name": "A112-L",
+   "path": "Aileron-L",
+   "group": "Wing_Aileron",
+   "material": "Balsa medium",
+   "vol_mm3": 596.6749,
+   "mass_g": 0.08353,
+   "xyz_mm": [
+    230.18517,
+    -113.25,
+    -6.85134
+   ],
+   "solids": 1
+  },
+  {
+   "body": "A165-R",
+   "name": "A165-R",
+   "path": "Aileron-R",
+   "group": "Wing_Aileron",
+   "material": "Balsa medium",
+   "vol_mm3": 596.6749,
+   "mass_g": 0.08353,
+   "xyz_mm": [
+    230.18517,
+    165.0,
+    -6.85134
+   ],
+   "solids": 1
+  },
+  {
+   "body": "A165-L",
+   "name": "A165-L",
+   "path": "Aileron-L",
+   "group": "Wing_Aileron",
+   "material": "Balsa medium",
+   "vol_mm3": 596.6749,
+   "mass_g": 0.08353,
+   "xyz_mm": [
+    230.18517,
+    -165.0,
+    -6.85134
+   ],
+   "solids": 1
+  },
+  {
+   "body": "A220-R",
+   "name": "A220-R",
+   "path": "Aileron-R",
+   "group": "Wing_Aileron",
+   "material": "Balsa medium",
+   "vol_mm3": 596.6749,
+   "mass_g": 0.08353,
+   "xyz_mm": [
+    230.18517,
+    220.0,
+    -6.85134
+   ],
+   "solids": 1
+  },
+  {
+   "body": "A220-L",
+   "name": "A220-L",
+   "path": "Aileron-L",
+   "group": "Wing_Aileron",
+   "material": "Balsa medium",
+   "vol_mm3": 596.6749,
+   "mass_g": 0.08353,
+   "xyz_mm": [
+    230.18517,
+    -220.0,
+    -6.85134
+   ],
+   "solids": 1
+  },
+  {
+   "body": "A275-R",
+   "name": "A275-R",
+   "path": "Aileron-R",
+   "group": "Wing_Aileron",
+   "material": "Balsa medium",
+   "vol_mm3": 596.6749,
+   "mass_g": 0.08353,
+   "xyz_mm": [
+    230.18517,
+    275.0,
+    -6.85134
+   ],
+   "solids": 1
+  },
+  {
+   "body": "A275-L",
+   "name": "A275-L",
+   "path": "Aileron-L",
+   "group": "Wing_Aileron",
+   "material": "Balsa medium",
+   "vol_mm3": 596.6749,
+   "mass_g": 0.08353,
+   "xyz_mm": [
+    230.18517,
+    -275.0,
+    -6.85134
+   ],
+   "solids": 1
+  },
+  {
+   "body": "A330-R",
+   "name": "A330-R",
+   "path": "Aileron-R",
+   "group": "Wing_Aileron",
+   "material": "Balsa medium",
+   "vol_mm3": 596.6749,
+   "mass_g": 0.08353,
+   "xyz_mm": [
+    230.18517,
+    330.0,
+    -6.85134
+   ],
+   "solids": 1
+  },
+  {
+   "body": "A330-L",
+   "name": "A330-L",
+   "path": "Aileron-L",
+   "group": "Wing_Aileron",
+   "material": "Balsa medium",
+   "vol_mm3": 596.6749,
+   "mass_g": 0.08353,
+   "xyz_mm": [
+    230.18517,
+    -330.0,
+    -6.85134
+   ],
+   "solids": 1
+  },
+  {
+   "body": "A385-R",
+   "name": "A385-R",
+   "path": "Aileron-R",
+   "group": "Wing_Aileron",
+   "material": "Balsa medium",
+   "vol_mm3": 596.6749,
+   "mass_g": 0.08353,
+   "xyz_mm": [
+    230.18517,
+    385.0,
+    -6.85134
+   ],
+   "solids": 1
+  },
+  {
+   "body": "A385-L",
+   "name": "A385-L",
+   "path": "Aileron-L",
+   "group": "Wing_Aileron",
+   "material": "Balsa medium",
+   "vol_mm3": 596.6749,
+   "mass_g": 0.08353,
+   "xyz_mm": [
+    230.18517,
+    -385.0,
+    -6.85134
+   ],
+   "solids": 1
+  },
+  {
+   "body": "A437-R",
+   "name": "A437-R",
+   "path": "Aileron-R",
+   "group": "Wing_Aileron",
+   "material": "Balsa medium",
+   "vol_mm3": 596.6749,
+   "mass_g": 0.08353,
+   "xyz_mm": [
+    230.18517,
+    436.75,
+    -6.85134
+   ],
+   "solids": 1
+  },
+  {
+   "body": "A437-L",
+   "name": "A437-L",
+   "path": "Aileron-L",
+   "group": "Wing_Aileron",
+   "material": "Balsa medium",
+   "vol_mm3": 596.6749,
+   "mass_g": 0.08353,
+   "xyz_mm": [
+    230.18517,
+    -436.75,
+    -6.85134
+   ],
+   "solids": 1
+  },
+  {
+   "body": "SERVO-HATCH-R",
+   "name": "SERVO-HATCH-R",
+   "path": "Wing",
+   "group": "Wing_Servo",
+   "material": "PETG",
+   "vol_mm3": 1736.32,
+   "mass_g": 2.20513,
+   "xyz_mm": [
+    132.32015,
+    137.09171,
+    -12.40709
+   ],
+   "solids": 1
+  },
+  {
+   "body": "SERVO-FRAME-R",
+   "name": "SERVO-FRAME-R",
+   "path": "Wing",
+   "group": "Wing_Servo",
+   "material": "PETG",
+   "vol_mm3": 696.0,
+   "mass_g": 0.88392,
+   "xyz_mm": [
+    132.58028,
+    137.5,
+    -11.49138
+   ],
+   "solids": 1
+  },
+  {
+   "body": "SERVO-HATCH-L",
+   "name": "SERVO-HATCH-L",
+   "path": "Wing",
+   "group": "Wing_Servo",
+   "material": "PETG",
+   "vol_mm3": 1736.32,
+   "mass_g": 2.20513,
+   "xyz_mm": [
+    132.32015,
+    -137.09171,
+    -12.40709
+   ],
+   "solids": 1
+  },
+  {
+   "body": "SERVO-FRAME-L",
+   "name": "SERVO-FRAME-L",
+   "path": "Wing",
+   "group": "Wing_Servo",
+   "material": "PETG",
+   "vol_mm3": 696.0,
+   "mass_g": 0.88392,
+   "xyz_mm": [
+    132.58028,
+    -137.5,
+    -11.49138
+   ],
+   "solids": 1
+  },
+  {
+   "body": "SERVO-ARM-W-R",
+   "name": "SERVO-ARM-W-R",
+   "path": "Wing",
+   "group": "Wing_Servo",
+   "material": "Electronics (lumped)",
+   "vol_mm3": 136.4717,
+   "mass_g": 0,
+   "xyz_mm": [
+    138.17229,
+    148.1,
+    -9.87989
+   ],
+   "solids": 1
+  },
+  {
+   "body": "AIL-HORN-R",
+   "name": "AIL-HORN-R",
+   "path": "Aileron-R",
+   "group": "Wing_Aileron",
+   "material": "PETG",
+   "vol_mm3": 328.3569,
+   "mass_g": 0.41701,
+   "xyz_mm": [
+    217.57199,
+    148.1,
+    -12.58873
+   ],
+   "solids": 1
+  },
+  {
+   "body": "AH-R",
+   "name": "AH-R",
+   "path": "Aileron-R",
+   "group": "Wing_Aileron",
+   "material": "Balsa medium",
+   "vol_mm3": 596.6749,
+   "mass_g": 0.08353,
+   "xyz_mm": [
+    230.18517,
+    149.6,
+    -6.85134
+   ],
+   "solids": 1
+  },
+  {
+   "body": "SERVO-ARM-W-L",
+   "name": "SERVO-ARM-W-L",
+   "path": "Wing",
+   "group": "Wing_Servo",
+   "material": "Electronics (lumped)",
+   "vol_mm3": 136.4717,
+   "mass_g": 0,
+   "xyz_mm": [
+    138.17229,
+    -148.1,
+    -9.87989
+   ],
+   "solids": 1
+  },
+  {
+   "body": "AIL-HORN-L",
+   "name": "AIL-HORN-L",
+   "path": "Aileron-L",
+   "group": "Wing_Aileron",
+   "material": "PETG",
+   "vol_mm3": 328.3569,
+   "mass_g": 0.41701,
+   "xyz_mm": [
+    217.57199,
+    -148.1,
+    -12.58873
+   ],
+   "solids": 1
+  },
+  {
+   "body": "AH-L",
+   "name": "AH-L",
+   "path": "Aileron-L",
+   "group": "Wing_Aileron",
+   "material": "Balsa medium",
+   "vol_mm3": 596.6749,
+   "mass_g": 0.08353,
+   "xyz_mm": [
+    230.18517,
+    -149.6,
+    -6.85134
+   ],
+   "solids": 1
+  },
+  {
+   "body": "HINGE-AIL-R1",
+   "name": "HINGE-AIL-R1",
+   "path": "Wing",
+   "group": "Wing_Aileron",
+   "material": "PET bottle",
+   "vol_mm3": 180.0,
+   "mass_g": 0.2484,
+   "xyz_mm": [
+    209.07887,
+    130.0,
+    -3.96793
+   ],
+   "solids": 1
+  },
+  {
+   "body": "HINGE-AIL-R2",
+   "name": "HINGE-AIL-R2",
+   "path": "Wing",
+   "group": "Wing_Aileron",
+   "material": "PET bottle",
+   "vol_mm3": 180.0,
+   "mass_g": 0.2484,
+   "xyz_mm": [
+    209.07887,
+    247.5,
+    -3.96793
+   ],
+   "solids": 1
+  },
+  {
+   "body": "HINGE-AIL-R3",
+   "name": "HINGE-AIL-R3",
+   "path": "Wing",
+   "group": "Wing_Aileron",
+   "material": "PET bottle",
+   "vol_mm3": 180.0,
+   "mass_g": 0.2484,
+   "xyz_mm": [
+    209.07887,
+    302.5,
+    -3.96793
+   ],
+   "solids": 1
+  },
+  {
+   "body": "HINGE-AIL-R4",
+   "name": "HINGE-AIL-R4",
+   "path": "Wing",
+   "group": "Wing_Aileron",
+   "material": "PET bottle",
+   "vol_mm3": 180.0,
+   "mass_g": 0.2484,
+   "xyz_mm": [
+    209.07887,
+    420.0,
+    -3.96793
+   ],
+   "solids": 1
+  },
+  {
+   "body": "HINGE-AIL-L1",
+   "name": "HINGE-AIL-L1",
+   "path": "Wing",
+   "group": "Wing_Aileron",
+   "material": "PET bottle",
+   "vol_mm3": 180.0,
+   "mass_g": 0.2484,
+   "xyz_mm": [
+    209.07887,
+    -130.0,
+    -3.96793
+   ],
+   "solids": 1
+  },
+  {
+   "body": "HINGE-AIL-L2",
+   "name": "HINGE-AIL-L2",
+   "path": "Wing",
+   "group": "Wing_Aileron",
+   "material": "PET bottle",
+   "vol_mm3": 180.0,
+   "mass_g": 0.2484,
+   "xyz_mm": [
+    209.07887,
+    -247.5,
+    -3.96793
+   ],
+   "solids": 1
+  },
+  {
+   "body": "HINGE-AIL-L3",
+   "name": "HINGE-AIL-L3",
+   "path": "Wing",
+   "group": "Wing_Aileron",
+   "material": "PET bottle",
+   "vol_mm3": 180.0,
+   "mass_g": 0.2484,
+   "xyz_mm": [
+    209.07887,
+    -302.5,
+    -3.96793
+   ],
+   "solids": 1
+  },
+  {
+   "body": "HINGE-AIL-L4",
+   "name": "HINGE-AIL-L4",
+   "path": "Wing",
+   "group": "Wing_Aileron",
+   "material": "PET bottle",
+   "vol_mm3": 180.0,
+   "mass_g": 0.2484,
+   "xyz_mm": [
+    209.07887,
+    -420.0,
+    -3.96793
+   ],
+   "solids": 1
+  },
+  {
+   "body": "SERVO-W-R",
+   "name": "SERVO-W-R",
+   "path": "Wing",
+   "group": "Wing_Servo",
+   "material": "Electronics (lumped)",
+   "vol_mm3": 6314.232,
+   "mass_g": 13.7,
+   "xyz_mm": [
+    132.98083,
+    129.35,
+    -3.84854
+   ],
+   "solids": 1
+  },
+  {
+   "body": "SERVO-W-L",
+   "name": "SERVO-W-L",
+   "path": "Wing",
+   "group": "Wing_Servo",
+   "material": "Electronics (lumped)",
+   "vol_mm3": 6314.232,
+   "mass_g": 13.7,
+   "xyz_mm": [
+    132.98083,
+    -129.35,
+    -3.84854
+   ],
+   "solids": 1
+  },
+  {
+   "body": "PUSHROD-AIL-R",
+   "name": "PUSHROD-AIL-R",
+   "path": "Wing",
+   "group": "Wing_Servo",
+   "material": "Steel",
+   "vol_mm3": 79.7336,
+   "mass_g": 0.62591,
+   "xyz_mm": [
+    173.0151,
+    149.7,
+    -18.57262
+   ],
+   "solids": 1
+  },
+  {
+   "body": "ZBEND-AIL-SERVO-R",
+   "name": "ZBEND-AIL-SERVO-R",
+   "path": "Wing",
+   "group": "Wing_Servo",
+   "material": "Steel",
+   "vol_mm3": 3.0536,
+   "mass_g": 0.02397,
+   "xyz_mm": [
+    137.8134,
+    147.75,
+    -16.72778
+   ],
+   "solids": 1
+  },
+  {
+   "body": "ZBEND-AIL-HORN-R",
+   "name": "ZBEND-AIL-HORN-R",
+   "path": "Wing",
+   "group": "Wing_Servo",
+   "material": "Steel",
+   "vol_mm3": 2.884,
+   "mass_g": 0.02264,
+   "xyz_mm": [
+    208.21679,
+    147.825,
+    -20.41746
+   ],
+   "solids": 1
+  },
+  {
+   "body": "PUSHROD-AIL-L",
+   "name": "PUSHROD-AIL-L",
+   "path": "Wing",
+   "group": "Wing_Servo",
+   "material": "Steel",
+   "vol_mm3": 79.7336,
+   "mass_g": 0.62591,
+   "xyz_mm": [
+    173.0151,
+    -149.7,
+    -18.57262
+   ],
+   "solids": 1
+  },
+  {
+   "body": "ZBEND-AIL-SERVO-L",
+   "name": "ZBEND-AIL-SERVO-L",
+   "path": "Wing",
+   "group": "Wing_Servo",
+   "material": "Steel",
+   "vol_mm3": 3.0536,
+   "mass_g": 0.02397,
+   "xyz_mm": [
+    137.8134,
+    -147.75,
+    -16.72778
+   ],
+   "solids": 1
+  },
+  {
+   "body": "ZBEND-AIL-HORN-L",
+   "name": "ZBEND-AIL-HORN-L",
+   "path": "Wing",
+   "group": "Wing_Servo",
+   "material": "Steel",
+   "vol_mm3": 2.884,
+   "mass_g": 0.02264,
+   "xyz_mm": [
+    208.21679,
+    -147.825,
+    -20.41746
+   ],
+   "solids": 1
+  },
+  {
+   "body": "STAB-R-1",
+   "name": "STAB-R",
+   "path": "Tail",
+   "group": "Tail_Surfaces",
+   "material": "Balsa medium",
+   "vol_mm3": 9248.3386,
+   "mass_g": 1.29477,
+   "xyz_mm": [
+    692.59353,
+    118.63206,
+    44.24144
+   ],
+   "solids": 1
+  },
+  {
+   "body": "STAB-R-2",
+   "name": "STAB-R",
+   "path": "Tail",
+   "group": "Tail_Surfaces",
+   "material": "Balsa medium",
+   "vol_mm3": 9248.3386,
+   "mass_g": 1.29477,
+   "xyz_mm": [
+    692.59353,
+    118.63206,
+    45.75856
+   ],
+   "solids": 1
+  },
+  {
+   "body": "STAB-L-1",
+   "name": "STAB-L",
+   "path": "Tail",
+   "group": "Tail_Surfaces",
+   "material": "Balsa medium",
+   "vol_mm3": 9248.3386,
+   "mass_g": 1.29477,
+   "xyz_mm": [
+    692.73951,
+    -118.63206,
+    44.24144
+   ],
+   "solids": 1
+  },
+  {
+   "body": "STAB-L-2",
+   "name": "STAB-L",
+   "path": "Tail",
+   "group": "Tail_Surfaces",
+   "material": "Balsa medium",
+   "vol_mm3": 9248.3386,
+   "mass_g": 1.29477,
+   "xyz_mm": [
+    692.73951,
+    -118.63206,
+    45.75856
+   ],
+   "solids": 1
+  },
+  {
+   "body": "ELEV-R-1",
+   "name": "ELEV-R",
+   "path": "Elevator",
+   "group": "Tail_Surfaces",
+   "material": "Balsa medium",
+   "vol_mm3": 4652.5355,
+   "mass_g": 0.65135,
+   "xyz_mm": [
+    759.40249,
+    104.9756,
+    44.23865
+   ],
+   "solids": 1
+  },
+  {
+   "body": "ELEV-R-2",
+   "name": "ELEV-R",
+   "path": "Elevator",
+   "group": "Tail_Surfaces",
+   "material": "Balsa medium",
+   "vol_mm3": 4652.5355,
+   "mass_g": 0.65135,
+   "xyz_mm": [
+    759.40249,
+    104.9756,
+    45.76135
+   ],
+   "solids": 1
+  },
+  {
+   "body": "ELEV-L-1",
+   "name": "ELEV-L",
+   "path": "Elevator",
+   "group": "Tail_Surfaces",
+   "material": "Balsa medium",
+   "vol_mm3": 4652.5355,
+   "mass_g": 0.65135,
+   "xyz_mm": [
+    759.40249,
+    -104.9756,
+    44.23865
+   ],
+   "solids": 1
+  },
+  {
+   "body": "ELEV-L-2",
+   "name": "ELEV-L",
+   "path": "Elevator",
+   "group": "Tail_Surfaces",
+   "material": "Balsa medium",
+   "vol_mm3": 4652.5355,
+   "mass_g": 0.65135,
+   "xyz_mm": [
+    759.40249,
+    -104.9756,
+    45.76135
+   ],
+   "solids": 1
+  },
+  {
+   "body": "FIN-1",
+   "name": "FIN",
+   "path": "Tail",
+   "group": "Tail_Surfaces",
+   "material": "Balsa medium",
+   "vol_mm3": 5519.6531,
+   "mass_g": 0.77275,
+   "xyz_mm": [
+    706.90856,
+    0.76437,
+    47.57717
+   ],
+   "solids": 1
+  },
+  {
+   "body": "FIN-2",
+   "name": "FIN",
+   "path": "Tail",
+   "group": "Tail_Surfaces",
+   "material": "Balsa medium",
+   "vol_mm3": 5519.6531,
+   "mass_g": 0.77275,
+   "xyz_mm": [
+    706.90856,
+    -0.76437,
+    47.57717
+   ],
+   "solids": 1
+  },
+  {
+   "body": "RUDDER-1",
+   "name": "RUDDER",
+   "path": "Rudder",
+   "group": "Tail_Surfaces",
+   "material": "Balsa medium",
+   "vol_mm3": 3880.8377,
+   "mass_g": 0.54332,
+   "xyz_mm": [
+    758.03653,
+    0.76417,
+    29.40167
+   ],
+   "solids": 1
+  },
+  {
+   "body": "RUDDER-2",
+   "name": "RUDDER",
+   "path": "Rudder",
+   "group": "Tail_Surfaces",
+   "material": "Balsa medium",
+   "vol_mm3": 3880.8377,
+   "mass_g": 0.54332,
+   "xyz_mm": [
+    758.03653,
+    -0.76417,
+    29.40167
+   ],
+   "solids": 1
+  },
+  {
+   "body": "TAILBLOCK",
+   "name": "TAILBLOCK",
+   "path": "Tail",
+   "group": "Tail_Block",
+   "material": "PETG",
+   "vol_mm3": 4902.4,
+   "mass_g": 6.22605,
+   "xyz_mm": [
+    702.40209,
+    0.0,
+    -29.46527
+   ],
+   "solids": 1
+  },
+  {
+   "body": "TB-WEB-R",
+   "name": "TB-WEB-R",
+   "path": "Tail",
+   "group": "Tail_Block",
+   "material": "PETG",
+   "vol_mm3": 110.7,
+   "mass_g": 0.14059,
+   "xyz_mm": [
+    702.5,
+    16.0,
+    -32.625
+   ],
+   "solids": 1
+  },
+  {
+   "body": "TB-WEB-L",
+   "name": "TB-WEB-L",
+   "path": "Tail",
+   "group": "Tail_Block",
+   "material": "PETG",
+   "vol_mm3": 110.7,
+   "mass_g": 0.14059,
+   "xyz_mm": [
+    702.5,
+    -16.0,
+    -32.625
+   ],
+   "solids": 1
+  },
+  {
+   "body": "HORN-E",
+   "name": "HORN-E",
+   "path": "Elevator",
+   "group": "Tail_Hardware",
+   "material": "Birch ply",
+   "vol_mm3": 195.9285,
+   "mass_g": 0.12735,
+   "xyz_mm": [
+    745.34563,
+    -25.0,
+    36.86839
+   ],
+   "solids": 1
+  },
+  {
+   "body": "HORN-R",
+   "name": "HORN-R",
+   "path": "Rudder",
+   "group": "Tail_Hardware",
+   "material": "Birch ply",
+   "vol_mm3": 170.4285,
+   "mass_g": 0.11078,
+   "xyz_mm": [
+    745.3507,
+    7.272,
+    20.0
+   ],
+   "solids": 1
+  },
+  {
+   "body": "SERVO-ARM-RUD",
+   "name": "SERVO-ARM-RUD",
+   "path": "Tail",
+   "group": "Tail_Hardware",
+   "material": "Electronics (lumped)",
+   "vol_mm3": 75.8018,
+   "mass_g": 0,
+   "xyz_mm": [
+    222.5,
+    31.51295,
+    -69.75
+   ],
+   "solids": 1
+  },
+  {
+   "body": "SERVO-ARM-ELEV",
+   "name": "SERVO-ARM-ELEV",
+   "path": "Tail",
+   "group": "Tail_Hardware",
+   "material": "Electronics (lumped)",
+   "vol_mm3": 75.8018,
+   "mass_g": 0,
+   "xyz_mm": [
+    222.5,
+    -31.51295,
+    -69.75
+   ],
+   "solids": 1
+  },
+  {
+   "body": "HINGE-ELEV-R1",
+   "name": "HINGE-ELEV-R1",
+   "path": "Tail",
+   "group": "Tail_Hardware",
+   "material": "PET bottle",
+   "vol_mm3": 105.0,
+   "mass_g": 0.1449,
+   "xyz_mm": [
+    738.65,
+    75.0,
+    45.0
+   ],
+   "solids": 1
+  },
+  {
+   "body": "HINGE-ELEV-R2",
+   "name": "HINGE-ELEV-R2",
+   "path": "Tail",
+   "group": "Tail_Hardware",
+   "material": "PET bottle",
+   "vol_mm3": 105.0,
+   "mass_g": 0.1449,
+   "xyz_mm": [
+    738.65,
+    150.0,
+    45.0
+   ],
+   "solids": 1
+  },
+  {
+   "body": "HINGE-ELEV-R3",
+   "name": "HINGE-ELEV-R3",
+   "path": "Tail",
+   "group": "Tail_Hardware",
+   "material": "PET bottle",
+   "vol_mm3": 105.0,
+   "mass_g": 0.1449,
+   "xyz_mm": [
+    738.65,
+    215.0,
+    45.0
+   ],
+   "solids": 1
+  },
+  {
+   "body": "HINGE-ELEV-L1",
+   "name": "HINGE-ELEV-L1",
+   "path": "Tail",
+   "group": "Tail_Hardware",
+   "material": "PET bottle",
+   "vol_mm3": 105.0,
+   "mass_g": 0.1449,
+   "xyz_mm": [
+    738.65,
+    -75.0,
+    45.0
+   ],
+   "solids": 1
+  },
+  {
+   "body": "HINGE-ELEV-L2",
+   "name": "HINGE-ELEV-L2",
+   "path": "Tail",
+   "group": "Tail_Hardware",
+   "material": "PET bottle",
+   "vol_mm3": 105.0,
+   "mass_g": 0.1449,
+   "xyz_mm": [
+    738.65,
+    -150.0,
+    45.0
+   ],
+   "solids": 1
+  },
+  {
+   "body": "HINGE-ELEV-L3",
+   "name": "HINGE-ELEV-L3",
+   "path": "Tail",
+   "group": "Tail_Hardware",
+   "material": "PET bottle",
+   "vol_mm3": 105.0,
+   "mass_g": 0.1449,
+   "xyz_mm": [
+    738.65,
+    -215.0,
+    45.0
+   ],
+   "solids": 1
+  },
+  {
+   "body": "HINGE-RUD-1",
+   "name": "HINGE-RUD-1",
+   "path": "Tail",
+   "group": "Tail_Hardware",
+   "material": "PET bottle",
+   "vol_mm3": 105.0,
+   "mass_g": 0.1449,
+   "xyz_mm": [
+    738.65,
+    -0.0,
+    -10.0
+   ],
+   "solids": 1
+  },
+  {
+   "body": "HINGE-RUD-2",
+   "name": "HINGE-RUD-2",
+   "path": "Tail",
+   "group": "Tail_Hardware",
+   "material": "PET bottle",
+   "vol_mm3": 105.0,
+   "mass_g": 0.1449,
+   "xyz_mm": [
+    738.65,
+    0.0,
+    70.0
+   ],
+   "solids": 1
+  },
+  {
+   "body": "HINGE-RUD-3",
+   "name": "HINGE-RUD-3",
+   "path": "Tail",
+   "group": "Tail_Hardware",
+   "material": "PET bottle",
+   "vol_mm3": 105.0,
+   "mass_g": 0.1449,
+   "xyz_mm": [
+    738.65,
+    0.0,
+    120.0
+   ],
+   "solids": 1
+  },
+  {
+   "body": "BOOM-R",
+   "name": "BOOM-R",
+   "path": "Tail",
+   "group": "Tail_Booms",
+   "material": "Carbon",
+   "vol_mm3": 13851.5962,
+   "mass_g": 21.46997,
+   "xyz_mm": [
+    480.05,
+    16.0,
+    -40.0
+   ],
+   "solids": 1
+  },
+  {
+   "body": "TB-COLLAR-R",
+   "name": "TB-COLLAR-R",
+   "path": "Tail",
+   "group": "Tail_Block",
+   "material": "PETG",
+   "vol_mm3": 1994.283,
+   "mass_g": 2.53274,
+   "xyz_mm": [
+    703.0,
+    16.0,
+    -40.0
+   ],
+   "solids": 1
+  },
+  {
+   "body": "BOOM-L",
+   "name": "BOOM-L",
+   "path": "Tail",
+   "group": "Tail_Booms",
+   "material": "Carbon",
+   "vol_mm3": 13851.5962,
+   "mass_g": 21.46997,
+   "xyz_mm": [
+    480.05,
+    -16.0,
+    -40.0
+   ],
+   "solids": 1
+  },
+  {
+   "body": "TB-COLLAR-L",
+   "name": "TB-COLLAR-L",
+   "path": "Tail",
+   "group": "Tail_Block",
+   "material": "PETG",
+   "vol_mm3": 1994.283,
+   "mass_g": 2.53274,
+   "xyz_mm": [
+    703.0,
+    -16.0,
+    -40.0
+   ],
+   "solids": 1
+  },
+  {
+   "body": "JOINER",
+   "name": "JOINER",
+   "path": "Elevator",
+   "group": "Tail_Hardware",
+   "material": "Steel",
+   "vol_mm3": 176.7146,
+   "mass_g": 1.38721,
+   "xyz_mm": [
+    743.5,
+    0.0,
+    45.0
+   ],
+   "solids": 1
+  },
+  {
+   "body": "JOINER-LEG-R",
+   "name": "JOINER-LEG-R",
+   "path": "Elevator",
+   "group": "Tail_Hardware",
+   "material": "Steel",
+   "vol_mm3": 25.1818,
+   "mass_g": 0.19768,
+   "xyz_mm": [
+    751.375,
+    50.0,
+    45.0
+   ],
+   "solids": 1
+  },
+  {
+   "body": "JOINER-LEG-L",
+   "name": "JOINER-LEG-L",
+   "path": "Elevator",
+   "group": "Tail_Hardware",
+   "material": "Steel",
+   "vol_mm3": 25.1818,
+   "mass_g": 0.19768,
+   "xyz_mm": [
+    751.375,
+    -50.0,
+    45.0
+   ],
+   "solids": 1
+  },
+  {
+   "body": "PUSHROD-RUD",
+   "name": "PUSHROD-RUD",
+   "path": "Tail",
+   "group": "Tail_Hardware",
+   "material": "Carbon",
+   "vol_mm3": 1617.3969,
+   "mass_g": 2.50697,
+   "xyz_mm": [
+    481.95,
+    24.25,
+    -24.0
+   ],
+   "solids": 1
+  },
+  {
+   "body": "ROD-END-RUD-SERVO",
+   "name": "ROD-END-RUD-SERVO",
+   "path": "Tail",
+   "group": "Tail_Hardware",
+   "material": "Steel",
+   "vol_mm3": 6.7858,
+   "mass_g": 0.05327,
+   "xyz_mm": [
+    225.45482,
+    35.86618,
+    -67.49889
+   ],
+   "solids": 1
+  },
+  {
+   "body": "ROD-END-RUD-HORN",
+   "name": "ROD-END-RUD-HORN",
+   "path": "Tail",
+   "group": "Tail_Hardware",
+   "material": "Steel",
+   "vol_mm3": 5.0894,
+   "mass_g": 0.03995,
+   "xyz_mm": [
+    737.70647,
+    12.66727,
+    19.37362
+   ],
+   "solids": 1
+  },
+  {
+   "body": "ZBEND-RUD-SERVO",
+   "name": "ZBEND-RUD-SERVO",
+   "path": "Tail",
+   "group": "Tail_Hardware",
+   "material": "Steel",
+   "vol_mm3": 3.0536,
+   "mass_g": 0.02397,
+   "xyz_mm": [
+    222.5,
+    36.0,
+    -69.95
+   ],
+   "solids": 1
+  },
+  {
+   "body": "ZBEND-RUD-HORN",
+   "name": "ZBEND-RUD-HORN",
+   "path": "Tail",
+   "group": "Tail_Hardware",
+   "material": "Steel",
+   "vol_mm3": 3.6191,
+   "mass_g": 0.02841,
+   "xyz_mm": [
+    741.4,
+    12.5,
+    20.0
+   ],
+   "solids": 1
+  },
+  {
+   "body": "PUSHROD-ELEV",
+   "name": "PUSHROD-ELEV",
+   "path": "Tail",
+   "group": "Tail_Hardware",
+   "material": "Carbon",
+   "vol_mm3": 1621.9435,
+   "mass_g": 2.51401,
+   "xyz_mm": [
+    481.95,
+    -30.5,
+    -18.75
+   ],
+   "solids": 1
+  },
+  {
+   "body": "ROD-END-ELEV-SERVO",
+   "name": "ROD-END-ELEV-SERVO",
+   "path": "Tail",
+   "group": "Tail_Hardware",
+   "material": "Steel",
+   "vol_mm3": 6.7858,
+   "mass_g": 0.05327,
+   "xyz_mm": [
+    225.44673,
+    -35.93753,
+    -67.44064
+   ],
+   "solids": 1
+  },
+  {
+   "body": "ROD-END-ELEV-HORN",
+   "name": "ROD-END-ELEV-HORN",
+   "path": "Tail",
+   "group": "Tail_Hardware",
+   "material": "Steel",
+   "vol_mm3": 5.0894,
+   "mass_g": 0.03995,
+   "xyz_mm": [
+    737.71659,
+    -25.07808,
+    29.8008
+   ],
+   "solids": 1
+  },
+  {
+   "body": "ZBEND-ELEV-SERVO",
+   "name": "ZBEND-ELEV-SERVO",
+   "path": "Tail",
+   "group": "Tail_Hardware",
+   "material": "Steel",
+   "vol_mm3": 3.0536,
+   "mass_g": 0.02397,
+   "xyz_mm": [
+    222.5,
+    -36.0,
+    -69.95
+   ],
+   "solids": 1
+  },
+  {
+   "body": "ZBEND-ELEV-HORN",
+   "name": "ZBEND-ELEV-HORN",
+   "path": "Tail",
+   "group": "Tail_Hardware",
+   "material": "Steel",
+   "vol_mm3": 3.6191,
+   "mass_g": 0.02841,
+   "xyz_mm": [
+    741.4,
+    -25.0,
+    30.5
+   ],
+   "solids": 1
+  }
+ ]
+}
