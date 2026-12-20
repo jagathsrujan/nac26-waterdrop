@@ -6,6 +6,12 @@ newest first.
 
 - **Repository:** https://github.com/jagathsrujan/nac26-waterdrop (private). Work on **`abstract-v1`** (the default
   branch); `main` stays at M3 (`138d705`) until the user says otherwise. Rules and fresh-clone setup: `AGENTS.md`.
+- **Build priority (2026-12-20, Codex):** Team selected for 3–4 January (assumed 2027). Follow
+  [BUILD_PLAN.md](BUILD_PLAN.md) and [BUILD_LOG.csv](BUILD_LOG.csv) first. HOLD production cutting and final
+  reservoir prints. Verified stale FS-1 spokes (14 mm), hex side cuts and Ø1.5 mm cap vent in the kit.
+  Inventory real parts and book test access now. Rebuild Fusion, refresh laser loops, correct reservoir STLs
+  and BOM/guide prop and receiver sources, then verify the actual shop files and coupons. No manufacturing
+  files changed or physical tests performed. Stock, travel and field availability unconfirmed.
 - **Workspace review (2026-12-20, Codex):** Reviewed through `81f58a3`. Verified the existing abstract with
   pypdf (15 A4 pages). Only this handoff changed. Preserved the pre-existing local `abstract/fig/three_view.FCStd`
   edit. The Fusion rebuild remains first, then reconcile the 702.4 g stability and CG inputs with the rebuilt
@@ -35,7 +41,7 @@ newest first.
 - **Release figure edit:** redrew Figure 15 as an editable Inkscape schematic (`abstract/fig/states.svg`) and removed
   the construction-photo block from the abstract. Construction photos are a separate upload. Rebuilt the abstract
   with `python abstract/make_abstract.py` and verified 15 A4 pages.
-- **Next, in order** (details under "In progress / not done" below):
+- **Earlier abstract backlog, after build priorities** (details under "In progress / not done" below):
   1. **Fusion rebuild** with the M4 changes — stops after wing part `AIL-TE-R`; then `mass_summary.py`,
      `tools/make_key_numbers.py`, `tools/build_kit/make_build_kit.py`, `abstract/make_abstract.py`. *User's PC.*
   2. **CFD pictures** in the Flow Simulation GUI → `analysis/aero/cfd/fig/`. *User's PC.*
