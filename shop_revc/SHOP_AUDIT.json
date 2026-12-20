@@ -1,0 +1,1539 @@
+{
+  "revision": "Rev C",
+  "date": "2026-12-20",
+  "laser_report": [
+    "balsa medium   1.5 mm: 190 parts on 44 sheet(s) of 300 x 100",
+    "birch ply      1.5 mm:  37 parts on 1 sheet(s) of 300 x 300"
+  ],
+  "dxf_audit": {
+    "parts_count": 227,
+    "sheets_count": 45,
+    "total_closed_cut_loops": 858,
+    "inner_before_outer_verified": true,
+    "side_hex_hits": [],
+    "fs_checks": {
+      "FS-1": {
+        "spokes_mm": [
+          22.0,
+          22.0
+        ],
+        "min_window_verts": 78
+      },
+      "FS-2": {
+        "spokes_mm": [
+          22.0,
+          22.0
+        ],
+        "min_window_verts": 78
+      },
+      "FS-3": {
+        "spokes_mm": [
+          22.0,
+          22.0
+        ],
+        "min_window_verts": 78
+      }
+    },
+    "bridge_checks": {
+      "S1BR-1": {
+        "material": "birch ply",
+        "arch_mm": [
+          22.0,
+          4.0
+        ],
+        "leg_depth_mm": 1.5
+      },
+      "S1BR-2": {
+        "material": "birch ply",
+        "arch_mm": [
+          22.0,
+          4.0
+        ],
+        "leg_depth_mm": 1.5
+      },
+      "S1BL-1": {
+        "material": "birch ply",
+        "arch_mm": [
+          22.0,
+          4.0
+        ],
+        "leg_depth_mm": 1.5
+      },
+      "S1BL-2": {
+        "material": "birch ply",
+        "arch_mm": [
+          22.0,
+          4.0
+        ],
+        "leg_depth_mm": 1.5
+      },
+      "S2BR-1": {
+        "material": "birch ply",
+        "arch_mm": [
+          22.0,
+          4.0
+        ],
+        "leg_depth_mm": 1.5
+      },
+      "S2BR-2": {
+        "material": "birch ply",
+        "arch_mm": [
+          22.0,
+          4.0
+        ],
+        "leg_depth_mm": 1.5
+      },
+      "S2BL-1": {
+        "material": "birch ply",
+        "arch_mm": [
+          22.0,
+          4.0
+        ],
+        "leg_depth_mm": 1.5
+      },
+      "S2BL-2": {
+        "material": "birch ply",
+        "arch_mm": [
+          22.0,
+          4.0
+        ],
+        "leg_depth_mm": 1.5
+      }
+    },
+    "flapstop_check": {
+      "material": "birch ply",
+      "dims_mm": [
+        4.8,
+        40.0
+      ]
+    },
+    "ef_symmetry_diff_mm2": {
+      "EF-1": 0.0,
+      "EF-3": 0.0,
+      "EF-2": 0.0
+    },
+    "kerf_coupons": [
+      {
+        "file": "kerf_coupon_balsa_1.5mm.dxf",
+        "closed_cut_loops": 10
+      },
+      {
+        "file": "kerf_coupon_birch_1.5mm.dxf",
+        "closed_cut_loops": 10
+      }
+    ]
+  },
+  "stl_counts": {
+    "airframe": 12,
+    "reservoir": 11,
+    "jigs": 43
+  },
+  "stl_audit": {
+    "airframe": [
+      {
+        "name": "NOSE-RING",
+        "file": "print/airframe/NOSE-RING.stl",
+        "material": "PETG",
+        "orientation": "Front lip down on bed (3 walls, 30% gyroid)",
+        "dims_mm": [
+          13.0,
+          56.0,
+          57.5
+        ],
+        "facets": 80,
+        "vol_solid_mm3": 6261.08,
+        "vol_mesh_mm3": 6261.08,
+        "vol_err_pct": 0.0,
+        "max_dim_err_mm": 0.0,
+        "watertight": true,
+        "non_manifold": false,
+        "components": 1,
+        "fits_256_bed": true,
+        "solid_mass_g": 7.95
+      },
+      {
+        "name": "SERVO-MOUNT",
+        "file": "print/airframe/SERVO-MOUNT.stl",
+        "material": "PETG",
+        "orientation": "Backing plate Y=53.5 flat on bed (3 walls, 40% gyroid)",
+        "dims_mm": [
+          38.1,
+          18.7,
+          26.1
+        ],
+        "facets": 104,
+        "vol_solid_mm3": 2060.22,
+        "vol_mesh_mm3": 2060.22,
+        "vol_err_pct": 0.0,
+        "max_dim_err_mm": 0.0,
+        "watertight": true,
+        "non_manifold": false,
+        "components": 1,
+        "fits_256_bed": true,
+        "solid_mass_g": 2.62
+      },
+      {
+        "name": "TAILBLOCK",
+        "file": "print/airframe/TAILBLOCK.stl",
+        "material": "PETG",
+        "orientation": "Aft face down (3 walls, 40% gyroid, tree supports in fin socket)",
+        "dims_mm": [
+          71.0,
+          45.0,
+          24.35
+        ],
+        "facets": 1444,
+        "vol_solid_mm3": 10595.13,
+        "vol_mesh_mm3": 10591.86,
+        "vol_err_pct": 0.031,
+        "max_dim_err_mm": 0.0,
+        "watertight": true,
+        "non_manifold": false,
+        "components": 1,
+        "fits_256_bed": true,
+        "solid_mass_g": 13.46
+      },
+      {
+        "name": "SERVO-FRAME-R",
+        "file": "print/airframe/SERVO-FRAME-R.stl",
+        "material": "PETG",
+        "orientation": "Flat outer face down (100% infill)",
+        "dims_mm": [
+          46.151,
+          49.0,
+          1.682
+        ],
+        "facets": 688,
+        "vol_solid_mm3": 696.0,
+        "vol_mesh_mm3": 696.0,
+        "vol_err_pct": 0.0,
+        "max_dim_err_mm": 0.0,
+        "watertight": true,
+        "non_manifold": false,
+        "components": 1,
+        "fits_256_bed": true,
+        "solid_mass_g": 0.88
+      },
+      {
+        "name": "SERVO-FRAME-L",
+        "file": "print/airframe/SERVO-FRAME-L.stl",
+        "material": "PETG",
+        "orientation": "Flat outer face down (100% infill)",
+        "dims_mm": [
+          46.151,
+          49.0,
+          1.682
+        ],
+        "facets": 688,
+        "vol_solid_mm3": 696.0,
+        "vol_mesh_mm3": 696.0,
+        "vol_err_pct": 0.0,
+        "max_dim_err_mm": 0.0,
+        "watertight": true,
+        "non_manifold": false,
+        "components": 1,
+        "fits_256_bed": true,
+        "solid_mass_g": 0.88
+      },
+      {
+        "name": "SERVO-HATCH-R",
+        "file": "print/airframe/SERVO-HATCH-R.stl",
+        "material": "PETG",
+        "orientation": "Outer airfoil face down (100% infill, 0.12 mm layer)",
+        "dims_mm": [
+          46.141,
+          49.0,
+          1.482
+        ],
+        "facets": 568,
+        "vol_solid_mm3": 1736.32,
+        "vol_mesh_mm3": 1736.32,
+        "vol_err_pct": 0.0,
+        "max_dim_err_mm": 0.0,
+        "watertight": true,
+        "non_manifold": false,
+        "components": 1,
+        "fits_256_bed": true,
+        "solid_mass_g": 2.21
+      },
+      {
+        "name": "SERVO-HATCH-L",
+        "file": "print/airframe/SERVO-HATCH-L.stl",
+        "material": "PETG",
+        "orientation": "Outer airfoil face down (100% infill, 0.12 mm layer)",
+        "dims_mm": [
+          46.141,
+          49.0,
+          1.482
+        ],
+        "facets": 568,
+        "vol_solid_mm3": 1736.32,
+        "vol_mesh_mm3": 1736.32,
+        "vol_err_pct": 0.0,
+        "max_dim_err_mm": 0.0,
+        "watertight": true,
+        "non_manifold": false,
+        "components": 1,
+        "fits_256_bed": true,
+        "solid_mass_g": 2.21
+      },
+      {
+        "name": "AIL-HORN-R",
+        "file": "print/airframe/AIL-HORN-R.stl",
+        "material": "PETG",
+        "orientation": "Flat side down (100% infill, 0.12 mm layer)",
+        "dims_mm": [
+          26.433,
+          1.5,
+          18.388
+        ],
+        "facets": 368,
+        "vol_solid_mm3": 328.36,
+        "vol_mesh_mm3": 328.36,
+        "vol_err_pct": 0.001,
+        "max_dim_err_mm": 0.0,
+        "watertight": true,
+        "non_manifold": false,
+        "components": 1,
+        "fits_256_bed": true,
+        "solid_mass_g": 0.42
+      },
+      {
+        "name": "AIL-HORN-L",
+        "file": "print/airframe/AIL-HORN-L.stl",
+        "material": "PETG",
+        "orientation": "Flat side down (100% infill, 0.12 mm layer)",
+        "dims_mm": [
+          26.433,
+          1.5,
+          18.388
+        ],
+        "facets": 368,
+        "vol_solid_mm3": 328.36,
+        "vol_mesh_mm3": 328.36,
+        "vol_err_pct": 0.001,
+        "max_dim_err_mm": 0.0,
+        "watertight": true,
+        "non_manifold": false,
+        "components": 1,
+        "fits_256_bed": true,
+        "solid_mass_g": 0.42
+      },
+      {
+        "name": "RUB-PLATE-LE",
+        "file": "print/airframe/RUB-PLATE-LE.stl",
+        "material": "PETG",
+        "orientation": "Flat on bed (100% infill)",
+        "dims_mm": [
+          22.0,
+          30.0,
+          1.2
+        ],
+        "facets": 12,
+        "vol_solid_mm3": 792.0,
+        "vol_mesh_mm3": 792.0,
+        "vol_err_pct": 0.0,
+        "max_dim_err_mm": 0.0,
+        "watertight": true,
+        "non_manifold": false,
+        "components": 1,
+        "fits_256_bed": true,
+        "solid_mass_g": 1.01
+      },
+      {
+        "name": "RUB-PLATE-TE",
+        "file": "print/airframe/RUB-PLATE-TE.stl",
+        "material": "PETG",
+        "orientation": "Flat on bed (100% infill)",
+        "dims_mm": [
+          18.0,
+          30.0,
+          1.2
+        ],
+        "facets": 12,
+        "vol_solid_mm3": 648.0,
+        "vol_mesh_mm3": 648.0,
+        "vol_err_pct": 0.0,
+        "max_dim_err_mm": 0.0,
+        "watertight": true,
+        "non_manifold": false,
+        "components": 1,
+        "fits_256_bed": true,
+        "solid_mass_g": 0.82
+      },
+      {
+        "name": "MOTOR-WEDGE-2DEG",
+        "file": "print/airframe/MOTOR-WEDGE-2DEG.stl",
+        "material": "PETG",
+        "orientation": "Flat base down on bed (100% infill)",
+        "dims_mm": [
+          36.0,
+          36.0,
+          3.089
+        ],
+        "facets": 2092,
+        "vol_solid_mm3": 1919.74,
+        "vol_mesh_mm3": 1918.38,
+        "vol_err_pct": 0.071,
+        "max_dim_err_mm": 0.04,
+        "watertight": true,
+        "non_manifold": false,
+        "components": 1,
+        "fits_256_bed": true,
+        "solid_mass_g": 2.44
+      }
+    ],
+    "reservoir": [
+      {
+        "name": "P2-INNER-FLANGE",
+        "file": "print/reservoir/P2-INNER-FLANGE.stl",
+        "material": "PETG",
+        "orientation": "Flange saddle up / stem down (4 walls, 100% infill, 0.12 mm layer, smooth R2 mouth)",
+        "dims_mm": [
+          33.999,
+          19.0,
+          8.769
+        ],
+        "facets": 5006,
+        "vol_solid_mm3": 750.57,
+        "vol_mesh_mm3": 749.62,
+        "vol_err_pct": 0.127,
+        "max_dim_err_mm": 0.062,
+        "watertight": true,
+        "non_manifold": false,
+        "components": 1,
+        "fits_256_bed": true,
+        "solid_mass_g": 0.95,
+        "anti_regression": "PASS: \u00d815.0 mm bore + R2.0 entry verified"
+      },
+      {
+        "name": "P4-BASE-PLATE",
+        "file": "print/reservoir/P4-BASE-PLATE.stl",
+        "material": "PETG",
+        "orientation": "Saddle up / raised lip down? Print saddle-down w/ support OR lip-up at 0.12 mm + light lap on 400-grit",
+        "dims_mm": [
+          52.5,
+          32.0,
+          16.251
+        ],
+        "facets": 5582,
+        "vol_solid_mm3": 4672.53,
+        "vol_mesh_mm3": 4671.89,
+        "vol_err_pct": 0.014,
+        "max_dim_err_mm": 0.0,
+        "watertight": true,
+        "non_manifold": false,
+        "components": 1,
+        "fits_256_bed": true,
+        "solid_mass_g": 5.93
+      },
+      {
+        "name": "P5-NUT",
+        "file": "print/reservoir/P5-NUT.stl",
+        "material": "PETG",
+        "orientation": "Flat face down (4 walls, 100% infill, 0.12 mm layer)",
+        "dims_mm": [
+          22.995,
+          22.997,
+          3.2
+        ],
+        "facets": 840,
+        "vol_solid_mm3": 515.22,
+        "vol_mesh_mm3": 514.91,
+        "vol_err_pct": 0.06,
+        "max_dim_err_mm": 0.005,
+        "watertight": true,
+        "non_manifold": false,
+        "components": 1,
+        "fits_256_bed": true,
+        "solid_mass_g": 0.65
+      },
+      {
+        "name": "P6-FLAP",
+        "file": "print/reservoir/P6-FLAP.stl",
+        "material": "PETG",
+        "orientation": "Gasket top face down on smooth PEI plate (4 walls, 100% infill, 0.12 mm layer)",
+        "dims_mm": [
+          50.999,
+          33.999,
+          5.8
+        ],
+        "facets": 2540,
+        "vol_solid_mm3": 2166.75,
+        "vol_mesh_mm3": 2165.9,
+        "vol_err_pct": 0.039,
+        "max_dim_err_mm": 0.001,
+        "watertight": true,
+        "non_manifold": false,
+        "components": 1,
+        "fits_256_bed": true,
+        "solid_mass_g": 2.75
+      },
+      {
+        "name": "P11a-FILL-FLANGE",
+        "file": "print/reservoir/P11a-FILL-FLANGE.stl",
+        "material": "PETG",
+        "orientation": "Stem up (4 walls, 100% infill, 0.12 mm layer)",
+        "dims_mm": [
+          17.2,
+          17.2,
+          13.0
+        ],
+        "facets": 1906,
+        "vol_solid_mm3": 726.69,
+        "vol_mesh_mm3": 726.67,
+        "vol_err_pct": 0.003,
+        "max_dim_err_mm": 0.0,
+        "watertight": true,
+        "non_manifold": false,
+        "components": 1,
+        "fits_256_bed": true,
+        "solid_mass_g": 0.92
+      },
+      {
+        "name": "P11c-FILL-NUT",
+        "file": "print/reservoir/P11c-FILL-NUT.stl",
+        "material": "PETG",
+        "orientation": "Flat face down (4 walls, 100% infill)",
+        "dims_mm": [
+          19.0,
+          18.998,
+          3.616
+        ],
+        "facets": 964,
+        "vol_solid_mm3": 367.02,
+        "vol_mesh_mm3": 366.92,
+        "vol_err_pct": 0.026,
+        "max_dim_err_mm": 0.002,
+        "watertight": true,
+        "non_manifold": false,
+        "components": 1,
+        "fits_256_bed": true,
+        "solid_mass_g": 0.47
+      },
+      {
+        "name": "P11d-FILL-CAP",
+        "file": "print/reservoir/P11d-FILL-CAP.stl",
+        "material": "PETG",
+        "orientation": "Top wall down on smooth PEI plate (4 walls, 100% infill, 0.12 mm layer; verify 6x \u00d82.3 mm clear)",
+        "dims_mm": [
+          18.907,
+          18.907,
+          8.5
+        ],
+        "facets": 5652,
+        "vol_solid_mm3": 1164.46,
+        "vol_mesh_mm3": 1164.48,
+        "vol_err_pct": 0.002,
+        "max_dim_err_mm": 0.0,
+        "watertight": true,
+        "non_manifold": false,
+        "components": 1,
+        "fits_256_bed": true,
+        "solid_mass_g": 1.48,
+        "anti_regression": "PASS: OD=18.91 mm, 6 x \u00d82.3 mm vents verified"
+      },
+      {
+        "name": "P14-SERVO-ARM",
+        "file": "print/reservoir/P14-SERVO-ARM.stl",
+        "material": "PETG",
+        "orientation": "Flat on bed (100% infill, 0.12 mm layer)",
+        "dims_mm": [
+          12.217,
+          12.216,
+          1.8
+        ],
+        "facets": 1420,
+        "vol_solid_mm3": 90.62,
+        "vol_mesh_mm3": 90.6,
+        "vol_err_pct": 0.021,
+        "max_dim_err_mm": 0.002,
+        "watertight": true,
+        "non_manifold": false,
+        "components": 1,
+        "fits_256_bed": true,
+        "solid_mass_g": 0.12
+      },
+      {
+        "name": "P7s-SHIM-02",
+        "file": "print/reservoir/P7s-SHIM-02.stl",
+        "material": "PETG",
+        "orientation": "Flat on bed (100% infill, 0.1 mm layer)",
+        "dims_mm": [
+          32.0,
+          32.0,
+          0.2
+        ],
+        "facets": 332,
+        "vol_solid_mm3": 160.85,
+        "vol_mesh_mm3": 160.7,
+        "vol_err_pct": 0.093,
+        "max_dim_err_mm": 0.0,
+        "watertight": true,
+        "non_manifold": false,
+        "components": 1,
+        "fits_256_bed": true,
+        "solid_mass_g": 0.2
+      },
+      {
+        "name": "P7s-SHIM-04",
+        "file": "print/reservoir/P7s-SHIM-04.stl",
+        "material": "PETG",
+        "orientation": "Flat on bed (100% infill, 0.1 mm layer)",
+        "dims_mm": [
+          32.0,
+          32.0,
+          0.4
+        ],
+        "facets": 332,
+        "vol_solid_mm3": 321.7,
+        "vol_mesh_mm3": 321.4,
+        "vol_err_pct": 0.093,
+        "max_dim_err_mm": 0.0,
+        "watertight": true,
+        "non_manifold": false,
+        "components": 1,
+        "fits_256_bed": true,
+        "solid_mass_g": 0.41
+      },
+      {
+        "name": "P15-FILL-FUNNEL",
+        "file": "print/reservoir/P15-FILL-FUNNEL.stl",
+        "material": "PLA/PETG",
+        "orientation": "Rim down on bed (3 walls, 0% infill, ground-only)",
+        "dims_mm": [
+          69.98,
+          69.99,
+          70.0
+        ],
+        "facets": 2600,
+        "vol_solid_mm3": 10066.8,
+        "vol_mesh_mm3": 10058.25,
+        "vol_err_pct": 0.085,
+        "max_dim_err_mm": 0.02,
+        "watertight": true,
+        "non_manifold": false,
+        "components": 1,
+        "fits_256_bed": true,
+        "solid_mass_g": 12.48
+      }
+    ],
+    "jigs": [
+      {
+        "name": "J1a-NOSE-WEDGE",
+        "file": "print/jigs/J1a-NOSE-WEDGE.stl",
+        "material": "PLA",
+        "orientation": "Flat base down (3 walls, 25% gyroid, bench-only)",
+        "dims_mm": [
+          127.141,
+          38.859,
+          52.0
+        ],
+        "facets": 476,
+        "vol_solid_mm3": 117831.36,
+        "vol_mesh_mm3": 117833.81,
+        "vol_err_pct": 0.002,
+        "max_dim_err_mm": 0.0,
+        "watertight": true,
+        "non_manifold": false,
+        "components": 1,
+        "fits_256_bed": true,
+        "solid_mass_g": 146.11
+      },
+      {
+        "name": "J1b-TAIL-WEDGE",
+        "file": "print/jigs/J1b-TAIL-WEDGE.stl",
+        "material": "PLA",
+        "orientation": "Flat base down (3 walls, 25% gyroid, bench-only)",
+        "dims_mm": [
+          64.736,
+          54.601,
+          52.0
+        ],
+        "facets": 476,
+        "vol_solid_mm3": 95320.97,
+        "vol_mesh_mm3": 95323.88,
+        "vol_err_pct": 0.003,
+        "max_dim_err_mm": 0.0,
+        "watertight": true,
+        "non_manifold": false,
+        "components": 1,
+        "fits_256_bed": true,
+        "solid_mass_g": 118.2
+      },
+      {
+        "name": "J2-1R-SQUARE",
+        "file": "print/jigs/J2-1R-SQUARE.stl",
+        "material": "PLA",
+        "orientation": "Flat base down (3 walls, 25% gyroid, bench-only)",
+        "dims_mm": [
+          30.0,
+          40.0,
+          20.0
+        ],
+        "facets": 452,
+        "vol_solid_mm3": 8415.75,
+        "vol_mesh_mm3": 8416.49,
+        "vol_err_pct": 0.009,
+        "max_dim_err_mm": 0.0,
+        "watertight": true,
+        "non_manifold": false,
+        "components": 1,
+        "fits_256_bed": true,
+        "solid_mass_g": 10.44
+      },
+      {
+        "name": "J2-1L-SQUARE",
+        "file": "print/jigs/J2-1L-SQUARE.stl",
+        "material": "PLA",
+        "orientation": "Flat base down (3 walls, 25% gyroid, bench-only)",
+        "dims_mm": [
+          30.0,
+          40.0,
+          20.0
+        ],
+        "facets": 452,
+        "vol_solid_mm3": 8415.75,
+        "vol_mesh_mm3": 8416.49,
+        "vol_err_pct": 0.009,
+        "max_dim_err_mm": 0.0,
+        "watertight": true,
+        "non_manifold": false,
+        "components": 1,
+        "fits_256_bed": true,
+        "solid_mass_g": 10.44
+      },
+      {
+        "name": "J2-2R-SQUARE",
+        "file": "print/jigs/J2-2R-SQUARE.stl",
+        "material": "PLA",
+        "orientation": "Flat base down (3 walls, 25% gyroid, bench-only)",
+        "dims_mm": [
+          30.0,
+          40.0,
+          20.0
+        ],
+        "facets": 452,
+        "vol_solid_mm3": 8415.75,
+        "vol_mesh_mm3": 8416.49,
+        "vol_err_pct": 0.009,
+        "max_dim_err_mm": 0.0,
+        "watertight": true,
+        "non_manifold": false,
+        "components": 1,
+        "fits_256_bed": true,
+        "solid_mass_g": 10.44
+      },
+      {
+        "name": "J2-2L-SQUARE",
+        "file": "print/jigs/J2-2L-SQUARE.stl",
+        "material": "PLA",
+        "orientation": "Flat base down (3 walls, 25% gyroid, bench-only)",
+        "dims_mm": [
+          30.0,
+          40.0,
+          20.0
+        ],
+        "facets": 452,
+        "vol_solid_mm3": 8415.75,
+        "vol_mesh_mm3": 8416.49,
+        "vol_err_pct": 0.009,
+        "max_dim_err_mm": 0.0,
+        "watertight": true,
+        "non_manifold": false,
+        "components": 1,
+        "fits_256_bed": true,
+        "solid_mass_g": 10.44
+      },
+      {
+        "name": "J3-R-NOSE-TAPER",
+        "file": "print/jigs/J3-R-NOSE-TAPER.stl",
+        "material": "PLA",
+        "orientation": "Flat base down (3 walls, 25% gyroid, bench-only)",
+        "dims_mm": [
+          130.0,
+          37.384,
+          72.0
+        ],
+        "facets": 476,
+        "vol_solid_mm3": 69683.33,
+        "vol_mesh_mm3": 69694.06,
+        "vol_err_pct": 0.015,
+        "max_dim_err_mm": 0.0,
+        "watertight": true,
+        "non_manifold": false,
+        "components": 1,
+        "fits_256_bed": true,
+        "solid_mass_g": 86.41
+      },
+      {
+        "name": "J3-L-NOSE-TAPER",
+        "file": "print/jigs/J3-L-NOSE-TAPER.stl",
+        "material": "PLA",
+        "orientation": "Flat base down (3 walls, 25% gyroid, bench-only)",
+        "dims_mm": [
+          130.0,
+          37.384,
+          72.0
+        ],
+        "facets": 476,
+        "vol_solid_mm3": 69683.33,
+        "vol_mesh_mm3": 69694.02,
+        "vol_err_pct": 0.015,
+        "max_dim_err_mm": 0.0,
+        "watertight": true,
+        "non_manifold": false,
+        "components": 1,
+        "fits_256_bed": true,
+        "solid_mass_g": 86.41
+      },
+      {
+        "name": "J4a-BOOM-CRADLE",
+        "file": "print/jigs/J4a-BOOM-CRADLE.stl",
+        "material": "PLA",
+        "orientation": "Flat base down (3 walls, 25% gyroid, bench-only)",
+        "dims_mm": [
+          60.0,
+          83.0,
+          25.0
+        ],
+        "facets": 792,
+        "vol_solid_mm3": 63606.38,
+        "vol_mesh_mm3": 63620.75,
+        "vol_err_pct": 0.023,
+        "max_dim_err_mm": 0.0,
+        "watertight": true,
+        "non_manifold": false,
+        "components": 1,
+        "fits_256_bed": true,
+        "solid_mass_g": 78.87
+      },
+      {
+        "name": "J4b-BOOM-CRADLE",
+        "file": "print/jigs/J4b-BOOM-CRADLE.stl",
+        "material": "PLA",
+        "orientation": "Flat base down (3 walls, 25% gyroid, bench-only)",
+        "dims_mm": [
+          60.0,
+          83.0,
+          20.0
+        ],
+        "facets": 792,
+        "vol_solid_mm3": 49921.12,
+        "vol_mesh_mm3": 49934.54,
+        "vol_err_pct": 0.027,
+        "max_dim_err_mm": 0.0,
+        "watertight": true,
+        "non_manifold": false,
+        "components": 1,
+        "fits_256_bed": true,
+        "solid_mass_g": 61.9
+      },
+      {
+        "name": "JB-A",
+        "file": "print/jigs/JB-A.stl",
+        "material": "PLA",
+        "orientation": "Flat base down (3 walls, 25% gyroid, bench-only)",
+        "dims_mm": [
+          173.0,
+          176.0,
+          6.0
+        ],
+        "facets": 1324,
+        "vol_solid_mm3": 172596.51,
+        "vol_mesh_mm3": 172599.3,
+        "vol_err_pct": 0.002,
+        "max_dim_err_mm": 0.0,
+        "watertight": true,
+        "non_manifold": false,
+        "components": 1,
+        "fits_256_bed": true,
+        "solid_mass_g": 214.02
+      },
+      {
+        "name": "JB-B",
+        "file": "print/jigs/JB-B.stl",
+        "material": "PLA",
+        "orientation": "Flat base down (3 walls, 25% gyroid, bench-only)",
+        "dims_mm": [
+          190.0,
+          176.0,
+          6.0
+        ],
+        "facets": 2024,
+        "vol_solid_mm3": 116828.42,
+        "vol_mesh_mm3": 116831.95,
+        "vol_err_pct": 0.003,
+        "max_dim_err_mm": 0.0,
+        "watertight": true,
+        "non_manifold": false,
+        "components": 1,
+        "fits_256_bed": true,
+        "solid_mass_g": 144.87
+      },
+      {
+        "name": "JB-C",
+        "file": "print/jigs/JB-C.stl",
+        "material": "PLA",
+        "orientation": "Flat base down (3 walls, 25% gyroid, bench-only)",
+        "dims_mm": [
+          190.0,
+          176.0,
+          6.0
+        ],
+        "facets": 1020,
+        "vol_solid_mm3": 154543.61,
+        "vol_mesh_mm3": 154545.44,
+        "vol_err_pct": 0.001,
+        "max_dim_err_mm": 0.0,
+        "watertight": true,
+        "non_manifold": false,
+        "components": 1,
+        "fits_256_bed": true,
+        "solid_mass_g": 191.63
+      },
+      {
+        "name": "JB-D1",
+        "file": "print/jigs/JB-D1.stl",
+        "material": "PLA",
+        "orientation": "Flat base down (3 walls, 25% gyroid, bench-only)",
+        "dims_mm": [
+          150.0,
+          28.0,
+          6.0
+        ],
+        "facets": 44,
+        "vol_solid_mm3": 23520.0,
+        "vol_mesh_mm3": 23520.0,
+        "vol_err_pct": 0.0,
+        "max_dim_err_mm": 0.0,
+        "watertight": true,
+        "non_manifold": false,
+        "components": 1,
+        "fits_256_bed": true,
+        "solid_mass_g": 29.16
+      },
+      {
+        "name": "JB-D2",
+        "file": "print/jigs/JB-D2.stl",
+        "material": "PLA",
+        "orientation": "Flat base down (3 walls, 25% gyroid, bench-only)",
+        "dims_mm": [
+          145.0,
+          70.0,
+          6.0
+        ],
+        "facets": 460,
+        "vol_solid_mm3": 32049.3,
+        "vol_mesh_mm3": 32050.19,
+        "vol_err_pct": 0.003,
+        "max_dim_err_mm": 0.0,
+        "watertight": true,
+        "non_manifold": false,
+        "components": 1,
+        "fits_256_bed": true,
+        "solid_mass_g": 39.74
+      },
+      {
+        "name": "J5a-SEAT-GAUGE",
+        "file": "print/jigs/J5a-SEAT-GAUGE.stl",
+        "material": "PLA",
+        "orientation": "Flat base down (3 walls, 25% gyroid, bench-only)",
+        "dims_mm": [
+          140.0,
+          21.1,
+          116.0
+        ],
+        "facets": 180,
+        "vol_solid_mm3": 69216.0,
+        "vol_mesh_mm3": 69215.98,
+        "vol_err_pct": 0.0,
+        "max_dim_err_mm": 0.0,
+        "watertight": true,
+        "non_manifold": false,
+        "components": 1,
+        "fits_256_bed": true,
+        "solid_mass_g": 85.83
+      },
+      {
+        "name": "J5b-SEAT-GAUGE",
+        "file": "print/jigs/J5b-SEAT-GAUGE.stl",
+        "material": "PLA",
+        "orientation": "Flat base down (3 walls, 25% gyroid, bench-only)",
+        "dims_mm": [
+          140.0,
+          14.8,
+          116.0
+        ],
+        "facets": 116,
+        "vol_solid_mm3": 69216.0,
+        "vol_mesh_mm3": 69216.0,
+        "vol_err_pct": 0.0,
+        "max_dim_err_mm": 0.0,
+        "watertight": true,
+        "non_manifold": false,
+        "components": 1,
+        "fits_256_bed": true,
+        "solid_mass_g": 85.83
+      },
+      {
+        "name": "TJ1-RU-SQUARE",
+        "file": "print/jigs/TJ1-RU-SQUARE.stl",
+        "material": "PLA",
+        "orientation": "Flat base down (3 walls, 25% gyroid, bench-only)",
+        "dims_mm": [
+          25.0,
+          25.0,
+          50.0
+        ],
+        "facets": 220,
+        "vol_solid_mm3": 13600.77,
+        "vol_mesh_mm3": 13605.64,
+        "vol_err_pct": 0.036,
+        "max_dim_err_mm": 0.0,
+        "watertight": true,
+        "non_manifold": false,
+        "components": 1,
+        "fits_256_bed": true,
+        "solid_mass_g": 16.86
+      },
+      {
+        "name": "TJ1-RD-SQUARE",
+        "file": "print/jigs/TJ1-RD-SQUARE.stl",
+        "material": "PLA",
+        "orientation": "Flat base down (3 walls, 25% gyroid, bench-only)",
+        "dims_mm": [
+          25.0,
+          25.0,
+          50.0
+        ],
+        "facets": 220,
+        "vol_solid_mm3": 13600.77,
+        "vol_mesh_mm3": 13605.63,
+        "vol_err_pct": 0.036,
+        "max_dim_err_mm": 0.0,
+        "watertight": true,
+        "non_manifold": false,
+        "components": 1,
+        "fits_256_bed": true,
+        "solid_mass_g": 16.86
+      },
+      {
+        "name": "TJ1-LU-SQUARE",
+        "file": "print/jigs/TJ1-LU-SQUARE.stl",
+        "material": "PLA",
+        "orientation": "Flat base down (3 walls, 25% gyroid, bench-only)",
+        "dims_mm": [
+          25.0,
+          25.0,
+          50.0
+        ],
+        "facets": 220,
+        "vol_solid_mm3": 13600.77,
+        "vol_mesh_mm3": 13605.64,
+        "vol_err_pct": 0.036,
+        "max_dim_err_mm": 0.0,
+        "watertight": true,
+        "non_manifold": false,
+        "components": 1,
+        "fits_256_bed": true,
+        "solid_mass_g": 16.86
+      },
+      {
+        "name": "TJ1-LD-SQUARE",
+        "file": "print/jigs/TJ1-LD-SQUARE.stl",
+        "material": "PLA",
+        "orientation": "Flat base down (3 walls, 25% gyroid, bench-only)",
+        "dims_mm": [
+          25.0,
+          25.0,
+          50.0
+        ],
+        "facets": 220,
+        "vol_solid_mm3": 13600.77,
+        "vol_mesh_mm3": 13605.63,
+        "vol_err_pct": 0.036,
+        "max_dim_err_mm": 0.0,
+        "watertight": true,
+        "non_manifold": false,
+        "components": 1,
+        "fits_256_bed": true,
+        "solid_mass_g": 16.86
+      },
+      {
+        "name": "TJ2-STAB-LEVEL",
+        "file": "print/jigs/TJ2-STAB-LEVEL.stl",
+        "material": "PLA",
+        "orientation": "Flat base down (3 walls, 25% gyroid, bench-only)",
+        "dims_mm": [
+          240.0,
+          89.5,
+          15.0
+        ],
+        "facets": 340,
+        "vol_solid_mm3": 92815.41,
+        "vol_mesh_mm3": 92818.46,
+        "vol_err_pct": 0.003,
+        "max_dim_err_mm": 0.0,
+        "watertight": true,
+        "non_manifold": false,
+        "components": 1,
+        "fits_256_bed": true,
+        "solid_mass_g": 115.09
+      },
+      {
+        "name": "WC1R-F",
+        "file": "print/jigs/WC1R-F.stl",
+        "material": "PLA",
+        "orientation": "Flat base down (3 walls, 25% gyroid, bench-only)",
+        "dims_mm": [
+          154.0,
+          18.0,
+          12.0
+        ],
+        "facets": 712,
+        "vol_solid_mm3": 15415.89,
+        "vol_mesh_mm3": 15416.27,
+        "vol_err_pct": 0.002,
+        "max_dim_err_mm": 0.0,
+        "watertight": true,
+        "non_manifold": false,
+        "components": 1,
+        "fits_256_bed": true,
+        "solid_mass_g": 19.12
+      },
+      {
+        "name": "WC1R-R",
+        "file": "print/jigs/WC1R-R.stl",
+        "material": "PLA",
+        "orientation": "Flat base down (3 walls, 25% gyroid, bench-only)",
+        "dims_mm": [
+          140.0,
+          16.547,
+          12.0
+        ],
+        "facets": 764,
+        "vol_solid_mm3": 17195.28,
+        "vol_mesh_mm3": 17196.11,
+        "vol_err_pct": 0.005,
+        "max_dim_err_mm": 0.0,
+        "watertight": true,
+        "non_manifold": false,
+        "components": 1,
+        "fits_256_bed": true,
+        "solid_mass_g": 21.32
+      },
+      {
+        "name": "WC1L-F",
+        "file": "print/jigs/WC1L-F.stl",
+        "material": "PLA",
+        "orientation": "Flat base down (3 walls, 25% gyroid, bench-only)",
+        "dims_mm": [
+          154.0,
+          18.0,
+          12.0
+        ],
+        "facets": 712,
+        "vol_solid_mm3": 15415.89,
+        "vol_mesh_mm3": 15416.27,
+        "vol_err_pct": 0.002,
+        "max_dim_err_mm": 0.0,
+        "watertight": true,
+        "non_manifold": false,
+        "components": 1,
+        "fits_256_bed": true,
+        "solid_mass_g": 19.12
+      },
+      {
+        "name": "WC1L-R",
+        "file": "print/jigs/WC1L-R.stl",
+        "material": "PLA",
+        "orientation": "Flat base down (3 walls, 25% gyroid, bench-only)",
+        "dims_mm": [
+          140.0,
+          16.547,
+          12.0
+        ],
+        "facets": 764,
+        "vol_solid_mm3": 17195.28,
+        "vol_mesh_mm3": 17196.11,
+        "vol_err_pct": 0.005,
+        "max_dim_err_mm": 0.0,
+        "watertight": true,
+        "non_manifold": false,
+        "components": 1,
+        "fits_256_bed": true,
+        "solid_mass_g": 21.32
+      },
+      {
+        "name": "WC2R-F",
+        "file": "print/jigs/WC2R-F.stl",
+        "material": "PLA",
+        "orientation": "Flat base down (3 walls, 25% gyroid, bench-only)",
+        "dims_mm": [
+          154.0,
+          18.0,
+          12.0
+        ],
+        "facets": 712,
+        "vol_solid_mm3": 15415.89,
+        "vol_mesh_mm3": 15416.27,
+        "vol_err_pct": 0.002,
+        "max_dim_err_mm": 0.0,
+        "watertight": true,
+        "non_manifold": false,
+        "components": 1,
+        "fits_256_bed": true,
+        "solid_mass_g": 19.12
+      },
+      {
+        "name": "WC2R-R",
+        "file": "print/jigs/WC2R-R.stl",
+        "material": "PLA",
+        "orientation": "Flat base down (3 walls, 25% gyroid, bench-only)",
+        "dims_mm": [
+          140.0,
+          16.547,
+          12.0
+        ],
+        "facets": 764,
+        "vol_solid_mm3": 17195.28,
+        "vol_mesh_mm3": 17196.11,
+        "vol_err_pct": 0.005,
+        "max_dim_err_mm": 0.0,
+        "watertight": true,
+        "non_manifold": false,
+        "components": 1,
+        "fits_256_bed": true,
+        "solid_mass_g": 21.32
+      },
+      {
+        "name": "WC2L-F",
+        "file": "print/jigs/WC2L-F.stl",
+        "material": "PLA",
+        "orientation": "Flat base down (3 walls, 25% gyroid, bench-only)",
+        "dims_mm": [
+          154.0,
+          18.0,
+          12.0
+        ],
+        "facets": 712,
+        "vol_solid_mm3": 15415.89,
+        "vol_mesh_mm3": 15416.27,
+        "vol_err_pct": 0.002,
+        "max_dim_err_mm": 0.0,
+        "watertight": true,
+        "non_manifold": false,
+        "components": 1,
+        "fits_256_bed": true,
+        "solid_mass_g": 19.12
+      },
+      {
+        "name": "WC2L-R",
+        "file": "print/jigs/WC2L-R.stl",
+        "material": "PLA",
+        "orientation": "Flat base down (3 walls, 25% gyroid, bench-only)",
+        "dims_mm": [
+          140.0,
+          16.547,
+          12.0
+        ],
+        "facets": 764,
+        "vol_solid_mm3": 17195.28,
+        "vol_mesh_mm3": 17196.11,
+        "vol_err_pct": 0.005,
+        "max_dim_err_mm": 0.0,
+        "watertight": true,
+        "non_manifold": false,
+        "components": 1,
+        "fits_256_bed": true,
+        "solid_mass_g": 21.32
+      },
+      {
+        "name": "WC3R-F",
+        "file": "print/jigs/WC3R-F.stl",
+        "material": "PLA",
+        "orientation": "Flat base down (3 walls, 25% gyroid, bench-only)",
+        "dims_mm": [
+          154.0,
+          18.0,
+          12.0
+        ],
+        "facets": 712,
+        "vol_solid_mm3": 15415.89,
+        "vol_mesh_mm3": 15416.27,
+        "vol_err_pct": 0.002,
+        "max_dim_err_mm": 0.0,
+        "watertight": true,
+        "non_manifold": false,
+        "components": 1,
+        "fits_256_bed": true,
+        "solid_mass_g": 19.12
+      },
+      {
+        "name": "WC3R-R",
+        "file": "print/jigs/WC3R-R.stl",
+        "material": "PLA",
+        "orientation": "Flat base down (3 walls, 25% gyroid, bench-only)",
+        "dims_mm": [
+          140.0,
+          16.547,
+          12.0
+        ],
+        "facets": 764,
+        "vol_solid_mm3": 17195.28,
+        "vol_mesh_mm3": 17196.11,
+        "vol_err_pct": 0.005,
+        "max_dim_err_mm": 0.0,
+        "watertight": true,
+        "non_manifold": false,
+        "components": 1,
+        "fits_256_bed": true,
+        "solid_mass_g": 21.32
+      },
+      {
+        "name": "WC3L-F",
+        "file": "print/jigs/WC3L-F.stl",
+        "material": "PLA",
+        "orientation": "Flat base down (3 walls, 25% gyroid, bench-only)",
+        "dims_mm": [
+          154.0,
+          18.0,
+          12.0
+        ],
+        "facets": 712,
+        "vol_solid_mm3": 15415.89,
+        "vol_mesh_mm3": 15416.27,
+        "vol_err_pct": 0.002,
+        "max_dim_err_mm": 0.0,
+        "watertight": true,
+        "non_manifold": false,
+        "components": 1,
+        "fits_256_bed": true,
+        "solid_mass_g": 19.12
+      },
+      {
+        "name": "WC3L-R",
+        "file": "print/jigs/WC3L-R.stl",
+        "material": "PLA",
+        "orientation": "Flat base down (3 walls, 25% gyroid, bench-only)",
+        "dims_mm": [
+          140.0,
+          16.547,
+          12.0
+        ],
+        "facets": 764,
+        "vol_solid_mm3": 17195.28,
+        "vol_mesh_mm3": 17196.11,
+        "vol_err_pct": 0.005,
+        "max_dim_err_mm": 0.0,
+        "watertight": true,
+        "non_manifold": false,
+        "components": 1,
+        "fits_256_bed": true,
+        "solid_mass_g": 21.32
+      },
+      {
+        "name": "WC4R-F",
+        "file": "print/jigs/WC4R-F.stl",
+        "material": "PLA",
+        "orientation": "Flat base down (3 walls, 25% gyroid, bench-only)",
+        "dims_mm": [
+          154.0,
+          18.0,
+          12.0
+        ],
+        "facets": 712,
+        "vol_solid_mm3": 15415.89,
+        "vol_mesh_mm3": 15416.27,
+        "vol_err_pct": 0.002,
+        "max_dim_err_mm": 0.0,
+        "watertight": true,
+        "non_manifold": false,
+        "components": 1,
+        "fits_256_bed": true,
+        "solid_mass_g": 19.12
+      },
+      {
+        "name": "WC4R-R",
+        "file": "print/jigs/WC4R-R.stl",
+        "material": "PLA",
+        "orientation": "Flat base down (3 walls, 25% gyroid, bench-only)",
+        "dims_mm": [
+          140.0,
+          16.547,
+          12.0
+        ],
+        "facets": 764,
+        "vol_solid_mm3": 17195.28,
+        "vol_mesh_mm3": 17196.11,
+        "vol_err_pct": 0.005,
+        "max_dim_err_mm": 0.0,
+        "watertight": true,
+        "non_manifold": false,
+        "components": 1,
+        "fits_256_bed": true,
+        "solid_mass_g": 21.32
+      },
+      {
+        "name": "WC4L-F",
+        "file": "print/jigs/WC4L-F.stl",
+        "material": "PLA",
+        "orientation": "Flat base down (3 walls, 25% gyroid, bench-only)",
+        "dims_mm": [
+          154.0,
+          18.0,
+          12.0
+        ],
+        "facets": 712,
+        "vol_solid_mm3": 15415.89,
+        "vol_mesh_mm3": 15416.27,
+        "vol_err_pct": 0.002,
+        "max_dim_err_mm": 0.0,
+        "watertight": true,
+        "non_manifold": false,
+        "components": 1,
+        "fits_256_bed": true,
+        "solid_mass_g": 19.12
+      },
+      {
+        "name": "WC4L-R",
+        "file": "print/jigs/WC4L-R.stl",
+        "material": "PLA",
+        "orientation": "Flat base down (3 walls, 25% gyroid, bench-only)",
+        "dims_mm": [
+          140.0,
+          16.547,
+          12.0
+        ],
+        "facets": 764,
+        "vol_solid_mm3": 17195.28,
+        "vol_mesh_mm3": 17196.11,
+        "vol_err_pct": 0.005,
+        "max_dim_err_mm": 0.0,
+        "watertight": true,
+        "non_manifold": false,
+        "components": 1,
+        "fits_256_bed": true,
+        "solid_mass_g": 21.32
+      },
+      {
+        "name": "WC5R-F",
+        "file": "print/jigs/WC5R-F.stl",
+        "material": "PLA",
+        "orientation": "Flat base down (3 walls, 25% gyroid, bench-only)",
+        "dims_mm": [
+          154.0,
+          18.0,
+          12.0
+        ],
+        "facets": 712,
+        "vol_solid_mm3": 15415.89,
+        "vol_mesh_mm3": 15416.27,
+        "vol_err_pct": 0.002,
+        "max_dim_err_mm": 0.0,
+        "watertight": true,
+        "non_manifold": false,
+        "components": 1,
+        "fits_256_bed": true,
+        "solid_mass_g": 19.12
+      },
+      {
+        "name": "WC5R-R",
+        "file": "print/jigs/WC5R-R.stl",
+        "material": "PLA",
+        "orientation": "Flat base down (3 walls, 25% gyroid, bench-only)",
+        "dims_mm": [
+          140.0,
+          16.547,
+          12.0
+        ],
+        "facets": 764,
+        "vol_solid_mm3": 17195.28,
+        "vol_mesh_mm3": 17196.11,
+        "vol_err_pct": 0.005,
+        "max_dim_err_mm": 0.0,
+        "watertight": true,
+        "non_manifold": false,
+        "components": 1,
+        "fits_256_bed": true,
+        "solid_mass_g": 21.32
+      },
+      {
+        "name": "WC5L-F",
+        "file": "print/jigs/WC5L-F.stl",
+        "material": "PLA",
+        "orientation": "Flat base down (3 walls, 25% gyroid, bench-only)",
+        "dims_mm": [
+          154.0,
+          18.0,
+          12.0
+        ],
+        "facets": 712,
+        "vol_solid_mm3": 15415.89,
+        "vol_mesh_mm3": 15416.27,
+        "vol_err_pct": 0.002,
+        "max_dim_err_mm": 0.0,
+        "watertight": true,
+        "non_manifold": false,
+        "components": 1,
+        "fits_256_bed": true,
+        "solid_mass_g": 19.12
+      },
+      {
+        "name": "WC5L-R",
+        "file": "print/jigs/WC5L-R.stl",
+        "material": "PLA",
+        "orientation": "Flat base down (3 walls, 25% gyroid, bench-only)",
+        "dims_mm": [
+          140.0,
+          16.547,
+          12.0
+        ],
+        "facets": 764,
+        "vol_solid_mm3": 17195.28,
+        "vol_mesh_mm3": 17196.11,
+        "vol_err_pct": 0.005,
+        "max_dim_err_mm": 0.0,
+        "watertight": true,
+        "non_manifold": false,
+        "components": 1,
+        "fits_256_bed": true,
+        "solid_mass_g": 21.32
+      },
+      {
+        "name": "PIN-6x11",
+        "file": "print/jigs/PIN-6x11.stl",
+        "material": "PLA",
+        "orientation": "Vertical on bed (print qty 20, 3 walls, 30% infill)",
+        "dims_mm": [
+          5.9,
+          5.9,
+          11.0
+        ],
+        "facets": 332,
+        "vol_solid_mm3": 300.74,
+        "vol_mesh_mm3": 300.46,
+        "vol_err_pct": 0.093,
+        "max_dim_err_mm": 0.0,
+        "watertight": true,
+        "non_manifold": false,
+        "components": 1,
+        "fits_256_bed": true,
+        "solid_mass_g": 0.37,
+        "print_qty": 20
+      }
+    ]
+  },
+  "hand_operations": [
+    "Hinge slotting: cut 0.8 mm CA-hinge slits along the glue seam of STAB/ELEV, FIN/RUDDER, and AIL-LE (DXFs are through-cuts only).",
+    "Tail bevels: sand 35 deg V-bevels on ELEV-R/L and RUDDER leading edges for bind-free +-20 deg / +-25 deg travel.",
+    "Front stop FS: laminate 3 x 1.5 mm birch ply crossed (0/90/0) flat under weights, then 30-min epoxy bond 100% of 3-sided perimeter + through-tabs.",
+    "Strap bridges S1B/S2B: laminate 2 x 1.5 mm birch ply and 30-min epoxy bond into floor mortises.",
+    "FLAPSTOP: glue 1.5 mm birch pad onto OUTER UNDERSIDE of FL-M3 (X=115..119.8, flush with SK3) AFTER lifting pod off jig base.",
+    "Gasket P7-EVA: punch \u00d832 mm from 3.0 mm closed-cell EVA/silicone foam; fit 0.2 or 0.4 mm PETG shim if wet test requires.",
+    "Umbrella P11f: punch \u00d811.4 mm from 0.25 mm Shore 20A-30A silicone sheet and thread \u00d81.4 mm silicone retention stem.",
+    "Safety pin P10 & latch P9: bend \u00d82.0 mm spring steel per DWG-03; attach external RBF ribbon to P10 ring outside Y=-55 mm.",
+    "P2/P4/P5/P11 threads: chase or tap threads cleanly and verify P2 stem clears P4 internal shelf by >= 0.2 mm."
+  ]
+}

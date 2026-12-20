@@ -1,0 +1,2313 @@
+[
+  {
+    "file": "RevC_balsa-medium_1.5mm_sheet01.dxf",
+    "material": "balsa medium",
+    "t": 1.5,
+    "sheet": [
+      300.0,
+      100.0
+    ],
+    "parts": [
+      {
+        "name": "STAB-R-1",
+        "x": 3.0,
+        "y": 3.0,
+        "rot90": true,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 10
+      },
+      {
+        "name": "EF-1",
+        "x": 252.5,
+        "y": 3.0,
+        "rot90": true,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 2
+      },
+      {
+        "name": "A330-R",
+        "x": 252.5,
+        "y": 66.0,
+        "rot90": false,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 0
+      }
+    ]
+  },
+  {
+    "file": "RevC_balsa-medium_1.5mm_sheet02.dxf",
+    "material": "balsa medium",
+    "t": 1.5,
+    "sheet": [
+      300.0,
+      100.0
+    ],
+    "parts": [
+      {
+        "name": "STAB-R-2",
+        "x": 3.0,
+        "y": 3.0,
+        "rot90": true,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 10
+      },
+      {
+        "name": "EF-3",
+        "x": 252.5,
+        "y": 3.0,
+        "rot90": true,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 2
+      },
+      {
+        "name": "A330-L",
+        "x": 252.5,
+        "y": 66.0,
+        "rot90": false,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 0
+      }
+    ]
+  },
+  {
+    "file": "RevC_balsa-medium_1.5mm_sheet03.dxf",
+    "material": "balsa medium",
+    "t": 1.5,
+    "sheet": [
+      300.0,
+      100.0
+    ],
+    "parts": [
+      {
+        "name": "STAB-L-1",
+        "x": 3.0,
+        "y": 3.0,
+        "rot90": true,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 10
+      },
+      {
+        "name": "WR-R3",
+        "x": 252.5,
+        "y": 3.0,
+        "rot90": true,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 0
+      },
+      {
+        "name": "A385-R",
+        "x": 252.5,
+        "y": 63.25,
+        "rot90": false,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 0
+      },
+      {
+        "name": "A385-L",
+        "x": 252.5,
+        "y": 80.94,
+        "rot90": false,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 0
+      }
+    ]
+  },
+  {
+    "file": "RevC_balsa-medium_1.5mm_sheet04.dxf",
+    "material": "balsa medium",
+    "t": 1.5,
+    "sheet": [
+      300.0,
+      100.0
+    ],
+    "parts": [
+      {
+        "name": "STAB-L-2",
+        "x": 3.0,
+        "y": 3.0,
+        "rot90": true,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 10
+      },
+      {
+        "name": "WR-L3",
+        "x": 252.5,
+        "y": 3.0,
+        "rot90": true,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 0
+      },
+      {
+        "name": "A437-R",
+        "x": 252.5,
+        "y": 63.25,
+        "rot90": false,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 0
+      },
+      {
+        "name": "A437-L",
+        "x": 252.5,
+        "y": 80.94,
+        "rot90": false,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 0
+      }
+    ]
+  },
+  {
+    "file": "RevC_balsa-medium_1.5mm_sheet05.dxf",
+    "material": "balsa medium",
+    "t": 1.5,
+    "sheet": [
+      300.0,
+      100.0
+    ],
+    "parts": [
+      {
+        "name": "LO-ML",
+        "x": 3.0,
+        "y": 3.0,
+        "rot90": false,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 9
+      },
+      {
+        "name": "RI-M2U",
+        "x": 3.0,
+        "y": 83.0,
+        "rot90": true,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 1
+      }
+    ]
+  },
+  {
+    "file": "RevC_balsa-medium_1.5mm_sheet06.dxf",
+    "material": "balsa medium",
+    "t": 1.5,
+    "sheet": [
+      300.0,
+      100.0
+    ],
+    "parts": [
+      {
+        "name": "FIN-1",
+        "x": 3.0,
+        "y": 3.0,
+        "rot90": true,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 8
+      },
+      {
+        "name": "FL-M2",
+        "x": 172.6,
+        "y": 3.0,
+        "rot90": true,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 7
+      },
+      {
+        "name": "FSP-L2-2",
+        "x": 3.0,
+        "y": 77.5,
+        "rot90": false,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 1
+      }
+    ]
+  },
+  {
+    "file": "RevC_balsa-medium_1.5mm_sheet07.dxf",
+    "material": "balsa medium",
+    "t": 1.5,
+    "sheet": [
+      300.0,
+      100.0
+    ],
+    "parts": [
+      {
+        "name": "FIN-2",
+        "x": 3.0,
+        "y": 3.0,
+        "rot90": true,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 8
+      },
+      {
+        "name": "FL-M3",
+        "x": 172.6,
+        "y": 3.0,
+        "rot90": true,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 11
+      },
+      {
+        "name": "BH-2b",
+        "x": 3.0,
+        "y": 77.5,
+        "rot90": false,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 1
+      }
+    ]
+  },
+  {
+    "file": "RevC_balsa-medium_1.5mm_sheet08.dxf",
+    "material": "balsa medium",
+    "t": 1.5,
+    "sheet": [
+      300.0,
+      100.0
+    ],
+    "parts": [
+      {
+        "name": "W-TIPCAP-R",
+        "x": 3.0,
+        "y": 3.0,
+        "rot90": false,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 1
+      },
+      {
+        "name": "W-TIPCAP-L",
+        "x": 3.0,
+        "y": 45.81,
+        "rot90": false,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 1
+      }
+    ]
+  },
+  {
+    "file": "RevC_balsa-medium_1.5mm_sheet09.dxf",
+    "material": "balsa medium",
+    "t": 1.5,
+    "sheet": [
+      300.0,
+      100.0
+    ],
+    "parts": [
+      {
+        "name": "RO-M3L",
+        "x": 3.0,
+        "y": 3.0,
+        "rot90": false,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 6
+      },
+      {
+        "name": "RO-NL",
+        "x": 145.7,
+        "y": 3.0,
+        "rot90": false,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 3
+      },
+      {
+        "name": "A220-L",
+        "x": 145.7,
+        "y": 81.2,
+        "rot90": false,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 0
+      },
+      {
+        "name": "A275-R",
+        "x": 190.7,
+        "y": 81.2,
+        "rot90": false,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 0
+      },
+      {
+        "name": "A275-L",
+        "x": 235.7,
+        "y": 81.2,
+        "rot90": false,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 0
+      }
+    ]
+  },
+  {
+    "file": "RevC_balsa-medium_1.5mm_sheet10.dxf",
+    "material": "balsa medium",
+    "t": 1.5,
+    "sheet": [
+      300.0,
+      100.0
+    ],
+    "parts": [
+      {
+        "name": "LO-NL",
+        "x": 3.0,
+        "y": 3.0,
+        "rot90": false,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 3
+      },
+      {
+        "name": "FL-T1",
+        "x": 146.0,
+        "y": 3.0,
+        "rot90": true,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 3
+      },
+      {
+        "name": "S1a-2",
+        "x": 258.16,
+        "y": 3.0,
+        "rot90": true,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 5
+      },
+      {
+        "name": "A165-R",
+        "x": 3.0,
+        "y": 81.2,
+        "rot90": false,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 0
+      },
+      {
+        "name": "A165-L",
+        "x": 48.0,
+        "y": 81.2,
+        "rot90": false,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 0
+      },
+      {
+        "name": "A220-R",
+        "x": 93.0,
+        "y": 81.2,
+        "rot90": false,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 0
+      }
+    ]
+  },
+  {
+    "file": "RevC_balsa-medium_1.5mm_sheet11.dxf",
+    "material": "balsa medium",
+    "t": 1.5,
+    "sheet": [
+      300.0,
+      100.0
+    ],
+    "parts": [
+      {
+        "name": "FL-N2",
+        "x": 3.0,
+        "y": 3.0,
+        "rot90": true,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 10
+      },
+      {
+        "name": "HN-R",
+        "x": 115.73,
+        "y": 3.0,
+        "rot90": false,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 29
+      },
+      {
+        "name": "TST-1",
+        "x": 115.73,
+        "y": 66.94,
+        "rot90": true,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 8
+      },
+      {
+        "name": "S1b-2",
+        "x": 257.55,
+        "y": 3.0,
+        "rot90": true,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 5
+      }
+    ]
+  },
+  {
+    "file": "RevC_balsa-medium_1.5mm_sheet12.dxf",
+    "material": "balsa medium",
+    "t": 1.5,
+    "sheet": [
+      300.0,
+      100.0
+    ],
+    "parts": [
+      {
+        "name": "LO-MU",
+        "x": 3.0,
+        "y": 3.0,
+        "rot90": false,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 4
+      },
+      {
+        "name": "ELEV-R-2",
+        "x": 3.0,
+        "y": 41.0,
+        "rot90": true,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 3
+      },
+      {
+        "name": "WF-R8",
+        "x": 245.5,
+        "y": 41.0,
+        "rot90": true,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 0
+      },
+      {
+        "name": "B2-R-2b",
+        "x": 284.59,
+        "y": 3.0,
+        "rot90": false,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 0
+      }
+    ]
+  },
+  {
+    "file": "RevC_balsa-medium_1.5mm_sheet13.dxf",
+    "material": "balsa medium",
+    "t": 1.5,
+    "sheet": [
+      300.0,
+      100.0
+    ],
+    "parts": [
+      {
+        "name": "ELEV-L-2",
+        "x": 3.0,
+        "y": 3.0,
+        "rot90": true,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 3
+      },
+      {
+        "name": "W-C-1",
+        "x": 3.0,
+        "y": 44.9,
+        "rot90": false,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 8
+      },
+      {
+        "name": "S1c-2",
+        "x": 255.0,
+        "y": 3.0,
+        "rot90": true,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 5
+      }
+    ]
+  },
+  {
+    "file": "RevC_balsa-medium_1.5mm_sheet14.dxf",
+    "material": "balsa medium",
+    "t": 1.5,
+    "sheet": [
+      300.0,
+      100.0
+    ],
+    "parts": [
+      {
+        "name": "W-C-2",
+        "x": 3.0,
+        "y": 3.0,
+        "rot90": false,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 8
+      },
+      {
+        "name": "W-R055-R",
+        "x": 3.0,
+        "y": 42.71,
+        "rot90": false,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 8
+      },
+      {
+        "name": "S1d-2",
+        "x": 255.0,
+        "y": 3.0,
+        "rot90": true,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 5
+      }
+    ]
+  },
+  {
+    "file": "RevC_balsa-medium_1.5mm_sheet15.dxf",
+    "material": "balsa medium",
+    "t": 1.5,
+    "sheet": [
+      300.0,
+      100.0
+    ],
+    "parts": [
+      {
+        "name": "W-R055-L",
+        "x": 3.0,
+        "y": 3.0,
+        "rot90": false,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 8
+      },
+      {
+        "name": "W-R110-R-1",
+        "x": 3.0,
+        "y": 42.71,
+        "rot90": false,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 6
+      },
+      {
+        "name": "S2a-2",
+        "x": 255.0,
+        "y": 3.0,
+        "rot90": true,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 5
+      }
+    ]
+  },
+  {
+    "file": "RevC_balsa-medium_1.5mm_sheet16.dxf",
+    "material": "balsa medium",
+    "t": 1.5,
+    "sheet": [
+      300.0,
+      100.0
+    ],
+    "parts": [
+      {
+        "name": "W-R110-R-2",
+        "x": 3.0,
+        "y": 3.0,
+        "rot90": false,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 6
+      },
+      {
+        "name": "W-R110-L-1",
+        "x": 3.0,
+        "y": 42.71,
+        "rot90": false,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 6
+      },
+      {
+        "name": "S2b-2",
+        "x": 255.0,
+        "y": 3.0,
+        "rot90": true,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 5
+      }
+    ]
+  },
+  {
+    "file": "RevC_balsa-medium_1.5mm_sheet17.dxf",
+    "material": "balsa medium",
+    "t": 1.5,
+    "sheet": [
+      300.0,
+      100.0
+    ],
+    "parts": [
+      {
+        "name": "W-R110-L-2",
+        "x": 3.0,
+        "y": 3.0,
+        "rot90": false,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 6
+      },
+      {
+        "name": "W-R440-R",
+        "x": 3.0,
+        "y": 42.71,
+        "rot90": false,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 7
+      },
+      {
+        "name": "S2c-2",
+        "x": 255.0,
+        "y": 3.0,
+        "rot90": true,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 5
+      }
+    ]
+  },
+  {
+    "file": "RevC_balsa-medium_1.5mm_sheet18.dxf",
+    "material": "balsa medium",
+    "t": 1.5,
+    "sheet": [
+      300.0,
+      100.0
+    ],
+    "parts": [
+      {
+        "name": "W-R440-L",
+        "x": 3.0,
+        "y": 3.0,
+        "rot90": false,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 7
+      },
+      {
+        "name": "W-TIP-R",
+        "x": 3.0,
+        "y": 42.71,
+        "rot90": false,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 1
+      },
+      {
+        "name": "S2d-2",
+        "x": 255.0,
+        "y": 3.0,
+        "rot90": true,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 5
+      }
+    ]
+  },
+  {
+    "file": "RevC_balsa-medium_1.5mm_sheet19.dxf",
+    "material": "balsa medium",
+    "t": 1.5,
+    "sheet": [
+      300.0,
+      100.0
+    ],
+    "parts": [
+      {
+        "name": "W-TIP-L",
+        "x": 3.0,
+        "y": 3.0,
+        "rot90": false,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 1
+      },
+      {
+        "name": "ELEV-R-1",
+        "x": 3.0,
+        "y": 42.71,
+        "rot90": true,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 3
+      },
+      {
+        "name": "WR-R2",
+        "x": 255.0,
+        "y": 3.0,
+        "rot90": true,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 0
+      }
+    ]
+  },
+  {
+    "file": "RevC_balsa-medium_1.5mm_sheet20.dxf",
+    "material": "balsa medium",
+    "t": 1.5,
+    "sheet": [
+      300.0,
+      100.0
+    ],
+    "parts": [
+      {
+        "name": "ELEV-L-1",
+        "x": 3.0,
+        "y": 3.0,
+        "rot90": true,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 3
+      },
+      {
+        "name": "W-R165-R",
+        "x": 3.0,
+        "y": 43.85,
+        "rot90": false,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 11
+      },
+      {
+        "name": "TRAY-2a",
+        "x": 245.0,
+        "y": 3.0,
+        "rot90": true,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 7
+      },
+      {
+        "name": "B2-R-2a",
+        "x": 208.0,
+        "y": 43.85,
+        "rot90": false,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 1
+      }
+    ]
+  },
+  {
+    "file": "RevC_balsa-medium_1.5mm_sheet21.dxf",
+    "material": "balsa medium",
+    "t": 1.5,
+    "sheet": [
+      300.0,
+      100.0
+    ],
+    "parts": [
+      {
+        "name": "BH-2a",
+        "x": 3.0,
+        "y": 3.0,
+        "rot90": false,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 3
+      },
+      {
+        "name": "HN-L",
+        "x": 111.65,
+        "y": 3.0,
+        "rot90": false,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 30
+      },
+      {
+        "name": "RO-NU",
+        "x": 111.65,
+        "y": 60.94,
+        "rot90": false,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 2
+      },
+      {
+        "name": "WR-L2",
+        "x": 254.66,
+        "y": 3.0,
+        "rot90": true,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 0
+      },
+      {
+        "name": "A112-R",
+        "x": 254.66,
+        "y": 63.25,
+        "rot90": false,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 0
+      },
+      {
+        "name": "A112-L",
+        "x": 254.66,
+        "y": 80.94,
+        "rot90": false,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 0
+      }
+    ]
+  },
+  {
+    "file": "RevC_balsa-medium_1.5mm_sheet22.dxf",
+    "material": "balsa medium",
+    "t": 1.5,
+    "sheet": [
+      300.0,
+      100.0
+    ],
+    "parts": [
+      {
+        "name": "W-R165-L",
+        "x": 3.0,
+        "y": 3.0,
+        "rot90": false,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 11
+      },
+      {
+        "name": "W-R220-R",
+        "x": 3.0,
+        "y": 42.71,
+        "rot90": false,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 7
+      },
+      {
+        "name": "N2-2",
+        "x": 208.0,
+        "y": 3.0,
+        "rot90": false,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 0
+      }
+    ]
+  },
+  {
+    "file": "RevC_balsa-medium_1.5mm_sheet23.dxf",
+    "material": "balsa medium",
+    "t": 1.5,
+    "sheet": [
+      300.0,
+      100.0
+    ],
+    "parts": [
+      {
+        "name": "W-R220-L",
+        "x": 3.0,
+        "y": 3.0,
+        "rot90": false,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 7
+      },
+      {
+        "name": "W-R275-R",
+        "x": 3.0,
+        "y": 42.71,
+        "rot90": false,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 7
+      },
+      {
+        "name": "N2-3",
+        "x": 208.0,
+        "y": 3.0,
+        "rot90": true,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 0
+      }
+    ]
+  },
+  {
+    "file": "RevC_balsa-medium_1.5mm_sheet24.dxf",
+    "material": "balsa medium",
+    "t": 1.5,
+    "sheet": [
+      300.0,
+      100.0
+    ],
+    "parts": [
+      {
+        "name": "W-R275-L",
+        "x": 3.0,
+        "y": 3.0,
+        "rot90": false,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 7
+      },
+      {
+        "name": "W-R330-R",
+        "x": 3.0,
+        "y": 42.71,
+        "rot90": false,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 7
+      },
+      {
+        "name": "RI-N1",
+        "x": 208.0,
+        "y": 3.0,
+        "rot90": true,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 5
+      }
+    ]
+  },
+  {
+    "file": "RevC_balsa-medium_1.5mm_sheet25.dxf",
+    "material": "balsa medium",
+    "t": 1.5,
+    "sheet": [
+      300.0,
+      100.0
+    ],
+    "parts": [
+      {
+        "name": "W-R330-L",
+        "x": 3.0,
+        "y": 3.0,
+        "rot90": false,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 7
+      },
+      {
+        "name": "W-R385-R",
+        "x": 3.0,
+        "y": 42.71,
+        "rot90": false,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 7
+      },
+      {
+        "name": "LI-N1",
+        "x": 208.0,
+        "y": 3.0,
+        "rot90": true,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 5
+      }
+    ]
+  },
+  {
+    "file": "RevC_balsa-medium_1.5mm_sheet26.dxf",
+    "material": "balsa medium",
+    "t": 1.5,
+    "sheet": [
+      300.0,
+      100.0
+    ],
+    "parts": [
+      {
+        "name": "W-R385-L",
+        "x": 3.0,
+        "y": 3.0,
+        "rot90": false,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 7
+      },
+      {
+        "name": "TRAY-1",
+        "x": 3.0,
+        "y": 42.71,
+        "rot90": false,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 13
+      },
+      {
+        "name": "RUDDER-2",
+        "x": 132.08,
+        "y": 42.71,
+        "rot90": true,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 1
+      },
+      {
+        "name": "RO-M1U",
+        "x": 208.0,
+        "y": 3.0,
+        "rot90": false,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 2
+      }
+    ]
+  },
+  {
+    "file": "RevC_balsa-medium_1.5mm_sheet27.dxf",
+    "material": "balsa medium",
+    "t": 1.5,
+    "sheet": [
+      300.0,
+      100.0
+    ],
+    "parts": [
+      {
+        "name": "RI-T1",
+        "x": 3.0,
+        "y": 3.0,
+        "rot90": true,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 1
+      },
+      {
+        "name": "LI-T1",
+        "x": 106.86,
+        "y": 3.0,
+        "rot90": true,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 2
+      },
+      {
+        "name": "N2-1",
+        "x": 210.73,
+        "y": 3.0,
+        "rot90": true,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 0
+      },
+      {
+        "name": "FSP-L2-1",
+        "x": 3.0,
+        "y": 78.0,
+        "rot90": false,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 1
+      },
+      {
+        "name": "AH-L",
+        "x": 142.0,
+        "y": 78.0,
+        "rot90": false,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 0
+      }
+    ]
+  },
+  {
+    "file": "RevC_balsa-medium_1.5mm_sheet28.dxf",
+    "material": "balsa medium",
+    "t": 1.5,
+    "sheet": [
+      300.0,
+      100.0
+    ],
+    "parts": [
+      {
+        "name": "FL-M1",
+        "x": 3.0,
+        "y": 3.0,
+        "rot90": true,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 7
+      },
+      {
+        "name": "DECK",
+        "x": 116.0,
+        "y": 3.0,
+        "rot90": true,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 13
+      },
+      {
+        "name": "LO-TL",
+        "x": 222.51,
+        "y": 3.0,
+        "rot90": false,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 1
+      },
+      {
+        "name": "FSP-C-2",
+        "x": 3.0,
+        "y": 80.04,
+        "rot90": false,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 2
+      }
+    ]
+  },
+  {
+    "file": "RevC_balsa-medium_1.5mm_sheet29.dxf",
+    "material": "balsa medium",
+    "t": 1.5,
+    "sheet": [
+      300.0,
+      100.0
+    ],
+    "parts": [
+      {
+        "name": "RI-M1",
+        "x": 3.0,
+        "y": 3.0,
+        "rot90": true,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 1
+      },
+      {
+        "name": "LI-M1",
+        "x": 118.0,
+        "y": 3.0,
+        "rot90": true,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 1
+      },
+      {
+        "name": "FSP-L1-2",
+        "x": 3.0,
+        "y": 67.42,
+        "rot90": false,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 2
+      },
+      {
+        "name": "LI-M2U",
+        "x": 233.0,
+        "y": 3.0,
+        "rot90": true,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 1
+      }
+    ]
+  },
+  {
+    "file": "RevC_balsa-medium_1.5mm_sheet30.dxf",
+    "material": "balsa medium",
+    "t": 1.5,
+    "sheet": [
+      300.0,
+      100.0
+    ],
+    "parts": [
+      {
+        "name": "B1-1a",
+        "x": 3.0,
+        "y": 3.0,
+        "rot90": true,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 1
+      },
+      {
+        "name": "B1-3b",
+        "x": 110.46,
+        "y": 3.0,
+        "rot90": true,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 1
+      },
+      {
+        "name": "RO-M1L",
+        "x": 217.93,
+        "y": 3.0,
+        "rot90": false,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 2
+      }
+    ]
+  },
+  {
+    "file": "RevC_balsa-medium_1.5mm_sheet31.dxf",
+    "material": "balsa medium",
+    "t": 1.5,
+    "sheet": [
+      300.0,
+      100.0
+    ],
+    "parts": [
+      {
+        "name": "RI-M4",
+        "x": 3.0,
+        "y": 3.0,
+        "rot90": true,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 3
+      },
+      {
+        "name": "LI-M4",
+        "x": 110.04,
+        "y": 3.0,
+        "rot90": true,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 3
+      },
+      {
+        "name": "N1-1",
+        "x": 217.07,
+        "y": 3.0,
+        "rot90": true,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 0
+      },
+      {
+        "name": "FSP-R1-2",
+        "x": 3.0,
+        "y": 77.62,
+        "rot90": false,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 2
+      }
+    ]
+  },
+  {
+    "file": "RevC_balsa-medium_1.5mm_sheet32.dxf",
+    "material": "balsa medium",
+    "t": 1.5,
+    "sheet": [
+      300.0,
+      100.0
+    ],
+    "parts": [
+      {
+        "name": "B4-1a",
+        "x": 3.0,
+        "y": 3.0,
+        "rot90": true,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 1
+      },
+      {
+        "name": "B4-3b",
+        "x": 109.63,
+        "y": 3.0,
+        "rot90": true,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 1
+      },
+      {
+        "name": "N1-2",
+        "x": 216.26,
+        "y": 3.0,
+        "rot90": false,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 0
+      },
+      {
+        "name": "FSP-R1-1",
+        "x": 3.0,
+        "y": 78.14,
+        "rot90": false,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 2
+      },
+      {
+        "name": "AH-R",
+        "x": 225.5,
+        "y": 78.14,
+        "rot90": false,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 0
+      }
+    ]
+  },
+  {
+    "file": "RevC_balsa-medium_1.5mm_sheet33.dxf",
+    "material": "balsa medium",
+    "t": 1.5,
+    "sheet": [
+      300.0,
+      100.0
+    ],
+    "parts": [
+      {
+        "name": "BH-3a",
+        "x": 3.0,
+        "y": 3.0,
+        "rot90": false,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 1
+      },
+      {
+        "name": "RI-N2",
+        "x": 111.65,
+        "y": 3.0,
+        "rot90": true,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 0
+      },
+      {
+        "name": "RO-TL",
+        "x": 224.74,
+        "y": 3.0,
+        "rot90": false,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 0
+      },
+      {
+        "name": "RO-M3U",
+        "x": 3.0,
+        "y": 69.65,
+        "rot90": false,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 2
+      },
+      {
+        "name": "FSP-R2-1",
+        "x": 145.7,
+        "y": 80.04,
+        "rot90": false,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 1
+      }
+    ]
+  },
+  {
+    "file": "RevC_balsa-medium_1.5mm_sheet34.dxf",
+    "material": "balsa medium",
+    "t": 1.5,
+    "sheet": [
+      300.0,
+      100.0
+    ],
+    "parts": [
+      {
+        "name": "LI-N2",
+        "x": 3.0,
+        "y": 3.0,
+        "rot90": true,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 0
+      },
+      {
+        "name": "RUDDER-1",
+        "x": 116.09,
+        "y": 3.0,
+        "rot90": true,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 1
+      },
+      {
+        "name": "LO-NU",
+        "x": 116.09,
+        "y": 42.89,
+        "rot90": false,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 2
+      },
+      {
+        "name": "FSP-C-1",
+        "x": 3.0,
+        "y": 80.79,
+        "rot90": false,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 2
+      },
+      {
+        "name": "B1-2b",
+        "x": 282.09,
+        "y": 3.0,
+        "rot90": false,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 0
+      }
+    ]
+  },
+  {
+    "file": "RevC_balsa-medium_1.5mm_sheet35.dxf",
+    "material": "balsa medium",
+    "t": 1.5,
+    "sheet": [
+      300.0,
+      100.0
+    ],
+    "parts": [
+      {
+        "name": "BH-1a",
+        "x": 3.0,
+        "y": 3.0,
+        "rot90": true,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 1
+      },
+      {
+        "name": "BH-4b",
+        "x": 104.28,
+        "y": 3.0,
+        "rot90": true,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 1
+      },
+      {
+        "name": "N1-3",
+        "x": 205.56,
+        "y": 3.0,
+        "rot90": true,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 0
+      },
+      {
+        "name": "FSP-L1-1",
+        "x": 3.0,
+        "y": 77.62,
+        "rot90": false,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 2
+      },
+      {
+        "name": "B4-2b",
+        "x": 280.7,
+        "y": 3.0,
+        "rot90": false,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 0
+      }
+    ]
+  },
+  {
+    "file": "RevC_balsa-medium_1.5mm_sheet36.dxf",
+    "material": "balsa medium",
+    "t": 1.5,
+    "sheet": [
+      300.0,
+      100.0
+    ],
+    "parts": [
+      {
+        "name": "FL-N1",
+        "x": 3.0,
+        "y": 3.0,
+        "rot90": true,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 3
+      },
+      {
+        "name": "B1-1b",
+        "x": 83.48,
+        "y": 3.0,
+        "rot90": true,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 1
+      },
+      {
+        "name": "B1-3a",
+        "x": 83.48,
+        "y": 51.0,
+        "rot90": true,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 1
+      },
+      {
+        "name": "B4-1b",
+        "x": 190.94,
+        "y": 3.0,
+        "rot90": true,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 1
+      },
+      {
+        "name": "B4-3a",
+        "x": 190.94,
+        "y": 51.0,
+        "rot90": true,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 1
+      },
+      {
+        "name": "RO-TU",
+        "x": 3.0,
+        "y": 69.15,
+        "rot90": false,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 1
+      }
+    ]
+  },
+  {
+    "file": "RevC_balsa-medium_1.5mm_sheet37.dxf",
+    "material": "balsa medium",
+    "t": 1.5,
+    "sheet": [
+      300.0,
+      100.0
+    ],
+    "parts": [
+      {
+        "name": "B1-2a",
+        "x": 3.0,
+        "y": 3.0,
+        "rot90": false,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 2
+      },
+      {
+        "name": "B4-2a",
+        "x": 3.0,
+        "y": 48.0,
+        "rot90": false,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 2
+      },
+      {
+        "name": "BH-1b",
+        "x": 116.0,
+        "y": 3.0,
+        "rot90": true,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 1
+      },
+      {
+        "name": "LI-M5",
+        "x": 116.0,
+        "y": 52.83,
+        "rot90": true,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 2
+      },
+      {
+        "name": "LI-M3U",
+        "x": 223.1,
+        "y": 3.0,
+        "rot90": true,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 1
+      },
+      {
+        "name": "LO-TU",
+        "x": 223.1,
+        "y": 56.0,
+        "rot90": false,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 1
+      }
+    ]
+  },
+  {
+    "file": "RevC_balsa-medium_1.5mm_sheet38.dxf",
+    "material": "balsa medium",
+    "t": 1.5,
+    "sheet": [
+      300.0,
+      100.0
+    ],
+    "parts": [
+      {
+        "name": "BH-4a",
+        "x": 3.0,
+        "y": 3.0,
+        "rot90": true,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 1
+      },
+      {
+        "name": "RI-M5",
+        "x": 3.0,
+        "y": 52.83,
+        "rot90": true,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 2
+      },
+      {
+        "name": "FL-M4",
+        "x": 104.28,
+        "y": 3.0,
+        "rot90": true,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 1
+      },
+      {
+        "name": "BH-3b",
+        "x": 110.1,
+        "y": 41.7,
+        "rot90": false,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 3
+      },
+      {
+        "name": "EF-2",
+        "x": 218.75,
+        "y": 3.0,
+        "rot90": false,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 2
+      },
+      {
+        "name": "FSP-R2-2",
+        "x": 110.1,
+        "y": 79.33,
+        "rot90": false,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 1
+      },
+      {
+        "name": "B1-2c",
+        "x": 281.75,
+        "y": 3.0,
+        "rot90": false,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 0
+      }
+    ]
+  },
+  {
+    "file": "RevC_balsa-medium_1.5mm_sheet39.dxf",
+    "material": "balsa medium",
+    "t": 1.5,
+    "sheet": [
+      300.0,
+      100.0
+    ],
+    "parts": [
+      {
+        "name": "B2-R-1",
+        "x": 3.0,
+        "y": 3.0,
+        "rot90": true,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 1
+      },
+      {
+        "name": "B2-R-3",
+        "x": 3.0,
+        "y": 40.0,
+        "rot90": true,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 1
+      },
+      {
+        "name": "B2-L-1",
+        "x": 108.93,
+        "y": 3.0,
+        "rot90": true,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 1
+      },
+      {
+        "name": "B2-L-3",
+        "x": 108.93,
+        "y": 40.0,
+        "rot90": true,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 1
+      },
+      {
+        "name": "WF-R2",
+        "x": 214.87,
+        "y": 3.0,
+        "rot90": true,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 0
+      },
+      {
+        "name": "WF-L2",
+        "x": 253.96,
+        "y": 3.0,
+        "rot90": true,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 0
+      }
+    ]
+  },
+  {
+    "file": "RevC_balsa-medium_1.5mm_sheet40.dxf",
+    "material": "balsa medium",
+    "t": 1.5,
+    "sheet": [
+      300.0,
+      100.0
+    ],
+    "parts": [
+      {
+        "name": "HF",
+        "x": 3.0,
+        "y": 3.0,
+        "rot90": true,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 8
+      },
+      {
+        "name": "S1a-1",
+        "x": 3.0,
+        "y": 34.92,
+        "rot90": false,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 5
+      },
+      {
+        "name": "S1b-1",
+        "x": 90.0,
+        "y": 34.92,
+        "rot90": false,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 5
+      },
+      {
+        "name": "S1c-1",
+        "x": 177.0,
+        "y": 3.0,
+        "rot90": false,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 5
+      },
+      {
+        "name": "S1d-1",
+        "x": 177.0,
+        "y": 43.0,
+        "rot90": false,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 5
+      },
+      {
+        "name": "TST-2a",
+        "x": 264.0,
+        "y": 3.0,
+        "rot90": false,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 4
+      }
+    ]
+  },
+  {
+    "file": "RevC_balsa-medium_1.5mm_sheet41.dxf",
+    "material": "balsa medium",
+    "t": 1.5,
+    "sheet": [
+      300.0,
+      100.0
+    ],
+    "parts": [
+      {
+        "name": "S2a-1",
+        "x": 3.0,
+        "y": 3.0,
+        "rot90": false,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 5
+      },
+      {
+        "name": "S2b-1",
+        "x": 3.0,
+        "y": 43.0,
+        "rot90": false,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 5
+      },
+      {
+        "name": "S2c-1",
+        "x": 90.0,
+        "y": 3.0,
+        "rot90": false,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 5
+      },
+      {
+        "name": "S2d-1",
+        "x": 90.0,
+        "y": 43.0,
+        "rot90": false,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 5
+      },
+      {
+        "name": "WF-R3",
+        "x": 177.0,
+        "y": 3.0,
+        "rot90": true,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 0
+      },
+      {
+        "name": "WF-L3",
+        "x": 216.09,
+        "y": 3.0,
+        "rot90": true,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 0
+      },
+      {
+        "name": "WF-R4",
+        "x": 255.19,
+        "y": 3.0,
+        "rot90": true,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 0
+      }
+    ]
+  },
+  {
+    "file": "RevC_balsa-medium_1.5mm_sheet42.dxf",
+    "material": "balsa medium",
+    "t": 1.5,
+    "sheet": [
+      300.0,
+      100.0
+    ],
+    "parts": [
+      {
+        "name": "WF-L4",
+        "x": 3.0,
+        "y": 3.0,
+        "rot90": true,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 0
+      },
+      {
+        "name": "WF-R5",
+        "x": 42.09,
+        "y": 3.0,
+        "rot90": true,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 0
+      },
+      {
+        "name": "WF-L5",
+        "x": 81.19,
+        "y": 3.0,
+        "rot90": true,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 0
+      },
+      {
+        "name": "WF-R6",
+        "x": 120.28,
+        "y": 3.0,
+        "rot90": true,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 0
+      },
+      {
+        "name": "WF-L6",
+        "x": 159.38,
+        "y": 3.0,
+        "rot90": true,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 0
+      },
+      {
+        "name": "WF-R7",
+        "x": 198.47,
+        "y": 3.0,
+        "rot90": true,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 0
+      },
+      {
+        "name": "WF-L7",
+        "x": 237.56,
+        "y": 3.0,
+        "rot90": true,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 0
+      },
+      {
+        "name": "RI-M3U",
+        "x": 3.0,
+        "y": 62.5,
+        "rot90": true,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 1
+      },
+      {
+        "name": "B2-L-2b",
+        "x": 276.66,
+        "y": 3.0,
+        "rot90": false,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 0
+      }
+    ]
+  },
+  {
+    "file": "RevC_balsa-medium_1.5mm_sheet43.dxf",
+    "material": "balsa medium",
+    "t": 1.5,
+    "sheet": [
+      300.0,
+      100.0
+    ],
+    "parts": [
+      {
+        "name": "WF-L8",
+        "x": 3.0,
+        "y": 3.0,
+        "rot90": true,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 0
+      },
+      {
+        "name": "WR-R1",
+        "x": 42.09,
+        "y": 3.0,
+        "rot90": true,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 0
+      },
+      {
+        "name": "WR-L1",
+        "x": 81.22,
+        "y": 3.0,
+        "rot90": true,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 0
+      },
+      {
+        "name": "WF-R1",
+        "x": 120.35,
+        "y": 3.0,
+        "rot90": true,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 0
+      },
+      {
+        "name": "WF-L1",
+        "x": 159.44,
+        "y": 3.0,
+        "rot90": true,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 0
+      },
+      {
+        "name": "WF-R9",
+        "x": 198.54,
+        "y": 3.0,
+        "rot90": true,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 0
+      },
+      {
+        "name": "WF-L9",
+        "x": 237.63,
+        "y": 3.0,
+        "rot90": true,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 0
+      },
+      {
+        "name": "B4-2c",
+        "x": 276.73,
+        "y": 3.0,
+        "rot90": false,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 0
+      }
+    ]
+  },
+  {
+    "file": "RevC_balsa-medium_1.5mm_sheet44.dxf",
+    "material": "balsa medium",
+    "t": 1.5,
+    "sheet": [
+      300.0,
+      100.0
+    ],
+    "parts": [
+      {
+        "name": "TRAY-2b",
+        "x": 3.0,
+        "y": 3.0,
+        "rot90": true,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 4
+      },
+      {
+        "name": "WF-R1D",
+        "x": 46.0,
+        "y": 3.0,
+        "rot90": true,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 0
+      },
+      {
+        "name": "WF-L1D",
+        "x": 85.05,
+        "y": 3.0,
+        "rot90": true,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 0
+      },
+      {
+        "name": "B2-L-2a",
+        "x": 124.11,
+        "y": 3.0,
+        "rot90": false,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 1
+      },
+      {
+        "name": "TST-2b",
+        "x": 161.11,
+        "y": 3.0,
+        "rot90": false,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 4
+      }
+    ]
+  },
+  {
+    "file": "RevC_birch-ply_1.5mm_sheet01.dxf",
+    "material": "birch ply",
+    "t": 1.5,
+    "sheet": [
+      300.0,
+      300.0
+    ],
+    "parts": [
+      {
+        "name": "FS-1",
+        "x": 3.0,
+        "y": 3.0,
+        "rot90": false,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 5
+      },
+      {
+        "name": "FS-2",
+        "x": 3.0,
+        "y": 118.0,
+        "rot90": true,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 5
+      },
+      {
+        "name": "FS-3",
+        "x": 116.0,
+        "y": 3.0,
+        "rot90": false,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 5
+      },
+      {
+        "name": "RO-MP",
+        "x": 3.0,
+        "y": 231.0,
+        "rot90": true,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 0
+      },
+      {
+        "name": "LI-M2G",
+        "x": 108.88,
+        "y": 231.0,
+        "rot90": false,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 3
+      },
+      {
+        "name": "FW-1",
+        "x": 229.0,
+        "y": 3.0,
+        "rot90": false,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 7
+      },
+      {
+        "name": "FW-2",
+        "x": 229.0,
+        "y": 61.1,
+        "rot90": true,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 7
+      },
+      {
+        "name": "SK3",
+        "x": 108.88,
+        "y": 281.0,
+        "rot90": false,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 0
+      },
+      {
+        "name": "RI-M3G",
+        "x": 229.0,
+        "y": 117.7,
+        "rot90": true,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 1
+      },
+      {
+        "name": "SK2",
+        "x": 221.88,
+        "y": 154.7,
+        "rot90": false,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 0
+      },
+      {
+        "name": "SK1",
+        "x": 221.88,
+        "y": 172.7,
+        "rot90": false,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 0
+      },
+      {
+        "name": "RI-M2G",
+        "x": 118.0,
+        "y": 118.0,
+        "rot90": true,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 1
+      },
+      {
+        "name": "PAD-S1",
+        "x": 118.0,
+        "y": 135.0,
+        "rot90": false,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 0
+      },
+      {
+        "name": "TR1R-1",
+        "x": 166.5,
+        "y": 118.0,
+        "rot90": false,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 1
+      },
+      {
+        "name": "TR1R-2",
+        "x": 191.5,
+        "y": 118.0,
+        "rot90": true,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 1
+      },
+      {
+        "name": "TR1L-1",
+        "x": 118.0,
+        "y": 190.7,
+        "rot90": false,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 1
+      },
+      {
+        "name": "TR1L-2",
+        "x": 118.0,
+        "y": 153.0,
+        "rot90": true,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 1
+      },
+      {
+        "name": "TR2R-1",
+        "x": 143.0,
+        "y": 190.7,
+        "rot90": false,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 1
+      },
+      {
+        "name": "TR2R-2",
+        "x": 143.0,
+        "y": 153.0,
+        "rot90": true,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 1
+      },
+      {
+        "name": "TR2L-1",
+        "x": 168.0,
+        "y": 190.7,
+        "rot90": false,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 1
+      },
+      {
+        "name": "TR2L-2",
+        "x": 193.0,
+        "y": 143.0,
+        "rot90": true,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 1
+      },
+      {
+        "name": "PAD-S2",
+        "x": 168.0,
+        "y": 168.0,
+        "rot90": false,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 0
+      },
+      {
+        "name": "SD-R-1",
+        "x": 168.0,
+        "y": 143.0,
+        "rot90": false,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 1
+      },
+      {
+        "name": "SD-R-2",
+        "x": 193.0,
+        "y": 186.0,
+        "rot90": true,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 1
+      },
+      {
+        "name": "SD-L-1",
+        "x": 211.88,
+        "y": 209.0,
+        "rot90": false,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 1
+      },
+      {
+        "name": "SD-L-2",
+        "x": 211.88,
+        "y": 232.0,
+        "rot90": true,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 1
+      },
+      {
+        "name": "S1BR-1",
+        "x": 118.0,
+        "y": 178.0,
+        "rot90": false,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 0
+      },
+      {
+        "name": "S1BR-2",
+        "x": 3.0,
+        "y": 286.0,
+        "rot90": false,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 0
+      },
+      {
+        "name": "S1BL-1",
+        "x": 34.0,
+        "y": 286.0,
+        "rot90": false,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 0
+      },
+      {
+        "name": "S1BL-2",
+        "x": 65.0,
+        "y": 286.0,
+        "rot90": false,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 0
+      },
+      {
+        "name": "S2BR-1",
+        "x": 118.0,
+        "y": 215.7,
+        "rot90": false,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 0
+      },
+      {
+        "name": "S2BR-2",
+        "x": 149.0,
+        "y": 215.7,
+        "rot90": false,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 0
+      },
+      {
+        "name": "S2BL-1",
+        "x": 180.0,
+        "y": 215.7,
+        "rot90": false,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 0
+      },
+      {
+        "name": "S2BL-2",
+        "x": 216.0,
+        "y": 190.7,
+        "rot90": false,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 0
+      },
+      {
+        "name": "HORN-E",
+        "x": 200.5,
+        "y": 168.0,
+        "rot90": true,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 1
+      },
+      {
+        "name": "HORN-R",
+        "x": 277.5,
+        "y": 117.7,
+        "rot90": false,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 1
+      },
+      {
+        "name": "FLAPSTOP",
+        "x": 247.0,
+        "y": 190.7,
+        "rot90": true,
+        "grain_sheet_axis": "X (300 mm)",
+        "n_inner": 0
+      }
+    ]
+  }
+]

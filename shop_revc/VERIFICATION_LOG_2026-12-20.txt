@@ -1,0 +1,266 @@
+================================================================
+  NAC 2026-27 WATER-DROP REV C — FULL VERIFICATION SUITE
+================================================================
+[1/9] Joint geometry check (check_joints.py)
+FL-N1 / FL-N2      OK       gaps []  overlaps []
+FL-M1 / FL-M2      OK       gaps []  overlaps []
+FL-M2 / FL-M3      OK       gaps []  overlaps []
+FL-M3 / FL-M4      OK       gaps []  overlaps []
+HN-R / HN-L        OK       gaps []  overlaps []
+FSP-C / FSP-R1     OK       gaps []  overlaps []
+FSP-R1 / FSP-R2    OK       gaps []  overlaps []
+FSP-L1 / FSP-C     OK       gaps []  overlaps []
+FSP-L2 / FSP-L1    OK       gaps []  overlaps []
+JB-A / JB-B        OK       gaps []  overlaps []
+JB-B / JB-C        OK       gaps []  overlaps []
+JB-C / JB-D1       OK       gaps []  overlaps []
+JB-D1 / JB-D2      OK       gaps []  overlaps []
+WC-F / WC-R        OK       gaps []  overlaps []
+joints checked: 14, mismatched: 0
+[2/9] Rebuild native FreeCAD models (Airframe, Payload, Aircraft)
+Airframe 708.59 [76.962, 1.083, -41.643] parts: 377 multi_solid: []
+[MCP] Auto-start failed: [Errno 48] Address already in use
+Payload 43.286 [87.34, -2.069, -71.617] parts: 24 multi_solid: []
+[MCP] Auto-start failed: [Errno 48] Address already in use
+{'revision': 'Rev C', 'empty_g': 751.8764, 'empty_x_mm': 77.5598, 'empty_cg_mm': [77.5598, 0.902, -43.3685], 'water_g': 996.0, 'water_x_mm': 79.9842, 'water_cg_mm': [79.9842, 0.0, -60.4423], 'full_g': 1747.8764, 'full_x_mm': 78.9413, 'full_cg_mm': [78.9413, 0.388, -53.0977], 'span_mm': 990.0, 'length_mm': 997.5, 'empty_inertia_kg_m2': {'Ixx': 0.0117657, 'Iyy': 0.03826604, 'Izz': 0.0476317, 'Ixy': 1.391e-05, 'Ixz': -0.00230801, 'Iyz': 3.14e-05}, 'full_inertia_kg_m2': {'Ixx': 0.01263248, 'Iyy': 0.04240574, 'Izz': 0.05166399, 'Ixy': 1.485e-05, 'Ixz': -0.00229484, 'Iyz': 2.481e-05}}
+[MCP] Auto-start failed: [Errno 48] Address already in use
+[3/9] Pairwise interference checks (Airframe, Payload, Aircraft)
+Airframe 1465 0 []
+Payload 43 0 []
+Aircraft 119 0 []
+[4/9] Native & STEP OCCT solid validity checks
+Airframe parts: 377 solids: 377 step_solids: 377 multi: []
+Airframe native_errors: 0 step_errors: 0 changes: 0
+Payload parts: 24 solids: 24 step_solids: 24 multi: []
+step_errors BOTTLE BOP check found the following errors:
+Error in Edge: BOPAlgo_InvalidCurveOnSurfa
+step_errors P2-INNER-FLANGE BOP check found the following errors:
+Error in Edge: BOPAlgo_InvalidCurveOnSurfa
+step_errors P3-OUTER-GASKET BOP check found the following errors:
+Error in Edge: BOPAlgo_InvalidCurveOnSurfa
+step_errors P4-BASE-PLATE BOP check found the following errors:
+Error in Edge: BOPAlgo_InvalidCurveOnSurfa
+step_errors P11a-FILL-FLANGE BOP check found the following errors:
+Error in Edge: BOPAlgo_InvalidCurveOnSurfa
+step_errors P11b-FILL-GASKET BOP check found the following errors:
+Error in Edge: BOPAlgo_InvalidCurveOnSurfa
+step_errors P11c-FILL-NUT BOP check found the following errors:
+Error in Edge: BOPAlgo_InvalidCurveOnSurfa
+step_errors WATER BOP check found the following errors:
+Error in Edge: BOPAlgo_InvalidCurveOnSurfa
+Payload native_errors: 0 step_errors: 8 changes: 0
+[5/9] Control-surface & simultaneous extreme sweep checks
+Airframe Aileron-R 11 [0, 0, 0, 0, 0, 0]
+Airframe Aileron-L 11 [0, 0, 0, 0, 0, 0]
+Airframe Elevator 8 [0, 0, 0, 0, 0, 0]
+Airframe Rudder 3 [0, 0, 0, 0, 0, 0]
+Airframe SIM ailR=+15,ailL=-15,elev=-20,rud=-25 0 []
+Airframe SIM ailR=+15,ailL=-15,elev=-20,rud=+25 0 []
+Airframe SIM ailR=+15,ailL=-15,elev=+20,rud=-25 0 []
+Airframe SIM ailR=+15,ailL=-15,elev=+20,rud=+25 0 []
+Airframe SIM ailR=-15,ailL=+15,elev=-20,rud=-25 0 []
+Airframe SIM ailR=-15,ailL=+15,elev=-20,rud=+25 0 []
+Airframe SIM ailR=-15,ailL=+15,elev=+20,rud=-25 0 []
+Airframe SIM ailR=-15,ailL=+15,elev=+20,rud=+25 0 []
+Payload Door 2 []
+Aircraft Aileron-R 11 []
+Aircraft Aileron-L 11 []
+Aircraft Elevator 8 []
+Aircraft Rudder 3 []
+Aircraft Door 2 []
+[6/9] Payload geometry, door sweep & release physics verification
+24 valid single solids (0 native BOP errors). Overlap >0.001 mm³: []
+Cavity 1011.786 mL (ullage 11.786 mL), water 1000.0000 mL, CoM X 79.984, Y 0.000, Z -60.442 mm
+Hardware dry mass: Main-round flight 40.557 g (+0.20 g kick spring = 40.757 g) | Qualifier (pin+flag IN) 43.086 g [P10-SAFETY 2.028 g, P10-FLAG 0.500 g]
+P2-INNER-FLANGE neck-passage circumscribing Ø = 20.504 mm (neck bore 21.0 mm)
+Decoupled seat: P4 lip Z=-107.500 mm (protrusion 0.500 mm below plate -107.0), P2 stem end Z=-106.800 mm (recess +0.200 mm above shelf), closed gap 2.100 mm, free foam 3.00 mm -> squeeze 0.900 mm (30.0%)
+Fill/vent: 6 x Ø2.3 mm = 24.93 mm², cap XMax=-2.046 mm (<= -2.0 wing LE), knob ZMax=-6.700 mm (<= -6.70, hatch inner -6.50), umbrella overlap 1.05 mm
+Linkage: arm travel 13.435 mm (spec 12.0 mm, tab clear 11.8 mm), symmetric lateral ±1.392 mm; P10 ring Y=[-66.0, -56.0] (outside wall -55.0), P10-FLAG Y=[-126.1, -66.1]
+Including saved Rev C Airframe.FCStd in door sweep
+Sampled flap + EVA rotation to 150 deg clear (0 overlaps > 0.001 mm³)
+Drain pitch=-3.0° n=0.8g Cd=0.75: 12.945 s (+0.000 vs revc_release), puddle 6.31 g (+film 7.50 g)
+Drain pitch=-3.0° n=0.8g Cd=0.80: 12.426 s (-0.000 vs revc_release), puddle 6.31 g (+film 7.50 g)
+Drain pitch=-3.0° n=1.0g Cd=0.75: 11.535 s (+0.000 vs revc_release), puddle 6.31 g (+film 7.50 g)
+Drain pitch=-3.0° n=1.0g Cd=0.80: 11.074 s (-0.000 vs revc_release), puddle 6.31 g (+film 7.50 g)
+Drain pitch=+0.0° n=0.8g Cd=0.75: 13.052 s (+0.000 vs revc_release), puddle 0.75 g (+film 1.94 g)
+Drain pitch=+0.0° n=0.8g Cd=0.80: 12.533 s (+0.001 vs revc_release), puddle 0.75 g (+film 1.94 g)
+Drain pitch=+0.0° n=1.0g Cd=0.75: 11.632 s (-0.000 vs revc_release), puddle 0.75 g (+film 1.94 g)
+Drain pitch=+0.0° n=1.0g Cd=0.80: 11.170 s (-0.000 vs revc_release), puddle 0.75 g (+film 1.94 g)
+Drain pitch=+3.0° n=0.8g Cd=0.75: 12.114 s (+0.000 vs revc_release), puddle 3.64 g (+film 4.83 g)
+Drain pitch=+3.0° n=0.8g Cd=0.80: 11.588 s (+0.000 vs revc_release), puddle 3.64 g (+film 4.83 g)
+Drain pitch=+3.0° n=1.0g Cd=0.75: 10.791 s (+0.000 vs revc_release), puddle 3.64 g (+film 4.83 g)
+Drain pitch=+3.0° n=1.0g Cd=0.80: 10.324 s (-0.000 vs revc_release), puddle 3.64 g (+film 4.83 g)
+ALL REV C PAYLOAD VERIFICATION CHECKS PASSED.
+{
+  "payload_revision": "Rev C",
+  "saved_airframe_is_revc": true,
+  "stop_bottle_gap_mm": {
+    "FS-1": 4.5,
+    "FS-2": 3.0,
+    "FS-3": 1.5
+  },
+  "first_revc_ref_door_contact": [
+    [
+      152,
+      "P6-FLAP",
+      "REF-FLAPSTOP",
+      0.09678
+    ]
+  ],
+  "first_saved_airframe_door_contact": [
+    [
+      152,
+      "P6-FLAP",
+      "FLAPSTOP",
+      0.09678
+    ]
+  ]
+}
+Wrote 24 drain cases to /Users/jagathsrujan/Documents/Codex/nac26-waterdrop/aircraft/freecad/out/installed.json
+=== REV C PAYLOAD & RELEASE PHYSICS SUMMARY ===
+Dry mass: Main-round flight = 40.557 g (+0.2 g spring = 40.757 g) | Qualifier (pin+flag IN) = 43.086 g | Water = 1000.000 mL @ X=79.98, Z=-60.44
+Z-stack squeeze: CAD nom=0.90, As-built nom=0.80, RSS min=0.471, WC min(0/0.2/0.4 shim)=0.25/0.45/0.65, WC max=1.25 mm
+Hydrostatic: 10g=8.52 kPa (2.00 N), 15g=12.78 kPa (3.00 N)
+  EV30_soft            | nom32: sig= 27.1 kPa (15g F-mgn=1.13, Ftot=4.0N) | WCmin(0): sig= 9.2 kPa (10g F-mgn=0.58) | WCmin(+0.2): sig=16.6 kPa (15g F-mgn=0.69)
+  EV45_nominal         | nom32: sig= 41.4 kPa (15g F-mgn=1.72, Ftot=5.2N) | WCmin(0): sig=13.3 kPa (10g F-mgn=0.83) | WCmin(+0.2): sig=23.9 kPa (15g F-mgn=1.00)
+  craft_EVA_stiff_est  | nom32: sig= 54.2 kPa (15g F-mgn=2.26, Ftot=6.8N) | WCmin(0): sig=17.3 kPa (10g F-mgn=1.08) | WCmin(+0.2): sig=31.1 kPa (15g F-mgn=1.30)
+Linkage: travel=13.435 mm (req 11.8 mm), lat=±1.392 mm, max_phi=4.26 deg, J_max(mu=0.3/0.4/0.5)=0.079/0.105/0.131
+  Servo nom_EV45_32mm_mu04              : F_gk= 5.18 N, F_pull= 2.26 N, mgn(5V/4.8V/50%4.8V)=13.04/12.58/6.29
+  Servo nom_EV45_22mm_mu04              : F_gk= 5.18 N, F_pull= 2.26 N, mgn(5V/4.8V/50%4.8V)=13.04/12.58/6.29
+  Servo worst_EV45_max_32mm_mu05        : F_gk= 9.69 N, F_pull= 5.20 N, mgn(5V/4.8V/50%4.8V)=5.66/5.46/2.73
+  Servo worst_EV45_max_22mm_mu05        : F_gk= 8.49 N, F_pull= 4.58 N, mgn(5V/4.8V/50%4.8V)=6.43/6.20/3.10
+  Servo extreme_craftEVA_max_32mm_mu05  : F_gk=10.61 N, F_pull= 5.68 N, mgn(5V/4.8V/50%4.8V)=5.19/5.00/2.50
+  Servo extreme_craftEVA_max_22mm_mu05  : F_gk=10.47 N, F_pull= 5.61 N, mgn(5V/4.8V/50%4.8V)=5.25/5.07/2.53
+Umbrella (Roark): Rev C 20A/25A/30A crack=7.35/9.27/11.47 Pa, full_lift=12.69/16.01/19.8 Pa | Rev B old 30A/50A crack=1035.43/2225.91 Pa
+Residual (-3/0/+3 deg puddle): Rev C=6.31/0.75/3.64 g (max+film -3..+3=7.49 g, band<10g=[-3.75, 5.5]) | Rev B=8.63/2.79/5.38 g
+  Drain pitch=-3.0 n=0.80g Cd=0.75: t_drain=12.95s (+lat=13.18s), puddle=6.31g (+film=7.49g)
+  Drain pitch=-3.0 n=0.80g Cd=0.80: t_drain=12.43s (+lat=12.66s), puddle=6.31g (+film=7.49g)
+  Drain pitch=-3.0 n=1.00g Cd=0.75: t_drain=11.54s (+lat=11.77s), puddle=6.31g (+film=7.49g)
+  Drain pitch=-3.0 n=1.00g Cd=0.80: t_drain=11.07s (+lat=11.31s), puddle=6.31g (+film=7.49g)
+  Drain pitch=-3.0 n=1.15g Cd=0.75: t_drain=10.74s (+lat=10.97s), puddle=6.31g (+film=7.49g)
+  Drain pitch=-3.0 n=1.15g Cd=0.80: t_drain=10.31s (+lat=10.54s), puddle=6.31g (+film=7.49g)
+  Drain pitch=+0.0 n=0.80g Cd=0.75: t_drain=13.05s (+lat=13.29s), puddle=0.75g (+film=1.94g)
+  Drain pitch=+0.0 n=0.80g Cd=0.80: t_drain=12.53s (+lat=12.77s), puddle=0.75g (+film=1.94g)
+  Drain pitch=+0.0 n=1.00g Cd=0.75: t_drain=11.63s (+lat=11.87s), puddle=0.75g (+film=1.94g)
+  Drain pitch=+0.0 n=1.00g Cd=0.80: t_drain=11.17s (+lat=11.40s), puddle=0.75g (+film=1.94g)
+  Drain pitch=+0.0 n=1.15g Cd=0.75: t_drain=10.83s (+lat=11.06s), puddle=0.75g (+film=1.94g)
+  Drain pitch=+0.0 n=1.15g Cd=0.80: t_drain=10.40s (+lat=10.63s), puddle=0.75g (+film=1.94g)
+  Drain pitch=+3.0 n=0.80g Cd=0.75: t_drain=12.11s (+lat=12.35s), puddle=3.64g (+film=4.83g)
+  Drain pitch=+3.0 n=0.80g Cd=0.80: t_drain=11.59s (+lat=11.82s), puddle=3.64g (+film=4.83g)
+  Drain pitch=+3.0 n=1.00g Cd=0.75: t_drain=10.79s (+lat=11.03s), puddle=3.64g (+film=4.83g)
+  Drain pitch=+3.0 n=1.00g Cd=0.80: t_drain=10.32s (+lat=10.56s), puddle=3.64g (+film=4.83g)
+  Drain pitch=+3.0 n=1.15g Cd=0.75: t_drain=10.04s (+lat=10.28s), puddle=3.64g (+film=4.83g)
+  Drain pitch=+3.0 n=1.15g Cd=0.80: t_drain= 9.61s (+lat= 9.84s), puddle=3.64g (+film=4.83g)
+[7/9] Shop DXF/STL/Jigs export & independent Shapely DXF audit
+=== 1. Exporting Rev C Shop Laser DXFs ===
+  balsa medium   1.5 mm: 190 parts on 44 sheet(s) of 300 x 100
+  birch ply      1.5 mm:  37 parts on 1 sheet(s) of 300 x 300
+=== 2. Exporting Rev C Kerf Test Coupons ===
+  Exported 2 kerf coupons -> /Users/jagathsrujan/Documents/Codex/nac26-waterdrop/shop_revc/laser/kerf_coupons
+=== 3. Exporting & Auditing Watertight Rev C STLs ===
+  airframe: 12 watertight STLs (all single-component, fit 256 mm bed)
+  reservoir: 11 watertight STLs (all single-component, fit 256 mm bed)
+  jigs: 43 watertight STLs (all single-component, fit 256 mm bed)
+=== 4. Running Independent DXF Audit (Shapely) ===
+  DXF audit PASS: 227 parts, 45 sheets, 858 closed loops
+Wrote /Users/jagathsrujan/Documents/Codex/nac26-waterdrop/shop_revc/SHOP_AUDIT.json
+/Users/jagathsrujan/Documents/Codex/nac26-waterdrop/shop_revc/laser: 227 parts, 45 sheets, 858 closed loops, FS={'FS-1': [22.0, 22.0], 'FS-2': [22.0, 22.0], 'FS-3': [22.0, 22.0]}, bridges=8
+227 parts 45 sheets
+/Users/jagathsrujan/Documents/Codex/nac26-waterdrop/aircraft/freecad/review_dxf: 227 parts, 45 sheets, 858 closed loops, FS={'FS-1': [22.0, 22.0], 'FS-2': [22.0, 22.0], 'FS-3': [22.0, 22.0]}, bridges=8
+[8/9] Coupled MIT AVL 3.52 flight dynamics, eigenmodes & mission
+Downloading scipy (19.5MiB)
+ Downloaded scipy
+Installed 12 packages in 85ms
+=== 1. Reconciling Rev C Mass, 3D CG & Inertia ===
+  Qualifier dry: 751.8764 g, CG = [ 77.5598   0.902  -43.3685] mm
+  Main dry     : 749.3477 g, CG = [ 77.6393   1.0541 -43.1403] mm (removed 2.5287 g)
+  Bottle slice vs OCCT WATER level CG diff: 0.0308 mm
+  Main full (level): 1745.3477 g, CG = [ 78.9807   0.4526 -53.0312] mm
+  Main full I_AVL (decoupled Ixx_w=0): Ixx=0.01188, Iyy=0.04240, Izz=0.05166, Jxz=+0.00229 kg*m^2
+  Main full I_AVL (rigid water)      : Ixx=0.01262 kg*m^2
+
+=== 2. Running Coupled 3D Trim & Balance Matrix (Fresh MIT AVL 3.52) ===
+  [1.15] 100%           W=996.0g V=14.0: CG=(79.33, -53.02) Xnp=121.21 SM=14.96% FluidSM=14.72% α=+2.50° δe=+1.50° Vs1.58=8.99
+  [1.15] 85%            W=846.6g V=14.0: CG=(80.34, -55.01) Xnp=120.23 SM=14.25% FluidSM=13.00% α=+1.73° δe=+1.96° Vs1.58=8.59
+  [1.15] 75%            W=747.0g V=14.0: CG=(80.34, -55.90) Xnp=119.56 SM=14.01% FluidSM=12.47% α=+1.22° δe=+2.19° Vs1.58=8.32
+  [1.15] 65%            W=647.4g V=14.0: CG=(79.98, -56.43) Xnp=118.89 SM=13.90% FluidSM=12.08% α=+0.73° δe=+2.39° Vs1.58=8.04
+  [1.15] 50%            W=498.0g V=14.0: CG=(78.48, -56.49) Xnp=117.87 SM=14.07% FluidSM=11.97% α=-0.01° δe=+2.62° Vs1.58=7.60
+  [1.15] 25%            W=249.0g V=14.0: CG=(75.83, -53.66) Xnp=116.18 SM=14.41% FluidSM=12.92% α=-1.22° δe=+3.00° Vs1.58=6.82
+  [1.15] residual       W=  7.5g V=14.0: CG=(77.01, -43.68) Xnp=114.82 SM=13.50% FluidSM=13.38% α=-2.42° δe=+3.54° Vs1.58=5.92
+  [1.15] 0%             W=  0.0g V=14.0: CG=(77.64, -43.14) Xnp=114.79 SM=13.27% FluidSM=13.27% α=-2.46° δe=+3.58° Vs1.58=5.89
+  [1.15] residual_decel W=  7.5g V=11.0: CG=(77.53, -43.69) Xnp=117.34 SM=14.22% FluidSM=13.57% α=-0.09° δe=+2.51° Vs1.58=5.92
+  [1.15] 0%_cruise      W=  0.0g V=11.0: CG=(77.64, -43.14) Xnp=117.25 SM=14.15% FluidSM=14.15% α=-0.15° δe=+2.55° Vs1.58=5.89
+
+=== 2b. Adverse Tolerance Sweep (+25/-15 g, +/-3 mm CG, Battery Slide) ===
+  nominal                       : max CG X = 80.34 mm, min Fluid SM = 11.97%
+  dry_plus25g                   : max CG X = 80.37 mm, min Fluid SM = 11.99%
+  dry_minus15g                  : max CG X = 80.32 mm, min Fluid SM = 11.96%
+  dry_cg_aft_3mm                : max CG X = 81.83 mm, min Fluid SM = 11.32%
+  dry_cg_fwd_3mm                : max CG X = 78.85 mm, min Fluid SM = 12.62%
+  adverse_plus25g_aft3mm        : max CG X = 81.89 mm, min Fluid SM = 11.33%
+  adverse_plus25g_aft3mm_battFwd: max CG X = 81.67 mm, min Fluid SM = 11.42%
+  batt_full_fwd_minus126        : max CG X = 80.12 mm, min Fluid SM = 12.07%
+  batt_full_aft_minus106        : max CG X = 81.24 mm, min Fluid SM = 11.57%
+
+=== 3. Deriving Wing & Aircraft CP + Origin-Shift Cross-Check (0 vs 100 mm) ===
+  100%          : CG=79.33 | WingCP_trim=102.18 | AcCP_neut= 64.64 | AcCP_trim= 79.33 | shiftErr(W/A)=0.031/0.0022 mm
+  85%           : CG=80.34 | WingCP_trim=105.22 | AcCP_neut= 59.24 | AcCP_trim= 80.34 | shiftErr(W/A)=0.051/0.0004 mm
+  75%           : CG=80.34 | WingCP_trim=107.58 | AcCP_neut= 55.11 | AcCP_trim= 80.35 | shiftErr(W/A)=0.010/0.0018 mm
+  65%           : CG=79.98 | WingCP_trim=110.34 | AcCP_neut= 50.45 | AcCP_trim= 79.98 | shiftErr(W/A)=0.116/0.0046 mm
+  50%           : CG=78.48 | WingCP_trim=115.16 | AcCP_neut= 42.21 | AcCP_trim= 78.48 | shiftErr(W/A)=0.070/0.0002 mm
+  25%           : CG=75.83 | WingCP_trim=126.51 | AcCP_neut= 23.64 | AcCP_trim= 75.83 | shiftErr(W/A)=0.052/0.0006 mm
+  residual      : CG=77.01 | WingCP_trim=145.49 | AcCP_neut= -4.52 | AcCP_trim= 77.00 | shiftErr(W/A)=0.098/0.0031 mm
+  0%            : CG=77.64 | WingCP_trim=146.21 | AcCP_neut= -5.64 | AcCP_trim= 77.64 | shiftErr(W/A)=0.032/0.0067 mm
+  residual_decel: CG=77.53 | WingCP_trim=116.67 | AcCP_neut= 41.99 | AcCP_trim= 77.53 | shiftErr(W/A)=0.019/0.0008 mm
+  0%_cruise     : CG=77.64 | WingCP_trim=117.23 | AcCP_neut= 41.28 | AcCP_trim= 77.64 | shiftErr(W/A)=0.099/0.0052 mm
+
+=== 4. Computing Full 6-DOF Eigenmodes (State-Space + AVL MODE Cross-Check) ===
+  DATCOM High-Wing: d_pod_eq=125.2 mm -> dClb=-0.0346/rad (eq dihed 4.08°); conservative d_pod=90.5 mm -> dClb=-0.0250/rad (2.95°)
+  100pct_14ms         : SP wn=12.66 z=0.76 | DR wn=5.93 z=0.26 | Roll τ=0.053s | Spiral clean=t2=4.30s, HW=th=31.2s
+  75pct_14ms          : SP wn=12.94 z=0.78 | DR wn=5.93 z=0.25 | Roll τ=0.052s | Spiral clean=t2=4.95s, HW=th=18.9s
+  50pct_14ms          : SP wn=13.62 z=0.80 | DR wn=5.96 z=0.25 | Roll τ=0.052s | Spiral clean=t2=5.72s, HW=th=14.0s
+  25pct_14ms          : SP wn=14.60 z=0.81 | DR wn=5.99 z=0.25 | Roll τ=0.052s | Spiral clean=t2=6.65s, HW=th=11.3s
+  res_14ms            : SP wn=15.62 z=0.85 | DR wn=5.99 z=0.25 | Roll τ=0.051s | Spiral clean=t2=7.72s, HW=th=9.6s
+  0pct_14ms           : SP wn=15.62 z=0.85 | DR wn=5.99 z=0.25 | Roll τ=0.051s | Spiral clean=t2=7.76s, HW=th=9.5s
+  0pct_11ms           : SP wn=12.39 z=0.84 | DR wn=4.86 z=0.27 | Roll τ=0.065s | Spiral clean=t2=4.49s, HW=th=13.2s
+  100pct_14ms_rho105  : SP wn=12.04 z=0.74 | DR wn=5.71 z=0.25 | Roll τ=0.056s | Spiral clean=t2=4.01s, HW=th=47.5s
+
+=== 5. Wing Comparison Trade Study (990x280 0° vs +2.5° Poly vs 990x300 0°/+2.5°) ===
+  Rev C Fitted Polar (100% loaded, CDp=0.012): CD0=0.0312, K=0.0990, e=0.909
+  RevC_280_0deg   : Vs1.05(1.58/1.45)=9.41/9.81 m/s | Spiral σ clean=+0.1610, HW=-0.0222 | Launch 9m/s real h_min=0.47 m
+  W1_280_poly2p5  : Vs1.05(1.58/1.45)=9.44/9.84 m/s | Spiral σ clean=+0.0609, HW=-0.1282 | Launch 9m/s real h_min=0.45 m
+  W2a_300_0deg    : Vs1.05(1.58/1.45)=9.17/9.56 m/s | Spiral σ clean=+0.1650, HW=-0.0104 | Launch 9m/s real h_min=0.63 m
+  W2b_300_poly2p5 : Vs1.05(1.58/1.45)=9.20/9.59 m/s | Spiral σ clean=+0.0658, HW=-0.1162 | Launch 9m/s real h_min=0.61 m
+
+=== 6. Real-World Effects & Transient Slosh ===
+  Thrust downthrust Δδe (loaded cruise/full climb): -0.14° / -0.46°
+  Open door 152° (loaded): ΔCD=0.0028, Δδe=-0.03° (90° transient: -0.06°)
+  Slosh 25pct: f_lon=0.88 Hz (f/fSP=0.41), f_lat=2.72 Hz (f/fDR=2.87), 5° gust elev=0.39°, 30° uncoord ail=0.22°
+  Slosh 50pct: f_lon=0.98 Hz (f/fSP=0.45), f_lat=2.91 Hz (f/fDR=3.07), 5° gust elev=0.49°, 30° uncoord ail=0.29°
+  Slosh 75pct: f_lon=1.44 Hz (f/fSP=0.66), f_lat=3.25 Hz (f/fDR=3.43), 5° gust elev=0.40°, 30° uncoord ail=0.23°
+
+=== 7. Hand-Launch Height-Loss Simulation (Ideal vs Realistic) ===
+  rho115_clmax158 : min throw (0.3m clr) ideal=6.94, prespool+delay=7.82, realistic=8.74 m/s | h_min@9m/s id=1.80m, ps=1.05m, rl=0.47m
+  rho105_clmax158 : min throw (0.3m clr) ideal=7.52, prespool+delay=8.41, realistic=9.34 m/s | h_min@9m/s id=1.72m, ps=0.75m, rl=0.05m
+  rho115_clmax145 : min throw (0.3m clr) ideal=7.39, prespool+delay=8.22, realistic=9.15 m/s | h_min@9m/s id=1.74m, ps=0.88m, rl=0.19m
+  rho105_clmax145 : min throw (0.3m clr) ideal=7.99, prespool+delay=8.82, realistic=9.76 m/s | h_min@9m/s id=1.44m, ps=0.46m, rl=0.00m
+
+=== 8. V-n Diagram & R7 10 m/s Gust Loads ===
+  loaded_rho115 : VC=19.9 m/s | 14m/s 5g=+2.44/-0.44 | 14m/s R7 10m/s=+3.88/-1.88 (aero cap +2.43g)
+  empty_rho115  : VC=20.7 m/s | 14m/s 5g=+3.32/-1.32 | 14m/s R7 10m/s=+5.64/-3.64 (aero cap +5.65g)
+  loaded_rho105 : VC=19.9 m/s | 14m/s 5g=+2.35/-0.35 | 14m/s R7 10m/s=+3.71/-1.71 (aero cap +2.22g)
+
+=== 9. Propulsion, BEC/Thermal Limits, Release Run & Full-Water Return ===
+  Venue Fresh T/W (Main 749.3g / Qual 751.9g): 1.109 / 1.105 (<=1.50) | Bengaluru: 1.047 (<=1.37)
+  Loaded ROC (1.15 / 1.05): 1.92 / 1.74 m/s
+  Release run (1g 11.40s): const 14m/s=159.7m (end α=-2.46°, res=6.1g) | decel 14→11=142.6m (end α=-0.15°, res=2.0g)
+  Mission: 123.6 s, 134.1 mAh / 800 mAh | Full-water 180s return: 278.0 mAh, V_app=11.68 m/s, KE=119.1 J
+
+Wrote /Users/jagathsrujan/Documents/Codex/nac26-waterdrop/analysis/freecad_flight/revc_flight_results.json
+Generating publication-grade figures (PNG + SVG)...
+Wrote figures in /Users/jagathsrujan/Documents/Codex/nac26-waterdrop/analysis/freecad_flight/fig_revc
+[9/9] Dimensioned technical drawings (and optional FEA / CAD views)
+Generated 5 Rev C technical drawings (PNG + SVG) in /Users/jagathsrujan/Documents/Codex/nac26-waterdrop/shop_revc/drawings
+================================================================
+  ALL REV C DIGITAL CHECKS COMPLETED SUCCESSFULLY
+================================================================
