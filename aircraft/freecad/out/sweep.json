@@ -1,0 +1,46 @@
+{
+ "Aileron-R": {
+  "moving_parts": 11,
+  "airframe_overlaps_mm3": {
+   "-15": [],
+   "-10": [],
+   "-5": [],
+   "5": [],
+   "10": [],
+   "15": []
+  }
+ },
+ "Aileron-L": {
+  "moving_parts": 11,
+  "airframe_overlaps_mm3": {
+   "-15": [],
+   "-10": [],
+   "-5": [],
+   "5": [],
+   "10": [],
+   "15": []
+  }
+ },
+ "Elevator": {
+  "moving_parts": 8,
+  "airframe_overlaps_mm3": {
+   "-15": [],
+   "-10": [],
+   "-5": [],
+   "5": [],
+   "10": [],
+   "15": []
+  }
+ },
+ "Rudder": {
+  "moving_parts": 3,
+  "airframe_overlaps_mm3": {
+   "-15": [],
+   "-10": [],
+   "-5": [],
+   "5": [],
+   "10": [],
+   "15": []
+  }
+ }
+}

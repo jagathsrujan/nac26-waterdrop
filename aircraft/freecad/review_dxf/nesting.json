@@ -1,0 +1,1853 @@
+[
+ {
+  "file": "balsa-medium_1.5mm_sheet01.dxf",
+  "material": "balsa medium",
+  "t": 1.5,
+  "sheet": [
+   300.0,
+   100.0
+  ],
+  "parts": [
+   {
+    "name": "STAB-R-1",
+    "x": 3.0,
+    "y": 3.0,
+    "rot90": true
+   },
+   {
+    "name": "EF-1",
+    "x": 252.5,
+    "y": 3.0,
+    "rot90": true
+   }
+  ]
+ },
+ {
+  "file": "balsa-medium_1.5mm_sheet02.dxf",
+  "material": "balsa medium",
+  "t": 1.5,
+  "sheet": [
+   300.0,
+   100.0
+  ],
+  "parts": [
+   {
+    "name": "STAB-R-2",
+    "x": 3.0,
+    "y": 3.0,
+    "rot90": true
+   },
+   {
+    "name": "EF-3",
+    "x": 252.5,
+    "y": 3.0,
+    "rot90": true
+   }
+  ]
+ },
+ {
+  "file": "balsa-medium_1.5mm_sheet03.dxf",
+  "material": "balsa medium",
+  "t": 1.5,
+  "sheet": [
+   300.0,
+   100.0
+  ],
+  "parts": [
+   {
+    "name": "STAB-L-1",
+    "x": 3.0,
+    "y": 3.0,
+    "rot90": true
+   },
+   {
+    "name": "WR-L2",
+    "x": 252.5,
+    "y": 3.0,
+    "rot90": true
+   },
+   {
+    "name": "A437-L",
+    "x": 252.5,
+    "y": 63.2,
+    "rot90": false
+   },
+   {
+    "name": "AH-R",
+    "x": 252.5,
+    "y": 80.9,
+    "rot90": false
+   }
+  ]
+ },
+ {
+  "file": "balsa-medium_1.5mm_sheet04.dxf",
+  "material": "balsa medium",
+  "t": 1.5,
+  "sheet": [
+   300.0,
+   100.0
+  ],
+  "parts": [
+   {
+    "name": "STAB-L-2",
+    "x": 3.0,
+    "y": 3.0,
+    "rot90": true
+   },
+   {
+    "name": "WR-R3",
+    "x": 252.5,
+    "y": 3.0,
+    "rot90": true
+   },
+   {
+    "name": "AH-L",
+    "x": 252.5,
+    "y": 63.2,
+    "rot90": false
+   }
+  ]
+ },
+ {
+  "file": "balsa-medium_1.5mm_sheet05.dxf",
+  "material": "balsa medium",
+  "t": 1.5,
+  "sheet": [
+   300.0,
+   100.0
+  ],
+  "parts": [
+   {
+    "name": "LO-ML",
+    "x": 3.0,
+    "y": 3.0,
+    "rot90": false
+   }
+  ]
+ },
+ {
+  "file": "balsa-medium_1.5mm_sheet06.dxf",
+  "material": "balsa medium",
+  "t": 1.5,
+  "sheet": [
+   300.0,
+   100.0
+  ],
+  "parts": [
+   {
+    "name": "FIN-1",
+    "x": 3.0,
+    "y": 3.0,
+    "rot90": true
+   },
+   {
+    "name": "FL-M2",
+    "x": 172.6,
+    "y": 3.0,
+    "rot90": true
+   }
+  ]
+ },
+ {
+  "file": "balsa-medium_1.5mm_sheet07.dxf",
+  "material": "balsa medium",
+  "t": 1.5,
+  "sheet": [
+   300.0,
+   100.0
+  ],
+  "parts": [
+   {
+    "name": "FIN-2",
+    "x": 3.0,
+    "y": 3.0,
+    "rot90": true
+   },
+   {
+    "name": "FL-M3",
+    "x": 172.6,
+    "y": 3.0,
+    "rot90": true
+   }
+  ]
+ },
+ {
+  "file": "balsa-medium_1.5mm_sheet08.dxf",
+  "material": "balsa medium",
+  "t": 1.5,
+  "sheet": [
+   300.0,
+   100.0
+  ],
+  "parts": [
+   {
+    "name": "W-TIPCAP-R",
+    "x": 3.0,
+    "y": 3.0,
+    "rot90": false
+   },
+   {
+    "name": "W-TIPCAP-L",
+    "x": 3.0,
+    "y": 45.8,
+    "rot90": false
+   }
+  ]
+ },
+ {
+  "file": "balsa-medium_1.5mm_sheet09.dxf",
+  "material": "balsa medium",
+  "t": 1.5,
+  "sheet": [
+   300.0,
+   100.0
+  ],
+  "parts": [
+   {
+    "name": "RO-M3L",
+    "x": 3.0,
+    "y": 3.0,
+    "rot90": false
+   },
+   {
+    "name": "RO-NL",
+    "x": 145.7,
+    "y": 3.0,
+    "rot90": false
+   },
+   {
+    "name": "A330-L",
+    "x": 145.7,
+    "y": 81.2,
+    "rot90": false
+   },
+   {
+    "name": "A385-R",
+    "x": 190.7,
+    "y": 81.2,
+    "rot90": false
+   },
+   {
+    "name": "A385-L",
+    "x": 235.7,
+    "y": 81.2,
+    "rot90": false
+   }
+  ]
+ },
+ {
+  "file": "balsa-medium_1.5mm_sheet10.dxf",
+  "material": "balsa medium",
+  "t": 1.5,
+  "sheet": [
+   300.0,
+   100.0
+  ],
+  "parts": [
+   {
+    "name": "LO-NL",
+    "x": 3.0,
+    "y": 3.0,
+    "rot90": false
+   },
+   {
+    "name": "FL-N2",
+    "x": 148.5,
+    "y": 3.0,
+    "rot90": true
+   },
+   {
+    "name": "B2-R-2a",
+    "x": 261.2,
+    "y": 3.0,
+    "rot90": false
+   },
+   {
+    "name": "A275-R",
+    "x": 3.0,
+    "y": 81.2,
+    "rot90": false
+   },
+   {
+    "name": "A275-L",
+    "x": 48.0,
+    "y": 81.2,
+    "rot90": false
+   },
+   {
+    "name": "A330-R",
+    "x": 93.0,
+    "y": 81.2,
+    "rot90": false
+   }
+  ]
+ },
+ {
+  "file": "balsa-medium_1.5mm_sheet11.dxf",
+  "material": "balsa medium",
+  "t": 1.5,
+  "sheet": [
+   300.0,
+   100.0
+  ],
+  "parts": [
+   {
+    "name": "FL-T1",
+    "x": 3.0,
+    "y": 3.0,
+    "rot90": true
+   },
+   {
+    "name": "HN-R",
+    "x": 115.2,
+    "y": 3.0,
+    "rot90": false
+   },
+   {
+    "name": "TST-1",
+    "x": 115.2,
+    "y": 66.9,
+    "rot90": true
+   },
+   {
+    "name": "S1a-2",
+    "x": 259.5,
+    "y": 3.0,
+    "rot90": true
+   }
+  ]
+ },
+ {
+  "file": "balsa-medium_1.5mm_sheet12.dxf",
+  "material": "balsa medium",
+  "t": 1.5,
+  "sheet": [
+   300.0,
+   100.0
+  ],
+  "parts": [
+   {
+    "name": "ELEV-R-1",
+    "x": 3.0,
+    "y": 3.0,
+    "rot90": true
+   },
+   {
+    "name": "ELEV-R-2",
+    "x": 3.0,
+    "y": 45.1,
+    "rot90": true
+   },
+   {
+    "name": "TRAY-2a",
+    "x": 245.5,
+    "y": 3.0,
+    "rot90": true
+   }
+  ]
+ },
+ {
+  "file": "balsa-medium_1.5mm_sheet13.dxf",
+  "material": "balsa medium",
+  "t": 1.5,
+  "sheet": [
+   300.0,
+   100.0
+  ],
+  "parts": [
+   {
+    "name": "ELEV-L-1",
+    "x": 3.0,
+    "y": 3.0,
+    "rot90": true
+   },
+   {
+    "name": "ELEV-L-2",
+    "x": 3.0,
+    "y": 45.1,
+    "rot90": true
+   },
+   {
+    "name": "WR-L3",
+    "x": 245.5,
+    "y": 3.0,
+    "rot90": true
+   },
+   {
+    "name": "B2-R-2b",
+    "x": 284.6,
+    "y": 3.0,
+    "rot90": false
+   }
+  ]
+ },
+ {
+  "file": "balsa-medium_1.5mm_sheet14.dxf",
+  "material": "balsa medium",
+  "t": 1.5,
+  "sheet": [
+   300.0,
+   100.0
+  ],
+  "parts": [
+   {
+    "name": "LO-MU",
+    "x": 3.0,
+    "y": 3.0,
+    "rot90": false
+   },
+   {
+    "name": "W-C-1",
+    "x": 3.0,
+    "y": 41.0,
+    "rot90": false
+   },
+   {
+    "name": "FSP-C-1",
+    "x": 3.0,
+    "y": 80.7,
+    "rot90": false
+   },
+   {
+    "name": "A165-R",
+    "x": 255.0,
+    "y": 41.0,
+    "rot90": false
+   },
+   {
+    "name": "A165-L",
+    "x": 255.0,
+    "y": 58.7,
+    "rot90": false
+   }
+  ]
+ },
+ {
+  "file": "balsa-medium_1.5mm_sheet15.dxf",
+  "material": "balsa medium",
+  "t": 1.5,
+  "sheet": [
+   300.0,
+   100.0
+  ],
+  "parts": [
+   {
+    "name": "W-C-2",
+    "x": 3.0,
+    "y": 3.0,
+    "rot90": false
+   },
+   {
+    "name": "W-R055-R",
+    "x": 3.0,
+    "y": 42.7,
+    "rot90": false
+   },
+   {
+    "name": "S1b-2",
+    "x": 255.0,
+    "y": 3.0,
+    "rot90": true
+   }
+  ]
+ },
+ {
+  "file": "balsa-medium_1.5mm_sheet16.dxf",
+  "material": "balsa medium",
+  "t": 1.5,
+  "sheet": [
+   300.0,
+   100.0
+  ],
+  "parts": [
+   {
+    "name": "W-R055-L",
+    "x": 3.0,
+    "y": 3.0,
+    "rot90": false
+   },
+   {
+    "name": "W-R110-R-1",
+    "x": 3.0,
+    "y": 42.7,
+    "rot90": false
+   },
+   {
+    "name": "S1c-2",
+    "x": 255.0,
+    "y": 3.0,
+    "rot90": true
+   }
+  ]
+ },
+ {
+  "file": "balsa-medium_1.5mm_sheet17.dxf",
+  "material": "balsa medium",
+  "t": 1.5,
+  "sheet": [
+   300.0,
+   100.0
+  ],
+  "parts": [
+   {
+    "name": "W-R110-R-2",
+    "x": 3.0,
+    "y": 3.0,
+    "rot90": false
+   },
+   {
+    "name": "W-R110-L-1",
+    "x": 3.0,
+    "y": 42.7,
+    "rot90": false
+   },
+   {
+    "name": "S1d-2",
+    "x": 255.0,
+    "y": 3.0,
+    "rot90": true
+   }
+  ]
+ },
+ {
+  "file": "balsa-medium_1.5mm_sheet18.dxf",
+  "material": "balsa medium",
+  "t": 1.5,
+  "sheet": [
+   300.0,
+   100.0
+  ],
+  "parts": [
+   {
+    "name": "W-R110-L-2",
+    "x": 3.0,
+    "y": 3.0,
+    "rot90": false
+   },
+   {
+    "name": "W-R440-R",
+    "x": 3.0,
+    "y": 42.7,
+    "rot90": false
+   },
+   {
+    "name": "S2a-2",
+    "x": 255.0,
+    "y": 3.0,
+    "rot90": true
+   }
+  ]
+ },
+ {
+  "file": "balsa-medium_1.5mm_sheet19.dxf",
+  "material": "balsa medium",
+  "t": 1.5,
+  "sheet": [
+   300.0,
+   100.0
+  ],
+  "parts": [
+   {
+    "name": "W-R440-L",
+    "x": 3.0,
+    "y": 3.0,
+    "rot90": false
+   },
+   {
+    "name": "W-TIP-R",
+    "x": 3.0,
+    "y": 42.7,
+    "rot90": false
+   },
+   {
+    "name": "S2b-2",
+    "x": 255.0,
+    "y": 3.0,
+    "rot90": true
+   }
+  ]
+ },
+ {
+  "file": "balsa-medium_1.5mm_sheet20.dxf",
+  "material": "balsa medium",
+  "t": 1.5,
+  "sheet": [
+   300.0,
+   100.0
+  ],
+  "parts": [
+   {
+    "name": "W-TIP-L",
+    "x": 3.0,
+    "y": 3.0,
+    "rot90": false
+   },
+   {
+    "name": "W-R165-R",
+    "x": 3.0,
+    "y": 42.7,
+    "rot90": false
+   },
+   {
+    "name": "S1a-1",
+    "x": 208.0,
+    "y": 42.7,
+    "rot90": false
+   },
+   {
+    "name": "A220-R",
+    "x": 255.0,
+    "y": 3.0,
+    "rot90": false
+   },
+   {
+    "name": "A220-L",
+    "x": 255.0,
+    "y": 20.7,
+    "rot90": false
+   }
+  ]
+ },
+ {
+  "file": "balsa-medium_1.5mm_sheet21.dxf",
+  "material": "balsa medium",
+  "t": 1.5,
+  "sheet": [
+   300.0,
+   100.0
+  ],
+  "parts": [
+   {
+    "name": "BH-2a",
+    "x": 3.0,
+    "y": 3.0,
+    "rot90": false
+   },
+   {
+    "name": "HN-L",
+    "x": 108.5,
+    "y": 3.0,
+    "rot90": false
+   },
+   {
+    "name": "RO-NU",
+    "x": 108.5,
+    "y": 60.9,
+    "rot90": false
+   },
+   {
+    "name": "S2c-2",
+    "x": 253.9,
+    "y": 3.0,
+    "rot90": true
+   }
+  ]
+ },
+ {
+  "file": "balsa-medium_1.5mm_sheet22.dxf",
+  "material": "balsa medium",
+  "t": 1.5,
+  "sheet": [
+   300.0,
+   100.0
+  ],
+  "parts": [
+   {
+    "name": "W-R165-L",
+    "x": 3.0,
+    "y": 3.0,
+    "rot90": false
+   },
+   {
+    "name": "W-R220-R",
+    "x": 3.0,
+    "y": 42.7,
+    "rot90": false
+   },
+   {
+    "name": "N2-2",
+    "x": 208.0,
+    "y": 3.0,
+    "rot90": false
+   }
+  ]
+ },
+ {
+  "file": "balsa-medium_1.5mm_sheet23.dxf",
+  "material": "balsa medium",
+  "t": 1.5,
+  "sheet": [
+   300.0,
+   100.0
+  ],
+  "parts": [
+   {
+    "name": "W-R220-L",
+    "x": 3.0,
+    "y": 3.0,
+    "rot90": false
+   },
+   {
+    "name": "W-R275-R",
+    "x": 3.0,
+    "y": 42.7,
+    "rot90": false
+   },
+   {
+    "name": "N2-3",
+    "x": 208.0,
+    "y": 3.0,
+    "rot90": true
+   }
+  ]
+ },
+ {
+  "file": "balsa-medium_1.5mm_sheet24.dxf",
+  "material": "balsa medium",
+  "t": 1.5,
+  "sheet": [
+   300.0,
+   100.0
+  ],
+  "parts": [
+   {
+    "name": "W-R275-L",
+    "x": 3.0,
+    "y": 3.0,
+    "rot90": false
+   },
+   {
+    "name": "W-R330-R",
+    "x": 3.0,
+    "y": 42.7,
+    "rot90": false
+   },
+   {
+    "name": "RI-N1",
+    "x": 208.0,
+    "y": 3.0,
+    "rot90": true
+   }
+  ]
+ },
+ {
+  "file": "balsa-medium_1.5mm_sheet25.dxf",
+  "material": "balsa medium",
+  "t": 1.5,
+  "sheet": [
+   300.0,
+   100.0
+  ],
+  "parts": [
+   {
+    "name": "W-R330-L",
+    "x": 3.0,
+    "y": 3.0,
+    "rot90": false
+   },
+   {
+    "name": "W-R385-R",
+    "x": 3.0,
+    "y": 42.7,
+    "rot90": false
+   },
+   {
+    "name": "LI-N1",
+    "x": 208.0,
+    "y": 3.0,
+    "rot90": true
+   }
+  ]
+ },
+ {
+  "file": "balsa-medium_1.5mm_sheet26.dxf",
+  "material": "balsa medium",
+  "t": 1.5,
+  "sheet": [
+   300.0,
+   100.0
+  ],
+  "parts": [
+   {
+    "name": "W-R385-L",
+    "x": 3.0,
+    "y": 3.0,
+    "rot90": false
+   },
+   {
+    "name": "RUDDER-1",
+    "x": 3.0,
+    "y": 42.7,
+    "rot90": true
+   },
+   {
+    "name": "N1-2",
+    "x": 208.0,
+    "y": 3.0,
+    "rot90": false
+   },
+   {
+    "name": "BH-2b",
+    "x": 169.0,
+    "y": 77.9,
+    "rot90": false
+   }
+  ]
+ },
+ {
+  "file": "balsa-medium_1.5mm_sheet27.dxf",
+  "material": "balsa medium",
+  "t": 1.5,
+  "sheet": [
+   300.0,
+   100.0
+  ],
+  "parts": [
+   {
+    "name": "RI-T1",
+    "x": 3.0,
+    "y": 3.0,
+    "rot90": true
+   },
+   {
+    "name": "LI-T1",
+    "x": 106.9,
+    "y": 3.0,
+    "rot90": true
+   },
+   {
+    "name": "N2-1",
+    "x": 210.7,
+    "y": 3.0,
+    "rot90": true
+   },
+   {
+    "name": "FSP-L2-1",
+    "x": 3.0,
+    "y": 78.0,
+    "rot90": false
+   },
+   {
+    "name": "S1BL-2",
+    "x": 142.0,
+    "y": 88.9,
+    "rot90": false
+   },
+   {
+    "name": "S2BR-1",
+    "x": 142.0,
+    "y": 78.0,
+    "rot90": false
+   },
+   {
+    "name": "S2BR-2",
+    "x": 169.0,
+    "y": 88.9,
+    "rot90": false
+   },
+   {
+    "name": "S2BL-1",
+    "x": 169.0,
+    "y": 78.0,
+    "rot90": false
+   },
+   {
+    "name": "S2BL-2",
+    "x": 196.0,
+    "y": 88.9,
+    "rot90": false
+   }
+  ]
+ },
+ {
+  "file": "balsa-medium_1.5mm_sheet28.dxf",
+  "material": "balsa medium",
+  "t": 1.5,
+  "sheet": [
+   300.0,
+   100.0
+  ],
+  "parts": [
+   {
+    "name": "DECK",
+    "x": 3.0,
+    "y": 3.0,
+    "rot90": true
+   },
+   {
+    "name": "RI-N2",
+    "x": 109.5,
+    "y": 3.0,
+    "rot90": true
+   },
+   {
+    "name": "RO-M1L",
+    "x": 222.6,
+    "y": 3.0,
+    "rot90": false
+   },
+   {
+    "name": "HF",
+    "x": 109.5,
+    "y": 69.0,
+    "rot90": true
+   },
+   {
+    "name": "RI-M2U",
+    "x": 222.5,
+    "y": 83.0,
+    "rot90": true
+   }
+  ]
+ },
+ {
+  "file": "balsa-medium_1.5mm_sheet29.dxf",
+  "material": "balsa medium",
+  "t": 1.5,
+  "sheet": [
+   300.0,
+   100.0
+  ],
+  "parts": [
+   {
+    "name": "LI-N2",
+    "x": 3.0,
+    "y": 3.0,
+    "rot90": true
+   },
+   {
+    "name": "FL-M1",
+    "x": 116.1,
+    "y": 3.0,
+    "rot90": true
+   },
+   {
+    "name": "FSP-L1-2",
+    "x": 3.0,
+    "y": 69.0,
+    "rot90": false
+   },
+   {
+    "name": "WF-R2",
+    "x": 229.1,
+    "y": 3.0,
+    "rot90": true
+   }
+  ]
+ },
+ {
+  "file": "balsa-medium_1.5mm_sheet30.dxf",
+  "material": "balsa medium",
+  "t": 1.5,
+  "sheet": [
+   300.0,
+   100.0
+  ],
+  "parts": [
+   {
+    "name": "B1-1a",
+    "x": 3.0,
+    "y": 3.0,
+    "rot90": true
+   },
+   {
+    "name": "B1-3b",
+    "x": 110.5,
+    "y": 3.0,
+    "rot90": true
+   },
+   {
+    "name": "RO-TL",
+    "x": 217.9,
+    "y": 3.0,
+    "rot90": false
+   },
+   {
+    "name": "FSP-C-2",
+    "x": 3.0,
+    "y": 80.0,
+    "rot90": false
+   }
+  ]
+ },
+ {
+  "file": "balsa-medium_1.5mm_sheet31.dxf",
+  "material": "balsa medium",
+  "t": 1.5,
+  "sheet": [
+   300.0,
+   100.0
+  ],
+  "parts": [
+   {
+    "name": "RI-M4",
+    "x": 3.0,
+    "y": 3.0,
+    "rot90": true
+   },
+   {
+    "name": "LI-M4",
+    "x": 110.0,
+    "y": 3.0,
+    "rot90": true
+   },
+   {
+    "name": "LO-TL",
+    "x": 217.1,
+    "y": 3.0,
+    "rot90": false
+   },
+   {
+    "name": "FSP-R1-1",
+    "x": 3.0,
+    "y": 80.0,
+    "rot90": false
+   },
+   {
+    "name": "A437-R",
+    "x": 225.5,
+    "y": 80.0,
+    "rot90": false
+   }
+  ]
+ },
+ {
+  "file": "balsa-medium_1.5mm_sheet32.dxf",
+  "material": "balsa medium",
+  "t": 1.5,
+  "sheet": [
+   300.0,
+   100.0
+  ],
+  "parts": [
+   {
+    "name": "B4-1a",
+    "x": 3.0,
+    "y": 3.0,
+    "rot90": true
+   },
+   {
+    "name": "B4-3b",
+    "x": 109.7,
+    "y": 3.0,
+    "rot90": true
+   },
+   {
+    "name": "N1-1",
+    "x": 216.5,
+    "y": 3.0,
+    "rot90": true
+   },
+   {
+    "name": "FSP-R1-2",
+    "x": 3.0,
+    "y": 77.3,
+    "rot90": false
+   }
+  ]
+ },
+ {
+  "file": "balsa-medium_1.5mm_sheet33.dxf",
+  "material": "balsa medium",
+  "t": 1.5,
+  "sheet": [
+   300.0,
+   100.0
+  ],
+  "parts": [
+   {
+    "name": "RI-M1",
+    "x": 3.0,
+    "y": 3.0,
+    "rot90": true
+   },
+   {
+    "name": "LI-M1",
+    "x": 118.0,
+    "y": 3.0,
+    "rot90": true
+   },
+   {
+    "name": "LI-M3U",
+    "x": 233.0,
+    "y": 3.0,
+    "rot90": true
+   }
+  ]
+ },
+ {
+  "file": "balsa-medium_1.5mm_sheet34.dxf",
+  "material": "balsa medium",
+  "t": 1.5,
+  "sheet": [
+   300.0,
+   100.0
+  ],
+  "parts": [
+   {
+    "name": "BH-3a",
+    "x": 3.0,
+    "y": 3.0,
+    "rot90": false
+   },
+   {
+    "name": "RUDDER-2",
+    "x": 108.5,
+    "y": 3.0,
+    "rot90": true
+   },
+   {
+    "name": "TRAY-1",
+    "x": 108.5,
+    "y": 44.1,
+    "rot90": false
+   },
+   {
+    "name": "LI-M2U",
+    "x": 228.0,
+    "y": 44.1,
+    "rot90": true
+   },
+   {
+    "name": "RO-TU",
+    "x": 3.0,
+    "y": 69.6,
+    "rot90": false
+   }
+  ]
+ },
+ {
+  "file": "balsa-medium_1.5mm_sheet35.dxf",
+  "material": "balsa medium",
+  "t": 1.5,
+  "sheet": [
+   300.0,
+   100.0
+  ],
+  "parts": [
+   {
+    "name": "BH-4b",
+    "x": 3.0,
+    "y": 3.0,
+    "rot90": true
+   },
+   {
+    "name": "BH-1a",
+    "x": 104.3,
+    "y": 3.0,
+    "rot90": true
+   },
+   {
+    "name": "N1-3",
+    "x": 205.6,
+    "y": 3.0,
+    "rot90": true
+   },
+   {
+    "name": "FSP-L1-1",
+    "x": 3.0,
+    "y": 77.3,
+    "rot90": false
+   },
+   {
+    "name": "B4-2b",
+    "x": 280.4,
+    "y": 3.0,
+    "rot90": false
+   }
+  ]
+ },
+ {
+  "file": "balsa-medium_1.5mm_sheet36.dxf",
+  "material": "balsa medium",
+  "t": 1.5,
+  "sheet": [
+   300.0,
+   100.0
+  ],
+  "parts": [
+   {
+    "name": "LO-NU",
+    "x": 3.0,
+    "y": 3.0,
+    "rot90": false
+   },
+   {
+    "name": "FL-N1",
+    "x": 148.5,
+    "y": 3.0,
+    "rot90": true
+   },
+   {
+    "name": "B1-1b",
+    "x": 3.0,
+    "y": 40.9,
+    "rot90": true
+   },
+   {
+    "name": "RO-M3U",
+    "x": 110.5,
+    "y": 69.1,
+    "rot90": false
+   },
+   {
+    "name": "S2d-2",
+    "x": 253.2,
+    "y": 3.0,
+    "rot90": true
+   },
+   {
+    "name": "B1-2b",
+    "x": 228.6,
+    "y": 3.0,
+    "rot90": false
+   },
+   {
+    "name": "S1BR-1",
+    "x": 3.0,
+    "y": 88.9,
+    "rot90": false
+   },
+   {
+    "name": "S1BR-2",
+    "x": 30.0,
+    "y": 88.9,
+    "rot90": false
+   },
+   {
+    "name": "S1BL-1",
+    "x": 57.0,
+    "y": 88.9,
+    "rot90": false
+   }
+  ]
+ },
+ {
+  "file": "balsa-medium_1.5mm_sheet37.dxf",
+  "material": "balsa medium",
+  "t": 1.5,
+  "sheet": [
+   300.0,
+   100.0
+  ],
+  "parts": [
+   {
+    "name": "B1-3a",
+    "x": 3.0,
+    "y": 3.0,
+    "rot90": true
+   },
+   {
+    "name": "B4-1b",
+    "x": 3.0,
+    "y": 51.0,
+    "rot90": true
+   },
+   {
+    "name": "B4-3a",
+    "x": 109.7,
+    "y": 51.0,
+    "rot90": true
+   },
+   {
+    "name": "B1-2a",
+    "x": 110.5,
+    "y": 3.0,
+    "rot90": false
+   },
+   {
+    "name": "RO-M1U",
+    "x": 223.5,
+    "y": 3.0,
+    "rot90": false
+   },
+   {
+    "name": "EF-2",
+    "x": 216.5,
+    "y": 48.0,
+    "rot90": false
+   }
+  ]
+ },
+ {
+  "file": "balsa-medium_1.5mm_sheet38.dxf",
+  "material": "balsa medium",
+  "t": 1.5,
+  "sheet": [
+   300.0,
+   100.0
+  ],
+  "parts": [
+   {
+    "name": "B4-2a",
+    "x": 3.0,
+    "y": 3.0,
+    "rot90": false
+   },
+   {
+    "name": "BH-1b",
+    "x": 3.0,
+    "y": 48.0,
+    "rot90": true
+   },
+   {
+    "name": "BH-4a",
+    "x": 104.3,
+    "y": 48.0,
+    "rot90": true
+   },
+   {
+    "name": "LI-M5",
+    "x": 116.0,
+    "y": 3.0,
+    "rot90": true
+   },
+   {
+    "name": "S1b-1",
+    "x": 205.6,
+    "y": 46.7,
+    "rot90": false
+   },
+   {
+    "name": "LO-TU",
+    "x": 223.1,
+    "y": 3.0,
+    "rot90": false
+   }
+  ]
+ },
+ {
+  "file": "balsa-medium_1.5mm_sheet39.dxf",
+  "material": "balsa medium",
+  "t": 1.5,
+  "sheet": [
+   300.0,
+   100.0
+  ],
+  "parts": [
+   {
+    "name": "RI-M5",
+    "x": 3.0,
+    "y": 3.0,
+    "rot90": true
+   },
+   {
+    "name": "FL-M4",
+    "x": 3.0,
+    "y": 46.7,
+    "rot90": true
+   },
+   {
+    "name": "BH-3b",
+    "x": 110.1,
+    "y": 3.0,
+    "rot90": false
+   },
+   {
+    "name": "B2-R-1",
+    "x": 116.0,
+    "y": 40.6,
+    "rot90": true
+   },
+   {
+    "name": "FSP-L2-2",
+    "x": 116.0,
+    "y": 77.6,
+    "rot90": false
+   },
+   {
+    "name": "WR-R2",
+    "x": 255.0,
+    "y": 3.0,
+    "rot90": true
+   },
+   {
+    "name": "TST-2a",
+    "x": 221.9,
+    "y": 3.0,
+    "rot90": false
+   },
+   {
+    "name": "A112-R",
+    "x": 255.0,
+    "y": 63.2,
+    "rot90": false
+   },
+   {
+    "name": "A112-L",
+    "x": 255.0,
+    "y": 80.9,
+    "rot90": false
+   }
+  ]
+ },
+ {
+  "file": "balsa-medium_1.5mm_sheet40.dxf",
+  "material": "balsa medium",
+  "t": 1.5,
+  "sheet": [
+   300.0,
+   100.0
+  ],
+  "parts": [
+   {
+    "name": "B2-R-3",
+    "x": 3.0,
+    "y": 3.0,
+    "rot90": true
+   },
+   {
+    "name": "B2-L-1",
+    "x": 3.0,
+    "y": 40.0,
+    "rot90": true
+   },
+   {
+    "name": "B2-L-3",
+    "x": 108.9,
+    "y": 3.0,
+    "rot90": true
+   },
+   {
+    "name": "S1c-1",
+    "x": 108.9,
+    "y": 40.0,
+    "rot90": false
+   },
+   {
+    "name": "S1d-1",
+    "x": 195.9,
+    "y": 40.0,
+    "rot90": false
+   },
+   {
+    "name": "FSP-R2-1",
+    "x": 3.0,
+    "y": 80.0,
+    "rot90": false
+   },
+   {
+    "name": "FSP-R2-2",
+    "x": 142.0,
+    "y": 80.0,
+    "rot90": false
+   },
+   {
+    "name": "RI-M3U",
+    "x": 214.9,
+    "y": 3.0,
+    "rot90": true
+   },
+   {
+    "name": "B2-L-2b",
+    "x": 282.9,
+    "y": 3.0,
+    "rot90": false
+   }
+  ]
+ },
+ {
+  "file": "balsa-medium_1.5mm_sheet41.dxf",
+  "material": "balsa medium",
+  "t": 1.5,
+  "sheet": [
+   300.0,
+   100.0
+  ],
+  "parts": [
+   {
+    "name": "S2a-1",
+    "x": 3.0,
+    "y": 3.0,
+    "rot90": false
+   },
+   {
+    "name": "S2b-1",
+    "x": 3.0,
+    "y": 43.0,
+    "rot90": false
+   },
+   {
+    "name": "S2c-1",
+    "x": 90.0,
+    "y": 3.0,
+    "rot90": false
+   },
+   {
+    "name": "S2d-1",
+    "x": 90.0,
+    "y": 43.0,
+    "rot90": false
+   },
+   {
+    "name": "WF-L2",
+    "x": 177.0,
+    "y": 3.0,
+    "rot90": true
+   },
+   {
+    "name": "WF-R3",
+    "x": 216.1,
+    "y": 3.0,
+    "rot90": true
+   },
+   {
+    "name": "WF-L3",
+    "x": 255.2,
+    "y": 3.0,
+    "rot90": true
+   }
+  ]
+ },
+ {
+  "file": "balsa-medium_1.5mm_sheet42.dxf",
+  "material": "balsa medium",
+  "t": 1.5,
+  "sheet": [
+   300.0,
+   100.0
+  ],
+  "parts": [
+   {
+    "name": "WF-R4",
+    "x": 3.0,
+    "y": 3.0,
+    "rot90": true
+   },
+   {
+    "name": "WF-L4",
+    "x": 42.1,
+    "y": 3.0,
+    "rot90": true
+   },
+   {
+    "name": "WF-R5",
+    "x": 81.2,
+    "y": 3.0,
+    "rot90": true
+   },
+   {
+    "name": "WF-L5",
+    "x": 120.3,
+    "y": 3.0,
+    "rot90": true
+   },
+   {
+    "name": "WF-R6",
+    "x": 159.4,
+    "y": 3.0,
+    "rot90": true
+   },
+   {
+    "name": "WF-L6",
+    "x": 198.5,
+    "y": 3.0,
+    "rot90": true
+   },
+   {
+    "name": "WF-R7",
+    "x": 237.6,
+    "y": 3.0,
+    "rot90": true
+   },
+   {
+    "name": "B4-2c",
+    "x": 276.7,
+    "y": 3.0,
+    "rot90": false
+   }
+  ]
+ },
+ {
+  "file": "balsa-medium_1.5mm_sheet43.dxf",
+  "material": "balsa medium",
+  "t": 1.5,
+  "sheet": [
+   300.0,
+   100.0
+  ],
+  "parts": [
+   {
+    "name": "WF-L7",
+    "x": 3.0,
+    "y": 3.0,
+    "rot90": true
+   },
+   {
+    "name": "TRAY-2b",
+    "x": 42.1,
+    "y": 3.0,
+    "rot90": true
+   },
+   {
+    "name": "WF-R8",
+    "x": 85.1,
+    "y": 3.0,
+    "rot90": true
+   },
+   {
+    "name": "WF-L8",
+    "x": 124.2,
+    "y": 3.0,
+    "rot90": true
+   },
+   {
+    "name": "WR-R1",
+    "x": 163.3,
+    "y": 3.0,
+    "rot90": true
+   },
+   {
+    "name": "WR-L1",
+    "x": 202.4,
+    "y": 3.0,
+    "rot90": true
+   },
+   {
+    "name": "WF-R1",
+    "x": 241.5,
+    "y": 3.0,
+    "rot90": true
+   },
+   {
+    "name": "B1-2c",
+    "x": 280.6,
+    "y": 3.0,
+    "rot90": false
+   }
+  ]
+ },
+ {
+  "file": "balsa-medium_1.5mm_sheet44.dxf",
+  "material": "balsa medium",
+  "t": 1.5,
+  "sheet": [
+   300.0,
+   100.0
+  ],
+  "parts": [
+   {
+    "name": "WF-L1",
+    "x": 3.0,
+    "y": 3.0,
+    "rot90": true
+   },
+   {
+    "name": "WF-R9",
+    "x": 42.1,
+    "y": 3.0,
+    "rot90": true
+   },
+   {
+    "name": "WF-L9",
+    "x": 81.2,
+    "y": 3.0,
+    "rot90": true
+   },
+   {
+    "name": "WF-R1D",
+    "x": 120.3,
+    "y": 3.0,
+    "rot90": true
+   },
+   {
+    "name": "WF-L1D",
+    "x": 159.3,
+    "y": 3.0,
+    "rot90": true
+   },
+   {
+    "name": "B2-L-2a",
+    "x": 198.4,
+    "y": 3.0,
+    "rot90": false
+   },
+   {
+    "name": "TST-2b",
+    "x": 235.4,
+    "y": 3.0,
+    "rot90": false
+   }
+  ]
+ },
+ {
+  "file": "birch-ply_1.5mm_sheet01.dxf",
+  "material": "birch ply",
+  "t": 1.5,
+  "sheet": [
+   300.0,
+   300.0
+  ],
+  "parts": [
+   {
+    "name": "FS-1",
+    "x": 3.0,
+    "y": 3.0,
+    "rot90": false
+   },
+   {
+    "name": "FS-2",
+    "x": 3.0,
+    "y": 118.0,
+    "rot90": true
+   },
+   {
+    "name": "RO-MP",
+    "x": 3.0,
+    "y": 231.0,
+    "rot90": true
+   },
+   {
+    "name": "LI-M2G",
+    "x": 108.9,
+    "y": 231.0,
+    "rot90": false
+   },
+   {
+    "name": "FW-1",
+    "x": 211.9,
+    "y": 3.0,
+    "rot90": false
+   },
+   {
+    "name": "FW-2",
+    "x": 116.0,
+    "y": 61.1,
+    "rot90": true
+   },
+   {
+    "name": "SK3",
+    "x": 108.9,
+    "y": 281.0,
+    "rot90": false
+   },
+   {
+    "name": "RI-M3G",
+    "x": 116.0,
+    "y": 3.0,
+    "rot90": true
+   },
+   {
+    "name": "SK1",
+    "x": 221.9,
+    "y": 61.1,
+    "rot90": false
+   },
+   {
+    "name": "SK2",
+    "x": 116.0,
+    "y": 40.0,
+    "rot90": false
+   },
+   {
+    "name": "RI-M2G",
+    "x": 221.9,
+    "y": 79.1,
+    "rot90": true
+   },
+   {
+    "name": "PAD-S1",
+    "x": 164.5,
+    "y": 3.0,
+    "rot90": false
+   },
+   {
+    "name": "PAD-S2",
+    "x": 164.5,
+    "y": 21.0,
+    "rot90": false
+   },
+   {
+    "name": "TR1R-1",
+    "x": 270.4,
+    "y": 79.1,
+    "rot90": false
+   },
+   {
+    "name": "TR1R-2",
+    "x": 268.5,
+    "y": 3.0,
+    "rot90": true
+   },
+   {
+    "name": "TR1L-1",
+    "x": 268.5,
+    "y": 28.0,
+    "rot90": false
+   },
+   {
+    "name": "TR1L-2",
+    "x": 174.1,
+    "y": 58.0,
+    "rot90": true
+   },
+   {
+    "name": "TR2R-1",
+    "x": 174.1,
+    "y": 83.0,
+    "rot90": false
+   },
+   {
+    "name": "TR2R-2",
+    "x": 221.9,
+    "y": 96.1,
+    "rot90": true
+   },
+   {
+    "name": "TR2L-1",
+    "x": 174.1,
+    "y": 108.0,
+    "rot90": false
+   },
+   {
+    "name": "TR2L-2",
+    "x": 246.9,
+    "y": 104.1,
+    "rot90": true
+   },
+   {
+    "name": "FLAPSTOP",
+    "x": 3.0,
+    "y": 286.0,
+    "rot90": true
+   },
+   {
+    "name": "SD-R-1",
+    "x": 221.9,
+    "y": 121.1,
+    "rot90": false
+   },
+   {
+    "name": "SD-R-2",
+    "x": 271.9,
+    "y": 104.1,
+    "rot90": true
+   },
+   {
+    "name": "SD-L-1",
+    "x": 271.9,
+    "y": 127.1,
+    "rot90": false
+   },
+   {
+    "name": "SD-L-2",
+    "x": 244.9,
+    "y": 129.1,
+    "rot90": true
+   },
+   {
+    "name": "HORN-E",
+    "x": 187.9,
+    "y": 39.0,
+    "rot90": true
+   },
+   {
+    "name": "HORN-R",
+    "x": 199.1,
+    "y": 61.1,
+    "rot90": false
+   }
+  ]
+ }
+]

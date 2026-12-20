@@ -1,0 +1,52 @@
+{
+ "count": 24,
+ "native_errors": [],
+ "step_errors": [
+  [
+   "BOTTLE",
+   "BOP check found the following errors:\nError in Edge: BOPAlgo_InvalidCurveOnSurface\nError in Face: BOPAlgo_InvalidCurveOnSurface\nError in Edge: BOPAlgo_InvalidCu"
+  ],
+  [
+   "P2-INNER-FLANGE",
+   "BOP check found the following errors:\nError in Edge: BOPAlgo_InvalidCurveOnSurface\nError in Face: BOPAlgo_InvalidCurveOnSurface\nError in Edge: BOPAlgo_InvalidCu"
+  ],
+  [
+   "P3-OUTER-GASKET",
+   "BOP check found the following errors:\nError in Edge: BOPAlgo_InvalidCurveOnSurface\nError in Face: BOPAlgo_InvalidCurveOnSurface\nError in Edge: BOPAlgo_InvalidCu"
+  ],
+  [
+   "P4-BASE-PLATE",
+   "BOP check found the following errors:\nError in Edge: BOPAlgo_InvalidCurveOnSurface\nError in Face: BOPAlgo_InvalidCurveOnSurface\nError in Edge: BOPAlgo_InvalidCu"
+  ],
+  [
+   "P11a-FILL-FLANGE",
+   "BOP check found the following errors:\nError in Edge: BOPAlgo_InvalidCurveOnSurface\nError in Face: BOPAlgo_InvalidCurveOnSurface\nError in Edge: BOPAlgo_InvalidCu"
+  ],
+  [
+   "P11b-FILL-GASKET",
+   "BOP check found the following errors:\nError in Edge: BOPAlgo_InvalidCurveOnSurface\nError in Face: BOPAlgo_InvalidCurveOnSurface\nError in Edge: BOPAlgo_InvalidCu"
+  ],
+  [
+   "P11c-FILL-NUT",
+   "BOP check found the following errors:\nError in Edge: BOPAlgo_InvalidCurveOnSurface\nError in Face: BOPAlgo_InvalidCurveOnSurface\nError in Edge: BOPAlgo_InvalidCu"
+  ],
+  [
+   "P9-LATCH",
+   "BOP check found the following errors:\nError in Edge: BOPAlgo_InvalidCurveOnSurface\nError in Face: BOPAlgo_InvalidCurveOnSurface\nError in Edge: BOPAlgo_InvalidCu"
+  ],
+  [
+   "P10-SAFETY",
+   "BOP check found the following errors:\nError in Edge: BOPAlgo_InvalidCurveOnSurface\nError in Face: BOPAlgo_InvalidCurveOnSurface\nError in Edge: BOPAlgo_InvalidCu"
+  ],
+  [
+   "WATER",
+   "BOP check found the following errors:\nError in Edge: BOPAlgo_InvalidCurveOnSurface\nError in Face: BOPAlgo_InvalidCurveOnSurface\nError in Edge: BOPAlgo_InvalidCu"
+  ]
+ ],
+ "changes": [
+  [
+   "WATER",
+   0.31886
+  ]
+ ]
+}

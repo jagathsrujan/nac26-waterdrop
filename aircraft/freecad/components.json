@@ -1,0 +1,8 @@
+{
+  "components": {
+    "airframe": {"kind":"step", "file":"out/Airframe.step", "solids":382},
+    "payload": {"kind":"step", "file":"out/Payload.step", "solids":24},
+    "combined": {"kind":"compound", "children":["airframe","payload"], "solids":406}
+  },
+  "result":"combined"
+}

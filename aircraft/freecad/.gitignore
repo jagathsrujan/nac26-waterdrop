@@ -1,0 +1,5 @@
+.shapeforge/
+out/*.step
+out/*.FCStd1
+out/*.FCBak
+out/*.FCStd.*

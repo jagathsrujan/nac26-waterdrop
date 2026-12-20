@@ -1,0 +1,367 @@
+{
+ "dry_g": 42.0788,
+ "x_mm": 88.66094421731846,
+ "allowances_g": {},
+ "parts": [
+  {
+   "body": "BOTTLE",
+   "name": "BOTTLE",
+   "path": "Reservoir",
+   "group": "Reservoir",
+   "material": "PET",
+   "vol_mm3": 21484.2694,
+   "mass_g": 20.0,
+   "xyz_mm": [
+    101.30466,
+    0.0,
+    -59.94651
+   ],
+   "solids": 1
+  },
+  {
+   "body": "BOTTLE-CAP",
+   "name": "BOTTLE-CAP",
+   "path": "Reservoir",
+   "group": "Reservoir",
+   "material": "plastic",
+   "vol_mm3": 4137.9173,
+   "mass_g": 2.0,
+   "xyz_mm": [
+    224.9382,
+    -0.0,
+    -60.0
+   ],
+   "solids": 1
+  },
+  {
+   "body": "P2-INNER-FLANGE",
+   "name": "P2-INNER-FLANGE",
+   "path": "Reservoir",
+   "group": "Reservoir",
+   "material": "PETG",
+   "vol_mm3": 1015.5218,
+   "mass_g": 1.28971,
+   "xyz_mm": [
+    80.0,
+    0.0,
+    -101.16931
+   ],
+   "solids": 1
+  },
+  {
+   "body": "P3-OUTER-GASKET",
+   "name": "P3-OUTER-GASKET",
+   "path": "Reservoir",
+   "group": "Reservoir",
+   "material": "silicone",
+   "vol_mm3": 483.2174,
+   "mass_g": 0.5557,
+   "xyz_mm": [
+    79.99998,
+    -0.00032,
+    -99.54191
+   ],
+   "solids": 1
+  },
+  {
+   "body": "P4-BASE-PLATE",
+   "name": "P4-BASE-PLATE",
+   "path": "Reservoir",
+   "group": "Reservoir",
+   "material": "PETG",
+   "vol_mm3": 5185.3637,
+   "mass_g": 6.58541,
+   "xyz_mm": [
+    77.08049,
+    -4e-05,
+    -104.84401
+   ],
+   "solids": 1
+  },
+  {
+   "body": "P5-NUT",
+   "name": "P5-NUT",
+   "path": "Reservoir",
+   "group": "Reservoir",
+   "material": "PETG",
+   "vol_mm3": 490.0885,
+   "mass_g": 0.62241,
+   "xyz_mm": [
+    80.0,
+    0.0,
+    -105.1
+   ],
+   "solids": 1
+  },
+  {
+   "body": "P6-FLAP",
+   "name": "P6-FLAP",
+   "path": "Reservoir",
+   "group": "Reservoir",
+   "material": "PETG",
+   "vol_mm3": 2046.9019,
+   "mass_g": 2.59957,
+   "xyz_mm": [
+    78.29512,
+    0.0,
+    -110.23762
+   ],
+   "solids": 1
+  },
+  {
+   "body": "P7-EVA",
+   "name": "P7-EVA",
+   "path": "Reservoir",
+   "group": "Reservoir",
+   "material": "EVA",
+   "vol_mm3": 1608.4954,
+   "mass_g": 0.16085,
+   "xyz_mm": [
+    80.0,
+    0.0,
+    -108.0
+   ],
+   "solids": 1
+  },
+  {
+   "body": "P8-HINGE",
+   "name": "P8-HINGE",
+   "path": "Reservoir",
+   "group": "Reservoir",
+   "material": "steel",
+   "vol_mm3": 35.3429,
+   "mass_g": 0.27744,
+   "xyz_mm": [
+    100.0,
+    0.0,
+    -111.0
+   ],
+   "solids": 1
+  },
+  {
+   "body": "P11a-FILL-FLANGE",
+   "name": "P11a-FILL-FLANGE",
+   "path": "Reservoir",
+   "group": "Reservoir",
+   "material": "PETG",
+   "vol_mm3": 829.806,
+   "mass_g": 1.05385,
+   "xyz_mm": [
+    -11.0,
+    -0.0,
+    -16.84257
+   ],
+   "solids": 1
+  },
+  {
+   "body": "P11b-FILL-GASKET",
+   "name": "P11b-FILL-GASKET",
+   "path": "Reservoir",
+   "group": "Reservoir",
+   "material": "silicone",
+   "vol_mm3": 116.668,
+   "mass_g": 0.13417,
+   "xyz_mm": [
+    -11.0,
+    -0.0,
+    -19.89151
+   ],
+   "solids": 1
+  },
+  {
+   "body": "P11c-FILL-NUT",
+   "name": "P11c-FILL-NUT",
+   "path": "Reservoir",
+   "group": "Reservoir",
+   "material": "PETG",
+   "vol_mm3": 350.4159,
+   "mass_g": 0.44503,
+   "xyz_mm": [
+    -11.0,
+    -0.0,
+    -17.95299
+   ],
+   "solids": 1
+  },
+  {
+   "body": "P11d-FILL-CAP",
+   "name": "P11d-FILL-CAP",
+   "path": "Reservoir",
+   "group": "Reservoir",
+   "material": "PETG",
+   "vol_mm3": 1161.361,
+   "mass_g": 1.47493,
+   "xyz_mm": [
+    -11.0,
+    -0.0,
+    -10.95697
+   ],
+   "solids": 1
+  },
+  {
+   "body": "P11e-FILL-SEAL",
+   "name": "P11e-FILL-SEAL",
+   "path": "Reservoir",
+   "group": "Reservoir",
+   "material": "silicone",
+   "vol_mm3": 54.1925,
+   "mass_g": 0.06232,
+   "xyz_mm": [
+    -11.0,
+    0.0,
+    -9.0
+   ],
+   "solids": 1
+  },
+  {
+   "body": "P11f-UMBRELLA",
+   "name": "P11f-UMBRELLA",
+   "path": "Reservoir",
+   "group": "Reservoir",
+   "material": "silicone",
+   "vol_mm3": 54.7737,
+   "mass_g": 0.06299,
+   "xyz_mm": [
+    -11.0,
+    0.0,
+    -8.5418
+   ],
+   "solids": 1
+  },
+  {
+   "body": "P9-LATCH",
+   "name": "P9-LATCH",
+   "path": "Reservoir",
+   "group": "Reservoir",
+   "material": "steel",
+   "vol_mm3": 80.1048,
+   "mass_g": 0.62882,
+   "xyz_mm": [
+    58.0,
+    6.90838,
+    -110.5
+   ],
+   "solids": 1
+  },
+  {
+   "body": "P10-SAFETY",
+   "name": "P10-SAFETY",
+   "path": "Reservoir",
+   "group": "Reservoir",
+   "material": "steel",
+   "vol_mm3": 91.3028,
+   "mass_g": 0.71673,
+   "xyz_mm": [
+    54.0,
+    -5.76523,
+    -110.5
+   ],
+   "solids": 1
+  },
+  {
+   "body": "P14-SERVO-ARM",
+   "name": "P14-SERVO-ARM",
+   "path": "Reservoir",
+   "group": "Reservoir",
+   "material": "PETG",
+   "vol_mm3": 87.6441,
+   "mass_g": 0.11131,
+   "xyz_mm": [
+    61.53244,
+    42.06844,
+    -110.5
+   ],
+   "solids": 1
+  },
+  {
+   "body": "SERVO-SHAFT",
+   "name": "SERVO-SHAFT",
+   "path": "Reservoir",
+   "group": "Reservoir",
+   "material": "servo",
+   "vol_mm3": 114.0021,
+   "mass_g": 0.0,
+   "xyz_mm": [
+    64.364,
+    44.9,
+    -108.25
+   ],
+   "solids": 1
+  },
+  {
+   "body": "LINK-SNAP",
+   "name": "LINK-SNAP",
+   "path": "Reservoir",
+   "group": "Reservoir",
+   "material": "steel",
+   "vol_mm3": 36.1283,
+   "mass_g": 0.28361,
+   "xyz_mm": [
+    58.0,
+    27.25,
+    -110.5
+   ],
+   "solids": 1
+  },
+  {
+   "body": "LINK-WIRE",
+   "name": "LINK-WIRE",
+   "path": "Reservoir",
+   "group": "Reservoir",
+   "material": "steel",
+   "vol_mm3": 1.7774,
+   "mass_g": 0.01395,
+   "xyz_mm": [
+    58.0,
+    34.76802,
+    -110.5
+   ],
+   "solids": 1
+  },
+  {
+   "body": "P13-STRAP-1",
+   "name": "P13-STRAP-1",
+   "path": "Reservoir",
+   "group": "Reservoir",
+   "material": "hook-and-loop",
+   "vol_mm3": 2544.69,
+   "mass_g": 1.5,
+   "xyz_mm": [
+    11.97741,
+    -0.0,
+    -34.21559
+   ],
+   "solids": 1
+  },
+  {
+   "body": "P13-STRAP-2",
+   "name": "P13-STRAP-2",
+   "path": "Reservoir",
+   "group": "Reservoir",
+   "material": "hook-and-loop",
+   "vol_mm3": 2544.69,
+   "mass_g": 1.5,
+   "xyz_mm": [
+    149.27741,
+    -0.0,
+    -34.21559
+   ],
+   "solids": 1
+  },
+  {
+   "body": "WATER",
+   "name": "WATER",
+   "path": "Water",
+   "group": "Water",
+   "material": "Water",
+   "vol_mm3": 999999.9843,
+   "mass_g": 995.99998,
+   "xyz_mm": [
+    79.98245,
+    0.0,
+    -60.42961
+   ],
+   "solids": 1
+  }
+ ]
+}
