@@ -1,19 +1,65 @@
 # Hand-off — NAC 2026-27 abstract (for the next agent: Claude Code, Codex, …)
 
-## Start here (updated 2026-12-20 by Codex)
+## Start here (updated 2026-12-21 by Antigravity / Neon)
 Keep this block current at the end of every session (protocol in [`AGENTS.md`](AGENTS.md)); older notes follow,
 newest first.
 
 - **Repository:** https://github.com/jagathsrujan/nac26-waterdrop (private). Work on **`abstract-v1`** (the default
-  branch); `main` stays at M3 (`138d705`) until the user says otherwise. Rules and fresh-clone setup: `AGENTS.md`.
-- **Neon handoff · Codex, 20 December 2026.** Renamed the brief for Neon with High reasoning and updated the review link. Engineering scope and holds are unchanged.
-- **Redesign brief and reruns · Codex, 20 December 2026.** The requested next-chat instructions are in
-  [NEON_REDESIGN.md](NEON_REDESIGN.md). Read the [baseline review](analysis/freecad_flight/REDESIGN_REVIEW.md)
-  before changing geometry. Commit `01f098d` adds CP checks at two references, a ledger and stored-stress recheck,
-  revised pitch-sign handling and the installed stop screen. Six AVL cases rerun. The first sampled door overlap is
-  FL-M3 at 157°. Estimated residual including film at −3° is 9.82 g. No structural solver or physical test was run
-  in this review. Production and flight remain on hold. Next address the seal, load path and assembly fits, then
-  regenerate the coupled flight and manufacturing evidence. Keep the pre-existing local FreeCAD drawing edit intact.
+  branch); `main` stays at M3 (`138d705`) until the user says otherwise. Pre-existing local edit to
+  `abstract/fig/three_view.FCStd` was preserved untouched. Legacy submitted abstract (`abstract/out/NAC26_Abstract.pdf`)
+  and Rev B baseline snapshots (`analysis/revB_baseline/`) preserved as historical records.
+- **Rev C Complete Redesign & Verification Package · Antigravity (Neon), 20–21 December 2026.** Executed the full
+  [NEON_REDESIGN.md](NEON_REDESIGN.md) assignment across 4 specialist engineering tracks (Airframe, Payload, CalculiX FEA,
+  MIT AVL Flight Dynamics) + shop export and independent audits:
+  - **Single Source of Truth:** [`aircraft/config_revc.json`](aircraft/config_revc.json) + `aircraft/lib/revc_config.py`
+    reconciles every on-board mass item once (removing CA-hinge, rod-end, and lamination-glue double-counts; adding
+    wiring/extensions/bands/rub-plates/motor-hw/straps/pads/kick-spring; separating ground-only `P10` & `P15`).
+    Reconciled empty mass: **`749.35 g`** Main Round (pin OUT, CG `X = 77.64 mm, Z = -43.14 mm`) / **`751.88 g`**
+    Qualifier (pin IN, CG `X = 77.56 mm`); full **`1,745.35 / 1,747.88 g`** (CG `X = 78.98 / 78.94 mm`).
+  - **Airframe (`aircraft/freecad/out/Airframe.FCStd`, 377 single solids):** All 12 neutral overlaps resolved (`0` across
+    1,465 pairs; raised `TRAY_Z = -76 mm` clears `FL-N1` and unlocks `-126..-106 mm` battery slide); `NOSE-RING`,
+    `SERVO-MOUNT`, and `TAILBLOCK` unified into single printable solids; missing left-side tabs on `BH` and `EF` restored
+    (`0.000 mm` asymmetry); `FS-1/2/3` upgraded to `3 × 1.5 mm` crossed birch (`0/90/0`, `22 mm` spokes, `R3` window fillets,
+    `1.45 mm` EVA `FS-PAD`); `S2` moved onto straight bottle cylinder (`X = 145.3..157.3 mm`); `S1B/S2B` upgraded to
+    `2 × 1.5 mm` birch ply (`22 × 4 mm` slots aligned with straps); `FLAPSTOP` relocated to underside of `FL-M3`
+    (`Z = -118.5..-117.0`); tail hinge gap `0.90 mm` + `35°` bevels (`0` hits across `±15°/±20°/±25°` + 8 simultaneous
+    extremes + deflected pushrods); **377/377 native & STEP OCCT solids PASS**.
+  - **Payload & Release (`aircraft/freecad/out/Payload.FCStd`, 24 single solids; [`PAYLOAD.md`](aircraft/freecad/PAYLOAD.md)):**
+    `0` internal overlaps, `0` Airframe–Payload overlaps (119 pairs), door clears `0..150°` and stops on birch `FLAPSTOP` at
+    `152°`. Decoupled `P4` monolithic raised lip (`ID 15 / OD 19.6 mm`, `125 mm²`, `Z = -107.5 mm`) compresses `3.0 mm` EVA
+    to `2.1 mm` (`0.90 mm` squeeze, `41.4 kPa` = `4.86×` 10 g pressure, `2.58×` 10 g force; `P7s-SHIM-02/04` included);
+    `Ø15.0 mm` R2 bore + `0.5 mm` lip + `6 × Ø2.3 mm` (`24.9 mm²`) vents + `Ø11.4 × 0.25 mm` soft silicone umbrella
+    (`1.05 mm` overlap, `7–11 Pa` crack, `<20 Pa` full lift); free-pivoting `LINK-ROD` + `10 mm` right lug + centered servo
+    (`J ≤ 0.13`, `5.5–13×` 4.8–5.0 V MG90S margin); external `P10-SAFETY` ring + RBF flag outside `Y = -55 mm`. Drain
+    (incl. `0.23 s` latency): **`11.40 s` (1 g) / `12.77 s` (0.8 g)** (`≤ 15 s`); residual **`7.49 / 1.94 / 4.83 g`** at
+    `-3° / 0° / +3°` (`< 10 g`).
+  - **Structures & 3D CalculiX 2.23 FEA ([`REVC_STRUCTURES.md`](analysis/structure/REVC_STRUCTURES.md)):** 17 C3D10 solves,
+    all reaction balances `< 0.15%`, mesh convergence verified. Realistic 3-sided BC (top hatch edge FREE) proves Rev B
+    2-ply `FS` fails (`FoS_T = 0.70`) while Rev C 3-ply `FS` (`115k` C3D10) passes cleanly (**`FoS_L = 1.89, FoS_T_core = 1.99,
+    FoS_shear = 1.93, δ = 0.422 mm`**; full 3-sided 30-min epoxy perimeter bond mandatory — tabs-only fails!). Closed wing
+    D-box (`n = 6` ult): cap `5.73`, balsa `2.62`, web `2.20`, buckling `2.54`. Pod grip `2.64`, solid side `1.55–1.81`.
+  - **Coupled Flight Dynamics & MIT AVL 3.52 ([`REVC_FLIGHT_REPORT.md`](analysis/freecad_flight/REVC_FLIGHT_REPORT.md)):**
+    Min Fluid SM **`11.97%`** (`11.33%` worst tolerance); CP origin-shift invariance `≤ 0.0067 mm`; 6-DOF eigenmodes
+    Froude MIL-F-8785C **Level 1** across all 5 modes with high-wing DATCOM credit (`t_half = 31.2 s` loaded); `990 × 280`
+    wing retained (`R6` at `1.05 kg/m³` formally flagged: `9.40 m/s` Blr / `8.99 m/s` Chennai at `clmax=1.58`); Empty T/W
+    `1.109` Chennai / `1.047` Blr; 5× MG90S stall `3.79 A ≤ 5.0 A` SBEC; mandatory SOPs: **pre-spooled launch**
+    (`7.82 m/s` min throw), **`14 → 11 m/s` decelerated drop** (`143 m` span, `~2 g` res.), **`≤ 11 m/s` empty gust cap**.
+  - **Shop-Approved Package ([`shop_revc/`](shop_revc/)):** `227` DXF parts on `45` sheets (`858` closed loops, Shapely PASS)
+    + `2` kerf coupons; `66` watertight single-component STLs (`12` airframe + `11` reservoir + `43` PLA jigs, all fit
+    `256 mm` bed); `5` dimensioned SVG/PNG drawings (`DWG-01`–`DWG-05`); neutral + deployed CAD views; `BOM_REVC.md`,
+    `WIRING_AND_CHANNELS.md`, `BUILD_CHECKLIST_REVC.md`, `REVC_DECISION_TABLE.md`, and master runner `tools/verify_revc_all.sh`.
+- **Next, in order (starting 21 Dec):**
+  1. **APPROVED NOW (Stage 0–2):** Cut `shop_revc/laser/kerf_coupons/`, screen incoming balsa sheets (`≥ 0.12 g/cm³`), measure
+     real Bisleri bottle & weigh bought components; print `shop_revc/print/reservoir/` and run wet tests `WT-1..WT-8`; run
+     sacrificial witness proof tests `PT-1` (`FS` stub `152.9 N`) & `PT-2` (`PAD-S2` `75 N`).
+  2. **CONDITIONAL HOLD (Stage 3–5):** Only after Stages 0–2 pass, cut the 45 sheets in `shop_revc/laser/` and build pod,
+     wing, and tail on PLA jigs from `shop_revc/print/jigs/`.
+  3. **HOLD (Stage 6–7):** Weigh finished aircraft, verify measured CG `≤ 80.0 mm`, prop-off radio/failsafe/BEC check,
+     restrained `9×6E` static thrust (`T/W ≤ 1.50` / `≤ 1.37`), then pilot-supervised progression (empty -> 50% -> Qualifier
+     -> Main drop).
+
+---
+### Earlier hand-off notes (Rev B, 2026-12-20, archival)
 - **Active CAD and build priority — Codex, 20 December 2026.** Selected for January 3–4 (assumed 2027).
   The user switched to FreeCAD. Start at [the FreeCAD review](aircraft/freecad/README.md) and [flight report](analysis/freecad_flight/README.md).
   Commits `d59f376` and `cdc9506` added 3 native documents, motion and geometry checks, 45 review DXFs and six AVL cases.

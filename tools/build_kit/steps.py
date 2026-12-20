@@ -638,10 +638,10 @@ def steps(names):
              P("BATTERY", needs=[("ESC", "order", "Wire the ESC first.")]),
              A("esc-setup", "PROP OFF: bind the receiver, set the ESC (brake ON), check motor direction and every surface direction",
                needs=[("BATTERY", "order", "Battery in to power up.")]),
-             K("PROP", "Prop adapter and 10 x 5 prop (COLLET, PROP-DISC)", ["COLLET", "PROP-DISC"], orient=False,
+             K("PROP", "Prop adapter and 9 x 6E plastic prop (COLLET, PROP-DISC)", ["COLLET", "PROP-DISC"], orient=False,
                needs=[("esc-setup", "safety", "Never fit the prop before the ESC is set up and the motor direction is checked: a "
                                               "motor that starts on the bench is dangerous.")]),
-             A("cg", "Balance at X 80 mm behind the wing LE (bottle empty and full): slide the battery on the tray (+-30 mm) to trim",
+             A("cg", "Balance at X <= 80 mm behind the wing LE (bottle empty and full): slide the battery on the tray (X -126..-106 mm) to trim",
                needs=[("PROP", "order", "Balance the aircraft complete, prop on."), ("RESERVOIR", "order", "Bottle in.")]),
              A("weigh", "Weigh the empty aircraft and write it in the mass table (score = 996 x 100 / empty mass)",
                needs=[("cg", "order", "Balance first.")]),

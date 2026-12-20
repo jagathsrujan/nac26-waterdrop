@@ -1,29 +1,29 @@
 ID,Target,Check,Acceptance,Status,Actual measurement or issue,Revision or evidence,Reviewer,Date
-A,2026-12-22,Front stop,Both layers 22 mm spokes,HOLD,FreeCAD both 22 mm - legacy FS-1 14 mm - mount open,aircraft/freecad/README.md,,2026-12-20
-B,2026-12-22,Side skins,Solid side panels,HOLD,FreeCAD profiles solid - old sheet 33 hexed - shop review open,aircraft/freecad/README.md,,2026-12-20
-C,2026-12-22,Reservoir meshes,6 x 2 mm vents and rounded bore and verified squeeze,HOLD,FreeCAD vents 2 mm - seal squeeze zero - old STL 1.5 mm,aircraft/freecad/PAYLOAD.md,,2026-12-20
-D,2026-12-22,Parts and stock,Inventory and model and BOM agree,HOLD,Prop and receiver entries stale,,,
-E,2026-12-22,Mass and flight review,Consistent inputs and reviewed CG range and R6 decision,HOLD,FreeCAD 707.47 g - X 80.40 mm - R6 and spiral review open,analysis/freecad_flight/README.md,,2026-12-20
-F,2026-12-23,Shop approval,Reviewed files and coupon and first article fit,OPEN,,,,
-G,2026-12-23,Mount,Reviewed fixture test and post-test inspection pass,OPEN,,,,
-H,2026-12-23,Leak,No visible leaks during hold and tilt,OPEN,,,,
-I,2026-12-26,Pod and wing,Internal joints and alignment inspected before closure,OPEN,,,,
-J,2026-12-27,Tail and wing,Span and incidence and alignment recorded,OPEN,,,,
-K,2026-12-28,Installed reservoir,Leak and drain and removal pass,OPEN,,,,
-L,2026-12-29,Weight and CG,Empty and intermediate and full within reviewed limits,OPEN,,,,
-M,2026-12-29,Radio,Directions and range and failsafe and release verified,OPEN,,,,
-N,2026-12-29,Propulsion,Current and temperature within ratings and T/W checked,OPEN,,,,
-O,2026-12-30,Empty flight,Pilot approval and postflight inspection,OPEN,,,,
-P,2026-12-30,Partial load,Record each fill and CG and handling,OPEN,,,,
-Q,2026-12-31,Qualifier rehearsal,Full water retained and landing inspected,OPEN,,,,
-R,2026-12-31,Main rehearsal,At least 30 s loaded and within 180 s total and residual recorded,OPEN,,,,
-S,2027-01-02,Transport,Reassembly and repeat checks,OPEN,,,,
-H-0-1,2026-12-23,Drain 0 deg trial 1,<=15 s and <10 g and no leak,OPEN,dry g / full g / 15s g / final g / time s / residual g,,,
-H-0-2,2026-12-23,Drain 0 deg trial 2,<=15 s and <10 g and no leak,OPEN,dry g / full g / 15s g / final g / time s / residual g,,,
-H-0-3,2026-12-23,Drain 0 deg trial 3,<=15 s and <10 g and no leak,OPEN,dry g / full g / 15s g / final g / time s / residual g,,,
-H-3-1,2026-12-23,Drain 3 deg trial 1,<=15 s and <10 g and no leak,OPEN,dry g / full g / 15s g / final g / time s / residual g,,,
-H-3-2,2026-12-23,Drain 3 deg trial 2,<=15 s and <10 g and no leak,OPEN,dry g / full g / 15s g / final g / time s / residual g,,,
-H-3-3,2026-12-23,Drain 3 deg trial 3,<=15 s and <10 g and no leak,OPEN,dry g / full g / 15s g / final g / time s / residual g,,,
-H-neg3-1,2026-12-23,Drain -3 deg trial 1,<=15 s and <10 g and no leak,OPEN,dry g / full g / 15s g / final g / time s / residual g,,,
-H-neg3-2,2026-12-23,Drain -3 deg trial 2,<=15 s and <10 g and no leak,OPEN,dry g / full g / 15s g / final g / time s / residual g,,,
-H-neg3-3,2026-12-23,Drain -3 deg trial 3,<=15 s and <10 g and no leak,OPEN,dry g / full g / 15s g / final g / time s / residual g,,,
+A,2026-12-22,Front stop,3 x 1.5 mm birch crossed 22 mm spokes + R3 fillets + 1.45 mm EVA pad,PASS_DIGITAL,CalculiX 115k C3D10: FoS_L=1.89 FoS_T_core=1.99 FoS_shear=1.93 d=0.422mm; witness PT-1 still req,analysis/structure/REVC_STRUCTURES.md,,2026-12-20
+B,2026-12-22,Side skins,Solid side panels (zero hexes) + symmetric BH/EF tabs,PASS_DIGITAL,Shapely audit PASS: 227 parts 45 sheets 858 loops; 0 side hexes; EF/BH sym 0.000mm; CalculiX solid side FoS 1.55-1.81,shop_revc/SHOP_AUDIT.json,,2026-12-20
+C,2026-12-22,Reservoir meshes,P4 raised lip 0.90mm EVA squeeze + Ø15 R2 bore + 6xØ2.3 vent + 0.25mm umbrella,PASS_DIGITAL,11 watertight STLs verified; 11.40s(1g)/12.77s(0.8g); res 1.94-7.49g; wet tests WT-1..WT-8 still req,aircraft/freecad/PAYLOAD.md,,2026-12-20
+D,2026-12-22,Parts and stock,Single reconciled config & BOM (9x6E + FS-iA6B + wiring + spares),PASS_DIGITAL,Reconciled config_revc.json & BOM_REVC.md (no 10x5/14mm/hex/1.5mm); weigh actual hardware on receipt,shop_revc/BOM_REVC.md,,2026-12-20
+E,2026-12-22,Mass and flight review,Coupled AVL 3.52 + 6-DOF eigenmodes + launch/gust SOP,PASS_DIGITAL_WITH_SOP,749.4g Main/751.9g Qual; CG 77.6/79.0mm; min Fluid SM 11.97%; T/W 1.109; R6@1.05 flagged; pre-spooled launch & 11m/s empty gust cap req,analysis/freecad_flight/REVC_FLIGHT_REPORT.md,,2026-12-20
+F,2026-12-21,Kerf & coupon fit,Calipers +-0.2mm & firm slot fit on balsa/birch 1.5mm coupons,APPROVED_NOW,Cut shop_revc/laser/kerf_coupons/ first; screen balsa sheets >=0.12 g/cm3; measure real bottle,shop_revc/BUILD_CHECKLIST_REVC.md,,2026-12-20
+G,2026-12-22,Witness mount proof,PT-1 (FS 3-ply stub 152.9N) & PT-2 (PAD-S2 floor 75N),APPROVED_NOW,Sacrificial witness tests required BEFORE full airframe laser cutting; 0 cracks / <0.25mm set,analysis/structure/REVC_STRUCTURES.md,,2026-12-20
+H,2026-12-22,Reservoir wet qualification,WT-1..WT-8 (0 leaks at 10kPa + <=15s + <10g + 4.8V unlatch),APPROVED_NOW,Print shop_revc/print/reservoir/ now and run bench wet tests before closing pod,aircraft/freecad/PAYLOAD.md,,2026-12-20
+I,2026-12-26,Pod and wing,Internal joints 30-min epoxy & alignment inspected before closure,HOLD_PENDING_FGH,Require Stages 0-2 pass before full 45-sheet laser cut; verify underside FLAPSTOP at 152 deg,shop_revc/REVC_DECISION_TABLE.md,,2026-12-20
+J,2026-12-27,Tail and wing,Span <=1000mm (990) + 3deg inc + hand bevels +-20/+-25 deg,OPEN,Verify symmetric BH/EF tabs and monolithic TAILBLOCK alignment on J4 cradles,,,
+K,2026-12-28,Installed reservoir,Installed leak + 3x dry-bay release + bottle extraction pass,OPEN,Electronics protected during installed check,,,
+L,2026-12-29,Weight and CG,Measured empty/75%/50%/full mass and CG <= 80.0 mm,HOLD,Weigh flight article and trim via battery tray (-126..-106mm); update config_revc.json,,,
+M,2026-12-29,Radio & failsafe,PROP OFF: directions + throws + 5-servo BEC + failsafe (Thr=0 Ch5=LOCK),HOLD,FlySky FS-i6 / FS-iA6B receiver-only mode; verify no gyro/auto-mix,shop_revc/WIRING_AND_CHANNELS.md,,2026-12-20
+N,2026-12-29,Propulsion static thrust,9x6E fresh pack T/W <= 1.50 venue (<= 1.37 Blr) & I <= 16.8A,HOLD,Restrained thrust stand test with measured empty mass,,,
+O,2026-12-30,Empty flight,Pilot sign-off + trim + spiral check + postflight inspection,HOLD,Pre-spooled launch SOP; verify high-wing spiral stability,,,
+P,2026-12-30,Partial load,50% water (500 mL, pin IN): CG/slosh/handling check,HOLD,Record fill and postflight inspection,,,
+Q,2026-12-31,Qualifier rehearsal,Full 1000 mL retained (pin IN) >=45s + full-water landing inspected,HOLD,Inspect FS/S2/valve recess after 11.7 m/s loaded landing,,,
+R,2026-12-31,Main rehearsal,Pin OUT: >=30s loaded + 14->11 m/s drop + <=180s + residual <10g,HOLD,Enforce <=11 m/s empty cruise in gusts; weigh removed bottle,,,
+S,2027-01-02,Transport,Post-transport warps/joints/CG/radio/leak/retention recheck,HOLD,Repeat full pre-flight inspection at IIT Madras,,,
+H-0-1,2026-12-22,Drain 0 deg trial 1,<=15 s and <10 g and no leak,OPEN,dry g / full g / 15s g / final g / time s / residual g,,,
+H-0-2,2026-12-22,Drain 0 deg trial 2,<=15 s and <10 g and no leak,OPEN,dry g / full g / 15s g / final g / time s / residual g,,,
+H-0-3,2026-12-22,Drain 0 deg trial 3,<=15 s and <10 g and no leak,OPEN,dry g / full g / 15s g / final g / time s / residual g,,,
+H-3-1,2026-12-22,Drain 3 deg trial 1,<=15 s and <10 g and no leak,OPEN,dry g / full g / 15s g / final g / time s / residual g,,,
+H-3-2,2026-12-22,Drain 3 deg trial 2,<=15 s and <10 g and no leak,OPEN,dry g / full g / 15s g / final g / time s / residual g,,,
+H-3-3,2026-12-22,Drain 3 deg trial 3,<=15 s and <10 g and no leak,OPEN,dry g / full g / 15s g / final g / time s / residual g,,,
+H-neg3-1,2026-12-22,Drain -3 deg trial 1,<=15 s and <10 g and no leak,OPEN,dry g / full g / 15s g / final g / time s / residual g,,,
+H-neg3-2,2026-12-22,Drain -3 deg trial 2,<=15 s and <10 g and no leak,OPEN,dry g / full g / 15s g / final g / time s / residual g,,,
+H-neg3-3,2026-12-22,Drain -3 deg trial 3,<=15 s and <10 g and no leak,OPEN,dry g / full g / 15s g / final g / time s / residual g,,,

@@ -17,10 +17,10 @@ The design optimizes only the parts that the team makes (wing, fuselage, tail, r
 | Prop adapter | 1 | A2212 collet type, 3.17 mm | 5 | *(interp.)* | — | 5 | selected (D-066) |
 | ESC | 1 | Hobbywing Skywalker 40A V2, 5 V / 5 A switching BEC, 60 × 25 × 8 mm | 36 | Robu specification | — | 36 | selected (D-066) |
 | Battery (LiPo) | 1 | Pro-Range 3S 1000 mAh 30C, XT60, 75 × 34 × 17 mm | 85 | Robu specification | — | 85 | selected (D-066); out of stock on Robu 2026-11-23 |
-| Propeller (≤ 13 in, not metal) | 1 | APC 9 × 6E type (or GemFan 9 × 6), fixed, not folding (M5-2; was HQProp 10 × 5) | 14 | *(est.: kept the 10 × 5 value until weighed)* | — | 14 | selected (M5-2, 2026-12-01): T/W ≈ 1.17 at 702 g (DYS test 820 g) |
-| Receiver | 1 | FlySky FS-iA6B, 6 ch PWM, failsafe from the Tx (with FS-i6 transmitter) | 14.9 | Robu listing | — | 14.9 | selected (M5-4, 2026-12-01) |
-| Servo extension leads | 2 | 30 cm, 22 AWG | — | — | — | — | selected (wing BOM) |
-| Wiring, connectors | — | not selected | — | — | — | — | stage 3 |
+| Propeller (≤ 13 in, not metal) | 1 | APC 9 × 6E type (or GemFan 9 × 6), fixed, not folding (M5-2 / Rev C) | 15 | *(est.: APC 9 × 6E ~15–17 g, GemFan ~13–15 g; weigh actual prop)* | — | 15 | selected (M5-2 / Rev C): T/W 1.109 Chennai / 1.047 Bengaluru at 749.4 g |
+| Receiver | 1 | FlySky FS-iA6B, 6 ch PWM, receiver mode only, failsafe throttle off + release locked | 14.9 | Robu listing | — | 14.9 | selected (M5-4 / Rev C) |
+| Servo extension leads | 2 | 30 cm, 22 AWG (wing servos) | 4.0 | *(est.; reconciled in `config_revc.json`)* | — | 8.0 | selected (Rev C) |
+| Wiring & power connectors | 1 set | XT60 + 3.5 mm bullets + 16 AWG leads + tail servo routing + heat-shrink | 10.0 | *(est.: 6.0 g power + 4.0 g tail routing in `config_revc.json`)* | — | 10.0 | selected (Rev C) |
 
 Servo arms are counted with the servos in the wing mass table (2 × MG90S + arms = 27.4 g).
 

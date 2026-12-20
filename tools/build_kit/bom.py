@@ -330,13 +330,13 @@ def electronics():
     rows = [
         ("Motor", "DYS D2830 1000 KV brushless", 1, "52 g", "MOTOR on FW (4 x M3)"),
         ("Motor", "Prop adapter A2212 collet type, 3.17 mm", 2, "5 g", "COLLET (1 spare)"),
-        ("Motor", "Propeller HQProp 10 x 5 thin electric (2-pack)", 2, "14 g", "PROP-DISC (4 props: they break at belly landings)"),
+        ("Motor", "Propeller APC 9 x 6E (or GemFan 9 x 6) plastic thin electric", 4, "15 g", "PROP-DISC (Rev C / M5-2; 4 props: spares for belly landings)"),
         ("Power", "ESC Hobbywing Skywalker 40A V2 (5 V / 5 A switching BEC)", 1, "36 g", "ESC under the battery tray; brake ON"),
-        ("Power", "LiPo 3S 1000 mAh 30C, XT60", 1, "85 g", "BATTERY on TRAY (slides +-30 mm for the CG)"),
-        ("Power", "XT60 male plug, 3.5 mm bullets, heat-shrink", 1, "3 g", "wiring"),
-        ("Servos", "MG90S metal gear 180 deg (aileron x 2, release x 1, elevator x 1, rudder x 1)", 5, "13.4 g", "SERVO-W-R/L, RELEASE-SERVO, TSERVO-L/R"),
-        ("Radio", "Receiver, 6 channels (not selected yet)", 1, "-", "aileron x 2 (or Y-lead), elevator, rudder, throttle, release"),
-        ("Radio", "Servo extension lead 30 cm", 2, "-", "wing servos to the receiver"),
+        ("Power", "LiPo 3S 1000 mAh 30C, XT60", 1, "85 g", "BATTERY on TRAY (Rev C slide range X -126..-106 mm for CG)"),
+        ("Power", "XT60 male plug, 3.5 mm bullets, 16 AWG leads, heat-shrink", 1, "6 g", "power wiring"),
+        ("Servos", "MG90S metal gear 180 deg (aileron x 2, release x 1, elevator x 1, rudder x 1)", 5, "13.4 g", "SERVO-W-R/L, RELEASE-SERVO, TSERVO-L/R (+2 spare recommended)"),
+        ("Radio", "FlySky FS-iA6B, 6 ch PWM (receiver mode only, failsafe throttle off + release locked)", 1, "14.9 g", "M5-4 / Rev C: with FlySky FS-i6 transmitter"),
+        ("Radio", "Servo extension lead 30 cm, 22 AWG", 2, "4 g", "wing servos to the receiver (8 g pair)"),
         ("Radio", "Servo tester (or the transmitter) for centring", 1, "-", "neutral setting before every Z-bend"),
     ]
     return [dict(group=g, item=i, qty=q, mass=m, note=n) for g, i, q, m, n in rows]
