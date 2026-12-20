@@ -1,12 +1,16 @@
 # Hand-off — NAC 2026-27 abstract (for the next agent: Claude Code, Codex, …)
 
-## Start here (updated 2026-12-07 by Codex)
+## Start here (updated 2026-12-20 by Codex)
 Keep this block current at the end of every session (protocol in [`AGENTS.md`](AGENTS.md)); older notes follow,
 newest first.
 
 - **Repository:** https://github.com/jagathsrujan/nac26-waterdrop (private). Work on **`abstract-v1`** (the default
   branch); `main` stays at M3 (`138d705`) until the user says otherwise. Rules and fresh-clone setup: `AGENTS.md`.
-- **Last done:** abstract v2.1, 15 pages (`dc38cb2`); repository put on GitHub with `AGENTS.md` (rules for every
+- **Workspace review (2026-12-20, Codex):** Reviewed through `81f58a3`. Verified the existing abstract with
+  pypdf (15 A4 pages). Only this handoff changed. Preserved the pre-existing local `abstract/fig/three_view.FCStd`
+  edit. The Fusion rebuild remains first, then reconcile the 702.4 g stability and CG inputs with the rebuilt
+  mass before regenerating submission outputs. The current 708.0 g estimate includes manual M4 adjustments.
+- **Repository history:** abstract v2.1, 15 pages (`dc38cb2`); repository put on GitHub with `AGENTS.md` (rules for every
   agent; `CLAUDE.md` imports it) and `requirements.txt`.
 - **Latest abstract edit:** redrew Figure 14 as an editable exploded outlet section in `abstract/fig/unit.svg`. It
   shows the bore, bottle wall, seals, base plate, nut, door and three pins. The caption identifies what lifts out
