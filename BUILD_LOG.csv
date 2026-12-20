@@ -1,9 +1,9 @@
 ID,Target,Check,Acceptance,Status,Actual measurement or issue,Revision or evidence,Reviewer,Date
-A,2026-12-22,Front stop,Both layers 22 mm spokes,HOLD,FS-1 shows 14 mm,,,
-B,2026-12-22,Side skins,Solid side panels,HOLD,Sheet 33 contains hex cuts,,,
-C,2026-12-22,Reservoir meshes,6 x 2 mm vents and rounded bore and verified squeeze,HOLD,Cap vent measured 1.5 mm,,,
+A,2026-12-22,Front stop,Both layers 22 mm spokes,HOLD,FreeCAD both 22 mm - legacy FS-1 14 mm - mount open,aircraft/freecad/README.md,,2026-12-20
+B,2026-12-22,Side skins,Solid side panels,HOLD,FreeCAD profiles solid - old sheet 33 hexed - shop review open,aircraft/freecad/README.md,,2026-12-20
+C,2026-12-22,Reservoir meshes,6 x 2 mm vents and rounded bore and verified squeeze,HOLD,FreeCAD vents 2 mm - seal squeeze zero - old STL 1.5 mm,aircraft/freecad/PAYLOAD.md,,2026-12-20
 D,2026-12-22,Parts and stock,Inventory and model and BOM agree,HOLD,Prop and receiver entries stale,,,
-E,2026-12-22,Mass and flight review,Consistent inputs and reviewed CG range and R6 decision,HOLD,702.4 vs 708 g,,,
+E,2026-12-22,Mass and flight review,Consistent inputs and reviewed CG range and R6 decision,HOLD,FreeCAD 707.47 g - X 80.40 mm - R6 and spiral review open,analysis/freecad_flight/README.md,,2026-12-20
 F,2026-12-23,Shop approval,Reviewed files and coupon and first article fit,OPEN,,,,
 G,2026-12-23,Mount,Reviewed fixture test and post-test inspection pass,OPEN,,,,
 H,2026-12-23,Leak,No visible leaks during hold and tilt,OPEN,,,,
@@ -24,3 +24,6 @@ H-0-3,2026-12-23,Drain 0 deg trial 3,<=15 s and <10 g and no leak,OPEN,dry g / f
 H-3-1,2026-12-23,Drain 3 deg trial 1,<=15 s and <10 g and no leak,OPEN,dry g / full g / 15s g / final g / time s / residual g,,,
 H-3-2,2026-12-23,Drain 3 deg trial 2,<=15 s and <10 g and no leak,OPEN,dry g / full g / 15s g / final g / time s / residual g,,,
 H-3-3,2026-12-23,Drain 3 deg trial 3,<=15 s and <10 g and no leak,OPEN,dry g / full g / 15s g / final g / time s / residual g,,,
+H-neg3-1,2026-12-23,Drain -3 deg trial 1,<=15 s and <10 g and no leak,OPEN,dry g / full g / 15s g / final g / time s / residual g,,,
+H-neg3-2,2026-12-23,Drain -3 deg trial 2,<=15 s and <10 g and no leak,OPEN,dry g / full g / 15s g / final g / time s / residual g,,,
+H-neg3-3,2026-12-23,Drain -3 deg trial 3,<=15 s and <10 g and no leak,OPEN,dry g / full g / 15s g / final g / time s / residual g,,,

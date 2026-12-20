@@ -6,12 +6,15 @@ newest first.
 
 - **Repository:** https://github.com/jagathsrujan/nac26-waterdrop (private). Work on **`abstract-v1`** (the default
   branch); `main` stays at M3 (`138d705`) until the user says otherwise. Rules and fresh-clone setup: `AGENTS.md`.
-- **Build priority (2026-12-20, Codex):** Team selected for 3–4 January (assumed 2027). Follow
-  [BUILD_PLAN.md](BUILD_PLAN.md) and [BUILD_LOG.csv](BUILD_LOG.csv) first. HOLD production cutting and final
-  reservoir prints. Verified stale FS-1 spokes (14 mm), hex side cuts and Ø1.5 mm cap vent in the kit.
-  Inventory real parts and book test access now. Rebuild Fusion, refresh laser loops, correct reservoir STLs
-  and BOM/guide prop and receiver sources, then verify the actual shop files and coupons. No manufacturing
-  files changed or physical tests performed. Stock, travel and field availability unconfirmed.
+- **Active CAD and build priority — Codex, 20 December 2026.** Selected for January 3–4 (assumed 2027).
+  The user switched to FreeCAD. Start at [the FreeCAD review](aircraft/freecad/README.md) and [flight report](analysis/freecad_flight/README.md).
+  Commits `d59f376` and `cdc9506` added 3 native documents, motion and geometry checks, 45 review DXFs and six AVL cases.
+  This handoff also updates the build plan and check log. Legacy Fusion exports, abstract and generated kit remain archival.
+  Do not use the previous Fusion rebuild steps for the current design. The local three_view.FCStd edit predates this work.
+- **Next, in order.** Keep production and flight on hold. Fix zero gasket squeeze and verify pin pull, lateral travel and wet release
+  at −3°, 0° and +3°. Resolve 12 airframe overlaps, multipart print gaps and mount proof test. Confirm actual inventory, masses,
+  balance and pilot review of stall, launch and spiral risk. Rerun FreeCAD and flight checks, then migrate BOM, shop files,
+  jig checks and build instructions. Use native CAD for review. Strict STEP checks failed. No fresh FEA, CFD or physical tests.
 - **Workspace review (2026-12-20, Codex):** Reviewed through `81f58a3`. Verified the existing abstract with
   pypdf (15 A4 pages). Only this handoff changed. Preserved the pre-existing local `abstract/fig/three_view.FCStd`
   edit. The Fusion rebuild remains first, then reconcile the 702.4 g stability and CG inputs with the rebuilt
