@@ -1,12 +1,12 @@
 # Hand-off — NAC 2026-27 abstract (for the next agent: Claude Code, Codex, …)
 
-## Start here (updated 2026-12-21 by Antigravity / Neon)
+## Start here (updated 2026-12-24 by Codex)
 Keep this block current at the end of every session (protocol in [`AGENTS.md`](AGENTS.md)); older notes follow,
 newest first.
 
 - **Repository:** https://github.com/jagathsrujan/nac26-waterdrop (private). Work on **`abstract-v1`** (the default
-  branch); `main` stays at M3 (`138d705`) until the user says otherwise. Pre-existing local edit to
-  `abstract/fig/three_view.FCStd` was preserved untouched. Legacy submitted abstract (`abstract/out/NAC26_Abstract.pdf`)
+  branch); `main` stays at M3 (`138d705`) until the user says otherwise. FreeCAD snapshot includes
+  `abstract/fig/three_view.FCStd` and Aircraft.FCStd and Airframe.FCStd. Archive integrity passed. Geometry was not revalidated. Next steps and holds below remain unchanged. Legacy submitted abstract (`abstract/out/NAC26_Abstract.pdf`)
   and Rev B baseline snapshots (`analysis/revB_baseline/`) preserved as historical records.
 - **Rev C Complete Redesign & Verification Package · Antigravity (Neon), 20–21 December 2026.** Executed the full
   [NEON_REDESIGN.md](NEON_REDESIGN.md) assignment across 4 specialist engineering tracks (Airframe, Payload, CalculiX FEA,
